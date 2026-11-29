@@ -1,1 +1,1 @@
-key,id,logged_utc,tier,score,state,entry,league,match,minute,score_at_log,fav_side,fav,lead,prematch,live_price,shots,sot,xg,poss,not_on_betfair,final,rest_margin,fav_scored_again,result
+key,id,logged_utc,tier,score,state,entry,league,match,minute,score_at_log,fav_side,fav,lead,prematch,live_price,shots,sot,xg,poss,not_on_betfair,final,rest_margin,fav_scored_again,result,settled_utc,xg_after,shots_after,fav_goal_mins,opp_goal_mins,why_tag,why
