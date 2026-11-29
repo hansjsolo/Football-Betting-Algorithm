@@ -301,7 +301,7 @@ def main():
     keys = {r["key"] for r in log}
     live = [m for m in feed(0) if m["ab"] == "2"]
     print(f"{datetime.now(timezone.utc):%H:%M} UTC · {len(live)} live")
-    seen = 0
+    seen = checked = got_odds = got_stats = 0
     for m in live:
         mn = minute_of(m)
         if mn is None:
@@ -309,11 +309,15 @@ def main():
         n = 45 if mn == "HT" else mn
         if not 20 <= n <= 70:
             continue
+        checked += 1
         try:
             od = odds(m)
             if not od:
                 continue
-            e = evaluate(m, mn, od, stats(m["id"]))
+            got_odds += 1
+            st_ = stats(m["id"])
+            got_stats += bool(st_.get("Match"))
+            e = evaluate(m, mn, od, st_)
         except Exception as ex:  # noqa: BLE001
             print("skip", m["home"], m["away"], ex)
             continue
@@ -356,7 +360,7 @@ def main():
     settled = settle(log)
     save_log(log)
     save_state(st)
-    print(f"{seen} qualifying · {settled} settled · tracker {len(log)} rows")
+    print(f"{checked} in 20-70′ · odds {got_odds} · stats {got_stats} · {seen} qualifying · {settled} settled · tracker {len(log)} rows")
 
 
 if __name__ == "__main__":
