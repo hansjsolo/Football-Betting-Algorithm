@@ -13,3 +13,13 @@ tiers A/B/C, windows 25–35′ / HT–65′ (tier A) / 55–65′, 1.70 minimum
 2. Repo Settings → Secrets and variables → Actions → New repository secret:
    `TELEGRAM_TOKEN` = the bot token.
 3. Actions tab → "scan" → Run workflow → mode `test-telegram` to check alerts arrive.
+
+## Self-learning
+When a pick settles, `learn.py` pulls the final stats and goal/red-card timeline and records what
+happened after the pick (xG and shots after, who scored when) plus a reason tag:
+`dominance_converted`, `late_winner`, `won_against_run`, `finishing`, `sucker_punch`,
+`dominance_faded`, `blunt`, `conceded_equaliser`, `fav_red`, `opp_red`.
+`data/lessons.md` is rebuilt after every settlement: hit rate vs break-even by tier, window,
+price band, pre-match price, xG lead, SoT lead and league access, with patterns flagged once a
+group has 8+ picks. These are hypotheses for review; the rules are never changed automatically.
+A Telegram digest of overnight results and current lessons is sent at 08:00 UK.

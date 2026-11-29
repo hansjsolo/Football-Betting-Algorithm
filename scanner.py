@@ -16,10 +16,12 @@ import json
 import os
 import sys
 import time
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import requests
+
+import learn
 
 FEED = "https://local-global.flashscore.ninja/2/x/feed/"
 ODDS = ("https://global.ds.lsapp.eu/odds/pq_graphql?_hash=oce&eventId={}&projectId=2"
@@ -38,7 +40,8 @@ LOG = DATA / "tracker_log.csv"
 STATE = DATA / "state.json"
 FIELDS = ["key", "id", "logged_utc", "tier", "score", "state", "entry", "league", "match", "minute",
           "score_at_log", "fav_side", "fav", "lead", "prematch", "live_price", "shots", "sot", "xg",
-          "poss", "not_on_betfair", "final", "rest_margin", "fav_scored_again", "result"]
+          "poss", "not_on_betfair", "final", "rest_margin", "fav_scored_again", "result", "settled_utc",
+          "xg_after", "shots_after", "fav_goal_mins", "opp_goal_mins", "why_tag", "why"]
 
 S = requests.Session()
 S.headers.update(HEADERS)
@@ -218,11 +221,12 @@ def save_log(rows):
 def load_state():
     if STATE.exists():
         return json.loads(STATE.read_text())
-    return {"alerts": {}, "chat_id": None}
+    return {"alerts": {}}
 
 
 def save_state(st):
     DATA.mkdir(exist_ok=True)
+    st = {k: v for k, v in st.items() if not k.startswith("_") and k != "chat_id"}
     # keep only the last 3 days of alert state
     cutoff = time.time() - 3 * 86400
     st["alerts"] = {k: v for k, v in st["alerts"].items() if v.get("ts", time.time()) > cutoff}
@@ -231,7 +235,7 @@ def save_state(st):
 
 # ---------- Telegram ----------
 def tg_chat(st, token):
-    cid = os.environ.get("TELEGRAM_CHAT_ID") or st.get("chat_id")
+    cid = os.environ.get("TELEGRAM_CHAT_ID") or st.get("_chat_id")
     if cid:
         return cid
     try:
@@ -239,8 +243,8 @@ def tg_chat(st, token):
         for u in reversed(r.get("result", [])):
             msg = u.get("message") or u.get("channel_post") or {}
             if msg.get("chat", {}).get("id"):
-                st["chat_id"] = msg["chat"]["id"]
-                return st["chat_id"]
+                st["_chat_id"] = msg["chat"]["id"]  # in memory only, never saved (public repo)
+                return st["_chat_id"]
     except Exception as e:  # noqa: BLE001
         print("telegram getUpdates failed:", e)
     return None
@@ -286,6 +290,12 @@ def settle(log):
             r["result"] = ("WIN" if fF > fL else "LOSS") + " (next goal)" + (" · rest −0.5 WIN" if rm >= 1 else " · rest −0.5 LOSS")
         else:
             r["result"] = "WIN" if rm >= 1 else "LOSS"
+        r["settled_utc"] = datetime.now(timezone.utc).isoformat(timespec="minutes")
+        try:
+            tl = learn.parse_timeline(S.get(f"{FEED}df_sui_1_{r['id']}", timeout=20).text)
+            learn.review(r, stats(r["id"]), tl)
+        except Exception as ex:  # noqa: BLE001
+            print("review failed", r["match"], ex)
         k += 1
     return k
 
@@ -357,7 +367,22 @@ def main():
         elif ok and not a.get("ok"):
             tg_send(st, "✅ 1.70 REACHED\n" + body)
             a["ok"] = True
+    before = {r["key"] for r in log if r.get("result")}
     settled = settle(log)
+    if settled:
+        (DATA / "lessons.md").write_text(learn.report(log))
+        for r in log:
+            if r.get("result") and r["key"] not in before and r["key"] in st["alerts"]:
+                tg_send(st, f"{'✅ WON' if r['result'].startswith('WIN') else '❌ LOST'} [{r['tier']}] {r['match']} {r['final']}\n{r.get('why', '')}")
+    now = datetime.now(timezone.utc)
+    if now.hour == 8 and st.get("digest_day") != now.date().isoformat():
+        st["digest_day"] = now.date().isoformat()
+        since = (now - timedelta(days=1)).isoformat(timespec="minutes")
+        lines = learn.recent_lines(log, since)
+        (DATA / "lessons.md").write_text(learn.report(log))
+        top = [l for l in learn.report(log).splitlines() if l.startswith(("✅ **", "❌ **", "Most common loss"))]
+        tg_send(st, "☀️ Overnight results\n" + ("\n".join(lines[-25:]) or "No settled picks.") +
+                ("\n\nLessons:\n" + "\n".join(top[:5]) if top else ""))
     save_log(log)
     save_state(st)
     print(f"{checked} in 20-70′ · odds {got_odds} · stats {got_stats} · {seen} qualifying · {settled} settled · tracker {len(log)} rows")
@@ -366,7 +391,9 @@ def main():
 if __name__ == "__main__":
     if len(sys.argv) > 1 and sys.argv[1] == "test-telegram":
         st = load_state()
-        tg_send(st, "✅ Football scanner connected. You'll get tier A/B alerts here.")
+        tg_send(st, "✅ Football scanner connected. You'll get tier A/B alerts here.\n"
+                    f"Your chat ID is {st.get('_chat_id') or os.environ.get('TELEGRAM_CHAT_ID')}: save it as the repo secret "
+                    "TELEGRAM_CHAT_ID so alerts keep working.")
         save_state(st)
     else:
         main()
