@@ -240,6 +240,10 @@ def tg_chat(st, token):
         return cid
     try:
         r = requests.get(f"https://api.telegram.org/bot{token}/getUpdates", timeout=15).json()
+        if not r.get("ok"):
+            print("Telegram rejected the token:", r.get("description"))
+        else:
+            print(f"Telegram token OK · {len(r.get('result', []))} recent messages to the bot")
         for u in reversed(r.get("result", [])):
             msg = u.get("message") or u.get("channel_post") or {}
             if msg.get("chat", {}).get("id"):
