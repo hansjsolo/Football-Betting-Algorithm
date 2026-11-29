@@ -1,0 +1,368 @@
+"""In-play football scanner (v3.8 rules), run every few minutes by GitHub Actions.
+
+Each run:
+  1. reads Flashscore's live feed and, for every live match 20-70', its stats and odds;
+  2. scores dominant pre-match favourites into tiers A/B/C (same rules as the browser panel);
+  3. logs tier A/B "PRICE NOW" entries to data/tracker_log.csv and settles them at full time;
+  4. sends Telegram alerts: new tier A/B PRICE NOW (watch / >=1.70 BET / check price),
+     and a second alert when a watched 0-0 match reaches the 1.70 floor.
+
+Secrets (repo Settings -> Secrets and variables -> Actions):
+  TELEGRAM_TOKEN    bot token from @BotFather (required for alerts)
+  TELEGRAM_CHAT_ID  optional; if missing, the chat of the latest message sent to the bot is used
+"""
+import csv
+import json
+import os
+import sys
+import time
+from datetime import datetime, timezone
+from pathlib import Path
+
+import requests
+
+FEED = "https://local-global.flashscore.ninja/2/x/feed/"
+ODDS = ("https://global.ds.lsapp.eu/odds/pq_graphql?_hash=oce&eventId={}&projectId=2"
+        "&geoIpCode=GB&geoIpSubdivisionCode=GBENG")
+HEADERS = {
+    "x-fsign": "SW9D1eZo",
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+                  "(KHTML, like Gecko) Chrome/130.0 Safari/537.36",
+    "Referer": "https://www.flashscore.com/",
+    "Origin": "https://www.flashscore.com",
+}
+FLOOR = 1.70
+NOT_ON_BETFAIR = ["IRAQ", "LEBANON"]
+DATA = Path(__file__).parent / "data"
+LOG = DATA / "tracker_log.csv"
+STATE = DATA / "state.json"
+FIELDS = ["key", "id", "logged_utc", "tier", "score", "state", "entry", "league", "match", "minute",
+          "score_at_log", "fav_side", "fav", "lead", "prematch", "live_price", "shots", "sot", "xg",
+          "poss", "not_on_betfair", "final", "rest_margin", "fav_scored_again", "result"]
+
+S = requests.Session()
+S.headers.update(HEADERS)
+
+
+# ---------- Flashscore data ----------
+def parse_feed(text):
+    out, league = [], ""
+    for seg in text.split("¬~"):
+        o = {}
+        for p in seg.split("¬"):
+            if "÷" in p:
+                k, v = p.split("÷", 1)
+                o[k.lstrip("~")] = v
+        if "ZA" in o:
+            league = o["ZA"]
+        if "AA" in o:
+            num = lambda k: int(o.get(k) or 0)
+            out.append(dict(id=o["AA"], league=league, home=o.get("AE", ""), away=o.get("AF", ""),
+                            hid=o.get("JA"), aid=o.get("JB"), ab=o.get("AB"), ac=o.get("AC"),
+                            ao=num("AO"), ad=num("AD"), hg=num("AG"), ag=num("AH"),
+                            hr=num("AJ"), ar=num("AK")))
+    return out
+
+
+def feed(day):
+    r = S.get(f"{FEED}f_1_{day}_0_en_1", timeout=20)
+    r.raise_for_status()
+    return parse_feed(r.text)
+
+
+def minute_of(m):
+    """Flashscore status codes: 12 = 1st half, 38 = half time, 13 = 2nd half (others ignored)."""
+    now = time.time()
+    if m["ac"] == "38":
+        return "HT"
+    if m["ac"] == "12":
+        return min(45, int((now - (m["ao"] or m["ad"])) // 60) + 1)
+    if m["ac"] == "13" and m["ao"]:
+        return min(90, 45 + int((now - m["ao"]) // 60) + 1)
+    return None
+
+
+def stats(mid):
+    t = S.get(f"{FEED}df_st_1_{mid}", timeout=20).text
+    sec = {}
+    for part in t.split("SE÷")[1:]:
+        name = part.split("¬")[0]
+        o = {}
+        for s in part.split("¬~"):
+            d = {}
+            for p in s.split("¬"):
+                if "÷" in p:
+                    k, v = p.split("÷", 1)
+                    d[k] = v
+            if "SG" in d and d["SG"] not in o:
+                try:
+                    o[d["SG"]] = (float(d.get("SH", "0").rstrip("%").split()[0] or 0),
+                                  float(d.get("SI", "0").rstrip("%").split()[0] or 0))
+                except ValueError:
+                    pass
+        sec[name] = o
+    return sec
+
+
+def odds(m):
+    j = S.get(ODDS.format(m["id"]), timeout=20).json()
+    ev = ((j.get("data") or {}).get("findOddsByEventId") or {}).get("odds") or []
+    e = [x for x in ev if x.get("bettingType") == "HOME_DRAW_AWAY" and x.get("bettingScope") == "FULL_TIME"]
+    if not e:
+        return None
+    pick = next((x for x in e if x.get("bookmakerId") == 16), e[0])  # bet365 if present
+
+    def g(pid, k):
+        for y in pick["odds"]:
+            if y.get("eventParticipantId") == pid:
+                try:
+                    return float(y.get(k) or y.get("value"))
+                except (TypeError, ValueError):
+                    return None
+        return None
+    return dict(ho=g(m["hid"], "opening"), ao=g(m["aid"], "opening"),
+                hl=g(m["hid"], "value"), al=g(m["aid"], "value"))
+
+
+# ---------- rules (v3.8) ----------
+def evaluate(m, mn, od, S_):
+    if not od["ho"] or not od["ao"]:
+        return None
+    fi = 0 if od["ho"] <= od["ao"] else 1
+    pre = od["ao"] if fi else od["ho"]
+    if pre > 2.0:
+        return None
+    M = S_.get("Match", {})
+
+    def pr(k, s=M):
+        if k not in s:
+            return None
+        a, b = s[k]
+        return (b, a) if fi else (a, b)
+    fs, os_ = pr("Total shots") or (0, 0)
+    ft, ot = pr("Shots on target") or (0, 0)
+    X, P = pr("Expected goals (xG)"), pr("Ball possession")
+    fg, og = (m["ag"], m["hg"]) if fi else (m["hg"], m["ag"])
+    lead = fg - og
+    n = 45 if mn == "HT" else mn
+    surge = False
+    if n >= 48 and "2nd Half" in S_:
+        s2 = pr("Total shots", S_["2nd Half"]) or (0, 0)
+        t2 = pr("Shots on target", S_["2nd Half"]) or (0, 0)
+        surge = s2[0] >= 3 * max(s2[1], 1) and s2[0] >= 6 and t2[0] - t2[1] >= 2
+    chance = fs >= 3 * max(os_, 1) and fs >= 6 and ft > ot and (not X or X[0] - X[1] >= 0.5)
+    poss = (not P or P[0] >= 56) and fs >= 1.8 * max(os_, 1) and fs >= 5 and ft >= ot
+    if not (poss or chance or surge):
+        return None
+    if lead <= 0:
+        state = "level/behind"
+    else:
+        if X:
+            bat = X[1] <= 0.25 and X[0] - X[1] >= 1.0 and fs >= 5 * max(os_, 1) and pre <= 1.40
+        else:
+            bat = ot == 0 and ft >= 5 and fs >= 5 * max(os_, 1)
+        if not bat:
+            return None
+        state = "BATTERING"
+    sc = (2 if pre <= 1.5 else 1)
+    sc += 2 if ft - ot >= 3 else 1 if ft - ot >= 1 else 0
+    if X:
+        sc += 2 if (X[0] >= 3 * max(X[1], 0.01) and X[0] - X[1] >= 0.5) else 1 if X[0] >= 2 * max(X[1], 0.01) else 0
+    sc += 1 if fs >= 3 * max(os_, 1) else 0
+    sc += 1 if (m["hr"] if fi else m["ar"]) > 0 else 0
+    sc += 1 if state == "level/behind" else 0
+    tier = "A" if sc >= 7 else "B" if sc >= 5 else "C"
+    fav = m["away"] if fi else m["home"]
+    ht = mn == "HT"
+    if state == "BATTERING":
+        bet = f"{fav} next goal / 2H over 0.5, else Betfair AH −{lead + 0.5} (≥{FLOOR:.2f})"
+        tag = "PRICE NOW" if ht or 46 <= n <= 50 else ("price at HT" if n <= 45 else "HT window passed")
+    else:
+        bet = f"{fav} −0.5 / to win (≥{1.75 if tier == 'C' else FLOOR:.2f}{', half stake' if tier == 'C' else ''})"
+        if n > 65:
+            tag = "window passed"
+        elif n >= 55:
+            tag = "PRICE NOW"
+        elif ht or n >= 46:
+            tag = "PRICE NOW" if tier == "A" else "window 55′"
+        elif 25 <= n <= 35:
+            tag = "PRICE NOW"
+        elif n < 25:
+            tag = "window 25′"
+        else:
+            tag = "price at HT" if tier == "A" else "window 55′"
+    live = od["al"] if fi else od["hl"]
+    return dict(tier=tier, sc=sc, state=state, tag=tag, bet=bet, fi=fi, fav=fav, pre=pre, lead=lead,
+                live=live, sh=f"{fs:g}-{os_:g}", sot=f"{ft:g}-{ot:g}",
+                xg=f"{X[0]:g}-{X[1]:g}" if X else "", poss=f"{P[0]:g}" if P else "",
+                level00=(state == "level/behind" and lead == 0),
+                nobf=any(c in m["league"].upper() for c in NOT_ON_BETFAIR))
+
+
+# ---------- storage ----------
+def load_log():
+    if not LOG.exists():
+        return []
+    with LOG.open(newline="") as f:
+        return list(csv.DictReader(f))
+
+
+def save_log(rows):
+    DATA.mkdir(exist_ok=True)
+    with LOG.open("w", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=FIELDS, extrasaction="ignore")
+        w.writeheader()
+        w.writerows(rows)
+
+
+def load_state():
+    if STATE.exists():
+        return json.loads(STATE.read_text())
+    return {"alerts": {}, "chat_id": None}
+
+
+def save_state(st):
+    DATA.mkdir(exist_ok=True)
+    # keep only the last 3 days of alert state
+    cutoff = time.time() - 3 * 86400
+    st["alerts"] = {k: v for k, v in st["alerts"].items() if v.get("ts", time.time()) > cutoff}
+    STATE.write_text(json.dumps(st, indent=1, ensure_ascii=False))
+
+
+# ---------- Telegram ----------
+def tg_chat(st, token):
+    cid = os.environ.get("TELEGRAM_CHAT_ID") or st.get("chat_id")
+    if cid:
+        return cid
+    try:
+        r = requests.get(f"https://api.telegram.org/bot{token}/getUpdates", timeout=15).json()
+        for u in reversed(r.get("result", [])):
+            msg = u.get("message") or u.get("channel_post") or {}
+            if msg.get("chat", {}).get("id"):
+                st["chat_id"] = msg["chat"]["id"]
+                return st["chat_id"]
+    except Exception as e:  # noqa: BLE001
+        print("telegram getUpdates failed:", e)
+    return None
+
+
+def tg_send(st, text):
+    token = os.environ.get("TELEGRAM_TOKEN")
+    if not token:
+        print("[no TELEGRAM_TOKEN] " + text.replace("\n", " | "))
+        return
+    cid = tg_chat(st, token)
+    if not cid:
+        print("No Telegram chat yet: send any message to your bot first.")
+        return
+    try:
+        requests.post(f"https://api.telegram.org/bot{token}/sendMessage",
+                      json={"chat_id": cid, "text": text, "disable_web_page_preview": True},
+                      timeout=15)
+    except Exception as e:  # noqa: BLE001
+        print("telegram send failed:", e)
+
+
+# ---------- main ----------
+def settle(log):
+    open_rows = [r for r in log if not r.get("result")]
+    if not open_rows:
+        return 0
+    allm = {m["id"]: m for m in feed(0) + feed(-1)}
+    k = 0
+    for r in open_rows:
+        m = allm.get(r["id"])
+        if not m or m["ab"] != "3":
+            continue
+        fi = int(r["fav_side"] == "away")
+        a, b = (int(x) for x in r["score_at_log"].split("-"))
+        fF, oF = (m["ag"], m["hg"]) if fi else (m["hg"], m["ag"])
+        fL, oL = (b, a) if fi else (a, b)
+        rm = (fF - fL) - (oF - oL)
+        r["final"] = f"{m['hg']}-{m['ag']}"
+        r["rest_margin"] = rm
+        r["fav_scored_again"] = int(fF > fL)
+        if r["state"] == "BATTERING":
+            r["result"] = ("WIN" if fF > fL else "LOSS") + " (next goal)" + (" · rest −0.5 WIN" if rm >= 1 else " · rest −0.5 LOSS")
+        else:
+            r["result"] = "WIN" if rm >= 1 else "LOSS"
+        k += 1
+    return k
+
+
+def phase(mn):
+    n = 45 if mn == "HT" else mn
+    return "1" if (mn != "HT" and n <= 45) else ("H" if n < 55 else "2")
+
+
+def main():
+    st = load_state()
+    log = load_log()
+    keys = {r["key"] for r in log}
+    live = [m for m in feed(0) if m["ab"] == "2"]
+    print(f"{datetime.now(timezone.utc):%H:%M} UTC · {len(live)} live")
+    seen = 0
+    for m in live:
+        mn = minute_of(m)
+        if mn is None:
+            continue
+        n = 45 if mn == "HT" else mn
+        if not 20 <= n <= 70:
+            continue
+        try:
+            od = odds(m)
+            if not od:
+                continue
+            e = evaluate(m, mn, od, stats(m["id"]))
+        except Exception as ex:  # noqa: BLE001
+            print("skip", m["home"], m["away"], ex)
+            continue
+        if not e:
+            continue
+        seen += 1
+        mins = "HT" if mn == "HT" else f"{mn}′"
+        line = (f"[{e['tier']}] {e['tag']} · {mins} {m['home']} {m['hg']}-{m['ag']} {m['away']} · "
+                f"{e['state']} · score {e['sc']} · sh {e['sh']} sot {e['sot']} xG {e['xg']} · live {e['live']}")
+        print(line)
+        if e["tag"] != "PRICE NOW" or e["tier"] == "C":
+            continue
+        key = m["id"] + phase(mn)
+        if key not in keys:
+            keys.add(key)
+            log.append(dict(key=key, id=m["id"], logged_utc=datetime.now(timezone.utc).isoformat(timespec="minutes"),
+                            tier=e["tier"], score=e["sc"], state=e["state"],
+                            entry={"1": "1H", "H": "HT/46-54", "2": "55-65"}[phase(mn)],
+                            league=m["league"], match=f"{m['home']} v {m['away']}", minute=mn,
+                            score_at_log=f"{m['hg']}-{m['ag']}", fav_side="away" if e["fi"] else "home",
+                            fav=e["fav"], lead=e["lead"], prematch=e["pre"], live_price=e["live"],
+                            shots=e["sh"], sot=e["sot"], xg=e["xg"], poss=e["poss"],
+                            not_on_betfair=int(e["nobf"])))
+        if e["nobf"]:
+            continue
+        a = st["alerts"].get(key)
+        ok = (e["live"] or 0) >= FLOOR if e["level00"] else None
+        status = ("✅ ≥1.70 — BET NOW" if ok else f"👀 WATCH — live {e['live']}, wait for 1.70") if e["level00"] \
+            else "🔎 CHECK PRICE on Betfair"
+        head = f"{'🟢' if e['tier'] == 'A' else '🟡'} TIER {e['tier']} · {mins} · {m['home']} {m['hg']}–{m['ag']} {m['away']}"
+        body = (f"{head}\n▶ {e['bet']}\n{status}\n"
+                f"{e['state']} · score {e['sc']} · pre {e['pre']} · shots {e['sh']} · SoT {e['sot']}"
+                f"{' · xG ' + e['xg'] if e['xg'] else ''}{' · ' + e['poss'] + '% poss' if e['poss'] else ''}\n{m['league']}")
+        if a is None:
+            tg_send(st, body)
+            st["alerts"][key] = {"ok": ok, "ts": time.time()}
+        elif ok and not a.get("ok"):
+            tg_send(st, "✅ 1.70 REACHED\n" + body)
+            a["ok"] = True
+    settled = settle(log)
+    save_log(log)
+    save_state(st)
+    print(f"{seen} qualifying · {settled} settled · tracker {len(log)} rows")
+
+
+if __name__ == "__main__":
+    if len(sys.argv) > 1 and sys.argv[1] == "test-telegram":
+        st = load_state()
+        tg_send(st, "✅ Football scanner connected. You'll get tier A/B alerts here.")
+        save_state(st)
+    else:
+        main()

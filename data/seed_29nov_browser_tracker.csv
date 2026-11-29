@@ -1,0 +1,28 @@
+date,logged_utc,key,tier,score,state,entry,match,minute,score_at_log,fav_side,prematch_fav,live_win_price,shots,sot,xg,final,rest_margin,fav_scored_again,result
+2026-11-29,14:43,GAR1xqyg2,A,7,level/behind,55-65,Fredrikstad v Aalesund,55,1-1,home,1.90,1.97,14-4,7-3,0.94-0.3,4-3,1,1,WIN
+2026-11-29,14:47,ImSGTqgD2,A,8,level/behind,55-65,Cittadella v Pro Vercelli,56,0-0,home,1.36,1.40,15-2,5-1,1.78-0.24,0-0,0,0,LOSS
+2026-11-29,14:48,IHT2rkzn2,A,7,level/behind,55-65,Ravenna v Torres,60,0-0,home,1.44,1.40,18-6,4-1,1.4-0.52,3-1,2,1,WIN
+2026-11-29,15:12,ULQlXvYi2,B,5,level/behind,55-65,KRC Harelbeke v Houtvenne,55,0-0,away,1.67,1.80,8-2,6-0,,0-1,1,1,WIN
+2026-11-29,15:12,K0Cy04dL2,B,5,level/behind,55-65,Brno v Plzen,56,0-0,away,1.85,1.61,11-4,4-0,0.8-0.33,0-0,0,0,LOSS
+2026-11-29,15:14,zqJdrTel2,A,7,level/behind,55-65,Sassuolo v Napoli,59,0-0,away,1.70,1.75,6-2,3-0,0.68-0.12,0-0,0,0,LOSS
+2026-11-29,15:20,rBMskRt02,B,6,level/behind,55-65,Vasteras SK v Hammarby,62,1-0,away,1.30,1.29,11-3,3-2,0.8-0.32,1-0,0,0,LOSS
+2026-11-29,15:27,ba5Q91h51,B,6,level/behind,25-35,Toluca U21 v Monterrey U21,27,0-0,home,1.33,1.45,6-0,3-0,,2-1,1,1,WIN
+2026-11-29,16:12,0zQYtjXa1,B,5,level/behind,25-35,Zwolle v AZ Alkmaar,26,0-0,away,1.52,1.53,8-1,2-0,0.63-0.15,1-1,0,1,LOSS
+2026-11-29,16:17,0IQXJ3cm2,B,5,level/behind,55-65,Ponte da Barca v Celoricense,55,1-0,away,2.00,2.05,6-2,4-1,,2-1,0,1,LOSS
+2026-11-29,16:22,dEwgPLWO2,A,7,level/behind,55-65,Antwerp v Anderlecht,62,0-0,away,1.84,1.65,12-4,3-0,0.8-0.09,0-1,1,1,WIN
+2026-11-29,16:27,E1d2CJDF1,A,8,level/behind,25-35,Fenerbahce v Erzurumspor,25,0-0,home,1.25,1.20,11-2,4-0,0.93-0.06,3-0,3,1,WIN
+2026-11-29,17:02,0xmEvnID1,B,5,level/behind,25-35,Atalanta U23 v Forli,32,0-1,home,1.95,2.00,9-1,2-1,0.97-0.39,1-2,0,1,LOSS
+2026-11-29,17:02,0zQYtjXa2,B,5,level/behind,55-65,Zwolle v AZ Alkmaar,58,1-0,away,1.50,1.55,10-5,4-1,0.68-0.58,1-1,1,1,WIN
+2026-11-29,17:17,hzS89M2c2,A,7,level/behind,55-65,Sekhukhune v Siwelele,57,0-0,home,1.91,1.91,11-3,3-0,0.78-0.12,0-0,0,0,LOSS
+2026-11-29,17:17,t6ZtbnJ02,B,6,level/behind,55-65,Zeleznicar Pancevo v OFK Beograd,56,0-0,home,1.52,1.42,6-3,3-0,0.88-0.09,2-0,2,1,WIN
+2026-11-29,17:29,4MZ4NqUb1,A,8,level/behind,25-35,Trnava v Trencin,28,0-0,home,1.45,1.40,9-0,3-0,0.77-0,1-0,1,1,WIN
+2026-11-29,17:44,llCR58yI2,B,5,level/behind,55-65,Duhok v Diyala,56,1-1,home,1.77,1.77,6-2,6-1,,4-1,3,1,WIN
+2026-11-29,17:45,feMcAWB41,A,7,BATTERING,HT,Hajduk Split v Rudes,45,2-0,home,1.25,1.25,8-1,3-0,1.9-0.01,4-1,1,1,WIN (next goal + rest -0.5)
+2026-11-29,17:54,ryBah4JN2,B,5,level/behind,55-65,Borac Banja Luka v FK Sarajevo,64,1-1,home,1.44,1.57,6-1,2-1,,3-2,1,1,WIN
+2026-11-29,17:54,0p73BC7t2,B,5,level/behind,55-65,Naft Missan v Al Shorta,58,0-0,away,1.78,1.65,12-2,6-0,,0-0,0,0,LOSS
+2026-11-29,18:05,O0uoRs2C1,A,8,level/behind,25-35,St. Liege v Club Brugge,26,0-0,away,1.44,1.55,10-1,4-0,0.82-0.04,3-1,-2,1,LOSS
+2026-11-29,18:14,4MZ4NqUb2,A,7,level/behind,55-65,Trnava v Trencin,56,0-0,home,1.60,1.40,17-2,4-1,1.43-0.04,1-0,1,1,WIN
+2026-11-29,20:14,nXk1ym4E2,A,7,level/behind,55-65,Al Hilal Omdurman v Horoya,59,0-0,home,1.35,1.36,13-2,1-0,0.73-0.03,0-0,0,0,LOSS
+2026-11-29,20:19,z3FtZM342,B,6,level/behind,55-65,USM Alger v Real Bamako,59,0-0,home,1.22,1.29,11-4,2-0,0.89-0.18,1-0,1,1,WIN
+2026-11-29,20:49,QqKtA48r1,B,5,BATTERING,HT,Humble Lions v Montego Bay,45,0-3,away,1.08,1.07,11-1,5-0,,1-5,1,1,WIN (next goal + rest -0.5)
+2026-11-29,22:05,6BE2GwcUH,A,7,BATTERING,HT,U. Catolica v Huachipato,HT,1-0,home,1.39,1.42,10-1,5-1,2.11-0.01,2-1,0,1,WIN (next goal) · rest -0.5 LOSS
