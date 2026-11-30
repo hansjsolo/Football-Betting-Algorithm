@@ -1,6 +1,6 @@
 # Scanner lessons (auto-generated)
 
-Settled level/behind picks: **3** · battering picks: **0**.
+Settled level/behind picks: **3** · battering picks: **1**.
 Break-even uses each pick's live price after 6% commission. Patterns need at least 8 picks before they count; treat them as hypotheses to approve, not rules.
 
 ## Overall
@@ -26,12 +26,17 @@ Break-even uses each pick's live price after 6% commission. Patterns need at lea
 
 Not enough picks per group yet.
 
+## Battering at HT
+
+Next goal / 2H over 0.5: 0/1 · rest-of-match −0.5: 0/1
+
 ## Why picks won or lost
 
 | Result | Reason | Count |
 |---|---|---|
 | WIN | dominance_converted | 2 |
 | LOSS | conceded_equaliser | 1 |
+| LOSS | dominance_faded | 1 |
 
 Most common loss reason: **conceded_equaliser** (1). favourites scoring and conceding — open games; consider opponent's chance quality.
 
