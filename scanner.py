@@ -130,11 +130,11 @@ def odds(m):
 # ---------- rules (v3.8) ----------
 def evaluate(m, mn, od, S_):
     if not od["ho"] or not od["ao"]:
-        return None
+        return {"reject": "no 1X2 odds"}
     fi = 0 if od["ho"] <= od["ao"] else 1
     pre = od["ao"] if fi else od["ho"]
     if pre > 2.0:
-        return None
+        return {"reject": f"no clear favourite (best pre-match {pre})"}
     M = S_.get("Match", {})
 
     def pr(k, s=M):
@@ -156,7 +156,7 @@ def evaluate(m, mn, od, S_):
     chance = fs >= 3 * max(os_, 1) and fs >= 6 and ft > ot and (not X or X[0] - X[1] >= 0.5)
     poss = (not P or P[0] >= 56) and fs >= 1.8 * max(os_, 1) and fs >= 5 and ft >= ot
     if not (poss or chance or surge):
-        return None
+        return {"reject": f"not dominant: sh {fs:g}-{os_:g} sot {ft:g}-{ot:g} poss {P[0] if P else '?'} xG {X if X else '-'}"}
     if lead <= 0:
         state = "level/behind"
     else:
@@ -165,7 +165,7 @@ def evaluate(m, mn, od, S_):
         else:
             bat = ot == 0 and ft >= 5 and fs >= 5 * max(os_, 1)
         if not bat:
-            return None
+            return {"reject": f"fav ahead {fg}-{og}, not battering"}
         state = "BATTERING"
     sc = (2 if pre <= 1.5 else 1)
     sc += 2 if ft - ot >= 3 else 1 if ft - ot >= 1 else 0
@@ -331,11 +331,12 @@ def main():
             got_odds += 1
             st_ = stats(m["id"])
             got_stats += bool(st_.get("Match"))
-            e = evaluate(m, mn, od, st_)
+            e = evaluate(m, mn, od, st_) if st_.get("Match") else {"reject": "no stats feed for this match"}
         except Exception as ex:  # noqa: BLE001
             print("skip", m["home"], m["away"], ex)
             continue
-        if not e:
+        if not e or "reject" in e:
+            print(f"   · {mn} {m['home']} {m['hg']}-{m['ag']} {m['away']}: {e['reject'] if e else 'no stats'}")
             continue
         seen += 1
         mins = "HT" if mn == "HT" else f"{mn}′"
@@ -393,6 +394,23 @@ def main():
     print(f"{checked} in 20-70′ · odds {got_odds} · stats {got_stats} · {seen} qualifying · {settled} settled · tracker {len(log)} rows")
 
 
+def loop(minutes, every=300):
+    """Run main() every `every` seconds for `minutes`, committing data after each scan."""
+    import subprocess
+    end = time.time() + minutes * 60
+    while True:
+        t0 = time.time()
+        try:
+            main()
+        except Exception as ex:  # noqa: BLE001
+            print("scan failed:", ex)
+        subprocess.run("git add data && (git diff --cached --quiet || (git commit -qm 'tracker update' && "
+                       "git pull -q --rebase && git push -q))", shell=True)
+        if time.time() + every > end:
+            break
+        time.sleep(max(5, every - (time.time() - t0)))
+
+
 if __name__ == "__main__":
     if len(sys.argv) > 1 and sys.argv[1] == "test-telegram":
         st = load_state()
@@ -402,5 +420,7 @@ if __name__ == "__main__":
                     f"Your chat ID is {st.get('_chat_id') or os.environ.get('TELEGRAM_CHAT_ID')}: save it as the repo secret "
                     "TELEGRAM_CHAT_ID so alerts keep working.")
         save_state(st)
+    elif len(sys.argv) > 2 and sys.argv[1] == "loop":
+        loop(int(sys.argv[2]))
     else:
         main()
