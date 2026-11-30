@@ -395,6 +395,8 @@ def main():
 if __name__ == "__main__":
     if len(sys.argv) > 1 and sys.argv[1] == "test-telegram":
         st = load_state()
+        if os.environ.get("TELEGRAM_TOKEN"):
+            tg_chat(st, os.environ["TELEGRAM_TOKEN"])
         tg_send(st, "✅ Football scanner connected. You'll get tier A/B alerts here.\n"
                     f"Your chat ID is {st.get('_chat_id') or os.environ.get('TELEGRAM_CHAT_ID')}: save it as the repo secret "
                     "TELEGRAM_CHAT_ID so alerts keep working.")
