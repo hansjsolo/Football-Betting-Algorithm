@@ -436,6 +436,7 @@ def main():
                 f"{' · xG ' + e['xg'] if e['xg'] else ''}{' · ' + e['poss'] + '% poss' if e['poss'] else ''}\n"
                 + (f"Table: {e['fav']} {ctx['fav_rank']}/{ctx['n_teams']} ({ctx['fav_ppg']} ppg, form {ctx['fav_form5'] or '-'}) v "
                    f"{ctx['opp_rank']}/{ctx['n_teams']} ({ctx['opp_ppg']} ppg, form {ctx['opp_form5'] or '-'})\n" if ctx else "")
+                + ("⚠ Thin data (no xG on Flashscore): check bet365's stats before deciding\n" if not e["xg"] else "")
                 + f"{m['league']}")
         if a is None:
             tg_send(st, body)

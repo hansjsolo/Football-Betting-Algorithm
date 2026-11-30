@@ -142,6 +142,7 @@ def _bucket(row):
     if sot:
         d = sot[0] - sot[1]
         yield "SoT lead at pick", "0-1" if d <= 1 else "2-3" if d <= 3 else "4+"
+    yield "Flashscore data", "full (xG)" if row.get("xg") else "thin (no xG)"
     yield "On Betfair", "no" if str(row.get("not_on_betfair")) in ("1", "True") else "yes"
     if row.get("fav_ppg") and row.get("opp_ppg"):
         gap = _f(row["fav_ppg"]) - _f(row["opp_ppg"])
