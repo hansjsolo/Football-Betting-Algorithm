@@ -11,7 +11,7 @@ and they are proposals for Hans to approve, never rule changes applied automatic
 """
 from collections import Counter, defaultdict
 
-COMM = 0.06
+COMM = 0.0  # Hans: no commission adjustment in break-even
 MIN_N = 8  # minimum picks before a pattern is reported as a lesson
 
 
@@ -159,7 +159,7 @@ def report(rows):
     bat = [r for r in rows if r.get("result") and r["state"] == "BATTERING"]
     lines = ["# Scanner lessons (auto-generated)", "",
              f"Settled level/behind picks: **{len(s)}** · battering picks: **{len(bat)}**.",
-             f"Break-even uses each pick's live price after {int(COMM*100)}% commission. "
+             f"Break-even uses each pick's live price (1 / odds). "
              f"Patterns need at least {MIN_N} picks before they count; treat them as hypotheses to approve, not rules.", ""]
 
     def row_stats(group):
