@@ -342,7 +342,7 @@ def main():
         line = (f"[{e['tier']}] {e['tag']} · {mins} {m['home']} {m['hg']}-{m['ag']} {m['away']} · "
                 f"{e['state']} · score {e['sc']} · sh {e['sh']} sot {e['sot']} xG {e['xg']} · live {e['live']}")
         print(line)
-        if e["tag"] != "PRICE NOW" or e["tier"] == "C":
+        if e["tag"] != "PRICE NOW":
             continue
         key = m["id"] + phase(mn)
         if key not in keys:
@@ -358,10 +358,11 @@ def main():
         if e["nobf"]:
             continue
         a = st["alerts"].get(key)
-        ok = (e["live"] or 0) >= FLOOR if e["level00"] else None
-        status = ("✅ ≥1.70 — BET NOW" if ok else f"👀 WATCH — live {e['live']}, wait for 1.70") if e["level00"] \
+        bar = 1.75 if e["tier"] == "C" else FLOOR
+        ok = (e["live"] or 0) >= bar if e["level00"] else None
+        status = (f"✅ ≥{bar:.2f} — BET NOW" + (" (half stake)" if e["tier"] == "C" else "") if ok else f"👀 WATCH — live {e['live']}, wait for {bar:.2f}") if e["level00"] \
             else "🔎 CHECK PRICE on Betfair"
-        head = f"{'🟢' if e['tier'] == 'A' else '🟡'} TIER {e['tier']} · {mins} · {m['home']} {m['hg']}–{m['ag']} {m['away']}"
+        head = f"{'🟢' if e['tier'] == 'A' else '🟡' if e['tier'] == 'B' else '⚪'} TIER {e['tier']} · {mins} · {m['home']} {m['hg']}–{m['ag']} {m['away']}"
         body = (f"{head}\n▶ {e['bet']}\n{status}\n"
                 f"{e['state']} · score {e['sc']} · pre {e['pre']} · shots {e['sh']} · SoT {e['sot']}"
                 f"{' · xG ' + e['xg'] if e['xg'] else ''}{' · ' + e['poss'] + '% poss' if e['poss'] else ''}\n{m['league']}")
@@ -369,7 +370,7 @@ def main():
             tg_send(st, body)
             st["alerts"][key] = {"ok": ok, "ts": time.time()}
         elif ok and not a.get("ok"):
-            tg_send(st, "✅ 1.70 REACHED\n" + body)
+            tg_send(st, f"✅ {bar:.2f} REACHED\n" + body)
             a["ok"] = True
     before = {r["key"] for r in log if r.get("result")}
     settled = settle(log)
