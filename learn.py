@@ -143,6 +143,14 @@ def _bucket(row):
         d = sot[0] - sot[1]
         yield "SoT lead at pick", "0-1" if d <= 1 else "2-3" if d <= 3 else "4+"
     yield "On Betfair", "no" if str(row.get("not_on_betfair")) in ("1", "True") else "yes"
+    if row.get("fav_ppg") and row.get("opp_ppg"):
+        gap = _f(row["fav_ppg"]) - _f(row["opp_ppg"])
+        yield "Table gap (pts/game)", "<0.3" if gap < 0.3 else "0.3-0.79" if gap < 0.8 else "0.8+"
+        rk = int(_f(row.get("fav_rank"), 99))
+        yield "Favourite's league position", "top 3" if rk <= 3 else "4-8" if rk <= 8 else "9+"
+        op = int(_f(row.get("opp_form_pts"), -1))
+        if op >= 0:
+            yield "Opponent form (last 5, pts)", "0-4" if op <= 4 else "5-9" if op <= 9 else "10+"
 
 
 def report(rows):
@@ -179,6 +187,16 @@ def report(rows):
                     lessons.append(f"✅ **{k} = {v}** is beating break-even ({w}/{n} = {w/n:.0%} vs {be:.0%}). Hypothesis: keep or lean into it.")
                 elif w / n <= be - 0.08:
                     lessons.append(f"❌ **{k} = {v}** is losing ({w}/{n} = {w/n:.0%} vs {be:.0%} needed). Hypothesis: tighten or exclude.")
+        lo = [r for r in s if 1 < _f(r.get("live_price")) < 1.7]
+        hi = [r for r in s if _f(r.get("live_price")) >= 1.7]
+        if lo and hi:
+            a, b = row_stats(lo), row_stats(hi)
+            lines += ["", "## 1.70 floor check", "",
+                      f"Below 1.70 (skipped by the floor): {a[1]}/{a[0]} = {a[1]/a[0]:.0%} vs break-even {a[2]:.0%} · ROI {a[3]:+.0%}",
+                      f"1.70 and above (bettable): {b[1]}/{b[0]} = {b[1]/b[0]:.0%} vs break-even {b[2]:.0%} · ROI {b[3]:+.0%}"]
+            if a[0] >= 15 and b[0] >= 15:
+                lines.append("➡ Enough data to decide: " + ("the floor is filtering out profitable picks — consider dropping it."
+                             if a[3] > b[3] + 0.05 else "the floor is doing its job." if b[3] > a[3] + 0.05 else "no clear difference yet."))
         lines += ["", "## Emerging lessons", ""] + (lessons or ["Not enough picks per group yet."]) + [""]
     if bat:
         ng = sum(r["result"].startswith("WIN") for r in bat)

@@ -40,7 +40,8 @@ LOG = DATA / "tracker_log.csv"
 STATE = DATA / "state.json"
 FIELDS = ["key", "id", "logged_utc", "tier", "score", "state", "entry", "league", "match", "minute",
           "score_at_log", "fav_side", "fav", "lead", "prematch", "live_price", "shots", "sot", "xg",
-          "poss", "not_on_betfair", "final", "rest_margin", "fav_scored_again", "result", "settled_utc",
+          "poss", "not_on_betfair", "n_teams", "fav_rank", "opp_rank", "fav_ppg", "opp_ppg", "fav_gd_pg",
+          "opp_gd_pg", "fav_form5", "opp_form5", "fav_form_pts", "opp_form_pts", "final", "rest_margin", "fav_scored_again", "result", "settled_utc",
           "xg_after", "shots_after", "fav_goal_mins", "opp_goal_mins", "why_tag", "why"]
 
 _ODDS_DEBUG = False
@@ -50,7 +51,7 @@ S.headers.update(HEADERS)
 
 # ---------- Flashscore data ----------
 def parse_feed(text):
-    out, league = [], ""
+    out, league, zee, zc = [], "", None, None
     for seg in text.split("¬~"):
         o = {}
         for p in seg.split("¬"):
@@ -58,10 +59,10 @@ def parse_feed(text):
                 k, v = p.split("÷", 1)
                 o[k.lstrip("~")] = v
         if "ZA" in o:
-            league = o["ZA"]
+            league, zee, zc = o["ZA"], o.get("ZEE"), o.get("ZC")
         if "AA" in o:
             num = lambda k: int(o.get(k) or 0)
-            out.append(dict(id=o["AA"], league=league, home=o.get("AE", ""), away=o.get("AF", ""),
+            out.append(dict(id=o["AA"], league=league, zee=zee, zc=zc, home=o.get("AE", ""), away=o.get("AF", ""),
                             hid=o.get("JA"), aid=o.get("JB"), ab=o.get("AB"), ac=o.get("AC"),
                             ao=num("AO"), ad=num("AD"), hg=num("AG"), ag=num("AH"),
                             hr=num("AJ"), ar=num("AK")))
@@ -144,6 +145,52 @@ def odds(m):
         return None
     return dict(ho=med(opening["h"]), ao=med(opening["a"]),
                 hl=b365.get("h") or med(current["h"]), al=b365.get("a") or med(current["a"]))
+
+
+_STAND = {}
+
+
+def standings(zee, zc):
+    """League table for a tournament stage: {team_id: {rank, played, pts, gf, ga, form}} (cached per run)."""
+    key = (zee, zc)
+    if key in _STAND:
+        return _STAND[key]
+    table, cur = {}, None
+    try:
+        t = S.get(f"{FEED}to_{zee}_{zc}_1", timeout=20).text
+        if "TZS÷Overall" in t:
+            t = t.split("TZS÷Overall", 1)[1].split("TZS÷", 1)[0]  # overall table only
+        for seg in t.split("¬~"):
+            d = {}
+            for p in seg.split("¬"):
+                if "÷" in p:
+                    k, v = p.split("÷", 1)
+                    d[k] = v
+            if "TR" in d and "TI" in d:
+                gf, ga = (d.get("TG", "0:0").split(":") + ["0"])[:2]
+                cur = table.setdefault(d["TI"], dict(rank=int(d["TR"] or 0), played=int(d.get("TM") or 0),
+                                                     pts=int(d.get("TP") or 0), gf=int(gf or 0), ga=int(ga or 0), form=[]))
+            elif cur is not None and d.get("LMU") in ("w", "d", "l") and len(cur["form"]) < 5:
+                cur["form"].append(d["LMU"])
+    except Exception as ex:  # noqa: BLE001
+        print("standings failed", zee, zc, ex)
+    _STAND[key] = table
+    return table
+
+
+def table_ctx(m, fi):
+    if not m.get("zee") or not m.get("zc"):
+        return {}
+    tb = standings(m["zee"], m["zc"])
+    f, o = tb.get(m["aid"] if fi else m["hid"]), tb.get(m["hid"] if fi else m["aid"])
+    if not f or not o or not f["played"] or not o["played"]:
+        return {}
+    pts5 = lambda t: sum({"w": 3, "d": 1}.get(x, 0) for x in t["form"])
+    return dict(n_teams=len(tb), fav_rank=f["rank"], opp_rank=o["rank"],
+                fav_ppg=round(f["pts"] / f["played"], 2), opp_ppg=round(o["pts"] / o["played"], 2),
+                fav_gd_pg=round((f["gf"] - f["ga"]) / f["played"], 2), opp_gd_pg=round((o["gf"] - o["ga"]) / o["played"], 2),
+                fav_form5="".join(f["form"]).upper(), opp_form5="".join(o["form"]).upper(),
+                fav_form_pts=pts5(f), opp_form_pts=pts5(o))
 
 
 # ---------- rules (v3.8) ----------
@@ -364,6 +411,7 @@ def main():
         print(line)
         if e["tag"] != "PRICE NOW":
             continue
+        ctx = table_ctx(m, e["fi"])
         key = m["id"] + phase(mn)
         if key not in keys:
             keys.add(key)
@@ -374,7 +422,7 @@ def main():
                             score_at_log=f"{m['hg']}-{m['ag']}", fav_side="away" if e["fi"] else "home",
                             fav=e["fav"], lead=e["lead"], prematch=e["pre"], live_price=e["live"],
                             shots=e["sh"], sot=e["sot"], xg=e["xg"], poss=e["poss"],
-                            not_on_betfair=int(e["nobf"])))
+                            not_on_betfair=int(e["nobf"]), **ctx))
         if e["nobf"]:
             continue
         a = st["alerts"].get(key)
@@ -385,7 +433,10 @@ def main():
         head = f"{'🟢' if e['tier'] == 'A' else '🟡' if e['tier'] == 'B' else '⚪'} TIER {e['tier']} · {mins} · {m['home']} {m['hg']}–{m['ag']} {m['away']}"
         body = (f"{head}\n▶ {e['bet']}\n{status}\n"
                 f"{e['state']} · score {e['sc']} · pre {e['pre']} · shots {e['sh']} · SoT {e['sot']}"
-                f"{' · xG ' + e['xg'] if e['xg'] else ''}{' · ' + e['poss'] + '% poss' if e['poss'] else ''}\n{m['league']}")
+                f"{' · xG ' + e['xg'] if e['xg'] else ''}{' · ' + e['poss'] + '% poss' if e['poss'] else ''}\n"
+                + (f"Table: {e['fav']} {ctx['fav_rank']}/{ctx['n_teams']} ({ctx['fav_ppg']} ppg, form {ctx['fav_form5'] or '-'}) v "
+                   f"{ctx['opp_rank']}/{ctx['n_teams']} ({ctx['opp_ppg']} ppg, form {ctx['opp_form5'] or '-'})\n" if ctx else "")
+                + f"{m['league']}")
         if a is None:
             tg_send(st, body)
             st["alerts"][key] = {"ok": ok, "ts": time.time()}
