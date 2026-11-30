@@ -43,6 +43,7 @@ FIELDS = ["key", "id", "logged_utc", "tier", "score", "state", "entry", "league"
           "poss", "not_on_betfair", "final", "rest_margin", "fav_scored_again", "result", "settled_utc",
           "xg_after", "shots_after", "fav_goal_mins", "opp_goal_mins", "why_tag", "why"]
 
+_ODDS_DEBUG = False
 S = requests.Session()
 S.headers.update(HEADERS)
 
@@ -108,23 +109,41 @@ def stats(mid):
 
 
 def odds(m):
+    global _ODDS_DEBUG
     j = S.get(ODDS.format(m["id"]), timeout=20).json()
     ev = ((j.get("data") or {}).get("findOddsByEventId") or {}).get("odds") or []
     e = [x for x in ev if x.get("bettingType") == "HOME_DRAW_AWAY" and x.get("bettingScope") == "FULL_TIME"]
     if not e:
         return None
-    pick = next((x for x in e if x.get("bookmakerId") == 16), e[0])  # bet365 if present
+    def num(v):
+        try:
+            return float(v)
+        except (TypeError, ValueError):
+            return None
 
-    def g(pid, k):
-        for y in pick["odds"]:
-            if y.get("eventParticipantId") == pid:
-                try:
-                    return float(y.get(k) or y.get("value"))
-                except (TypeError, ValueError):
-                    return None
+    def med(xs):
+        xs = sorted(x for x in xs if x)
+        return xs[len(xs) // 2] if xs else None
+    opening = {"h": [], "a": []}
+    current = {"h": [], "a": []}
+    b365 = {}
+    for book in e:
+        for y in book.get("odds") or []:
+            side = "h" if y.get("eventParticipantId") == m["hid"] else "a" if y.get("eventParticipantId") == m["aid"] else None
+            if not side:
+                continue
+            o, v = num(y.get("opening")), num(y.get("value"))
+            opening[side].append(o or v)
+            current[side].append(v)
+            if book.get("bookmakerId") == 16 and v:
+                b365[side] = v
+    if not opening["h"] or not opening["a"]:
+        if not _ODDS_DEBUG:
+            _ODDS_DEBUG = True
+            print("   odds debug:", m["hid"], m["aid"], json.dumps(e[0])[:400])
         return None
-    return dict(ho=g(m["hid"], "opening"), ao=g(m["aid"], "opening"),
-                hl=g(m["hid"], "value"), al=g(m["aid"], "value"))
+    return dict(ho=med(opening["h"]), ao=med(opening["a"]),
+                hl=b365.get("h") or med(current["h"]), al=b365.get("a") or med(current["a"]))
 
 
 # ---------- rules (v3.8) ----------
