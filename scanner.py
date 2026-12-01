@@ -302,6 +302,52 @@ def save_state(st):
     STATE.write_text(json.dumps(st, indent=1, ensure_ascii=False))
 
 
+SNAP = DATA / "snapshots.csv"
+SNAP_FIELDS = ["ts", "id", "match", "league", "tier", "score_pts", "state", "minute", "score", "fav_side", "prematch",
+               "live_price", "shots", "sot", "xg", "poss", "final", "rest_margin", "fav_won_rest"]
+
+
+def save_snaps(snaps):
+    """Every qualifying match, every scan: price + stats now. Settled later -> lets us model P(win) by minute/price."""
+    if not snaps:
+        return
+    DATA.mkdir(exist_ok=True)
+    new = not SNAP.exists()
+    with SNAP.open("a", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=SNAP_FIELDS, extrasaction="ignore")
+        if new:
+            w.writeheader()
+        w.writerows(snaps)
+
+
+def settle_snaps():
+    if not SNAP.exists():
+        return
+    with SNAP.open(newline="") as f:
+        rows = list(csv.DictReader(f))
+    open_ids = {r["id"] for r in rows if not r.get("final")}
+    if not open_ids:
+        return
+    allm = {m["id"]: m for m in feed(0) + feed(-1)}
+    changed = False
+    for r in rows:
+        m = allm.get(r["id"])
+        if r.get("final") or not m or m["ab"] != "3":
+            continue
+        fi = r["fav_side"] == "away"
+        a, b = (int(x) for x in r["score"].split("-"))
+        fF, oF = (m["ag"], m["hg"]) if fi else (m["hg"], m["ag"])
+        fL, oL = (b, a) if fi else (a, b)
+        rm = (fF - fL) - (oF - oL)
+        r.update(final=f"{m['hg']}-{m['ag']}", rest_margin=rm, fav_won_rest=int(rm >= 1))
+        changed = True
+    if changed:
+        with SNAP.open("w", newline="") as f:
+            w = csv.DictWriter(f, fieldnames=SNAP_FIELDS, extrasaction="ignore")
+            w.writeheader()
+            w.writerows(rows)
+
+
 # ---------- Telegram ----------
 def tg_chat(st, token):
     cid = os.environ.get("TELEGRAM_CHAT_ID") or st.get("_chat_id")
@@ -386,6 +432,7 @@ def main():
     print(f"{datetime.now(timezone.utc):%H:%M} UTC · {len(live)} live")
     seen = checked = got_odds = got_stats = 0
     pending = []
+    snaps = []
     for m in live:
         mn = minute_of(m)
         if mn is None:
@@ -409,6 +456,10 @@ def main():
             print(f"   · {mn} {m['home']} {m['hg']}-{m['ag']} {m['away']}: {e['reject'] if e else 'no stats'}")
             continue
         seen += 1
+        snaps.append(dict(ts=datetime.now(timezone.utc).isoformat(timespec="minutes"), id=m["id"], match=f"{m['home']} v {m['away']}",
+                          league=m["league"], tier=e["tier"], score_pts=e["sc"], state=e["state"], minute=mn,
+                          score=f"{m['hg']}-{m['ag']}", fav_side="away" if e["fi"] else "home", prematch=e["pre"],
+                          live_price=e["live"], shots=e["sh"], sot=e["sot"], xg=e["xg"], poss=e["poss"]))
         mins = "HT" if mn == "HT" else f"{mn}′"
         line = (f"[{e['tier']}] {e['tag']} · {mins} {m['home']} {m['hg']}-{m['ag']} {m['away']} · "
                 f"{e['state']} · score {e['sc']} · sh {e['sh']} sot {e['sot']} xG {e['xg']} · live {e['live']}")
@@ -458,6 +509,8 @@ def main():
                 st["alerts"][key] = new_state
             if set_ok:
                 st["alerts"][key]["ok"] = True
+    save_snaps(snaps)
+    settle_snaps()
     before = {r["key"] for r in log if r.get("result")}
     settled = settle(log)
     if settled:
