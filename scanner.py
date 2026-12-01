@@ -385,6 +385,7 @@ def main():
     live = [m for m in feed(0) if m["ab"] == "2"]
     print(f"{datetime.now(timezone.utc):%H:%M} UTC · {len(live)} live")
     seen = checked = got_odds = got_stats = 0
+    pending = []
     for m in live:
         mn = minute_of(m)
         if mn is None:
@@ -442,11 +443,21 @@ def main():
                 + ("⚠ Thin data (no xG on Flashscore): check bet365's stats before deciding\n" if not e["xg"] else "")
                 + f"{m['league']}")
         if a is None:
-            tg_send(st, body)
-            st["alerts"][key] = {"ok": ok, "ts": time.time()}
+            pending.append((key, m["id"], m["hg"], m["ag"], body, {"ok": ok, "ts": time.time()}, None))
         elif ok and not a.get("ok"):
-            tg_send(st, f"✅ {bar:.2f} REACHED\n" + body)
-            a["ok"] = True
+            pending.append((key, m["id"], m["hg"], m["ag"], f"✅ {bar:.2f} REACHED\n" + body, None, True))
+    if pending:  # guard: re-check the score 30s later so an alert never goes out on a goal that just happened
+        time.sleep(30)
+        now_scores = {x["id"]: (x["hg"], x["ag"]) for x in feed(0)}
+        for key, mid, hg, ag, body, new_state, set_ok in pending:
+            if now_scores.get(mid, (hg, ag)) != (hg, ag):
+                print("   alert dropped, score changed:", body.splitlines()[0])
+                continue
+            tg_send(st, body)
+            if new_state is not None:
+                st["alerts"][key] = new_state
+            if set_ok:
+                st["alerts"][key]["ok"] = True
     before = {r["key"] for r in log if r.get("result")}
     settled = settle(log)
     if settled:
