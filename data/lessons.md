@@ -1,33 +1,34 @@
 # Scanner lessons (auto-generated)
 
 Settled level/behind picks: **7** · battering picks: **2**.
-Break-even uses each pick's live price after 6% commission. Patterns need at least 8 picks before they count; treat them as hypotheses to approve, not rules.
+Break-even uses each pick's live price (1 / odds). Patterns need at least 8 picks before they count; treat them as hypotheses to approve, not rules.
 
 ## Overall
 
-3/7 = **43%** · break-even 76% · ROI at logged price -43%
+3/7 = **43%** · break-even 75% · ROI at logged price -43%
 
 ## By factor
 
 | Factor | Group | Picks | Hit | Break-even | ROI |
 |---|---|---|---|---|---|
-| Entry window | 1H | 2 | 50% | 78% | -31% |
-| Entry window | 55-65 | 5 | 40% | 75% | -48% |
-| Live price | 1.70-1.99 | 1 | 0% | 59% | -100% |
-| Live price | <1.50 | 6 | 50% | 79% | -34% |
-| On Betfair | yes | 7 | 43% | 76% | -43% |
-| Pre-match price | 1.41-1.70 | 1 | 100% | 73% | +38% |
-| Pre-match price | ≤1.40 | 6 | 33% | 77% | -57% |
-| SoT lead at pick | 0-1 | 5 | 20% | 78% | -76% |
-| SoT lead at pick | 2-3 | 2 | 100% | 73% | +38% |
-| State | level/behind | 7 | 43% | 76% | -43% |
-| Tier | B | 4 | 50% | 77% | -31% |
-| Tier | C | 3 | 33% | 75% | -60% |
+| Entry window | 1H | 2 | 50% | 77% | -30% |
+| Entry window | 55-65 | 5 | 40% | 74% | -48% |
+| Flashscore data | thin (no xG) | 7 | 43% | 75% | -43% |
+| Live price | 1.70-1.99 | 1 | 0% | 57% | -100% |
+| Live price | <1.50 | 6 | 50% | 78% | -33% |
+| On Betfair | yes | 7 | 43% | 75% | -43% |
+| Pre-match price | 1.41-1.70 | 1 | 100% | 71% | +40% |
+| Pre-match price | ≤1.40 | 6 | 33% | 76% | -56% |
+| SoT lead at pick | 0-1 | 5 | 20% | 77% | -76% |
+| SoT lead at pick | 2-3 | 2 | 100% | 71% | +40% |
+| State | level/behind | 7 | 43% | 75% | -43% |
+| Tier | B | 4 | 50% | 76% | -30% |
+| Tier | C | 3 | 33% | 74% | -59% |
 
 ## 1.70 floor check
 
-Below 1.70 (skipped by the floor): 3/6 = 50% vs break-even 79% · ROI -34%
-1.70 and above (bettable): 0/1 = 0% vs break-even 59% · ROI -100%
+Below 1.70 (skipped by the floor): 3/6 = 50% vs break-even 78% · ROI -33%
+1.70 and above (bettable): 0/1 = 0% vs break-even 57% · ROI -100%
 
 ## Emerging lessons
 
