@@ -273,7 +273,7 @@ def load_log():
     if not LOG.exists():
         return []
     with LOG.open(newline="") as f:
-        return list(csv.DictReader(f))
+        return [r for r in csv.DictReader(f) if r.get("key") and not r["key"].startswith(("<<<<", "====", ">>>>"))]
 
 
 def save_log(rows):
@@ -286,7 +286,10 @@ def save_log(rows):
 
 def load_state():
     if STATE.exists():
-        return json.loads(STATE.read_text())
+        try:
+            return json.loads(STATE.read_text())
+        except ValueError as ex:  # e.g. a bad merge; start fresh rather than stop scanning
+            print("state.json unreadable, resetting:", ex)
     return {"alerts": {}}
 
 
@@ -475,8 +478,8 @@ def loop(minutes, every=300):
             main()
         except Exception as ex:  # noqa: BLE001
             print("scan failed:", ex)
-        subprocess.run("git add data && (git diff --cached --quiet || (git commit -qm 'tracker update' && "
-                       "git pull -q --rebase && git push -q))", shell=True)
+        subprocess.run("git add data && (git diff --cached --quiet || git commit -qm 'tracker update'); "
+                       "git pull -q --rebase -X theirs || git rebase --abort; git push -q || true", shell=True)
         if time.time() + every > end:
             break
         time.sleep(max(5, every - (time.time() - t0)))

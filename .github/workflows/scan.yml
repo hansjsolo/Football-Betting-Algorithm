@@ -51,4 +51,4 @@ jobs:
         if: always()
         run: |
           git add data
-          git diff --cached --quiet || (git commit -m "tracker update" -q && git pull --rebase -q && git push -q)
+          git diff --cached --quiet || git commit -m "tracker update" -q; git pull --rebase -q -X theirs || git rebase --abort; git push -q || true
