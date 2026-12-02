@@ -257,3 +257,40 @@ def recent_lines(rows, since_iso):
         if r.get("result") and r.get("settled_utc", "") >= since_iso:
             out.append(f"{'✅' if r['result'].startswith('WIN') else '❌'} [{r['tier']}] {r['match']} {r.get('final','')} — {r.get('why','')}")
     return out
+
+
+def tier_summary(log, vpath, mpath):
+    """Three separate questions per tier (2 Dec, Hans): does the pick win? could you get on at ≥1.70?
+    what did your real bets make? Logged-price units are deliberately not shown: nobody bets at 1.2."""
+    import csv as _csv
+
+    def rd(p):
+        try:
+            return list(_csv.DictReader(open(p)))
+        except FileNotFoundError:
+            return []
+
+    def outcome(r):
+        x = r.get("result", "")
+        x = x.split("·")[-1] if "rest" in x else x
+        return "W" if "WIN" in x else "L" if "LOSS" in x else "V" if x else ""
+    v = [r for r in rd(vpath) if r.get("result")]
+    mine = [r for r in rd(mpath) if r.get("on_rule") == "1"]
+    off = [r for r in rd(mpath) if r.get("on_rule") == "0"]
+    out = ["Tier | Picks win rate | Price reached ≥1.70 → P/L | Your on-rule bets"]
+    for t in "ABCD":
+        p = [r for r in log if r.get("tier") == t and outcome(r) in "WL" and outcome(r)]
+        if not p and t == "D":
+            continue
+        w = sum(outcome(r) == "W" for r in p)
+        vt = [r for r in v if r["tier"] == t]
+        vw = sum(r["result"] == "WIN" for r in vt)
+        mt = [r for r in mine if r["tier"] == t]
+        mw = sum(float(r["pl"]) > 0 for r in mt)
+        ml = sum(float(r["pl"]) < 0 for r in mt)
+        out.append(f"{t} | {w}/{len(p)} ({w / max(len(p), 1):.0%}) | {len(vt)} reached, {vw}–{len(vt) - vw}, "
+                   f"{sum(float(r['pl_units']) for r in vt):+.1f}u | {mw}–{ml}, £{sum(float(r['pl']) for r in mt):+,.0f}")
+    if off:
+        out.append(f"Off-rule bets: {sum(float(r['pl']) > 0 for r in off)}–{sum(float(r['pl']) < 0 for r in off)}, "
+                   f"£{sum(float(r['pl']) for r in off):+,.0f}")
+    return "\n".join(out)

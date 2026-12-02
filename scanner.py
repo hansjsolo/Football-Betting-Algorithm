@@ -37,6 +37,7 @@ FLOOR = 1.70
 NOT_ON_BETFAIR = ["IRAQ", "LEBANON", "RWANDA", "SAN MARINO", "U23"]
 DATA = Path(__file__).parent / "data"
 LOG = DATA / "tracker_log.csv"
+MYBETS = DATA / "my_bets.csv"  # Hans's real Betfair bets, logged from his screenshots
 STATE = DATA / "state.json"
 FIELDS = ["key", "id", "logged_utc", "tier", "score", "state", "entry", "league", "match", "minute",
           "score_at_log", "fav_side", "fav", "lead", "prematch", "live_price", "shots", "sot", "xg",
@@ -608,7 +609,7 @@ def main():
     before = {r["key"] for r in log if r.get("result")}
     settled = settle(log)
     if settled:
-        (DATA / "lessons.md").write_text(learn.virtual_report(VBET) + learn.report(log))
+        (DATA / "lessons.md").write_text("## Summary\n" + learn.tier_summary(log, VBET, MYBETS) + "\n\n" + learn.virtual_report(VBET) + learn.report(log))
         for r in log:
             if r.get("result") and r["key"] not in before and r["key"] in st["alerts"]:
                 tg_send(st, f"{'✅ WON' if r['result'].startswith('WIN') else '❌ LOST'} [{r['tier']}] {r['match']} {r['final']}\n{r.get('why', '')}")
@@ -617,9 +618,10 @@ def main():
         st["digest_day"] = now.date().isoformat()
         since = (now - timedelta(days=1)).isoformat(timespec="minutes")
         lines = learn.recent_lines(log, since)
-        (DATA / "lessons.md").write_text(learn.virtual_report(VBET) + learn.report(log))
+        (DATA / "lessons.md").write_text("## Summary\n" + learn.tier_summary(log, VBET, MYBETS) + "\n\n" + learn.virtual_report(VBET) + learn.report(log))
         top = [l for l in learn.report(log).splitlines() if l.startswith(("✅ **", "❌ **", "Most common loss"))]
         tg_send(st, "☀️ Overnight results\n" + ("\n".join(lines[-25:]) or "No settled picks.") +
+                "\n\n" + learn.tier_summary(log, VBET, MYBETS) +
                 ("\n\nLessons:\n" + "\n".join(top[:5]) if top else ""))
     save_log(log)
     save_state(st)
