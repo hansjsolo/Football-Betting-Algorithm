@@ -288,7 +288,14 @@ def load_log():
     if not LOG.exists():
         return []
     with LOG.open(newline="") as f:
-        return [r for r in csv.DictReader(f) if r.get("key") and not r["key"].startswith(("<<<<", "====", ">>>>"))]
+        rows = [r for r in csv.DictReader(f) if r.get("key") and not r["key"].startswith(("<<<<", "====", ">>>>"))]
+    seen, out = set(), []  # one pick per match per score: a re-log at the same score is the same bet (2 Dec)
+    for r in rows:
+        k = (r["id"], r.get("score_at_log", ""))
+        if k not in seen:
+            seen.add(k)
+            out.append(r)
+    return out
 
 
 def save_log(rows):
@@ -550,8 +557,8 @@ def main():
         if e["tag"] != "PRICE NOW":
             continue
         ctx = table_ctx(m, e["fi"])
-        key = m["id"] + phase(mn)
-        if key not in keys:
+        key = f"{m['id']}@{m['hg']}-{m['ag']}"  # one entry/alert per match per score; a goal = a new situation
+        if key not in keys and (m["id"], f"{m['hg']}-{m['ag']}") not in {(r["id"], r.get("score_at_log")) for r in log}:
             keys.add(key)
             log.append(dict(key=key, id=m["id"], logged_utc=datetime.now(timezone.utc).isoformat(timespec="minutes"),
                             tier=e["tier"], score=e["sc"], state=e["state"],
