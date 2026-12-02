@@ -548,8 +548,6 @@ def main():
         ok = (e["live"] or 0) >= bar if e["level00"] else None
         status = (f"✅ ≥{bar:.2f} — BET NOW" + (" (half stake)" if e["tier"] == "C" else "") if ok else f"👀 WATCH — live {e['live']}, wait for {bar:.2f}") if e["level00"] \
             else "🔎 CHECK PRICE on Betfair"
-        if e["tier"] == "C":
-            status = "📊 TRACKING ONLY (tier C paused for betting, 2 Dec)"
         head = f"{'🟢' if e['tier'] == 'A' else '🟡' if e['tier'] == 'B' else '⚪'} TIER {e['tier']} · {mins} · {m['home']} {m['hg']}–{m['ag']} {m['away']}"
         test = f"Test: shadow tier {e['shadow_tier']} · SoT lead ≥2: {'yes' if e['sot_gate'] else 'NO'}\n"
         body = (f"{head}\n▶ {e['bet']}\n{status}\n{test}"
