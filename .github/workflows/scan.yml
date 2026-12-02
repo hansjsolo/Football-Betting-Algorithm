@@ -18,6 +18,7 @@ concurrency:
 
 permissions:
   contents: write
+  actions: write
 
 jobs:
   scan:
@@ -52,3 +53,8 @@ jobs:
         run: |
           git add data
           git diff --cached --quiet || git commit -m "tracker update" -q; git pull --rebase -q -X theirs || git rebase --abort; git push -q || true
+      - name: Queue the next loop (GitHub's hourly cron is unreliable)
+        if: always() && (github.event_name == 'schedule' || github.event.inputs.mode == 'loop')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run scan.yml --ref main -f mode=loop || true
