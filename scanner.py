@@ -34,7 +34,7 @@ HEADERS = {
     "Origin": "https://www.flashscore.com",
 }
 FLOOR = 1.70
-NOT_ON_BETFAIR = ["IRAQ", "LEBANON"]
+NOT_ON_BETFAIR = ["IRAQ", "LEBANON", "RWANDA", "SAN MARINO", "U23"]
 DATA = Path(__file__).parent / "data"
 LOG = DATA / "tracker_log.csv"
 STATE = DATA / "state.json"
