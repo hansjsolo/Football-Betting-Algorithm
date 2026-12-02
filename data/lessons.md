@@ -13,7 +13,7 @@
 
 # Scanner lessons (auto-generated)
 
-Settled level/behind picks: **44** · battering picks: **11**.
+Settled level/behind picks: **44** · battering picks: **12**.
 Break-even uses each pick's live price (1 / odds). Patterns need at least 8 picks before they count; treat them as hypotheses to approve, not rules.
 
 ## Overall
@@ -72,14 +72,14 @@ Below 1.70 (skipped by the floor): 28/36 = 78% vs break-even 78% · ROI +1%
 
 ## Battering at HT
 
-Next goal / 2H over 0.5: 9/11 · rest-of-match −0.5: 6/11
+Next goal / 2H over 0.5: 10/12 · rest-of-match −0.5: 7/12
 
 ## Why picks won or lost
 
 | Result | Reason | Count |
 |---|---|---|
 | WIN | dominance_converted | 23 |
-| WIN | won_against_run | 11 |
+| WIN | won_against_run | 12 |
 | LOSS | dominance_faded | 8 |
 | WIN | late_winner | 7 |
 | LOSS | conceded_equaliser | 4 |
