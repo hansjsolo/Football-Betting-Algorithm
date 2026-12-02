@@ -11,40 +11,40 @@
 
 # Scanner lessons (auto-generated)
 
-Settled level/behind picks: **37** · battering picks: **10**.
+Settled level/behind picks: **39** · battering picks: **10**.
 Break-even uses each pick's live price (1 / odds). Patterns need at least 8 picks before they count; treat them as hypotheses to approve, not rules.
 
 ## Overall
 
-26/37 = **70%** · break-even 73% · ROI at logged price -3%
+28/39 = **72%** · break-even 75% · ROI at logged price -2%
 
 ## By factor
 
 | Factor | Group | Picks | Hit | Break-even | ROI |
 |---|---|---|---|---|---|
-| Entry window | 1H | 17 | 76% | 75% | +3% |
-| Entry window | 55-65 | 18 | 67% | 71% | -5% |
+| Entry window | 1H | 18 | 78% | 76% | +3% |
+| Entry window | 55-65 | 19 | 68% | 73% | -4% |
 | Entry window | HT/46-54 | 2 | 50% | 77% | -32% |
 | Flashscore data | full (xG) | 17 | 82% | 77% | +10% |
-| Flashscore data | thin (no xG) | 20 | 60% | 70% | -14% |
+| Flashscore data | thin (no xG) | 22 | 64% | 73% | -12% |
 | Live price | 1.50-1.69 | 2 | 100% | 66% | +52% |
 | Live price | 1.70-1.99 | 5 | 20% | 57% | -64% |
 | Live price | 2.00+ | 2 | 100% | 49% | +102% |
-| Live price | <1.50 | 28 | 75% | 79% | -3% |
-| On Betfair | yes | 37 | 70% | 73% | -3% |
+| Live price | <1.50 | 30 | 77% | 80% | -3% |
+| On Betfair | yes | 39 | 72% | 75% | -2% |
 | Pre-match price | 1.41-1.70 | 9 | 56% | 72% | -20% |
 | Pre-match price | 1.71-2.00 | 6 | 67% | 57% | +19% |
-| Pre-match price | ≤1.40 | 22 | 77% | 79% | -1% |
-| Shadow tier (no pre-match points) | B | 4 | 100% | 68% | +57% |
+| Pre-match price | ≤1.40 | 24 | 79% | 80% | -1% |
+| Shadow tier (no pre-match points) | B | 6 | 100% | 77% | +40% |
 | Shadow tier (no pre-match points) | C | 2 | 50% | 73% | -28% |
-| SoT lead at pick | 0-1 | 19 | 53% | 74% | -29% |
+| SoT lead at pick | 0-1 | 20 | 55% | 75% | -28% |
 | SoT lead at pick | 2-3 | 14 | 86% | 71% | +24% |
-| SoT lead at pick | 4+ | 4 | 100% | 78% | +30% |
-| SoT lead ≥2 at pick | no | 3 | 67% | 68% | +8% |
-| SoT lead ≥2 at pick | yes | 3 | 100% | 72% | +50% |
-| State | level/behind | 37 | 70% | 73% | -3% |
+| SoT lead at pick | 4+ | 5 | 100% | 81% | +25% |
+| SoT lead ≥2 at pick | no | 4 | 75% | 75% | +7% |
+| SoT lead ≥2 at pick | yes | 4 | 100% | 78% | +39% |
+| State | level/behind | 39 | 72% | 75% | -2% |
 | Tier | A | 7 | 57% | 79% | -26% |
-| Tier | B | 15 | 87% | 79% | +11% |
+| Tier | B | 17 | 88% | 81% | +11% |
 | Tier | C | 15 | 60% | 65% | -6% |
 | xG lead at pick | 0.5-0.99 | 6 | 83% | 80% | +6% |
 | xG lead at pick | 1.0+ | 4 | 50% | 84% | -44% |
@@ -52,14 +52,14 @@ Break-even uses each pick's live price (1 / odds). Patterns need at least 8 pick
 
 ## 1.70 floor check
 
-Below 1.70 (skipped by the floor): 23/30 = 77% vs break-even 78% · ROI +1%
+Below 1.70 (skipped by the floor): 25/32 = 78% vs break-even 79% · ROI +1%
 1.70 and above (bettable): 3/7 = 43% vs break-even 55% · ROI -16%
 
 ## Emerging lessons
 
-❌ **Flashscore data = thin (no xG)** is losing (12/20 = 60% vs 70% needed). Hypothesis: tighten or exclude.
+❌ **Flashscore data = thin (no xG)** is losing (14/22 = 64% vs 73% needed). Hypothesis: tighten or exclude.
 ❌ **Pre-match price = 1.41-1.70** is losing (5/9 = 56% vs 72% needed). Hypothesis: tighten or exclude.
-❌ **SoT lead at pick = 0-1** is losing (10/19 = 53% vs 74% needed). Hypothesis: tighten or exclude.
+❌ **SoT lead at pick = 0-1** is losing (11/20 = 55% vs 75% needed). Hypothesis: tighten or exclude.
 ✅ **SoT lead at pick = 2-3** is beating break-even (12/14 = 86% vs 71%). Hypothesis: keep or lean into it.
 
 ## Battering at HT
@@ -70,7 +70,7 @@ Next goal / 2H over 0.5: 8/10 · rest-of-match −0.5: 6/10
 
 | Result | Reason | Count |
 |---|---|---|
-| WIN | dominance_converted | 19 |
+| WIN | dominance_converted | 21 |
 | WIN | won_against_run | 9 |
 | LOSS | dominance_faded | 7 |
 | WIN | late_winner | 6 |
