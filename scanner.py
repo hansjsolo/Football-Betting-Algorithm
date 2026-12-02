@@ -40,7 +40,7 @@ LOG = DATA / "tracker_log.csv"
 STATE = DATA / "state.json"
 FIELDS = ["key", "id", "logged_utc", "tier", "score", "state", "entry", "league", "match", "minute",
           "score_at_log", "fav_side", "fav", "lead", "prematch", "live_price", "shots", "sot", "xg",
-          "poss", "not_on_betfair", "n_teams", "fav_rank", "opp_rank", "fav_ppg", "opp_ppg", "fav_gd_pg",
+          "poss", "not_on_betfair", "shadow_score", "shadow_tier", "sot_gate", "n_teams", "fav_rank", "opp_rank", "fav_ppg", "opp_ppg", "fav_gd_pg",
           "opp_gd_pg", "fav_form5", "opp_form5", "fav_form_pts", "opp_form_pts", "final", "rest_margin", "fav_scored_again", "result", "settled_utc",
           "xg_after", "shots_after", "fav_goal_mins", "opp_goal_mins", "why_tag", "why"]
 
@@ -261,7 +261,11 @@ def evaluate(m, mn, od, S_):
         else:
             tag = "price at HT" if tier == "A" else "window 55′"
     live = od["al"] if fi else od["hl"]
-    return dict(tier=tier, sc=sc, state=state, tag=tag, bet=bet, fi=fi, fav=fav, pre=pre, lead=lead,
+    shadow = sc - (2 if pre <= 1.5 else 1)  # dominance only, no pre-match points (test, 2 Dec)
+    shadow_tier = "A" if shadow >= 5 else "B" if shadow >= 3 else "C"
+    sot_gate = int(ft - ot >= 2)
+    return dict(tier=tier, sc=sc, shadow=shadow, shadow_tier=shadow_tier, sot_gate=sot_gate,
+                state=state, tag=tag, bet=bet, fi=fi, fav=fav, pre=pre, lead=lead,
                 live=live, sh=f"{fs:g}-{os_:g}", sot=f"{ft:g}-{ot:g}",
                 xg=f"{X[0]:g}-{X[1]:g}" if X else "", poss=f"{P[0]:g}" if P else "",
                 level00=(state == "level/behind" and lead == 0),
@@ -300,6 +304,57 @@ def save_state(st):
     cutoff = time.time() - 3 * 86400
     st["alerts"] = {k: v for k, v in st["alerts"].items() if v.get("ts", time.time()) > cutoff}
     STATE.write_text(json.dumps(st, indent=1, ensure_ascii=False))
+
+
+VBET = DATA / "virtual_bets.csv"
+VB_FIELDS = ["ts", "id", "match", "league", "tier", "shadow_tier", "sot_gate", "minute", "score", "fav_side", "price",
+             "not_on_betfair", "final", "rest_margin", "result", "pl_units"]
+
+
+def _read(path):
+    if not path.exists():
+        return []
+    with path.open(newline="") as f:
+        return list(csv.DictReader(f))
+
+
+def _write(path, fields, rows):
+    DATA.mkdir(exist_ok=True)
+    with path.open("w", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=fields, extrasaction="ignore")
+        w.writeheader()
+        w.writerows(rows)
+
+
+def save_virtual(new):
+    """Hans's actual method: back the favourite the first time the price is >= 1.70 inside a window. One per match."""
+    rows = _read(VBET)
+    have = {r["id"] for r in rows}
+    added = [v for v in new if v["id"] not in have and not have.add(v["id"])]
+    if added:
+        _write(VBET, VB_FIELDS, rows + added)
+
+
+def settle_virtual():
+    rows = _read(VBET)
+    if not any(not r.get("result") for r in rows):
+        return
+    allm = {m["id"]: m for m in feed(0) + feed(-1)}
+    changed = False
+    for r in rows:
+        m = allm.get(r["id"])
+        if r.get("result") or not m or m["ab"] != "3":
+            continue
+        fi = r["fav_side"] == "away"
+        a, b = (int(x) for x in r["score"].split("-"))
+        fF, oF = (m["ag"], m["hg"]) if fi else (m["hg"], m["ag"])
+        rm = (fF - (b if fi else a)) - (oF - (a if fi else b))
+        win = rm >= 1
+        r.update(final=f"{m['hg']}-{m['ag']}", rest_margin=rm, result="WIN" if win else "LOSS",
+                 pl_units=round(float(r["price"]) - 1, 2) if win else -1)
+        changed = True
+    if changed:
+        _write(VBET, VB_FIELDS, rows)
 
 
 SNAP = DATA / "snapshots.csv"
@@ -433,6 +488,7 @@ def main():
     seen = checked = got_odds = got_stats = 0
     pending = []
     snaps = []
+    virtual = []
     for m in live:
         mn = minute_of(m)
         if mn is None:
@@ -464,6 +520,12 @@ def main():
         line = (f"[{e['tier']}] {e['tag']} · {mins} {m['home']} {m['hg']}-{m['ag']} {m['away']} · "
                 f"{e['state']} · score {e['sc']} · sh {e['sh']} sot {e['sot']} xG {e['xg']} · live {e['live']}")
         print(line)
+        if e["tag"] == "PRICE NOW" and e["state"] == "level/behind" and (e["live"] or 0) >= FLOOR:
+            virtual.append(dict(ts=datetime.now(timezone.utc).isoformat(timespec="minutes"), id=m["id"],
+                                match=f"{m['home']} v {m['away']}", league=m["league"], tier=e["tier"],
+                                shadow_tier=e["shadow_tier"], sot_gate=e["sot_gate"], minute=mn,
+                                score=f"{m['hg']}-{m['ag']}", fav_side="away" if e["fi"] else "home",
+                                price=e["live"], not_on_betfair=int(e["nobf"])))
         if e["tag"] != "PRICE NOW":
             continue
         ctx = table_ctx(m, e["fi"])
@@ -477,7 +539,8 @@ def main():
                             score_at_log=f"{m['hg']}-{m['ag']}", fav_side="away" if e["fi"] else "home",
                             fav=e["fav"], lead=e["lead"], prematch=e["pre"], live_price=e["live"],
                             shots=e["sh"], sot=e["sot"], xg=e["xg"], poss=e["poss"],
-                            not_on_betfair=int(e["nobf"]), **ctx))
+                            not_on_betfair=int(e["nobf"]), shadow_score=e["shadow"], shadow_tier=e["shadow_tier"],
+                            sot_gate=e["sot_gate"], **ctx))
         if e["nobf"]:
             continue
         a = st["alerts"].get(key)
@@ -485,8 +548,11 @@ def main():
         ok = (e["live"] or 0) >= bar if e["level00"] else None
         status = (f"✅ ≥{bar:.2f} — BET NOW" + (" (half stake)" if e["tier"] == "C" else "") if ok else f"👀 WATCH — live {e['live']}, wait for {bar:.2f}") if e["level00"] \
             else "🔎 CHECK PRICE on Betfair"
+        if e["tier"] == "C":
+            status = "📊 TRACKING ONLY (tier C paused for betting, 2 Dec)"
         head = f"{'🟢' if e['tier'] == 'A' else '🟡' if e['tier'] == 'B' else '⚪'} TIER {e['tier']} · {mins} · {m['home']} {m['hg']}–{m['ag']} {m['away']}"
-        body = (f"{head}\n▶ {e['bet']}\n{status}\n"
+        test = f"Test: shadow tier {e['shadow_tier']} · SoT lead ≥2: {'yes' if e['sot_gate'] else 'NO'}\n"
+        body = (f"{head}\n▶ {e['bet']}\n{status}\n{test}"
                 f"{e['state']} · score {e['sc']} · pre {e['pre']} · shots {e['sh']} · SoT {e['sot']}"
                 f"{' · xG ' + e['xg'] if e['xg'] else ''}{' · ' + e['poss'] + '% poss' if e['poss'] else ''}\n"
                 + (f"Table: {e['fav']} {ctx['fav_rank']}/{ctx['n_teams']} ({ctx['fav_ppg']} ppg, form {ctx['fav_form5'] or '-'}) v "
@@ -509,12 +575,14 @@ def main():
                 st["alerts"][key] = new_state
             if set_ok:
                 st["alerts"][key]["ok"] = True
+    save_virtual(virtual)
     save_snaps(snaps)
     settle_snaps()
+    settle_virtual()
     before = {r["key"] for r in log if r.get("result")}
     settled = settle(log)
     if settled:
-        (DATA / "lessons.md").write_text(learn.report(log))
+        (DATA / "lessons.md").write_text(learn.virtual_report(VBET) + learn.report(log))
         for r in log:
             if r.get("result") and r["key"] not in before and r["key"] in st["alerts"]:
                 tg_send(st, f"{'✅ WON' if r['result'].startswith('WIN') else '❌ LOST'} [{r['tier']}] {r['match']} {r['final']}\n{r.get('why', '')}")
@@ -523,7 +591,7 @@ def main():
         st["digest_day"] = now.date().isoformat()
         since = (now - timedelta(days=1)).isoformat(timespec="minutes")
         lines = learn.recent_lines(log, since)
-        (DATA / "lessons.md").write_text(learn.report(log))
+        (DATA / "lessons.md").write_text(learn.virtual_report(VBET) + learn.report(log))
         top = [l for l in learn.report(log).splitlines() if l.startswith(("✅ **", "❌ **", "Most common loss"))]
         tg_send(st, "☀️ Overnight results\n" + ("\n".join(lines[-25:]) or "No settled picks.") +
                 ("\n\nLessons:\n" + "\n".join(top[:5]) if top else ""))

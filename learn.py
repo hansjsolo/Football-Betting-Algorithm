@@ -142,6 +142,10 @@ def _bucket(row):
     if sot:
         d = sot[0] - sot[1]
         yield "SoT lead at pick", "0-1" if d <= 1 else "2-3" if d <= 3 else "4+"
+    if row.get("shadow_tier"):
+        yield "Shadow tier (no pre-match points)", row["shadow_tier"]
+    if row.get("sot_gate") not in (None, ""):
+        yield "SoT lead ≥2 at pick", "yes" if str(row["sot_gate"]) == "1" else "no"
     yield "Flashscore data", "full (xG)" if row.get("xg") else "thin (no xG)"
     yield "On Betfair", "no" if str(row.get("not_on_betfair")) in ("1", "True") else "yes"
     if row.get("fav_ppg") and row.get("opp_ppg"):
@@ -152,6 +156,31 @@ def _bucket(row):
         op = int(_f(row.get("opp_form_pts"), -1))
         if op >= 0:
             yield "Opponent form (last 5, pts)", "0-4" if op <= 4 else "5-9" if op <= 9 else "10+"
+
+
+def virtual_report(path):
+    import csv as _csv
+    try:
+        rows = [r for r in _csv.DictReader(open(path)) if r.get("result")]
+    except FileNotFoundError:
+        return ""
+    if not rows:
+        return ""
+    out = ["## Virtual bets — first price ≥1.70 in a window (Hans's method)", "",
+           "| Group | Bets | Won | P/L (units) |", "|---|---|---|---|"]
+    def line(lab, g):
+        if g:
+            w = sum(r["result"] == "WIN" for r in g)
+            out.append(f"| {lab} | {len(g)} | {w} ({w/len(g):.0%}) | {sum(float(r['pl_units']) for r in g):+.2f} |")
+    line("All", rows)
+    for t in "ABC":
+        line(f"Tier {t}", [r for r in rows if r["tier"] == t])
+    for t in "ABC":
+        line(f"Shadow tier {t}", [r for r in rows if r.get("shadow_tier") == t])
+    line("SoT lead ≥2", [r for r in rows if r.get("sot_gate") == "1"])
+    line("SoT lead <2", [r for r in rows if r.get("sot_gate") == "0"])
+    line("On Betfair", [r for r in rows if r.get("not_on_betfair") != "1"])
+    return "\n".join(out) + "\n\n"
 
 
 def report(rows):
