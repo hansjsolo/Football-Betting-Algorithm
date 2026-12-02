@@ -199,9 +199,14 @@ def evaluate(m, mn, od, S_):
         return {"reject": "no 1X2 odds"}
     fi = 0 if od["ho"] <= od["ao"] else 1
     pre = od["ao"] if fi else od["ho"]
-    if pre > 2.0:
-        return {"reject": f"no clear favourite (best pre-match {pre})"}
     M = S_.get("Match", {})
+    dmode = pre > 2.0  # test (2 Dec): no clear pre-match favourite -> follow the side dominating in-play
+    if dmode:
+        sot_ = M.get("Shots on target")
+        if not sot_ or sot_[0] == sot_[1]:
+            return {"reject": f"no clear favourite (best pre-match {pre})"}
+        fi = 0 if sot_[0] > sot_[1] else 1
+        pre = od["ao"] if fi else od["ho"]
 
     def pr(k, s=M):
         if k not in s:
@@ -223,6 +228,9 @@ def evaluate(m, mn, od, S_):
     poss = (not P or P[0] >= 56) and fs >= 1.8 * max(os_, 1) and fs >= 5 and ft >= ot
     if not (poss or chance or surge):
         return {"reject": f"not dominant: sh {fs:g}-{os_:g} sot {ft:g}-{ot:g} poss {P[0] if P else '?'} xG {X if X else '-'}"}
+    if dmode and not (lead <= 0 and ft - ot >= 3 and fs >= 3 * max(os_, 1) and fs >= 6
+                      and (not X or (X[0] - X[1] >= 0.75 and X[0] >= 2 * max(X[1], 0.01)))):
+        return {"reject": f"no clear favourite (pre {pre}); in-play dominance not clear enough: sh {fs:g}-{os_:g} sot {ft:g}-{ot:g} xG {X if X else '-'}"}
     if lead <= 0:
         state = "level/behind"
     else:
@@ -233,21 +241,24 @@ def evaluate(m, mn, od, S_):
         if not bat:
             return {"reject": f"fav ahead {fg}-{og}, not battering"}
         state = "BATTERING"
-    sc = (2 if pre <= 1.5 else 1)
+    pre_pts = 2 if pre <= 1.5 else 1 if pre <= 2.0 else 0
+    sc = pre_pts
     sc += 2 if ft - ot >= 3 else 1 if ft - ot >= 1 else 0
     if X:
         sc += 2 if (X[0] >= 3 * max(X[1], 0.01) and X[0] - X[1] >= 0.5) else 1 if X[0] >= 2 * max(X[1], 0.01) else 0
     sc += 1 if fs >= 3 * max(os_, 1) else 0
     sc += 1 if (m["hr"] if fi else m["ar"]) > 0 else 0
     sc += 1 if state == "level/behind" else 0
-    tier = "A" if sc >= 7 else "B" if sc >= 5 else "C"
+    tier = "D" if dmode else "A" if sc >= 7 else "B" if sc >= 5 else "C"
     fav = m["away"] if fi else m["home"]
     ht = mn == "HT"
     if state == "BATTERING":
         bet = f"{fav} next goal / 2H over 0.5, else Betfair AH −{lead + 0.5} (≥{FLOOR:.2f})"
         tag = "PRICE NOW" if ht or 46 <= n <= 50 else ("price at HT" if n <= 45 else "HT window passed")
     else:
-        bet = f"{fav} −0.5 / to win (≥{1.75 if tier == 'C' else FLOOR:.2f}{', half stake' if tier == 'C' else ''})"
+        bet = (f"{fav} −0.5 / to win (≥{FLOOR:.2f}) · TEST: in-play dominance, not pre-match favourite ({pre}) — £25 max"
+               if tier == "D" else
+               f"{fav} −0.5 / to win (≥{1.75 if tier == 'C' else FLOOR:.2f}{', half stake' if tier == 'C' else ''})")
         if n > 65:
             tag = "window passed"
         elif n >= 55:
@@ -261,7 +272,7 @@ def evaluate(m, mn, od, S_):
         else:
             tag = "price at HT" if tier == "A" else "window 55′"
     live = od["al"] if fi else od["hl"]
-    shadow = sc - (2 if pre <= 1.5 else 1)  # dominance only, no pre-match points (test, 2 Dec)
+    shadow = sc - pre_pts  # dominance only, no pre-match points (test, 2 Dec)
     shadow_tier = "A" if shadow >= 5 else "B" if shadow >= 3 else "C"
     sot_gate = int(ft - ot >= 2)
     return dict(tier=tier, sc=sc, shadow=shadow, shadow_tier=shadow_tier, sot_gate=sot_gate,
@@ -558,7 +569,7 @@ def main():
         ok = (e["live"] or 0) >= bar if e["level00"] else None
         status = (f"✅ ≥{bar:.2f} — BET NOW" + (" (half stake)" if e["tier"] == "C" else "") if ok else f"👀 WATCH — live {e['live']}, wait for {bar:.2f}") if e["level00"] \
             else "🔎 CHECK PRICE on Betfair"
-        head = f"{'🟢' if e['tier'] == 'A' else '🟡' if e['tier'] == 'B' else '⚪'} TIER {e['tier']} · {mins} · {m['home']} {m['hg']}–{m['ag']} {m['away']}"
+        head = f"{'🟢' if e['tier'] == 'A' else '🟡' if e['tier'] == 'B' else '🔵' if e['tier'] == 'D' else '⚪'} TIER {e['tier']} · {mins} · {m['home']} {m['hg']}–{m['ag']} {m['away']}"
         test = f"Test: shadow tier {e['shadow_tier']} · SoT lead ≥2: {'yes' if e['sot_gate'] else 'NO'}\n"
         body = (f"{head}\n▶ {e['bet']}\n{status}\n{test}"
                 f"{e['state']} · score {e['sc']} · pre {e['pre']} · shots {e['sh']} · SoT {e['sot']}"

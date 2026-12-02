@@ -173,7 +173,7 @@ def virtual_report(path):
             w = sum(r["result"] == "WIN" for r in g)
             out.append(f"| {lab} | {len(g)} | {w} ({w/len(g):.0%}) | {sum(float(r['pl_units']) for r in g):+.2f} |")
     line("All", rows)
-    for t in "ABC":
+    for t in "ABCD":
         line(f"Tier {t}", [r for r in rows if r["tier"] == t])
     for t in "ABC":
         line(f"Shadow tier {t}", [r for r in rows if r.get("shadow_tier") == t])
