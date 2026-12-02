@@ -1,0 +1,70 @@
+(()=>{
+// Scanner panel v3.9 — a view of the cloud scanner (single source of truth, 2 Dec).
+const RAW='https://raw.githubusercontent.com/hansjsolo/Football-Betting-Algorithm/main/data/';
+const ID='v39panel';
+if(window.__v3scan&&window.__v3scan.timer)clearInterval(window.__v3scan.timer);
+document.querySelectorAll('[id^=v3]').forEach(n=>n.remove());
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function csv(t){const rows=[];let r=[],f='',q=false;for(let i=0;i<t.length;i++){const c=t[i];
+ if(q){if(c==='"'){if(t[i+1]==='"'){f+='"';i++}else q=false}else f+=c}
+ else if(c==='"')q=true;else if(c===','){r.push(f);f=''}else if(c==='\n'){r.push(f);rows.push(r);r=[];f=''}else if(c!=='\r')f+=c}
+ if(f||r.length){r.push(f);rows.push(r)}const h=rows.shift()||[];return rows.filter(x=>x.length>1).map(x=>Object.fromEntries(h.map((k,i)=>[k,x[i]??''])))}
+const get=async f=>{const r=await fetch(RAW+f+'?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw new Error(f+' '+r.status);return r.text()};
+const outc=r=>{let x=r.result||'';if(x.includes('rest'))x=x.split('·').pop();return x.includes('WIN')?'W':x.includes('LOSS')?'L':x?'V':''};
+const COL={A:'#22c55e',B:'#eab308',C:'#9ca3af',D:'#3b82f6'};
+const badge=t=>`<span style="display:inline-block;min-width:16px;text-align:center;border-radius:4px;padding:0 4px;font-weight:700;color:#111;background:${COL[t]||'#666'}">${esc(t)}</span>`;
+function status(g){
+ const n=g.minute==='HT'?45:+g.minute, ht=g.minute==='HT'||(n>=46&&n<=54), bar=g.tier==='C'?1.75:1.70, live=+g.live||0;
+ if(g.nobf)return['#6b7280','Not on Betfair'];
+ if(g.state==='BATTERING')return ht&&n<=50?['#22c55e','🔨 Battering: next goal / 2H o0.5, else Betfair AH −(lead+0.5) ≥1.70']:['#6b7280','Battering — HT window only'];
+ if(n>65)return['#6b7280','Window passed (no bets after 65′)'];
+ const win=(n>=25&&n<=35)||(n>=55&&n<=65)||(ht&&(g.tier==='A'||(g.tier==='B'&&live>=bar)));
+ if(win&&live>=bar)return['#22c55e',`✅ BET NOW — live ${live} ≥ ${bar.toFixed(2)}${g.tier==='C'?' (half stake)':''}${g.tier==='D'?' (TEST £25)':''}`];
+ if(win)return['#eab308',`👀 WATCH — live ${live||'?'}, wait for ${bar.toFixed(2)} (resting order ok, cancel at 65′)`];
+ return['#9ca3af',`⏳ Next window ${n<25?'25′':n<55?(g.tier==='A'?'HT':'55′'):'—'} · live ${live||'?'}`];
+}
+function summary(log,vb,mb){
+ const rows=[];for(const t of 'ABCD'){const p=log.filter(r=>r.tier===t&&'WL'.includes(outc(r))&&outc(r));
+  const v=vb.filter(r=>r.tier===t&&r.result),m=mb.filter(r=>r.tier===t&&r.on_rule==='1');
+  if(!p.length&&!v.length&&!m.length&&t==='D'){rows.push(`<tr><td>${badge('D')}</td><td colspan=3 style="color:#9ca3af">test running — no picks yet</td></tr>`);continue}
+  const w=p.filter(r=>outc(r)==='W').length,vw=v.filter(r=>r.result==='WIN').length,vu=v.reduce((a,r)=>a+(+r.pl_units||0),0);
+  const mw=m.filter(r=>+r.pl>0).length,ml=m.filter(r=>+r.pl<0).length,mp=m.reduce((a,r)=>a+(+r.pl||0),0);
+  rows.push(`<tr><td>${badge(t)}</td><td>${w}/${p.length} <b>${p.length?Math.round(100*w/p.length):0}%</b></td><td>${v.length?`${vw}–${v.length-vw} · ${vu>=0?'+':''}${vu.toFixed(1)}u`:'—'}</td><td style="color:${mp>=0?'#22c55e':'#ef4444'}">${m.length?`${mw}–${ml} · £${Math.round(mp).toLocaleString()}`:'—'}</td></tr>`)}
+ const off=mb.filter(r=>r.on_rule==='0'),op=off.reduce((a,r)=>a+(+r.pl||0),0);
+ return `<table style="width:100%;border-collapse:collapse;font-size:12px"><tr style="color:#9ca3af;text-align:left"><th></th><th>Picks win</th><th>Got ≥1.70*</th><th>Your bets</th></tr>${rows.join('')}</table>
+ ${off.length?`<div style="margin-top:4px;color:#ef4444">Off-rule bets: ${off.filter(r=>+r.pl>0).length}–${off.filter(r=>+r.pl<0).length} · £${Math.round(op).toLocaleString()}</div>`:''}
+ <div style="color:#6b7280;font-size:10px;margin-top:2px">*cloud saw ≥1.70 in a window (from 2 Dec; misses Betfair fills between scans)</div>`;
+}
+const box=document.createElement('div');box.id=ID;
+box.style.cssText='position:fixed;right:12px;bottom:12px;width:400px;max-height:86vh;overflow:auto;z-index:2147483647;background:#111827;color:#e5e7eb;font:12px/1.35 system-ui,sans-serif;border:1px solid #374151;border-radius:10px;box-shadow:0 8px 30px rgba(0,0,0,.5)';
+document.body.appendChild(box);
+let min=localStorage.getItem('v39_min')==='1',showRej=false,last=null;
+const sec=(t,b)=>`<div style="padding:8px 10px;border-top:1px solid #1f2937"><div style="font-weight:700;color:#9ca3af;text-transform:uppercase;font-size:10px;letter-spacing:.06em;margin-bottom:4px">${t}</div>${b}</div>`;
+function render(){
+ if(!last){box.innerHTML='<div style="padding:10px">Loading cloud scanner…</div>';return}
+ const {lv,log,vb,mb,err}=last, ago=lv?Math.round((Date.now()-Date.parse(lv.ts))/60000):null;
+ const head=`<div style="display:flex;align-items:center;gap:8px;padding:8px 10px;background:#0b1220;position:sticky;top:0">
+  <b>⚽ Scanner v3.9</b><span style="color:${ago!=null&&ago<=12?'#22c55e':'#ef4444'}">● cloud ${lv?new Date(lv.ts).toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'})+` (${ago}m ago)`:'—'}</span>
+  <span style="flex:1"></span><button data-a="r" style="all:unset;cursor:pointer">↻</button><button data-a="m" style="all:unset;cursor:pointer">${min?'▢':'—'}</button></div>`;
+ if(min){box.innerHTML=head;bind();return}
+ const B=(lv&&lv.board)||[],q=B.filter(g=>g.tier).sort((a,b)=>'ABDC'.indexOf(a.tier)-'ABDC'.indexOf(b.tier)),rej=B.filter(g=>!g.tier);
+ const live=q.length?q.map(g=>{const [c,s]=status(g);return `<div style="padding:5px 0;border-bottom:1px solid #1f2937">
+   <div>${badge(g.tier)} <b>${esc(g.minute==='HT'?'HT':g.minute+'′')}</b> ${esc(g.match)} <b>${esc(g.score)}</b> <span style="color:#9ca3af">· score ${esc(g.sc)}</span></div>
+   <div style="color:${c};font-weight:600">${esc(s)}</div>
+   <div style="color:#d1d5db">▶ ${esc(g.bet)}</div>
+   <div style="color:#9ca3af">pre ${esc(g.pre)} · sh ${esc(g.sh)} · SoT ${esc(g.sot)}${g.xg?' · xG '+esc(g.xg):' · no xG: check bet365'} · SoT lead ≥2: ${g.sot_gate?'yes':'NO'}</div></div>`}).join('')
+  :`<div style="color:#9ca3af">No qualifying games right now (${lv?lv.live:0} live).</div>`;
+ const rj=rej.length?`<div style="margin-top:4px"><a data-a="j" style="cursor:pointer;color:#60a5fa">${showRej?'▾':'▸'} ${rej.length} checked in 20–70′, not qualifying</a>${showRej?rej.map(g=>`<div style="color:#9ca3af;padding:2px 0">${esc(g.minute)}′ ${esc(g.match)} ${esc(g.score)} — ${esc(g.reason)}</div>`).join(''):''}</div>`:'';
+ const today=new Date().toISOString().slice(0,10), tl=log.filter(r=>(r.logged_utc||'').startsWith(today)).reverse();
+ const tod=tl.length?tl.map(r=>{const o=outc(r);return `<div style="padding:2px 0">${badge(r.tier)} ${esc(r.minute)}′ ${esc(r.match)} ${esc(r.score_at_log)} @${esc(r.live_price)} → ${o?`${esc(r.final)} <b style="color:${o==='W'?'#22c55e':o==='L'?'#ef4444':'#9ca3af'}">${o==='W'?'WON':o==='L'?'LOST':'VOID'}</b>`:'<span style="color:#eab308">open</span>'}</div>`}).join(''):'<div style="color:#9ca3af">None yet today.</div>';
+ box.innerHTML=head+(err?`<div style="padding:6px 10px;color:#ef4444">${esc(err)}</div>`:'')+sec('Live now',live+rj)+sec('Tier record',summary(log,vb,mb))+sec(`Today's picks (${tl.length})`,tod)
+  +sec('Tests running','<div style="color:#9ca3af">−1 only if ≥1.70 at 25–35′/HT · Tier C needs ≥2 dominance pts · Tier D = in-play dominance, no pre-match fav (£25) · one entry per game per score</div>');
+ bind();
+}
+function bind(){box.querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>{const a=b.dataset.a;
+ if(a==='r')refresh();if(a==='m'){min=!min;localStorage.setItem('v39_min',min?'1':'0');render()}if(a==='j'){showRej=!showRej;render()}})}
+async function refresh(){try{const [l,t,v,m]=await Promise.all([get('live.json').then(JSON.parse).catch(()=>null),get('tracker_log.csv').then(csv),get('virtual_bets.csv').then(csv).catch(()=>[]),get('my_bets.csv').then(csv).catch(()=>[])]);
+ last={lv:l,log:t,vb:v,mb:m,err:l?'':'Cloud live board not published yet (starts with the next cloud loop).'}}catch(e){last={...(last||{lv:null,log:[],vb:[],mb:[]}),err:'Fetch failed: '+e.message}}render()}
+render();refresh();
+window.__v3scan={refresh,scan:refresh,timer:setInterval(refresh,60000),get last(){return last},version:'3.9'};
+})();

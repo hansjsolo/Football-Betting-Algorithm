@@ -508,6 +508,7 @@ def main():
     pending = []
     snaps = []
     virtual = []
+    board = []  # every game checked this scan, for the Flashscore panel (data/live.json)
     for m in live:
         mn = minute_of(m)
         if mn is None:
@@ -519,6 +520,8 @@ def main():
         try:
             od = odds(m)
             if not od:
+                board.append(dict(id=m["id"], match=f"{m['home']} v {m['away']}", league=m["league"], minute=mn,
+                                  score=f"{m['hg']}-{m['ag']}", reason="no odds feed"))
                 continue
             got_odds += 1
             st_ = stats(m["id"])
@@ -528,9 +531,15 @@ def main():
             print("skip", m["home"], m["away"], ex)
             continue
         if not e or "reject" in e:
+            board.append(dict(id=m["id"], match=f"{m['home']} v {m['away']}", league=m["league"], minute=mn,
+                              score=f"{m['hg']}-{m['ag']}", reason=e["reject"] if e else "no stats"))
             print(f"   · {mn} {m['home']} {m['hg']}-{m['ag']} {m['away']}: {e['reject'] if e else 'no stats'}")
             continue
         seen += 1
+        board.append(dict(id=m["id"], match=f"{m['home']} v {m['away']}", league=m["league"], minute=mn,
+                          score=f"{m['hg']}-{m['ag']}", tier=e["tier"], sc=e["sc"], state=e["state"], tag=e["tag"],
+                          bet=e["bet"], fav=e["fav"], pre=e["pre"], live=e["live"], sh=e["sh"], sot=e["sot"], xg=e["xg"],
+                          nobf=int(e["nobf"]), sot_gate=e["sot_gate"], shadow_tier=e["shadow_tier"]))
         snaps.append(dict(ts=datetime.now(timezone.utc).isoformat(timespec="minutes"), id=m["id"], match=f"{m['home']} v {m['away']}",
                           league=m["league"], tier=e["tier"], score_pts=e["sc"], state=e["state"], minute=mn,
                           score=f"{m['hg']}-{m['ag']}", fav_side="away" if e["fi"] else "home", prematch=e["pre"],
@@ -602,6 +611,8 @@ def main():
                 st["alerts"][key] = new_state
             if set_ok:
                 st["alerts"][key]["ok"] = True
+    (DATA / "live.json").write_text(json.dumps(dict(ts=datetime.now(timezone.utc).isoformat(timespec="seconds"),
+                                                     live=len(live), board=board), ensure_ascii=False))
     save_virtual(virtual)
     save_snaps(snaps)
     settle_snaps()
