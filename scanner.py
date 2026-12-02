@@ -610,16 +610,29 @@ def main():
 
 def loop(minutes, every=300):
     """Run main() every `every` seconds for `minutes`, committing data after each scan."""
+    import signal
     import subprocess
+
+    def _stuck(*_):
+        raise TimeoutError("scan took over 4 min, abandoned")
+
+    signal.signal(signal.SIGALRM, _stuck)
     end = time.time() + minutes * 60
     while True:
         t0 = time.time()
+        signal.alarm(240)  # watchdog: a hung request can't freeze the whole loop (2 Dec: silent 22:10-23:10)
         try:
             main()
         except Exception as ex:  # noqa: BLE001
             print("scan failed:", ex)
-        subprocess.run("git add data && (git diff --cached --quiet || git commit -qm 'tracker update'); "
-                       "git pull -q --rebase -X theirs || git rebase --abort; git push -q || true", shell=True)
+        finally:
+            signal.alarm(0)
+        try:
+            subprocess.run("git add data && (git diff --cached --quiet || git commit -qm 'tracker update'); "
+                           "git pull -q --rebase -X theirs || git rebase --abort; git push -q || true",
+                           shell=True, timeout=90)
+        except subprocess.TimeoutExpired:
+            print("git sync timed out")
         if time.time() + every > end:
             break
         time.sleep(max(5, every - (time.time() - t0)))
