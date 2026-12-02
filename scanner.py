@@ -526,6 +526,16 @@ def main():
                                 shadow_tier=e["shadow_tier"], sot_gate=e["sot_gate"], minute=mn,
                                 score=f"{m['hg']}-{m['ag']}", fav_side="away" if e["fi"] else "home",
                                 price=e["live"], not_on_betfair=int(e["nobf"])))
+        hu = {"window 25′": (20, 24, "25′"), "window 55′": (50, 54, "55′"), "price at HT": (40, 44, "HT")}.get(e["tag"])
+        if hu and mn != "HT" and hu[0] <= n <= hu[1] and not e["nobf"]:
+            hk = f"{m['id']}hu{hu[2]}"
+            if hk not in st["alerts"]:
+                pending.append((hk, m["id"], m["hg"], m["ag"],
+                                f"👀 HEADS-UP · TIER {e['tier']} · {mn}′ · {m['home']} {m['hg']}–{m['ag']} {m['away']}\n"
+                                f"Window opens at {hu[2]} — get the market up\n▶ {e['bet']}\n"
+                                f"{e['state']} · score {e['sc']} · pre {e['pre']} · live {e['live']} · shots {e['sh']} · SoT {e['sot']}"
+                                f"{' · xG ' + e['xg'] if e['xg'] else ''}\n{m['league']}",
+                                {"hu": 1, "ts": time.time()}, None))
         if e["tag"] != "PRICE NOW":
             continue
         ctx = table_ctx(m, e["fi"])
