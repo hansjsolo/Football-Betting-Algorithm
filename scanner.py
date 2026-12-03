@@ -257,9 +257,10 @@ def evaluate(m, mn, od, S_):
         bet = f"{fav} next goal / 2H over 0.5, else Betfair AH −{lead + 0.5} (≥{FLOOR:.2f})"
         tag = "PRICE NOW" if ht or 46 <= n <= 50 else ("price at HT" if n <= 45 else "HT window passed")
     else:
-        bet = (f"{fav} −0.5 / to win (≥{FLOOR:.2f}) · TEST: in-play dominance, not pre-match favourite ({pre}) — £25 max"
+        bet = (f"{fav} −0.5 / to win (≥{FLOOR:.2f}) · TEST: in-play dominance, not pre-match favourite ({pre}) — £100"
                if tier == "D" else
-               f"{fav} −0.5 / to win (≥{1.75 if tier == 'C' else FLOOR:.2f}{', half stake' if tier == 'C' else ''})")
+               f"📊 TRACKING ONLY (control group, no bet) — {fav} −0.5 would need ≥1.75" if tier == "C" else
+               f"{fav} −0.5 / to win (≥{FLOOR:.2f}) · £500")
         if n > 65:
             tag = "window passed"
         elif n >= 55:
@@ -584,8 +585,9 @@ def main():
         a = st["alerts"].get(key)
         bar = 1.75 if e["tier"] == "C" else FLOOR
         ok = (e["live"] or 0) >= bar if e["level00"] else None
-        status = (f"✅ ≥{bar:.2f} — BET NOW" + (" (half stake)" if e["tier"] == "C" else "") if ok else f"👀 WATCH — live {e['live']}, wait for {bar:.2f}") if e["level00"] \
-            else "🔎 CHECK PRICE on Betfair"
+        status = ("📊 Tier C = tracking only, no bet" if e["tier"] == "C" else
+                  (f"✅ ≥{bar:.2f} — BET NOW" if ok else f"👀 WATCH — live {e['live']}, wait for {bar:.2f}") if e["level00"]
+                  else "🔎 CHECK PRICE on Betfair")
         head = f"{'🟢' if e['tier'] == 'A' else '🟡' if e['tier'] == 'B' else '🔵' if e['tier'] == 'D' else '⚪'} TIER {e['tier']} · {mins} · {m['home']} {m['hg']}–{m['ag']} {m['away']}"
         test = f"Test: shadow tier {e['shadow_tier']} · SoT lead ≥2: {'yes' if e['sot_gate'] else 'NO'}\n"
         body = (f"{head}\n▶ {e['bet']}\n{status}\n{test}"
