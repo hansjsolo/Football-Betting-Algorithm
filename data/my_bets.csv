@@ -21,3 +21,7 @@ date,match,tier,bet,odds,stake,pl,on_rule
 2026-12-02,FK Sarajevo v Velez Mostar,B,-3.0 & -3.5,1.80,500,-500,0
 2026-12-02,Arosa v Celta Vigo,A,-1.5 at 0-0 27',1.80,500,-500,0
 2026-12-02,Como v Cremonese,B,-1.5 at 0-0 26',1.91,500,-500,0
+2026-12-02,Colon Santa Fe v Tristan Suarez,B,match odds 0-0 ~33',1.92,500,460.00,1
+2026-12-03,Palmeiras v Coritiba,B,match odds 0-0 ~35',1.90,500,-500,1
+2026-12-03,Bragantino v Fluminense,D,match odds 0-0 ~37' (test tier; £25 cap),1.80,500,400.00,1
+2026-12-03,Flamengo v Chapecoense,B,-1.0 at 0-0 2H (below 1.70),1.60,500,-500,0
