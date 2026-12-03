@@ -1,7 +1,7 @@
 ## Summary
 Tier | Picks win rate | Price reached ≥1.70 → P/L | Your on-rule bets
 A | 7/10 (70%) | 1 reached, 1–0, +0.8u | 5–0, £+1,946
-B | 32/41 (78%) | 3 reached, 2–1, +0.6u | 7–2, £+1,455
+B | 32/42 (76%) | 3 reached, 2–1, +0.6u | 9–2, £+2,482
 C | 14/25 (56%) | 7 reached, 4–3, +0.6u | 1–0, £+262
 D | 1/1 (100%) | 0 reached, 0–0, +0.0u | 1–0, £+400
 Off-rule bets: 1–8, £-4,048
@@ -23,7 +23,7 @@ Off-rule bets: 1–8, £-4,048
 
 # Scanner lessons (auto-generated)
 
-Settled level/behind picks: **63** · battering picks: **14**.
+Settled level/behind picks: **63** · battering picks: **15**.
 Break-even uses each pick's live price (1 / odds). Patterns need at least 8 picks before they count; treat them as hypotheses to approve, not rules.
 
 ## Overall
@@ -83,7 +83,7 @@ Below 1.70 (skipped by the floor): 37/48 = 77% vs break-even 78% · ROI +1%
 
 ## Battering at HT
 
-Next goal / 2H over 0.5: 12/14 · rest-of-match −0.5: 9/14
+Next goal / 2H over 0.5: 12/15 · rest-of-match −0.5: 9/15
 
 ## Why picks won or lost
 
@@ -93,8 +93,8 @@ Next goal / 2H over 0.5: 12/14 · rest-of-match −0.5: 9/14
 | WIN | late_winner | 13 |
 | WIN | won_against_run | 13 |
 | LOSS | dominance_faded | 9 |
+| LOSS | blunt | 4 |
 | LOSS | conceded_equaliser | 3 |
-| LOSS | blunt | 3 |
 | LOSS | finishing | 3 |
 | LOSS | fav_red | 1 |
 | LOSS | sucker_punch | 1 |
