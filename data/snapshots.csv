@@ -299,93 +299,93 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-03T00:31+00:00,4nqgW0Ti,Colon Santa Fe v Tristan Suarez,ARGENTINA: Primera Nacional - Promotion - Play Offs,B,5,level/behind,66,0-0,home,2.0,1.76,13-1,4-0,,64,1-0,1,1
 2026-12-03T00:33+00:00,4nqgW0Ti,Colon Santa Fe v Tristan Suarez,ARGENTINA: Primera Nacional - Promotion - Play Offs,B,5,level/behind,68,0-0,home,2.0,1.76,13-1,4-0,,64,1-0,1,1
 2026-12-03T00:35+00:00,4nqgW0Ti,Colon Santa Fe v Tristan Suarez,ARGENTINA: Primera Nacional - Promotion - Play Offs,B,5,level/behind,70,0-0,home,2.0,1.76,13-1,4-0,,63,1-0,1,1
-2026-12-03T00:53+00:00,UXLX3cmI,Flamengo RJ v Chapecoense-SC,BRAZIL: Serie A,B,6,level/behind,20,0-0,home,1.07,1.06,7-2,1-0,0.48-0.11,58,,,
-2026-12-03T00:55+00:00,UXLX3cmI,Flamengo RJ v Chapecoense-SC,BRAZIL: Serie A,B,6,level/behind,22,0-0,home,1.07,1.06,7-2,1-0,0.48-0.11,60,,,
-2026-12-03T00:57+00:00,UXLX3cmI,Flamengo RJ v Chapecoense-SC,BRAZIL: Serie A,B,6,level/behind,24,0-0,home,1.07,1.06,8-2,1-0,0.48-0.11,62,,,
+2026-12-03T00:53+00:00,UXLX3cmI,Flamengo RJ v Chapecoense-SC,BRAZIL: Serie A,B,6,level/behind,20,0-0,home,1.07,1.06,7-2,1-0,0.48-0.11,58,0-0,0,0
+2026-12-03T00:55+00:00,UXLX3cmI,Flamengo RJ v Chapecoense-SC,BRAZIL: Serie A,B,6,level/behind,22,0-0,home,1.07,1.06,7-2,1-0,0.48-0.11,60,0-0,0,0
+2026-12-03T00:57+00:00,UXLX3cmI,Flamengo RJ v Chapecoense-SC,BRAZIL: Serie A,B,6,level/behind,24,0-0,home,1.07,1.06,8-2,1-0,0.48-0.11,62,0-0,0,0
 2026-12-03T00:57+00:00,xvqaKIXb,Palmeiras v Coritiba,BRAZIL: Serie A,B,5,level/behind,24,0-0,home,1.87,1.96,5-1,0-0,0.6-0.01,61,,,
 2026-12-03T00:57+00:00,WzPvFrDG,Remo v Corinthians,BRAZIL: Serie A,B,5,level/behind,24,0-0,away,1.75,1.86,5-0,2-0,0.15-0,67,,,
-2026-12-03T00:59+00:00,UXLX3cmI,Flamengo RJ v Chapecoense-SC,BRAZIL: Serie A,B,6,level/behind,26,0-0,home,1.07,1.06,8-2,1-0,0.5-0.11,63,,,
+2026-12-03T00:59+00:00,UXLX3cmI,Flamengo RJ v Chapecoense-SC,BRAZIL: Serie A,B,6,level/behind,26,0-0,home,1.07,1.06,8-2,1-0,0.5-0.11,63,0-0,0,0
 2026-12-03T00:59+00:00,xvqaKIXb,Palmeiras v Coritiba,BRAZIL: Serie A,B,5,level/behind,26,0-0,home,1.87,1.96,5-1,0-0,0.6-0.01,63,,,
 2026-12-03T00:59+00:00,WzPvFrDG,Remo v Corinthians,BRAZIL: Serie A,B,5,level/behind,26,0-0,away,1.75,1.86,6-0,2-0,0.15-0,69,,,
-2026-12-03T01:01+00:00,UXLX3cmI,Flamengo RJ v Chapecoense-SC,BRAZIL: Serie A,B,6,level/behind,28,0-0,home,1.07,1.06,9-2,1-0,0.56-0.11,64,,,
+2026-12-03T01:01+00:00,UXLX3cmI,Flamengo RJ v Chapecoense-SC,BRAZIL: Serie A,B,6,level/behind,28,0-0,home,1.07,1.06,9-2,1-0,0.56-0.11,64,0-0,0,0
 2026-12-03T01:01+00:00,xvqaKIXb,Palmeiras v Coritiba,BRAZIL: Serie A,B,5,level/behind,28,0-0,home,1.87,1.96,6-1,0-0,0.66-0.01,60,,,
 2026-12-03T01:01+00:00,WzPvFrDG,Remo v Corinthians,BRAZIL: Serie A,B,5,level/behind,28,0-0,away,1.75,1.86,6-1,2-0,0.23-0.03,67,,,
-2026-12-03T01:03+00:00,UXLX3cmI,Flamengo RJ v Chapecoense-SC,BRAZIL: Serie A,B,5,level/behind,30,0-0,home,1.07,1.06,9-3,1-1,0.56-0.11,62,,,
+2026-12-03T01:03+00:00,UXLX3cmI,Flamengo RJ v Chapecoense-SC,BRAZIL: Serie A,B,5,level/behind,30,0-0,home,1.07,1.06,9-3,1-1,0.56-0.11,62,0-0,0,0
 2026-12-03T01:03+00:00,xvqaKIXb,Palmeiras v Coritiba,BRAZIL: Serie A,B,5,level/behind,30,0-0,home,1.87,1.96,8-1,0-0,0.7-0.01,59,,,
 2026-12-03T01:03+00:00,WzPvFrDG,Remo v Corinthians,BRAZIL: Serie A,B,5,level/behind,30,0-0,away,1.75,1.86,6-1,2-0,0.23-0.01,66,,,
-2026-12-03T01:05+00:00,UXLX3cmI,Flamengo RJ v Chapecoense-SC,BRAZIL: Serie A,B,5,level/behind,32,0-0,home,1.07,1.06,9-3,1-1,0.56-0.14,63,,,
+2026-12-03T01:05+00:00,UXLX3cmI,Flamengo RJ v Chapecoense-SC,BRAZIL: Serie A,B,5,level/behind,32,0-0,home,1.07,1.06,9-3,1-1,0.56-0.14,63,0-0,0,0
 2026-12-03T01:05+00:00,xvqaKIXb,Palmeiras v Coritiba,BRAZIL: Serie A,B,5,level/behind,32,0-0,home,1.87,1.96,8-1,0-0,0.72-0.01,58,,,
 2026-12-03T01:05+00:00,WzPvFrDG,Remo v Corinthians,BRAZIL: Serie A,B,5,level/behind,32,0-0,away,1.75,1.86,6-2,2-0,0.23-0.04,64,,,
 2026-12-03T01:07+00:00,Ais7Id2B,Bragantino v Fluminense,BRAZIL: Serie A,D,6,level/behind,34,0-0,home,2.1,1.53,11-3,5-2,0.97-0.09,49,,,
-2026-12-03T01:07+00:00,UXLX3cmI,Flamengo RJ v Chapecoense-SC,BRAZIL: Serie A,B,6,level/behind,34,0-0,home,1.07,1.06,11-3,3-1,0.59-0.14,64,,,
+2026-12-03T01:07+00:00,UXLX3cmI,Flamengo RJ v Chapecoense-SC,BRAZIL: Serie A,B,6,level/behind,34,0-0,home,1.07,1.06,11-3,3-1,0.59-0.14,64,0-0,0,0
 2026-12-03T01:07+00:00,xvqaKIXb,Palmeiras v Coritiba,BRAZIL: Serie A,B,5,level/behind,34,0-0,home,1.87,1.96,8-1,0-0,0.72-0.01,58,,,
 2026-12-03T01:07+00:00,WzPvFrDG,Remo v Corinthians,BRAZIL: Serie A,B,5,level/behind,34,0-0,away,1.75,1.86,6-2,2-0,0.23-0.09,62,,,
 2026-12-03T01:09+00:00,Ais7Id2B,Bragantino v Fluminense,BRAZIL: Serie A,D,6,level/behind,36,0-0,home,2.1,1.53,11-3,5-2,0.97-0.14,49,,,
-2026-12-03T01:09+00:00,UXLX3cmI,Flamengo RJ v Chapecoense-SC,BRAZIL: Serie A,A,7,level/behind,36,0-0,home,1.07,1.06,12-3,3-1,0.67-0.14,64,,,
+2026-12-03T01:09+00:00,UXLX3cmI,Flamengo RJ v Chapecoense-SC,BRAZIL: Serie A,A,7,level/behind,36,0-0,home,1.07,1.06,12-3,3-1,0.67-0.14,64,0-0,0,0
 2026-12-03T01:09+00:00,xvqaKIXb,Palmeiras v Coritiba,BRAZIL: Serie A,B,5,level/behind,36,0-0,home,1.87,1.96,9-1,0-0,0.72-0.01,57,,,
 2026-12-03T01:09+00:00,WzPvFrDG,Remo v Corinthians,BRAZIL: Serie A,B,5,level/behind,36,0-0,away,1.75,1.86,6-2,2-0,0.23-0.09,60,,,
 2026-12-03T01:11+00:00,Ais7Id2B,Bragantino v Fluminense,BRAZIL: Serie A,D,6,level/behind,38,0-0,home,2.1,1.53,12-4,5-2,1-0.22,50,,,
-2026-12-03T01:11+00:00,UXLX3cmI,Flamengo RJ v Chapecoense-SC,BRAZIL: Serie A,A,8,level/behind,38,0-0,home,1.07,1.06,14-4,4-1,0.69-0.14,65,,,
+2026-12-03T01:11+00:00,UXLX3cmI,Flamengo RJ v Chapecoense-SC,BRAZIL: Serie A,A,8,level/behind,38,0-0,home,1.07,1.06,14-4,4-1,0.69-0.14,65,0-0,0,0
 2026-12-03T01:11+00:00,WzPvFrDG,Remo v Corinthians,BRAZIL: Serie A,B,6,level/behind,38,0-0,away,1.75,1.86,9-2,3-0,0.23-0.09,60,,,
 2026-12-03T01:11+00:00,SMNuxD3n,UNAN-Managua v Managua FC,NICARAGUA: Liga Primera - Apertura - Winners,B,6,level/behind,56,1-1,away,1.44,1.36,5-2,4-1,,61,1-5,4,1
-2026-12-03T01:13+00:00,UXLX3cmI,Flamengo RJ v Chapecoense-SC,BRAZIL: Serie A,A,8,level/behind,40,0-0,home,1.07,1.06,14-4,4-1,0.76-0.16,64,,,
+2026-12-03T01:13+00:00,UXLX3cmI,Flamengo RJ v Chapecoense-SC,BRAZIL: Serie A,A,8,level/behind,40,0-0,home,1.07,1.06,14-4,4-1,0.76-0.16,64,0-0,0,0
 2026-12-03T01:13+00:00,WzPvFrDG,Remo v Corinthians,BRAZIL: Serie A,B,6,level/behind,40,0-0,away,1.75,1.86,10-2,3-0,0.38-0.09,63,,,
 2026-12-03T01:13+00:00,SMNuxD3n,UNAN-Managua v Managua FC,NICARAGUA: Liga Primera - Apertura - Winners,B,6,level/behind,58,1-1,away,1.44,1.36,5-2,4-1,,61,1-5,4,1
 2026-12-03T01:15+00:00,Ais7Id2B,Bragantino v Fluminense,BRAZIL: Serie A,D,6,level/behind,42,0-0,home,2.1,1.53,15-5,6-2,1.31-0.3,52,,,
-2026-12-03T01:15+00:00,UXLX3cmI,Flamengo RJ v Chapecoense-SC,BRAZIL: Serie A,A,8,level/behind,42,0-0,home,1.07,1.06,15-4,4-1,0.81-0.16,64,,,
+2026-12-03T01:15+00:00,UXLX3cmI,Flamengo RJ v Chapecoense-SC,BRAZIL: Serie A,A,8,level/behind,42,0-0,home,1.07,1.06,15-4,4-1,0.81-0.16,64,0-0,0,0
 2026-12-03T01:15+00:00,xvqaKIXb,Palmeiras v Coritiba,BRAZIL: Serie A,B,5,level/behind,42,0-0,home,1.87,1.96,10-1,0-0,0.81-0.01,56,,,
 2026-12-03T01:15+00:00,WzPvFrDG,Remo v Corinthians,BRAZIL: Serie A,B,6,level/behind,42,0-0,away,1.75,1.86,10-2,3-0,0.38-0.09,63,,,
 2026-12-03T01:17+00:00,Ais7Id2B,Bragantino v Fluminense,BRAZIL: Serie A,D,6,level/behind,44,0-0,home,2.1,1.53,15-5,6-2,1.43-0.3,51,,,
-2026-12-03T01:17+00:00,UXLX3cmI,Flamengo RJ v Chapecoense-SC,BRAZIL: Serie A,A,8,level/behind,44,0-0,home,1.07,1.06,15-4,4-1,0.81-0.16,65,,,
+2026-12-03T01:17+00:00,UXLX3cmI,Flamengo RJ v Chapecoense-SC,BRAZIL: Serie A,A,8,level/behind,44,0-0,home,1.07,1.06,15-4,4-1,0.81-0.16,65,0-0,0,0
 2026-12-03T01:17+00:00,WzPvFrDG,Remo v Corinthians,BRAZIL: Serie A,B,6,level/behind,44,0-0,away,1.75,1.86,10-2,3-0,0.38-0.09,61,,,
 2026-12-03T01:19+00:00,Ais7Id2B,Bragantino v Fluminense,BRAZIL: Serie A,D,6,level/behind,45,0-0,home,2.1,1.53,15-5,6-2,1.43-0.3,51,,,
-2026-12-03T01:19+00:00,UXLX3cmI,Flamengo RJ v Chapecoense-SC,BRAZIL: Serie A,A,8,level/behind,45,0-0,home,1.07,1.06,15-4,4-1,0.81-0.16,64,,,
+2026-12-03T01:19+00:00,UXLX3cmI,Flamengo RJ v Chapecoense-SC,BRAZIL: Serie A,A,8,level/behind,45,0-0,home,1.07,1.06,15-4,4-1,0.81-0.16,64,0-0,0,0
 2026-12-03T01:19+00:00,WzPvFrDG,Remo v Corinthians,BRAZIL: Serie A,B,6,level/behind,45,0-0,away,1.75,1.86,10-3,3-0,0.38-0.09,60,,,
-2026-12-03T01:21+00:00,UXLX3cmI,Flamengo RJ v Chapecoense-SC,BRAZIL: Serie A,A,8,level/behind,45,0-0,home,1.07,1.06,16-4,5-1,0.81-0.16,64,,,
+2026-12-03T01:21+00:00,UXLX3cmI,Flamengo RJ v Chapecoense-SC,BRAZIL: Serie A,A,8,level/behind,45,0-0,home,1.07,1.06,16-4,5-1,0.81-0.16,64,0-0,0,0
 2026-12-03T01:21+00:00,WzPvFrDG,Remo v Corinthians,BRAZIL: Serie A,B,6,level/behind,45,0-0,away,1.75,1.86,10-3,3-0,0.38-0.11,60,,,
-2026-12-03T01:23+00:00,UXLX3cmI,Flamengo RJ v Chapecoense-SC,BRAZIL: Serie A,A,8,level/behind,HT,0-0,home,1.07,1.06,16-4,5-1,0.87-0.16,64,,,
+2026-12-03T01:23+00:00,UXLX3cmI,Flamengo RJ v Chapecoense-SC,BRAZIL: Serie A,A,8,level/behind,HT,0-0,home,1.07,1.06,16-4,5-1,0.87-0.16,64,0-0,0,0
 2026-12-03T01:23+00:00,WzPvFrDG,Remo v Corinthians,BRAZIL: Serie A,B,6,level/behind,HT,0-0,away,1.75,1.86,10-3,3-0,0.38-0.11,60,,,
-2026-12-03T01:25+00:00,UXLX3cmI,Flamengo RJ v Chapecoense-SC,BRAZIL: Serie A,A,8,level/behind,HT,0-0,home,1.07,1.06,16-4,5-1,0.87-0.16,64,,,
+2026-12-03T01:25+00:00,UXLX3cmI,Flamengo RJ v Chapecoense-SC,BRAZIL: Serie A,A,8,level/behind,HT,0-0,home,1.07,1.06,16-4,5-1,0.87-0.16,64,0-0,0,0
 2026-12-03T01:25+00:00,WzPvFrDG,Remo v Corinthians,BRAZIL: Serie A,B,6,level/behind,HT,0-0,away,1.75,1.86,10-3,3-0,0.38-0.11,60,,,
-2026-12-03T01:27+00:00,UXLX3cmI,Flamengo RJ v Chapecoense-SC,BRAZIL: Serie A,A,8,level/behind,HT,0-0,home,1.07,1.06,16-4,5-1,0.87-0.16,64,,,
+2026-12-03T01:27+00:00,UXLX3cmI,Flamengo RJ v Chapecoense-SC,BRAZIL: Serie A,A,8,level/behind,HT,0-0,home,1.07,1.06,16-4,5-1,0.87-0.16,64,0-0,0,0
 2026-12-03T01:27+00:00,WzPvFrDG,Remo v Corinthians,BRAZIL: Serie A,B,6,level/behind,HT,0-0,away,1.75,1.86,10-3,3-0,0.38-0.11,60,,,
-2026-12-03T01:29+00:00,UXLX3cmI,Flamengo RJ v Chapecoense-SC,BRAZIL: Serie A,A,8,level/behind,HT,0-0,home,1.07,1.06,16-4,5-1,0.87-0.16,64,,,
+2026-12-03T01:29+00:00,UXLX3cmI,Flamengo RJ v Chapecoense-SC,BRAZIL: Serie A,A,8,level/behind,HT,0-0,home,1.07,1.06,16-4,5-1,0.87-0.16,64,0-0,0,0
 2026-12-03T01:29+00:00,WzPvFrDG,Remo v Corinthians,BRAZIL: Serie A,B,6,level/behind,HT,0-0,away,1.75,1.86,10-3,3-0,0.38-0.11,60,,,
-2026-12-03T01:31+00:00,UXLX3cmI,Flamengo RJ v Chapecoense-SC,BRAZIL: Serie A,A,8,level/behind,HT,0-0,home,1.07,1.06,16-4,5-1,0.87-0.16,64,,,
+2026-12-03T01:31+00:00,UXLX3cmI,Flamengo RJ v Chapecoense-SC,BRAZIL: Serie A,A,8,level/behind,HT,0-0,home,1.07,1.06,16-4,5-1,0.87-0.16,64,0-0,0,0
 2026-12-03T01:31+00:00,WzPvFrDG,Remo v Corinthians,BRAZIL: Serie A,B,6,level/behind,HT,0-0,away,1.75,1.86,10-3,3-0,0.38-0.11,60,,,
-2026-12-03T01:33+00:00,UXLX3cmI,Flamengo RJ v Chapecoense-SC,BRAZIL: Serie A,A,8,level/behind,HT,0-0,home,1.07,1.06,16-4,5-1,0.87-0.16,64,,,
+2026-12-03T01:33+00:00,UXLX3cmI,Flamengo RJ v Chapecoense-SC,BRAZIL: Serie A,A,8,level/behind,HT,0-0,home,1.07,1.06,16-4,5-1,0.87-0.16,64,0-0,0,0
 2026-12-03T01:33+00:00,WzPvFrDG,Remo v Corinthians,BRAZIL: Serie A,B,6,level/behind,HT,0-0,away,1.75,1.86,10-3,3-0,0.38-0.11,60,,,
-2026-12-03T01:35+00:00,UXLX3cmI,Flamengo RJ v Chapecoense-SC,BRAZIL: Serie A,A,8,level/behind,HT,0-0,home,1.07,1.06,16-4,5-1,0.87-0.16,64,,,
+2026-12-03T01:35+00:00,UXLX3cmI,Flamengo RJ v Chapecoense-SC,BRAZIL: Serie A,A,8,level/behind,HT,0-0,home,1.07,1.06,16-4,5-1,0.87-0.16,64,0-0,0,0
 2026-12-03T01:35+00:00,WzPvFrDG,Remo v Corinthians,BRAZIL: Serie A,B,6,level/behind,HT,0-0,away,1.75,1.86,10-3,3-0,0.38-0.11,60,,,
-2026-12-03T01:37+00:00,UXLX3cmI,Flamengo RJ v Chapecoense-SC,BRAZIL: Serie A,A,8,level/behind,HT,0-0,home,1.07,1.06,16-4,5-1,0.87-0.16,65,,,
+2026-12-03T01:37+00:00,UXLX3cmI,Flamengo RJ v Chapecoense-SC,BRAZIL: Serie A,A,8,level/behind,HT,0-0,home,1.07,1.06,16-4,5-1,0.87-0.16,65,0-0,0,0
 2026-12-03T01:37+00:00,WzPvFrDG,Remo v Corinthians,BRAZIL: Serie A,B,6,level/behind,HT,0-0,away,1.75,1.86,10-3,3-0,0.38-0.11,60,,,
-2026-12-03T01:39+00:00,UXLX3cmI,Flamengo RJ v Chapecoense-SC,BRAZIL: Serie A,A,8,level/behind,48,0-0,home,1.07,1.06,17-4,6-1,1.09-0.16,65,,,
+2026-12-03T01:39+00:00,UXLX3cmI,Flamengo RJ v Chapecoense-SC,BRAZIL: Serie A,A,8,level/behind,48,0-0,home,1.07,1.06,17-4,6-1,1.09-0.16,65,0-0,0,0
 2026-12-03T01:39+00:00,WzPvFrDG,Remo v Corinthians,BRAZIL: Serie A,B,6,level/behind,HT,0-0,away,1.75,1.86,10-3,3-0,0.38-0.11,60,,,
-2026-12-03T01:41+00:00,UXLX3cmI,Flamengo RJ v Chapecoense-SC,BRAZIL: Serie A,A,7,level/behind,50,0-0,home,1.07,1.06,17-5,6-1,1.09-0.53,65,,,
+2026-12-03T01:41+00:00,UXLX3cmI,Flamengo RJ v Chapecoense-SC,BRAZIL: Serie A,A,7,level/behind,50,0-0,home,1.07,1.06,17-5,6-1,1.09-0.53,65,0-0,0,0
 2026-12-03T01:41+00:00,WzPvFrDG,Remo v Corinthians,BRAZIL: Serie A,B,6,level/behind,HT,0-0,away,1.75,1.86,10-3,3-0,0.39-0.11,60,,,
-2026-12-03T01:43+00:00,UXLX3cmI,Flamengo RJ v Chapecoense-SC,BRAZIL: Serie A,A,7,level/behind,52,0-0,home,1.07,1.06,17-5,6-1,1.09-0.53,65,,,
+2026-12-03T01:43+00:00,UXLX3cmI,Flamengo RJ v Chapecoense-SC,BRAZIL: Serie A,A,7,level/behind,52,0-0,home,1.07,1.06,17-5,6-1,1.09-0.53,65,0-0,0,0
 2026-12-03T01:43+00:00,WzPvFrDG,Remo v Corinthians,BRAZIL: Serie A,B,6,level/behind,HT,0-0,away,1.75,1.86,10-3,3-0,0.38-0.11,59,,,
-2026-12-03T01:45+00:00,UXLX3cmI,Flamengo RJ v Chapecoense-SC,BRAZIL: Serie A,A,7,level/behind,54,0-0,home,1.07,1.06,17-5,6-1,1.09-0.53,64,,,
+2026-12-03T01:45+00:00,UXLX3cmI,Flamengo RJ v Chapecoense-SC,BRAZIL: Serie A,A,7,level/behind,54,0-0,home,1.07,1.06,17-5,6-1,1.09-0.53,64,0-0,0,0
 2026-12-03T01:45+00:00,WzPvFrDG,Remo v Corinthians,BRAZIL: Serie A,C,4,level/behind,50,0-0,away,1.75,1.86,10-4,3-1,0.38-0.17,59,,,
-2026-12-03T01:47+00:00,UXLX3cmI,Flamengo RJ v Chapecoense-SC,BRAZIL: Serie A,A,7,level/behind,56,0-0,home,1.07,1.06,17-5,6-1,1.09-0.53,65,,,
+2026-12-03T01:47+00:00,UXLX3cmI,Flamengo RJ v Chapecoense-SC,BRAZIL: Serie A,A,7,level/behind,56,0-0,home,1.07,1.06,17-5,6-1,1.09-0.53,65,0-0,0,0
 2026-12-03T01:47+00:00,WzPvFrDG,Remo v Corinthians,BRAZIL: Serie A,C,3,level/behind,52,0-0,away,1.75,1.86,10-4,3-1,0.38-0.23,62,,,
-2026-12-03T01:49+00:00,UXLX3cmI,Flamengo RJ v Chapecoense-SC,BRAZIL: Serie A,A,7,level/behind,58,0-0,home,1.07,1.06,17-5,6-1,1.09-0.53,66,,,
+2026-12-03T01:49+00:00,UXLX3cmI,Flamengo RJ v Chapecoense-SC,BRAZIL: Serie A,A,7,level/behind,58,0-0,home,1.07,1.06,17-5,6-1,1.09-0.53,66,0-0,0,0
 2026-12-03T01:49+00:00,WzPvFrDG,Remo v Corinthians,BRAZIL: Serie A,C,3,level/behind,54,0-0,away,1.75,1.86,10-4,3-1,0.38-0.23,60,,,
-2026-12-03T01:51+00:00,UXLX3cmI,Flamengo RJ v Chapecoense-SC,BRAZIL: Serie A,A,7,level/behind,60,0-0,home,1.07,1.06,17-5,6-1,1.09-0.53,66,,,
+2026-12-03T01:51+00:00,UXLX3cmI,Flamengo RJ v Chapecoense-SC,BRAZIL: Serie A,A,7,level/behind,60,0-0,home,1.07,1.06,17-5,6-1,1.09-0.53,66,0-0,0,0
 2026-12-03T01:51+00:00,WzPvFrDG,Remo v Corinthians,BRAZIL: Serie A,C,3,level/behind,56,0-0,away,1.75,1.86,11-4,3-1,0.41-0.23,61,,,
-2026-12-03T01:53+00:00,UXLX3cmI,Flamengo RJ v Chapecoense-SC,BRAZIL: Serie A,A,7,level/behind,62,0-0,home,1.07,1.06,17-5,6-1,1.09-0.53,66,,,
+2026-12-03T01:53+00:00,UXLX3cmI,Flamengo RJ v Chapecoense-SC,BRAZIL: Serie A,A,7,level/behind,62,0-0,home,1.07,1.06,17-5,6-1,1.09-0.53,66,0-0,0,0
 2026-12-03T01:53+00:00,WzPvFrDG,Remo v Corinthians,BRAZIL: Serie A,C,3,level/behind,58,0-0,away,1.75,1.86,11-4,3-1,0.41-0.23,61,,,
-2026-12-03T01:55+00:00,UXLX3cmI,Flamengo RJ v Chapecoense-SC,BRAZIL: Serie A,A,7,level/behind,64,0-0,home,1.07,1.06,17-5,6-1,1.09-0.53,67,,,
+2026-12-03T01:55+00:00,UXLX3cmI,Flamengo RJ v Chapecoense-SC,BRAZIL: Serie A,A,7,level/behind,64,0-0,home,1.07,1.06,17-5,6-1,1.09-0.53,67,0-0,0,0
 2026-12-03T01:55+00:00,xvqaKIXb,Palmeiras v Coritiba,BRAZIL: Serie A,B,5,level/behind,59,0-0,home,1.87,1.96,19-5,1-1,1.2-0.11,56,,,
 2026-12-03T01:55+00:00,WzPvFrDG,Remo v Corinthians,BRAZIL: Serie A,C,3,level/behind,60,0-0,away,1.75,1.86,11-4,3-1,0.41-0.23,61,,,
-2026-12-03T01:57+00:00,UXLX3cmI,Flamengo RJ v Chapecoense-SC,BRAZIL: Serie A,A,7,level/behind,66,0-0,home,1.07,1.06,17-5,6-1,1.09-0.53,66,,,
+2026-12-03T01:57+00:00,UXLX3cmI,Flamengo RJ v Chapecoense-SC,BRAZIL: Serie A,A,7,level/behind,66,0-0,home,1.07,1.06,17-5,6-1,1.09-0.53,66,0-0,0,0
 2026-12-03T01:57+00:00,xvqaKIXb,Palmeiras v Coritiba,BRAZIL: Serie A,B,5,level/behind,61,0-0,home,1.87,1.96,20-5,1-1,1.2-0.11,56,,,
 2026-12-03T01:57+00:00,WzPvFrDG,Remo v Corinthians,BRAZIL: Serie A,C,3,level/behind,62,0-0,away,1.75,1.86,11-4,3-1,0.41-0.23,62,,,
-2026-12-03T01:59+00:00,UXLX3cmI,Flamengo RJ v Chapecoense-SC,BRAZIL: Serie A,A,7,level/behind,68,0-0,home,1.07,1.06,17-5,6-1,1.09-0.53,65,,,
+2026-12-03T01:59+00:00,UXLX3cmI,Flamengo RJ v Chapecoense-SC,BRAZIL: Serie A,A,7,level/behind,68,0-0,home,1.07,1.06,17-5,6-1,1.09-0.53,65,0-0,0,0
 2026-12-03T01:59+00:00,xvqaKIXb,Palmeiras v Coritiba,BRAZIL: Serie A,B,5,level/behind,63,0-0,home,1.87,1.96,20-5,1-1,1.22-0.11,57,,,
 2026-12-03T01:59+00:00,WzPvFrDG,Remo v Corinthians,BRAZIL: Serie A,B,5,level/behind,64,0-0,away,1.75,1.86,12-4,4-1,0.41-0.23,63,,,
 2026-12-03T01:59+00:00,jTSM3aDD,Atl. Nacional v Santa Fe,COLOMBIA: Primera A - Clausura - Quadrangular,C,4,level/behind,30,1-1,home,1.53,1.45,5-2,2-1,0.48-0.22,66,,,
-2026-12-03T02:01+00:00,UXLX3cmI,Flamengo RJ v Chapecoense-SC,BRAZIL: Serie A,A,7,level/behind,70,0-0,home,1.07,1.06,18-5,7-1,1.09-0.53,65,,,
+2026-12-03T02:01+00:00,UXLX3cmI,Flamengo RJ v Chapecoense-SC,BRAZIL: Serie A,A,7,level/behind,70,0-0,home,1.07,1.06,18-5,7-1,1.09-0.53,65,0-0,0,0
 2026-12-03T02:01+00:00,WzPvFrDG,Remo v Corinthians,BRAZIL: Serie A,B,5,level/behind,66,0-0,away,1.75,1.86,12-4,4-1,0.43-0.23,63,,,
 2026-12-03T02:01+00:00,jTSM3aDD,Atl. Nacional v Santa Fe,COLOMBIA: Primera A - Clausura - Quadrangular,C,4,level/behind,32,1-1,home,1.53,1.45,5-2,2-1,0.48-0.22,65,,,
 2026-12-03T02:03+00:00,WzPvFrDG,Remo v Corinthians,BRAZIL: Serie A,B,5,level/behind,68,0-0,away,1.75,1.86,12-4,4-1,0.43-0.23,63,,,
@@ -396,3 +396,4 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-03T02:21+00:00,jTSM3aDD,Atl. Nacional v Santa Fe,COLOMBIA: Primera A - Clausura - Quadrangular,A,7,level/behind,HT,1-1,home,1.53,1.45,9-3,4-1,0.77-0.24,65,,,
 2026-12-03T02:23+00:00,jTSM3aDD,Atl. Nacional v Santa Fe,COLOMBIA: Primera A - Clausura - Quadrangular,A,7,level/behind,HT,1-1,home,1.53,1.45,9-3,4-1,0.77-0.24,65,,,
 2026-12-03T02:25+00:00,jTSM3aDD,Atl. Nacional v Santa Fe,COLOMBIA: Primera A - Clausura - Quadrangular,A,7,level/behind,HT,1-1,home,1.53,1.45,9-3,4-1,0.77-0.24,65,,,
+2026-12-03T02:27+00:00,jTSM3aDD,Atl. Nacional v Santa Fe,COLOMBIA: Primera A - Clausura - Quadrangular,A,7,level/behind,HT,1-1,home,1.53,1.45,9-3,4-1,0.77-0.24,65,,,
