@@ -527,7 +527,12 @@
    "hu": 1,
    "ts": 1796324847.325452,
    "sc": "0-0",
-   "m": "Real Avila v Getafe"
+   "m": "Real Avila v Getafe",
+   "void": 1
+  },
+  "zPEidwKj@1-0": {
+   "ok": null,
+   "ts": 1796325207.4581015
   }
  },
  "digest_day": "2026-12-03"
