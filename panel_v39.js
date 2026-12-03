@@ -44,8 +44,8 @@ function render(){
  if(!last){box.innerHTML='<div style="padding:10px">Loading cloud scanner…</div>';return}
  const {lv,log,vb,mb,err}=last, ago=lv?Math.round((Date.now()-Date.parse(lv.ts))/60000):null;
  const head=`<div style="display:flex;align-items:center;gap:8px;padding:8px 10px;background:#0b1220;position:sticky;top:0">
-  <b>⚽ Scanner v3.9</b><span style="color:${ago!=null&&ago<=12?'#22c55e':'#ef4444'}">● cloud ${lv?new Date(lv.ts).toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'})+` (${ago}m ago)`:'—'}</span>
-  <span style="flex:1"></span><button data-a="r" style="all:unset;cursor:pointer">↻</button><button data-a="m" style="all:unset;cursor:pointer">${min?'▢':'—'}</button></div>`;
+  <b>⚽ Scanner v3.9</b><span style="color:${ago!=null&&ago<=6?'#22c55e':'#ef4444'}">● cloud ${lv?new Date(lv.ts).toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'})+` (${ago}m ago)`:'—'}</span>
+  <span style="color:#6b7280">${lv?'next ~'+new Date(Date.parse(lv.ts)+120000).toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'}):''}</span><span style="flex:1"></span><button data-a="r" title="Fetch the latest cloud scan" style="all:unset;cursor:pointer">↻</button><button data-a="m" style="all:unset;cursor:pointer">${min?'▢':'—'}</button></div>`;
  if(min){box.innerHTML=head;bind();return}
  const B=(lv&&lv.board)||[],q=B.filter(g=>g.tier).sort((a,b)=>'ABDC'.indexOf(a.tier)-'ABDC'.indexOf(b.tier)),rej=B.filter(g=>!g.tier);
  const live=q.length?q.map(g=>{const [c,s]=status(g);return `<div style="padding:5px 0;border-bottom:1px solid #1f2937">
@@ -66,5 +66,5 @@ function bind(){box.querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>{const
 async function refresh(){try{const [l,t,v,m]=await Promise.all([get('live.json').then(JSON.parse).catch(()=>null),get('tracker_log.csv').then(csv),get('virtual_bets.csv').then(csv).catch(()=>[]),get('my_bets.csv').then(csv).catch(()=>[])]);
  last={lv:l,log:t,vb:v,mb:m,err:l?'':'Cloud live board not published yet (starts with the next cloud loop).'}}catch(e){last={...(last||{lv:null,log:[],vb:[],mb:[]}),err:'Fetch failed: '+e.message}}render()}
 render();refresh();
-window.__v3scan={refresh,scan:refresh,timer:setInterval(refresh,60000),get last(){return last},version:'3.9'};
+window.__v3scan={refresh,scan:refresh,timer:setInterval(refresh,30000),get last(){return last},version:'3.9'};
 })();

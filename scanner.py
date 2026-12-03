@@ -639,7 +639,7 @@ def main():
     print(f"{checked} in 20-70′ · odds {got_odds} · stats {got_stats} · {seen} qualifying · {settled} settled · tracker {len(log)} rows")
 
 
-def loop(minutes, every=300):
+def loop(minutes, every=120):
     """Run main() every `every` seconds for `minutes`, committing data after each scan."""
     import signal
     import subprocess
