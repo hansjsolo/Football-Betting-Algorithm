@@ -293,7 +293,7 @@ def load_log():
         rows = [r for r in csv.DictReader(f) if r.get("key") and not r["key"].startswith(("<<<<", "====", ">>>>"))]
     seen, out = set(), []  # one pick per match per score: a re-log at the same score is the same bet (2 Dec)
     for r in rows:
-        k = (r["id"], r.get("score_at_log", ""))
+        k = (r["id"], r.get("score_at_log", ""), r.get("tier", ""))
         if k not in seen:
             seen.add(k)
             out.append(r)
@@ -571,8 +571,19 @@ def main():
         if e["tag"] != "PRICE NOW":
             continue
         ctx = table_ctx(m, e["fi"])
-        key = f"{m['id']}@{m['hg']}-{m['ag']}"  # one entry/alert per match per score; a goal = a new situation
-        if key not in keys and (m["id"], f"{m['hg']}-{m['ag']}") not in {(r["id"], r.get("score_at_log")) for r in log}:
+        # one entry/alert per match per score; a goal = a new situation. A tier UPGRADE at the same score
+        # (e.g. C at 25' -> B at 60') is also new (3 Dec, Omonia v Pafos was hidden by the dedupe).
+        rank = {"A": 0, "B": 1, "D": 2, "C": 3}
+        same = [r for r in log if r["id"] == m["id"] and r.get("score_at_log") == f"{m['hg']}-{m['ag']}"]
+        best = min((rank.get(r.get("tier"), 9) for r in same), default=9)
+        upgrade = rank.get(e["tier"], 9) < best
+        if not same:
+            key = f"{m['id']}@{m['hg']}-{m['ag']}"
+        elif upgrade:
+            key = f"{m['id']}@{m['hg']}-{m['ag']}:{e['tier']}"
+        else:  # same score, no better tier: reuse the existing entry's key so the alert isn't repeated
+            key = min(same, key=lambda r: rank.get(r.get("tier"), 9))["key"]
+        if key not in keys and upgrade:
             keys.add(key)
             log.append(dict(key=key, id=m["id"], logged_utc=datetime.now(timezone.utc).isoformat(timespec="minutes"),
                             tier=e["tier"], score=e["sc"], state=e["state"],
