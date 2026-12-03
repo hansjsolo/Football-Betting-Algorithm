@@ -504,7 +504,8 @@
    "hu": 1,
    "ts": 1796321579.5298662,
    "sc": "0-0",
-   "m": "Maccabi Neve Shaanan Eldad v Ironi Nesher"
+   "m": "Maccabi Neve Shaanan Eldad v Ironi Nesher",
+   "void": 1
   },
   "E5ns90od@0-0": {
    "ok": false,
@@ -513,6 +514,10 @@
   "jwCMknlf@2-0": {
    "ok": null,
    "ts": 1796321940.4665492
+  },
+  "E5ns90od@1-0": {
+   "ok": null,
+   "ts": 1796322180.1133547
   }
  },
  "digest_day": "2026-12-03"
