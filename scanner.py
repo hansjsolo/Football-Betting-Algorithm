@@ -606,7 +606,7 @@ def main():
     cur = {m["id"]: f"{m['hg']}-{m['ag']}" for m in live}
     for k, a in list(st["alerts"].items()):  # a goal after a heads-up: say so, so it isn't acted on (3 Dec, Al Taawon)
         if isinstance(a, dict) and a.get("hu") and a.get("sc") and not a.get("void"):
-            mid = k.split("hu")[0]
+            mid = k.rsplit("hu", 1)[0]
             if mid in cur and cur[mid] != a["sc"]:
                 tg_send(st, f"⚽ GOAL — {a.get('m', '')} now {cur[mid]}. Heads-up ({a['sc']}) is OFF.\n"
                             "A team that's ahead is only a bet as an HT battering; otherwise wait for a new alert.")
