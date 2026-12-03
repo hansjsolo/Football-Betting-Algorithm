@@ -566,7 +566,8 @@ def main():
                                 f"{' · xG ' + e['xg'] if e['xg'] else ''}\n"
                                 + ("⚠ Probably NOT on Betfair (league list) — check before relying on it\n" if e["nobf"] else "")
                                 + f"{m['league']}",
-                                {"hu": 1, "ts": time.time()}, None))
+                                {"hu": 1, "ts": time.time(), "sc": f"{m['hg']}-{m['ag']}",
+                                 "m": f"{m['home']} v {m['away']}"}, None))
         if e["tag"] != "PRICE NOW":
             continue
         ctx = table_ctx(m, e["fi"])
@@ -602,6 +603,14 @@ def main():
             pending.append((key, m["id"], m["hg"], m["ag"], body, {"ok": ok, "ts": time.time()}, None))
         elif ok and not a.get("ok"):
             pending.append((key, m["id"], m["hg"], m["ag"], f"✅ {bar:.2f} REACHED\n" + body, None, True))
+    cur = {m["id"]: f"{m['hg']}-{m['ag']}" for m in live}
+    for k, a in list(st["alerts"].items()):  # a goal after a heads-up: say so, so it isn't acted on (3 Dec, Al Taawon)
+        if isinstance(a, dict) and a.get("hu") and a.get("sc") and not a.get("void"):
+            mid = k.split("hu")[0]
+            if mid in cur and cur[mid] != a["sc"]:
+                tg_send(st, f"⚽ GOAL — {a.get('m', '')} now {cur[mid]}. Heads-up ({a['sc']}) is OFF.\n"
+                            "A team that's ahead is only a bet as an HT battering; otherwise wait for a new alert.")
+                a["void"] = 1
     if pending:  # guard: re-check the score 30s later so an alert never goes out on a goal that just happened
         time.sleep(30)
         now_scores = {x["id"]: (x["hg"], x["ag"]) for x in feed(0)}
