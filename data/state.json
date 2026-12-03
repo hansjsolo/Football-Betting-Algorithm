@@ -1,9 +1,5 @@
 {
  "alerts": {
-  "AadBNZOqH": {
-   "ok": null,
-   "ts": 1796058187.512918
-  },
   "CpEl16hJ2": {
    "ok": false,
    "ts": 1796059089.2480776
