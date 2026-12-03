@@ -1,9 +1,5 @@
 {
  "alerts": {
-  "jy7UraXG2": {
-   "ok": false,
-   "ts": 1796069980.3378866
-  },
   "IcuD5dfnH": {
    "ok": null,
    "ts": 1796072681.2298026
@@ -539,6 +535,10 @@
    "ts": 1796328805.0844836,
    "sc": "3-3",
    "m": "Middlesbrough U21 v Monaco II"
+  },
+  "8MxHjXBC@3-3": {
+   "ok": false,
+   "ts": 1796329165.2156477
   }
  },
  "digest_day": "2026-12-03"
