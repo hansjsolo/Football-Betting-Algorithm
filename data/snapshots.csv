@@ -465,71 +465,72 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-03T11:24+00:00,Ai2mQuV8,Machida (Jpn) v Tampines (Sgp),ASIA: AFC Champions League 2,A,7,level/behind,68,0-1,home,1.08,1.11,18-5,3-2,1.55-0.31,77,2-1,2,1
 2026-12-03T11:26+00:00,nNCMkagd,Lion City (Sgp) v Tai Po (Hkg),ASIA: AFC Champions League 2,A,7,BATTERING,69,2-0,home,1.04,1.05,12-2,4-0,1.33-0.04,60,3-0,1,1
 2026-12-03T11:26+00:00,Ai2mQuV8,Machida (Jpn) v Tampines (Sgp),ASIA: AFC Champions League 2,A,7,level/behind,70,0-1,home,1.08,1.11,19-5,3-2,1.6-0.31,78,2-1,2,1
-2026-12-03T11:38+00:00,4GhNncZA,Lok. Tashkent v Buxoro,UZBEKISTAN: Super League,C,3,level/behind,21,0-2,home,1.48,1.5,5-2,2-2,,59,,,
-2026-12-03T11:40+00:00,4GhNncZA,Lok. Tashkent v Buxoro,UZBEKISTAN: Super League,C,3,level/behind,23,0-2,home,1.48,1.5,5-2,2-2,,58,,,
-2026-12-03T11:42+00:00,4GhNncZA,Lok. Tashkent v Buxoro,UZBEKISTAN: Super League,B,5,level/behind,25,0-2,home,1.48,1.5,7-2,3-2,,56,,,
-2026-12-03T11:44+00:00,4GhNncZA,Lok. Tashkent v Buxoro,UZBEKISTAN: Super League,B,5,level/behind,27,0-2,home,1.48,1.5,8-2,3-2,,56,,,
-2026-12-03T11:46+00:00,4GhNncZA,Lok. Tashkent v Buxoro,UZBEKISTAN: Super League,B,5,level/behind,29,0-2,home,1.48,1.5,8-2,3-2,,58,,,
-2026-12-03T11:48+00:00,4GhNncZA,Lok. Tashkent v Buxoro,UZBEKISTAN: Super League,B,5,level/behind,31,0-2,home,1.48,1.5,9-2,4-2,,61,,,
-2026-12-03T11:50+00:00,4GhNncZA,Lok. Tashkent v Buxoro,UZBEKISTAN: Super League,B,5,level/behind,33,0-2,home,1.48,1.5,9-2,4-2,,60,,,
+2026-12-03T11:38+00:00,4GhNncZA,Lok. Tashkent v Buxoro,UZBEKISTAN: Super League,C,3,level/behind,21,0-2,home,1.48,1.5,5-2,2-2,,59,4-2,4,1
+2026-12-03T11:40+00:00,4GhNncZA,Lok. Tashkent v Buxoro,UZBEKISTAN: Super League,C,3,level/behind,23,0-2,home,1.48,1.5,5-2,2-2,,58,4-2,4,1
+2026-12-03T11:42+00:00,4GhNncZA,Lok. Tashkent v Buxoro,UZBEKISTAN: Super League,B,5,level/behind,25,0-2,home,1.48,1.5,7-2,3-2,,56,4-2,4,1
+2026-12-03T11:44+00:00,4GhNncZA,Lok. Tashkent v Buxoro,UZBEKISTAN: Super League,B,5,level/behind,27,0-2,home,1.48,1.5,8-2,3-2,,56,4-2,4,1
+2026-12-03T11:46+00:00,4GhNncZA,Lok. Tashkent v Buxoro,UZBEKISTAN: Super League,B,5,level/behind,29,0-2,home,1.48,1.5,8-2,3-2,,58,4-2,4,1
+2026-12-03T11:48+00:00,4GhNncZA,Lok. Tashkent v Buxoro,UZBEKISTAN: Super League,B,5,level/behind,31,0-2,home,1.48,1.5,9-2,4-2,,61,4-2,4,1
+2026-12-03T11:50+00:00,4GhNncZA,Lok. Tashkent v Buxoro,UZBEKISTAN: Super League,B,5,level/behind,33,0-2,home,1.48,1.5,9-2,4-2,,60,4-2,4,1
 2026-12-03T11:50+00:00,KnPBXOOM,Navbahor Namangan v Kokand 1912,UZBEKISTAN: Super League,B,5,BATTERING,33,1-0,home,1.25,1.25,5-0,5-0,,56,2-1,0,0
-2026-12-03T11:52+00:00,4GhNncZA,Lok. Tashkent v Buxoro,UZBEKISTAN: Super League,B,5,level/behind,35,0-2,home,1.48,1.5,9-2,4-2,,61,,,
+2026-12-03T11:52+00:00,4GhNncZA,Lok. Tashkent v Buxoro,UZBEKISTAN: Super League,B,5,level/behind,35,0-2,home,1.48,1.5,9-2,4-2,,61,4-2,4,1
 2026-12-03T11:52+00:00,KnPBXOOM,Navbahor Namangan v Kokand 1912,UZBEKISTAN: Super League,B,5,BATTERING,35,1-0,home,1.25,1.25,5-0,5-0,,56,2-1,0,0
-2026-12-03T11:52+00:00,4GhNncZA,Lok. Tashkent v Buxoro,UZBEKISTAN: Super League,B,5,level/behind,35,0-2,home,1.48,1.5,9-2,4-2,,61,,,
+2026-12-03T11:52+00:00,4GhNncZA,Lok. Tashkent v Buxoro,UZBEKISTAN: Super League,B,5,level/behind,35,0-2,home,1.48,1.5,9-2,4-2,,61,4-2,4,1
 2026-12-03T11:52+00:00,KnPBXOOM,Navbahor Namangan v Kokand 1912,UZBEKISTAN: Super League,B,5,BATTERING,35,1-0,home,1.25,1.25,5-0,5-0,,56,2-1,0,0
-2026-12-03T11:54+00:00,4GhNncZA,Lok. Tashkent v Buxoro,UZBEKISTAN: Super League,B,5,level/behind,37,0-2,home,1.48,1.5,9-2,4-2,,62,,,
+2026-12-03T11:54+00:00,4GhNncZA,Lok. Tashkent v Buxoro,UZBEKISTAN: Super League,B,5,level/behind,37,0-2,home,1.48,1.5,9-2,4-2,,62,4-2,4,1
 2026-12-03T11:54+00:00,KnPBXOOM,Navbahor Namangan v Kokand 1912,UZBEKISTAN: Super League,B,5,BATTERING,37,1-0,home,1.25,1.25,5-0,5-0,,58,2-1,0,0
-2026-12-03T11:56+00:00,4GhNncZA,Lok. Tashkent v Buxoro,UZBEKISTAN: Super League,B,5,level/behind,39,0-2,home,1.48,1.5,9-2,4-2,,63,,,
+2026-12-03T11:56+00:00,4GhNncZA,Lok. Tashkent v Buxoro,UZBEKISTAN: Super League,B,5,level/behind,39,0-2,home,1.48,1.5,9-2,4-2,,63,4-2,4,1
 2026-12-03T11:56+00:00,KnPBXOOM,Navbahor Namangan v Kokand 1912,UZBEKISTAN: Super League,B,5,BATTERING,39,1-0,home,1.25,1.25,6-0,5-0,,60,2-1,0,0
-2026-12-03T11:58+00:00,4GhNncZA,Lok. Tashkent v Buxoro,UZBEKISTAN: Super League,B,5,level/behind,41,0-2,home,1.48,1.5,10-2,4-2,,64,,,
+2026-12-03T11:58+00:00,4GhNncZA,Lok. Tashkent v Buxoro,UZBEKISTAN: Super League,B,5,level/behind,41,0-2,home,1.48,1.5,10-2,4-2,,64,4-2,4,1
 2026-12-03T11:58+00:00,KnPBXOOM,Navbahor Namangan v Kokand 1912,UZBEKISTAN: Super League,B,5,BATTERING,41,1-0,home,1.25,1.25,6-0,5-0,,59,2-1,0,0
-2026-12-03T12:00+00:00,4GhNncZA,Lok. Tashkent v Buxoro,UZBEKISTAN: Super League,B,6,level/behind,43,1-2,home,1.48,1.5,11-2,5-2,,65,,,
-2026-12-03T12:02+00:00,4GhNncZA,Lok. Tashkent v Buxoro,UZBEKISTAN: Super League,B,6,level/behind,45,1-2,home,1.48,1.5,11-2,5-2,,65,,,
-2026-12-03T12:04+00:00,4GhNncZA,Lok. Tashkent v Buxoro,UZBEKISTAN: Super League,B,6,level/behind,45,1-2,home,1.48,1.5,11-2,5-2,,65,,,
-2026-12-03T12:06+00:00,4GhNncZA,Lok. Tashkent v Buxoro,UZBEKISTAN: Super League,B,6,level/behind,45,1-2,home,1.48,1.5,11-2,5-2,,65,,,
+2026-12-03T12:00+00:00,4GhNncZA,Lok. Tashkent v Buxoro,UZBEKISTAN: Super League,B,6,level/behind,43,1-2,home,1.48,1.5,11-2,5-2,,65,4-2,3,1
+2026-12-03T12:02+00:00,4GhNncZA,Lok. Tashkent v Buxoro,UZBEKISTAN: Super League,B,6,level/behind,45,1-2,home,1.48,1.5,11-2,5-2,,65,4-2,3,1
+2026-12-03T12:04+00:00,4GhNncZA,Lok. Tashkent v Buxoro,UZBEKISTAN: Super League,B,6,level/behind,45,1-2,home,1.48,1.5,11-2,5-2,,65,4-2,3,1
+2026-12-03T12:06+00:00,4GhNncZA,Lok. Tashkent v Buxoro,UZBEKISTAN: Super League,B,6,level/behind,45,1-2,home,1.48,1.5,11-2,5-2,,65,4-2,3,1
 2026-12-03T12:06+00:00,KnPBXOOM,Navbahor Namangan v Kokand 1912,UZBEKISTAN: Super League,B,6,level/behind,HT,1-1,home,1.25,1.25,7-2,5-2,,57,2-1,1,1
-2026-12-03T12:08+00:00,4GhNncZA,Lok. Tashkent v Buxoro,UZBEKISTAN: Super League,B,6,level/behind,45,1-2,home,1.48,1.5,12-2,5-2,,66,,,
+2026-12-03T12:08+00:00,4GhNncZA,Lok. Tashkent v Buxoro,UZBEKISTAN: Super League,B,6,level/behind,45,1-2,home,1.48,1.5,12-2,5-2,,66,4-2,3,1
 2026-12-03T12:08+00:00,KnPBXOOM,Navbahor Namangan v Kokand 1912,UZBEKISTAN: Super League,B,6,level/behind,HT,1-1,home,1.25,1.25,7-2,5-2,,57,2-1,1,1
-2026-12-03T12:10+00:00,4GhNncZA,Lok. Tashkent v Buxoro,UZBEKISTAN: Super League,B,6,level/behind,HT,1-2,home,1.48,1.5,12-2,5-2,,66,,,
+2026-12-03T12:10+00:00,4GhNncZA,Lok. Tashkent v Buxoro,UZBEKISTAN: Super League,B,6,level/behind,HT,1-2,home,1.48,1.5,12-2,5-2,,66,4-2,3,1
 2026-12-03T12:10+00:00,KnPBXOOM,Navbahor Namangan v Kokand 1912,UZBEKISTAN: Super League,B,6,level/behind,HT,1-1,home,1.25,1.25,7-2,5-2,,57,2-1,1,1
-2026-12-03T12:12+00:00,4GhNncZA,Lok. Tashkent v Buxoro,UZBEKISTAN: Super League,B,6,level/behind,HT,1-2,home,1.48,1.5,12-2,5-2,,66,,,
+2026-12-03T12:12+00:00,4GhNncZA,Lok. Tashkent v Buxoro,UZBEKISTAN: Super League,B,6,level/behind,HT,1-2,home,1.48,1.5,12-2,5-2,,66,4-2,3,1
 2026-12-03T12:12+00:00,KnPBXOOM,Navbahor Namangan v Kokand 1912,UZBEKISTAN: Super League,B,6,level/behind,HT,1-1,home,1.25,1.25,7-2,5-2,,57,2-1,1,1
-2026-12-03T12:14+00:00,4GhNncZA,Lok. Tashkent v Buxoro,UZBEKISTAN: Super League,B,6,level/behind,HT,1-2,home,1.48,1.5,12-2,5-2,,66,,,
+2026-12-03T12:14+00:00,4GhNncZA,Lok. Tashkent v Buxoro,UZBEKISTAN: Super League,B,6,level/behind,HT,1-2,home,1.48,1.5,12-2,5-2,,66,4-2,3,1
 2026-12-03T12:14+00:00,KnPBXOOM,Navbahor Namangan v Kokand 1912,UZBEKISTAN: Super League,B,6,level/behind,HT,1-1,home,1.25,1.25,7-2,5-2,,57,2-1,1,1
-2026-12-03T12:16+00:00,4GhNncZA,Lok. Tashkent v Buxoro,UZBEKISTAN: Super League,B,6,level/behind,HT,1-2,home,1.48,1.5,12-2,5-2,,66,,,
+2026-12-03T12:16+00:00,4GhNncZA,Lok. Tashkent v Buxoro,UZBEKISTAN: Super League,B,6,level/behind,HT,1-2,home,1.48,1.5,12-2,5-2,,66,4-2,3,1
 2026-12-03T12:16+00:00,KnPBXOOM,Navbahor Namangan v Kokand 1912,UZBEKISTAN: Super League,B,6,level/behind,HT,1-1,home,1.25,1.25,7-2,5-2,,57,2-1,1,1
-2026-12-03T12:18+00:00,4GhNncZA,Lok. Tashkent v Buxoro,UZBEKISTAN: Super League,B,6,level/behind,HT,1-2,home,1.48,1.5,12-2,5-2,,66,,,
+2026-12-03T12:18+00:00,4GhNncZA,Lok. Tashkent v Buxoro,UZBEKISTAN: Super League,B,6,level/behind,HT,1-2,home,1.48,1.5,12-2,5-2,,66,4-2,3,1
 2026-12-03T12:18+00:00,KnPBXOOM,Navbahor Namangan v Kokand 1912,UZBEKISTAN: Super League,B,6,level/behind,HT,1-1,home,1.25,1.25,7-2,5-2,,57,2-1,1,1
-2026-12-03T12:20+00:00,4GhNncZA,Lok. Tashkent v Buxoro,UZBEKISTAN: Super League,B,6,level/behind,HT,1-2,home,1.48,1.5,12-2,5-2,,66,,,
+2026-12-03T12:20+00:00,4GhNncZA,Lok. Tashkent v Buxoro,UZBEKISTAN: Super League,B,6,level/behind,HT,1-2,home,1.48,1.5,12-2,5-2,,66,4-2,3,1
 2026-12-03T12:20+00:00,KnPBXOOM,Navbahor Namangan v Kokand 1912,UZBEKISTAN: Super League,B,6,level/behind,HT,1-1,home,1.25,1.25,7-2,5-2,,57,2-1,1,1
-2026-12-03T12:22+00:00,4GhNncZA,Lok. Tashkent v Buxoro,UZBEKISTAN: Super League,B,6,level/behind,HT,1-2,home,1.48,1.5,12-2,5-2,,66,,,
+2026-12-03T12:22+00:00,4GhNncZA,Lok. Tashkent v Buxoro,UZBEKISTAN: Super League,B,6,level/behind,HT,1-2,home,1.48,1.5,12-2,5-2,,66,4-2,3,1
 2026-12-03T12:22+00:00,KnPBXOOM,Navbahor Namangan v Kokand 1912,UZBEKISTAN: Super League,B,6,level/behind,47,1-1,home,1.25,1.25,7-2,5-2,,59,2-1,1,1
-2026-12-03T12:24+00:00,4GhNncZA,Lok. Tashkent v Buxoro,UZBEKISTAN: Super League,B,6,level/behind,HT,1-2,home,1.48,1.5,12-2,5-2,,66,,,
+2026-12-03T12:24+00:00,4GhNncZA,Lok. Tashkent v Buxoro,UZBEKISTAN: Super League,B,6,level/behind,HT,1-2,home,1.48,1.5,12-2,5-2,,66,4-2,3,1
 2026-12-03T12:24+00:00,KnPBXOOM,Navbahor Namangan v Kokand 1912,UZBEKISTAN: Super League,B,6,level/behind,49,1-1,home,1.25,1.25,7-2,5-2,,59,2-1,1,1
-2026-12-03T12:26+00:00,4GhNncZA,Lok. Tashkent v Buxoro,UZBEKISTAN: Super League,B,6,level/behind,HT,1-2,home,1.48,1.5,12-2,5-2,,65,,,
+2026-12-03T12:26+00:00,4GhNncZA,Lok. Tashkent v Buxoro,UZBEKISTAN: Super League,B,6,level/behind,HT,1-2,home,1.48,1.5,12-2,5-2,,65,4-2,3,1
 2026-12-03T12:26+00:00,KnPBXOOM,Navbahor Namangan v Kokand 1912,UZBEKISTAN: Super League,B,6,level/behind,51,1-1,home,1.25,1.25,7-2,5-2,,60,2-1,1,1
-2026-12-03T12:28+00:00,4GhNncZA,Lok. Tashkent v Buxoro,UZBEKISTAN: Super League,B,6,level/behind,49,1-2,home,1.48,1.5,13-2,5-2,,67,,,
+2026-12-03T12:28+00:00,4GhNncZA,Lok. Tashkent v Buxoro,UZBEKISTAN: Super League,B,6,level/behind,49,1-2,home,1.48,1.5,13-2,5-2,,67,4-2,3,1
 2026-12-03T12:28+00:00,KnPBXOOM,Navbahor Namangan v Kokand 1912,UZBEKISTAN: Super League,B,6,level/behind,53,1-1,home,1.25,1.25,7-2,5-2,,60,2-1,1,1
-2026-12-03T12:30+00:00,4GhNncZA,Lok. Tashkent v Buxoro,UZBEKISTAN: Super League,B,6,level/behind,51,1-2,home,1.48,1.5,13-3,5-2,,66,,,
+2026-12-03T12:30+00:00,4GhNncZA,Lok. Tashkent v Buxoro,UZBEKISTAN: Super League,B,6,level/behind,51,1-2,home,1.48,1.5,13-3,5-2,,66,4-2,3,1
 2026-12-03T12:30+00:00,KnPBXOOM,Navbahor Namangan v Kokand 1912,UZBEKISTAN: Super League,B,6,level/behind,55,1-1,home,1.25,1.25,7-2,5-2,,59,2-1,1,1
-2026-12-03T12:32+00:00,4GhNncZA,Lok. Tashkent v Buxoro,UZBEKISTAN: Super League,B,6,level/behind,53,1-2,home,1.48,1.5,14-3,6-2,,67,,,
+2026-12-03T12:32+00:00,4GhNncZA,Lok. Tashkent v Buxoro,UZBEKISTAN: Super League,B,6,level/behind,53,1-2,home,1.48,1.5,14-3,6-2,,67,4-2,3,1
 2026-12-03T12:32+00:00,KnPBXOOM,Navbahor Namangan v Kokand 1912,UZBEKISTAN: Super League,B,6,level/behind,57,1-1,home,1.25,1.25,8-2,5-2,,57,2-1,1,1
-2026-12-03T12:34+00:00,4GhNncZA,Lok. Tashkent v Buxoro,UZBEKISTAN: Super League,B,6,level/behind,55,2-2,home,1.48,1.5,15-3,6-2,,66,,,
+2026-12-03T12:34+00:00,4GhNncZA,Lok. Tashkent v Buxoro,UZBEKISTAN: Super League,B,6,level/behind,55,2-2,home,1.48,1.5,15-3,6-2,,66,4-2,2,1
 2026-12-03T12:34+00:00,KnPBXOOM,Navbahor Namangan v Kokand 1912,UZBEKISTAN: Super League,B,6,level/behind,59,1-1,home,1.25,1.25,8-2,5-2,,57,2-1,1,1
-2026-12-03T12:36+00:00,4GhNncZA,Lok. Tashkent v Buxoro,UZBEKISTAN: Super League,B,6,level/behind,57,2-2,home,1.48,1.5,15-3,6-2,,68,,,
+2026-12-03T12:36+00:00,4GhNncZA,Lok. Tashkent v Buxoro,UZBEKISTAN: Super League,B,6,level/behind,57,2-2,home,1.48,1.5,15-3,6-2,,68,4-2,2,1
 2026-12-03T12:36+00:00,KnPBXOOM,Navbahor Namangan v Kokand 1912,UZBEKISTAN: Super League,B,6,level/behind,61,1-1,home,1.25,1.25,8-2,5-2,,57,2-1,1,1
-2026-12-03T12:38+00:00,4GhNncZA,Lok. Tashkent v Buxoro,UZBEKISTAN: Super League,B,6,level/behind,59,2-2,home,1.48,1.5,15-3,6-2,,68,,,
+2026-12-03T12:38+00:00,4GhNncZA,Lok. Tashkent v Buxoro,UZBEKISTAN: Super League,B,6,level/behind,59,2-2,home,1.48,1.5,15-3,6-2,,68,4-2,2,1
 2026-12-03T12:38+00:00,KnPBXOOM,Navbahor Namangan v Kokand 1912,UZBEKISTAN: Super League,C,4,level/behind,63,1-1,home,1.25,1.25,8-3,5-3,,58,2-1,1,1
-2026-12-03T12:40+00:00,4GhNncZA,Lok. Tashkent v Buxoro,UZBEKISTAN: Super League,B,6,level/behind,61,2-2,home,1.48,1.5,15-5,6-3,,67,,,
+2026-12-03T12:40+00:00,4GhNncZA,Lok. Tashkent v Buxoro,UZBEKISTAN: Super League,B,6,level/behind,61,2-2,home,1.48,1.5,15-5,6-3,,67,4-2,2,1
 2026-12-03T12:40+00:00,KnPBXOOM,Navbahor Namangan v Kokand 1912,UZBEKISTAN: Super League,C,4,level/behind,65,1-1,home,1.25,1.25,8-3,5-3,,57,2-1,1,1
-2026-12-03T12:42+00:00,4GhNncZA,Lok. Tashkent v Buxoro,UZBEKISTAN: Super League,B,6,level/behind,63,2-2,home,1.48,1.5,15-5,6-3,,67,,,
+2026-12-03T12:42+00:00,4GhNncZA,Lok. Tashkent v Buxoro,UZBEKISTAN: Super League,B,6,level/behind,63,2-2,home,1.48,1.5,15-5,6-3,,67,4-2,2,1
 2026-12-03T12:42+00:00,KnPBXOOM,Navbahor Namangan v Kokand 1912,UZBEKISTAN: Super League,C,4,level/behind,67,1-1,home,1.25,1.25,8-3,5-3,,56,2-1,1,1
-2026-12-03T12:44+00:00,4GhNncZA,Lok. Tashkent v Buxoro,UZBEKISTAN: Super League,B,6,level/behind,65,2-2,home,1.48,1.5,16-5,7-3,,66,,,
+2026-12-03T12:44+00:00,4GhNncZA,Lok. Tashkent v Buxoro,UZBEKISTAN: Super League,B,6,level/behind,65,2-2,home,1.48,1.5,16-5,7-3,,66,4-2,2,1
 2026-12-03T12:44+00:00,KnPBXOOM,Navbahor Namangan v Kokand 1912,UZBEKISTAN: Super League,C,4,level/behind,69,1-1,home,1.25,1.25,8-3,5-3,,56,2-1,1,1
-2026-12-03T12:46+00:00,4GhNncZA,Lok. Tashkent v Buxoro,UZBEKISTAN: Super League,B,6,level/behind,67,2-2,home,1.48,1.5,16-5,7-3,,67,,,
-2026-12-03T12:48+00:00,4GhNncZA,Lok. Tashkent v Buxoro,UZBEKISTAN: Super League,B,6,level/behind,69,2-2,home,1.48,1.5,16-5,7-3,,67,,,
+2026-12-03T12:46+00:00,4GhNncZA,Lok. Tashkent v Buxoro,UZBEKISTAN: Super League,B,6,level/behind,67,2-2,home,1.48,1.5,16-5,7-3,,67,4-2,2,1
+2026-12-03T12:48+00:00,4GhNncZA,Lok. Tashkent v Buxoro,UZBEKISTAN: Super League,B,6,level/behind,69,2-2,home,1.48,1.5,16-5,7-3,,67,4-2,2,1
 2026-12-03T12:58+00:00,rsIaeklo,El Mansoura v Al Sekka,EGYPT: Division 2 A,D,4,level/behind,23,1-1,home,2.1,1.91,6-2,5-1,,47,,,
 2026-12-03T13:00+00:00,rsIaeklo,El Mansoura v Al Sekka,EGYPT: Division 2 A,D,4,level/behind,25,1-1,home,2.1,1.91,6-2,5-1,,47,,,
 2026-12-03T13:12+00:00,UsjohMFt,Israel U19 W v Italy U19 W,EUROPE: Euro U19 Women - Qualification - Round 1 - League A,B,5,BATTERING,41,0-1,away,1.13,1.09,6-0,5-0,,79,,,
 2026-12-03T13:14+00:00,UsjohMFt,Israel U19 W v Italy U19 W,EUROPE: Euro U19 Women - Qualification - Round 1 - League A,B,5,BATTERING,43,0-1,away,1.13,1.09,6-0,5-0,,80,,,
 2026-12-03T13:16+00:00,UsjohMFt,Israel U19 W v Italy U19 W,EUROPE: Euro U19 Women - Qualification - Round 1 - League A,B,5,BATTERING,45,0-1,away,1.13,1.09,6-0,5-0,,80,,,
+2026-12-03T13:18+00:00,UsjohMFt,Israel U19 W v Italy U19 W,EUROPE: Euro U19 Women - Qualification - Round 1 - League A,B,5,BATTERING,45,0-1,away,1.13,1.09,7-0,6-0,,79,,,
