@@ -555,14 +555,16 @@ def main():
                                 score=f"{m['hg']}-{m['ag']}", fav_side="away" if e["fi"] else "home",
                                 price=e["live"], not_on_betfair=int(e["nobf"])))
         hu = {"window 25′": (20, 24, "25′"), "window 55′": (50, 54, "55′"), "price at HT": (40, 44, "HT")}.get(e["tag"])
-        if hu and mn != "HT" and hu[0] <= n <= hu[1] and not e["nobf"]:
+        if hu and mn != "HT" and hu[0] <= n <= hu[1]:
             hk = f"{m['id']}hu{hu[2]}"
             if hk not in st["alerts"]:
                 pending.append((hk, m["id"], m["hg"], m["ag"],
                                 f"👀 HEADS-UP · TIER {e['tier']} · {mn}′ · {m['home']} {m['hg']}–{m['ag']} {m['away']}\n"
                                 f"Window opens at {hu[2]} — get the market up\n▶ {e['bet']}\n"
                                 f"{e['state']} · score {e['sc']} · pre {e['pre']} · live {e['live']} · shots {e['sh']} · SoT {e['sot']}"
-                                f"{' · xG ' + e['xg'] if e['xg'] else ''}\n{m['league']}",
+                                f"{' · xG ' + e['xg'] if e['xg'] else ''}\n"
+                                + ("⚠ Probably NOT on Betfair (league list) — check before relying on it\n" if e["nobf"] else "")
+                                + f"{m['league']}",
                                 {"hu": 1, "ts": time.time()}, None))
         if e["tag"] != "PRICE NOW":
             continue
@@ -579,8 +581,6 @@ def main():
                             shots=e["sh"], sot=e["sot"], xg=e["xg"], poss=e["poss"],
                             not_on_betfair=int(e["nobf"]), shadow_score=e["shadow"], shadow_tier=e["shadow_tier"],
                             sot_gate=e["sot_gate"], **ctx))
-        if e["nobf"]:
-            continue
         a = st["alerts"].get(key)
         bar = 1.75 if e["tier"] == "C" else FLOOR
         ok = (e["live"] or 0) >= bar if e["level00"] else None
@@ -594,6 +594,7 @@ def main():
                 + (f"Table: {e['fav']} {ctx['fav_rank']}/{ctx['n_teams']} ({ctx['fav_ppg']} ppg, form {ctx['fav_form5'] or '-'}) v "
                    f"{ctx['opp_rank']}/{ctx['n_teams']} ({ctx['opp_ppg']} ppg, form {ctx['opp_form5'] or '-'})\n" if ctx else "")
                 + ("⚠ Thin data (no xG on Flashscore): check bet365's stats before deciding\n" if not e["xg"] else "")
+                + ("⚠ Probably NOT on Betfair (league list) — check before relying on it\n" if e["nobf"] else "")
                 + f"{m['league']}")
         if a is None:
             pending.append((key, m["id"], m["hg"], m["ag"], body, {"ok": ok, "ts": time.time()}, None))

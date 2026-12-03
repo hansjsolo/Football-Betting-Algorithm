@@ -15,7 +15,6 @@ const COL={A:'#22c55e',B:'#eab308',C:'#9ca3af',D:'#3b82f6'};
 const badge=t=>`<span style="display:inline-block;min-width:16px;text-align:center;border-radius:4px;padding:0 4px;font-weight:700;color:#111;background:${COL[t]||'#666'}">${esc(t)}</span>`;
 function status(g){
  const n=g.minute==='HT'?45:+g.minute, ht=g.minute==='HT'||(n>=46&&n<=54), bar=g.tier==='C'?1.75:1.70, live=+g.live||0;
- if(g.nobf)return['#6b7280','Not on Betfair'];
  if(g.state==='BATTERING')return ht&&n<=50?['#22c55e','🔨 Battering: next goal / 2H o0.5, else Betfair AH −(lead+0.5) ≥1.70']:['#6b7280','Battering — HT window only'];
  if(n>65)return['#6b7280','Window passed (no bets after 65′)'];
  const win=(n>=25&&n<=35)||(n>=55&&n<=65)||(ht&&(g.tier==='A'||(g.tier==='B'&&live>=bar)));
@@ -51,7 +50,7 @@ function render(){
  const live=q.length?q.map(g=>{const [c,s]=status(g);return `<div style="padding:5px 0;border-bottom:1px solid #1f2937">
    <div>${badge(g.tier)} <b>${esc(g.minute==='HT'?'HT':g.minute+'′')}</b> ${esc(g.match)} <b>${esc(g.score)}</b> <span style="color:#9ca3af">· score ${esc(g.sc)}</span></div>
    <div style="color:${c};font-weight:600">${esc(s)}</div>
-   <div style="color:#d1d5db">▶ ${esc(g.bet)}</div>
+   <div style="color:#d1d5db">▶ ${esc(g.bet)}</div>${g.nobf?'<div style="color:#f59e0b">⚠ Probably not on Betfair — check before relying on it</div>':''}
    <div style="color:#9ca3af">pre ${esc(g.pre)} · sh ${esc(g.sh)} · SoT ${esc(g.sot)}${g.xg?' · xG '+esc(g.xg):' · no xG: check bet365'} · SoT lead ≥2: ${g.sot_gate?'yes':'NO'}</div></div>`}).join('')
   :`<div style="color:#9ca3af">No qualifying games right now (${lv?lv.live:0} live).</div>`;
  const rj=rej.length?`<div style="margin-top:4px"><a data-a="j" style="cursor:pointer;color:#60a5fa">${showRej?'▾':'▸'} ${rej.length} checked in 20–70′, not qualifying</a>${showRej?rej.map(g=>`<div style="color:#9ca3af;padding:2px 0">${esc(g.minute)}′ ${esc(g.match)} ${esc(g.score)} — ${esc(g.reason)}</div>`).join(''):''}</div>`:'';
