@@ -1,0 +1,20 @@
+name: test-sofascore
+on: workflow_dispatch
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          for u in https://www.sofascore.com/api/v1/sport/football/events/live https://api.sofascore.com/api/v1/sport/football/events/live; do
+            code=$(curl -s -o /tmp/o -w '%{http_code}' -A 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36' -H 'Accept: application/json' "$u")
+            echo "$u -> $code $(head -c 160 /tmp/o)"
+          done
+          python3 - <<'PY'
+          import json,urllib.request
+          h={'User-Agent':'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36','Accept':'application/json'}
+          try:
+              ev=json.load(urllib.request.urlopen(urllib.request.Request('https://www.sofascore.com/api/v1/sport/football/events/live',headers=h),timeout=20))['events']
+              e=ev[0]; s=urllib.request.urlopen(urllib.request.Request(f"https://www.sofascore.com/api/v1/event/{e['id']}/statistics",headers=h),timeout=20).read()[:200]
+              print('python OK', len(ev), e['homeTeam']['name'], s)
+          except Exception as x: print('python FAIL', x)
+          PY
