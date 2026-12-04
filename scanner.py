@@ -624,7 +624,9 @@ def main():
                 + ("⚠ Probably NOT on Betfair (league list) — check before relying on it\n" if e["nobf"] else "")
                 + f"{m['league']}")
         if a is None:
-            pending.append((key, m["id"], m["hg"], m["ag"], body, {"ok": ok, "ts": time.time()}, None))
+            pending.append((key, m["id"], m["hg"], m["ag"], body, {"ok": ok, "ts": time.time(), "main": 1,
+                                                                     "sc": f"{m['hg']}-{m['ag']}",
+                                                                     "m": f"{m['home']} v {m['away']}"}, None))
         elif ok and not a.get("ok"):
             pending.append((key, m["id"], m["hg"], m["ag"], f"✅ {bar:.2f} REACHED\n" + body, None, True))
     cur = {m["id"]: f"{m['hg']}-{m['ag']}" for m in live}
@@ -634,6 +636,13 @@ def main():
             if mid in cur and cur[mid] != a["sc"]:
                 tg_send(st, f"⚽ GOAL — {a.get('m', '')} now {cur[mid]}. Heads-up ({a['sc']}) is OFF.\n"
                             "A team that's ahead is only a bet as an HT battering; otherwise wait for a new alert.")
+                a["void"] = 1
+        elif (isinstance(a, dict) and a.get("main") and a.get("sc") and not a.get("void")
+              and time.time() - a.get("ts", 0) < 1800):  # goal soon after a bet alert (4 Dec, Sporting 55')
+            mid = k.split("@")[0]
+            if mid in cur and cur[mid] != a["sc"]:
+                tg_send(st, f"⚽ GOAL — {a.get('m', '')} now {cur[mid]}. The {a['sc']} alert is OFF: don't place it, "
+                            "cancel any unmatched order. A new alert follows only if it still qualifies.")
                 a["void"] = 1
     if pending:  # guard: re-check the score 30s later so an alert never goes out on a goal that just happened
         time.sleep(30)
