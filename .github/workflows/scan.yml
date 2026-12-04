@@ -38,11 +38,6 @@ jobs:
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          BF_APP_KEY: ${{ secrets.BF_APP_KEY }}
-          BF_USERNAME: ${{ secrets.BF_USERNAME }}
-          BF_PASSWORD: ${{ secrets.BF_PASSWORD }}
-          BF_CERT: ${{ secrets.BF_CERT }}
-          BF_KEY: ${{ secrets.BF_KEY }}
           PYTHONUNBUFFERED: "1"
         run: |
           MODE="${{ github.event.inputs.mode }}"

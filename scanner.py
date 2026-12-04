@@ -21,7 +21,6 @@ from pathlib import Path
 
 import requests
 
-import betfair
 import learn
 
 FEED = "https://local-global.flashscore.ninja/2/x/feed/"
@@ -38,6 +37,7 @@ FLOOR = 1.70
 NOT_ON_BETFAIR = ["IRAQ", "LEBANON", "RWANDA", "SAN MARINO", "U23", "I.LEAGUE CUP"]
 DATA = Path(__file__).parent / "data"
 LOG = DATA / "tracker_log.csv"
+BF = {}
 MYBETS = DATA / "my_bets.csv"  # Hans's real Betfair bets, logged from his screenshots
 STATE = DATA / "state.json"
 FIELDS = ["key", "id", "logged_utc", "tier", "score", "state", "entry", "league", "match", "minute",
@@ -512,7 +512,19 @@ def phase(mn):
     return "1" if (mn != "HT" and n <= 45) else ("H" if n < 55 else "2")
 
 
+def load_bf():
+    """Betfair prices from the PC feeder, only if published in the last 5 minutes."""
+    try:
+        j = json.loads((DATA / "bf_live.json").read_text())
+        age = (datetime.now(timezone.utc) - datetime.fromisoformat(j["ts"])).total_seconds()
+        return j.get("prices", {}) if age < 300 else {}
+    except Exception:  # noqa: BLE001
+        return {}
+
+
 def main():
+    global BF
+    BF = load_bf()
     st = load_state()
     log = load_log()
     keys = {r["key"] for r in log}
@@ -551,10 +563,10 @@ def main():
             continue
         seen += 1
         e["bf"] = None
-        if e["tier"] in "ABD" and e["state"] != "BATTERING" and betfair.enabled():
-            bo = betfair.match_odds(m["home"], m["away"])
-            if bo:
-                e["bf"] = bo.get("away" if e["fi"] else "home")
+        bo = BF.get(m["id"]) if e["tier"] in "ABD" and e["state"] != "BATTERING" else None
+        if bo:  # Betfair prices published by the feeder on Hans's PC (data/bf_live.json), when it's running
+            e["bf"] = bo.get("away" if e["fi"] else "home")
+            if e["bf"]:
                 with open(DATA / "bf_prices.csv", "a", newline="") as f:
                     w = csv.writer(f)
                     if f.tell() == 0:
