@@ -30,7 +30,7 @@ def once():
     board = requests.get(RAW, params={"t": int(time.time())}, timeout=20).json().get("board", [])
     prices = {}
     for g in board:
-        if g.get("tier") not in ("A", "B", "D") or g.get("state") == "BATTERING":
+        if g.get("tier") not in ("A", "B", "C", "D") or g.get("state") == "BATTERING":
             continue
         home, _, away = g["match"].partition(" v ")
         bo = betfair.match_odds(home, away)
