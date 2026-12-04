@@ -760,7 +760,8 @@
    "hu": 1,
    "ts": 1796406665.182028,
    "sc": "0-0",
-   "m": "Liefering v Amstetten"
+   "m": "Liefering v Amstetten",
+   "void": 1
   }
  },
  "digest_day": "2026-12-04"
