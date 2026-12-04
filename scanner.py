@@ -566,7 +566,7 @@ def main():
                                 score=f"{m['hg']}-{m['ag']}", fav_side="away" if e["fi"] else "home",
                                 price=e["live"], not_on_betfair=int(e["nobf"])))
         hu = {"window 25′": (20, 24, "25′"), "window 55′": (50, 54, "55′"), "price at HT": (40, 44, "HT")}.get(e["tag"])
-        if hu and mn != "HT" and hu[0] <= n <= hu[1]:
+        if hu and mn != "HT" and hu[0] <= n <= hu[1] and e["tier"] != "C":  # no Telegram for tier C (4 Dec)
             hk = f"{m['id']}hu{hu[2]}"
             if hk not in st["alerts"]:
                 pending.append((hk, m["id"], m["hg"], m["ag"],
@@ -604,6 +604,8 @@ def main():
                             shots=e["sh"], sot=e["sot"], xg=e["xg"], poss=e["poss"],
                             not_on_betfair=int(e["nobf"]), shadow_score=e["shadow"], shadow_tier=e["shadow_tier"],
                             sot_gate=e["sot_gate"], **ctx))
+        if e["tier"] == "C":  # tracked in the log and panel, but no Telegram alerts (Hans, 4 Dec)
+            continue
         a = st["alerts"].get(key)
         bar = 1.75 if e["tier"] == "C" else FLOOR
         ok = (e["live"] or 0) >= bar if e["level00"] else None
