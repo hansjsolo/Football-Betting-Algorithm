@@ -246,6 +246,8 @@ def evaluate(m, mn, od, S_):
     else:
         if X:
             bat = X[1] <= 0.25 and X[0] - X[1] >= 1.0 and fs >= 5 * max(os_, 1) and pre <= 1.40
+            # overwhelming dominance: one half-chance from the underdog doesn't cancel it (4 Dec, Germany W 6-0 v Peru)
+            bat = bat or (X[0] >= 2.0 and X[1] <= 0.40 and ot <= 1 and fs >= 10 * max(os_, 1) and pre <= 1.40)
         else:
             bat = ot == 0 and ft >= 5 and fs >= 5 * max(os_, 1)
         if not bat:
