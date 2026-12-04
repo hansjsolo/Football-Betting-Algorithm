@@ -87,7 +87,7 @@ details summary{cursor:pointer;color:var(--g4);font-weight:600;min-height:32px}
 
 <section class="band">
   <h2>Tier record</h2>
-  <p class="sub">Three different questions: does the pick win, could you get on at 1.70+, and what did your real bets make. Trust the last two.</p>
+  <p class="sub">Picks priced under 1.35 when flagged can never reach 1.70, so the headline rate leaves them out. The closer a pick is to 1.70 when flagged, the closer it is to what you can actually bet.</p>
   <div class="card scroll"><table id="tiers"></table></div>
 </section>
 
@@ -201,12 +201,12 @@ const hro=new ResizeObserver(drawHills);hro.observe($('hills'));
 
 function renderTiers(){
   const rows=['A','B','C','D'].map(t=>{const p=D.log.filter(r=>r.tier===t&&'WL'.includes(outc(r))&&outc(r)),w=p.filter(r=>outc(r)==='W').length;
-    const pb=p.filter(r=>r.state!=='BATTERING'&&+r.live_price>=1.35),wb=pb.filter(r=>outc(r)==='W').length;
+    const pb=p.filter(r=>r.state!=='BATTERING'&&+r.live_price>=1.35),wb=pb.filter(r=>outc(r)==='W').length;const p5=pb.filter(r=>+r.live_price>=1.5);
     const v=D.vb.filter(r=>r.tier===t&&r.result),vw=v.filter(r=>r.result==='WIN').length,vu=v.reduce((a,r)=>a+(+r.pl_units||0),0);
     const m=D.mb.filter(r=>r.tier===t&&r.on_rule==='1'),mp=m.reduce((a,r)=>a+(+r.pl||0),0);
     const use={A:'Bet',B:'Bet',C:'Tracking only',D:'Watching only'}[t];
-    return `<tr><td>${tierPill(t)} <span class="m">${use}</span></td><td class="r num">${w}/${p.length} · ${pct(w,p.length)}</td><td class="r num">${wb}/${pb.length} · ${pct(wb,pb.length)}</td><td class="r num ${vu>=0?'w':'l'}">${v.length?`${vw}–${v.length-vw} · ${vu>=0?'+':''}${vu.toFixed(1)}u`:'—'}</td><td class="r num ${mp>=0?'w':'l'}"><b>${m.length?`${m.filter(r=>+r.pl>0).length}–${m.filter(r=>+r.pl<0).length} · ${gbp(mp)}`:'—'}</b></td></tr>`}).join('');
-  $('tiers').innerHTML=`<tr><th>Tier</th><th class="r">All picks win</th><th class="r">Priceable picks win</th><th class="r">Reached 1.70+ in a window</th><th class="r">Your rule bets</th></tr>${rows}`;
+    return `<tr><td>${tierPill(t)} <span class="m">${use}</span></td><td class="r num"><b>${wb}/${pb.length} · ${pct(wb,pb.length)}</b></td><td class="r num">${p5.filter(r=>outc(r)==='W').length}/${p5.length} · ${pct(p5.filter(r=>outc(r)==='W').length,p5.length)}</td><td class="r num m">${w}/${p.length} · ${pct(w,p.length)}</td><td class="r num ${vu>=0?'w':'l'}">${v.length?`${vw}–${v.length-vw} · ${vu>=0?'+':''}${vu.toFixed(1)}u`:'—'}</td><td class="r num ${mp>=0?'w':'l'}"><b>${m.length?`${m.filter(r=>+r.pl>0).length}–${m.filter(r=>+r.pl<0).length} · ${gbp(mp)}`:'—'}</b></td></tr>`}).join('');
+  $('tiers').innerHTML=`<tr><th>Tier</th><th class="r">Realistic picks win (to-win ≥1.35)</th><th class="r">Near 1.70 (≥1.50 when flagged)</th><th class="r">All picks, incl. unbettable</th><th class="r">Reached 1.70+ in a window</th><th class="r">Your rule bets</th></tr>${rows}`;
 }
 
 function renderIns(){
