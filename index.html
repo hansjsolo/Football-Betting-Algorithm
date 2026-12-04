@@ -111,7 +111,7 @@ details summary{cursor:pointer;color:var(--g4);font-weight:600;min-height:32px}
 
 <section class="band">
   <h2>Which stats source is right?</h2>
-  <p class="sub">Games where Flashscore, bet365 and AiScore disagreed. Until a winner emerges: bet only if the less favourable source still supports the tier.</p>
+  <p class="sub">Games where Flashscore, bet365, SofaScore and AiScore disagreed. Until a winner emerges: bet only if the less favourable source still supports the tier.</p>
   <div class="card scroll"><table id="src"></table></div>
 </section>
 
@@ -223,7 +223,7 @@ function renderToday(){
   $('today').innerHTML=t.length?`<tr><th>Tier</th><th>Min</th><th>Match</th><th>Score</th><th class="r">Pre</th><th class="r">Live</th><th>Result</th><th>Why</th></tr>${t.map(r=>{const o=outc(r);return `<tr><td>${tierPill(r.tier)}</td><td class="num">${esc(r.minute)}′</td><td>${esc(r.match)}</td><td class="num">${esc(r.score_at_log)}</td><td class="r num">${esc(r.prematch)}</td><td class="r num">${esc(r.live_price)}</td><td class="num">${o?`${esc(r.final)} <b class="${o==='W'?'w':o==='L'?'l':'m'}">${o==='W'?'won':o==='L'?'lost':'void'}</b>`:'<span class="m">open</span>'}</td><td class="m">${esc(r.why)}</td></tr>`}).join('')}`:'<tr><td class="m">No picks logged yet today.</td></tr>';
 }
 function renderSrc(){
-  $('src').innerHTML=D.src.length?`<tr><th>Date</th><th>Match</th><th>Min</th><th>Flashscore shots / SoT</th><th>bet365 shots / SoT</th><th>AiScore</th><th>Tier: FS / bet365</th><th>Result</th></tr>${D.src.map(r=>`<tr><td class="num">${esc(r.date.slice(5))}</td><td>${esc(r.match)}</td><td class="num">${esc(r.minute)}′</td><td class="num">${esc(r.fs_shots||'—')} / ${esc(r.fs_sot||'—')}</td><td class="num">${esc(r.b365_shots||'—')} / ${esc(r.b365_sot||'—')}</td><td class="num">${r.ai_sot?esc(r.ai_shots+' / '+r.ai_sot):'—'}</td><td>${esc(r.fs_tier)} / ${esc(r.b365_tier)}</td><td>${esc(r.final||'open')}</td></tr>`).join('')}`:'<tr><td class="m">No disagreements logged yet.</td></tr>';
+  $('src').innerHTML=D.src.length?`<tr><th>Date</th><th>Match</th><th>Min</th><th>Flashscore shots / SoT</th><th>bet365 shots / SoT</th><th>SofaScore shots / SoT / xG</th><th>AiScore</th><th>Tier: FS / bet365</th><th>Result</th></tr>${D.src.map(r=>`<tr><td class="num">${esc(r.date.slice(5))}</td><td>${esc(r.match)}</td><td class="num">${esc(r.minute)}′</td><td class="num">${esc(r.fs_shots||'—')} / ${esc(r.fs_sot||'—')}</td><td class="num">${esc(r.b365_shots||'—')} / ${esc(r.b365_sot||'—')}</td><td class="num">${r.sofa_sot?esc(r.sofa_shots+' / '+r.sofa_sot+(r.sofa_xg?' / '+r.sofa_xg:'')):'—'}</td><td class="num">${r.ai_sot?esc(r.ai_shots+' / '+r.ai_sot):'—'}</td><td>${esc(r.fs_tier)} / ${esc(r.b365_tier)}</td><td>${esc(r.final||'open')}</td></tr>`).join('')}`:'<tr><td class="m">No disagreements logged yet.</td></tr>';
 }
 
 async function load(){
