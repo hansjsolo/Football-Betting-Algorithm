@@ -739,7 +739,8 @@
    "hu": 1,
    "ts": 1796401360.6208003,
    "sc": "1-1",
-   "m": "Slovenia U19 W v Norway U19 W"
+   "m": "Slovenia U19 W v Norway U19 W",
+   "void": 1
   },
   "xdeu721n@1-2": {
    "ok": null,
@@ -754,6 +755,12 @@
    "ts": 1796402319.7702525,
    "sc": "2-2",
    "m": "Al Karma v Al Golan"
+  },
+  "AwLJ2kiDhuHT": {
+   "hu": 1,
+   "ts": 1796402559.195613,
+   "sc": "1-2",
+   "m": "Slovenia U19 W v Norway U19 W"
   }
  },
  "digest_day": "2026-12-04"
