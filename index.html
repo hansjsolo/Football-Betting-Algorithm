@@ -59,7 +59,7 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--g2);outline-off
 
 <section class="band" style="padding-top:0">
   <h2 id="hillT">Your bankroll story</h2>
-  <p class="sub">Cumulative profit by bet since 1 Dec. The pale hill is every bet; the deep green hill is rule bets only.</p>
+  <p class="sub">Cumulative profit from rule bets, bet by bet, since 1 Dec.</p>
   <div class="card"><div class="fig" id="hills"><svg id="hillSvg" role="img" aria-label="Cumulative profit chart"></svg></div>
   <div id="days" style="margin-top:14px"></div></div>
 </section>
@@ -98,8 +98,8 @@ details summary{cursor:pointer;color:var(--g4);font-weight:600;min-height:32px}
 
 <section class="band">
   <h2>Your bets</h2>
-  <p class="sub" id="betsSub">Every real Betfair bet since 1 Dec, newest first.</p>
-  <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px"><button class="ghost" data-f="all">All</button><button class="ghost" data-f="1">Rule bets</button><button class="ghost" data-f="0">Off-rule</button></div>
+  <p class="sub" id="betsSub">Every rule bet since 1 Dec, newest first.</p>
+  
   <div class="card scroll"><table id="bets"></table></div>
 </section>
 
@@ -132,7 +132,7 @@ const get=f=>fetch(RAW+f+'?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)
 const outc=r=>{let x=r.result||'';if(x.includes('rest'))x=x.split('·').pop();return x.includes('WIN')?'W':x.includes('LOSS')?'L':x?'V':''};
 const tierPill=t=>`<span class="pill t${esc(t)}">${esc(t)}</span>`;
 let bal=1531.51;try{const s=localStorage.getItem('mx_bal');if(s)bal=+s}catch(e){}
-let D={live:null,log:[],vb:[],mb:[],src:[]},filt='all';
+let D={live:null,log:[],vb:[],mb:[],src:[]},filt='1';
 
 function stakes(){$('balIn').value=bal.toFixed(2);$('stakes').innerHTML=`Full stake (pre ≤1.50): <b class="num">£${Math.round(bal*.07)}</b> &nbsp;·&nbsp; Half (pre >1.50): <b class="num">£${Math.round(bal*.035)}</b>`}
 $('balBtn').addEventListener('click',()=>{const v=parseFloat($('balIn').value.replace(/[£,]/g,''));if(v>0){bal=v;try{localStorage.setItem('mx_bal',String(v))}catch(e){}stakes();renderLive()}});
@@ -166,14 +166,15 @@ function renderKpis(){
   const mb=D.mb,on=mb.filter(r=>r.on_rule==='1'),off=mb.filter(r=>r.on_rule==='0'),sum=a=>a.reduce((s,r)=>s+(+r.pl||0),0);
   const wl=a=>`${a.filter(r=>+r.pl>0).length}–${a.filter(r=>+r.pl<0).length}`;
   const today=new Date().toLocaleDateString('en-CA'),td=mb.filter(r=>r.date===today);
-  $('headline').textContent=`Rule bets ${gbp(sum(on))}, off-rule ${gbp(sum(off))}`;
-  $('kpis').innerHTML=[[gbp(sum(on)),`Rule bets (${wl(on)})`,sum(on)>=0],[gbp(sum(off)),`Off-rule bets (${wl(off)})`,sum(off)>=0],[td.length?gbp(sum(td)):'£0',`Today (${td.length} bets)`,sum(td)>=0],[gbp(sum(mb)),'All bets since 1 Dec, before commission',sum(mb)>=0]]
+  const tdo=td.filter(r=>r.on_rule==='1'),w=on.filter(r=>+r.pl>0).length,n=on.filter(r=>+r.pl).length,avg=on.length?on.reduce((a,r)=>a+(+r.odds||0),0)/on.length:0;
+  $('headline').innerHTML=`Rule bets ${esc(wl(on))}, <span class="num">${esc(gbp(sum(on)))}</span> since 1 Dec`;
+  $('kpis').innerHTML=[[gbp(sum(on)),`Rule bets profit (${wl(on)})`,sum(on)>=0],[pct(w,n),`Rule bets won (break-even ~55% at avg odds)`,w/(n||1)>=.55],[avg.toFixed(2),'Average odds taken',true],[tdo.length?gbp(sum(tdo)):'£0',`Today (${tdo.length} rule bets)`,sum(tdo)>=0]]
     .map(([v,l,p])=>`<div class="card kpi"><b class="num ${p?'w':'l'}">${esc(v)}</b><span>${esc(l)}</span></div>`).join('');
 }
 
 function drawHills(){
-  const s=$('hillSvg'),W=s.clientWidth,H=s.clientHeight,mb=D.mb;if(!W||!mb.length)return;
-  let a=0,o=0;const all=[0],on=[0];for(const r of mb){a+=+r.pl||0;if(r.on_rule==='1')o+=+r.pl||0;all.push(a);on.push(o)}
+  const s=$('hillSvg'),W=s.clientWidth,H=s.clientHeight,mb=D.mb.filter(r=>r.on_rule==='1');if(!W||!mb.length)return;
+  let o=0;const on=[0];for(const r of mb){o+=+r.pl||0;on.push(o)}const all=on;
   const lo=Math.min(0,...all,...on),hi=Math.max(0,...all,...on),pl=W<520?8:54,pr=W<520?8:118,pt=18,pb=26;
   const x=i=>pl+i*(W-pl-pr)/(all.length-1),y=v=>pt+(hi-v)*(H-pt-pb)/((hi-lo)||1);
   const path=arr=>arr.map((v,i)=>`${i?'L':'M'}${x(i).toFixed(1)},${y(v).toFixed(1)}`).join(''),smooth=arr=>{let d=`M${x(0)},${y(arr[0])}`;for(let i=1;i<arr.length;i++){const xm=(x(i-1)+x(i))/2;d+=`C${xm},${y(arr[i-1])} ${xm},${y(arr[i])} ${x(i)},${y(arr[i])}`}return d};
@@ -182,11 +183,11 @@ function drawHills(){
   const days=[];let prev='';mb.forEach((r,i)=>{if(r.date!==prev){days.push([i,r.date]);prev=r.date}});
   const dl=days.map(([i,d])=>`<line x1="${x(i)}" x2="${x(i)}" y1="${pt}" y2="${H-pb}" stroke="var(--line)"/><text x="${x(i)+4}" y="${H-8}" font-size="12" fill="var(--mute)">${esc(d.slice(8))} Dec</text>`).join('');
   s.innerHTML=`<defs><linearGradient id="ga" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--g2)" stop-opacity=".55"/><stop offset="1" stop-color="var(--g1)" stop-opacity=".2"/></linearGradient><linearGradient id="gb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--g3)" stop-opacity=".85"/><stop offset="1" stop-color="var(--g3)" stop-opacity=".15"/></linearGradient></defs>
-  ${dl}${ticks}<path d="${area(all)}" fill="url(#ga)"/><path d="${area(on)}" fill="url(#gb)"/><path d="${smooth(on)}" fill="none" stroke="var(--g4)" stroke-width="2.5"/><path d="${smooth(all)}" fill="none" stroke="var(--g3)" stroke-width="1.5" stroke-dasharray="5 4"/>
+  ${dl}${ticks}<path d="${area(on)}" fill="url(#gb)"/><path d="${smooth(on)}" fill="none" stroke="var(--g4)" stroke-width="2.5"/>
   <line x1="${pl}" x2="${W-pr}" y1="${y(0)}" y2="${y(0)}" stroke="var(--ink)" stroke-opacity=".35"/>
-  ${W>=520?`<text x="${W-pr+6}" y="${y(on[on.length-1])+4}" font-size="13" font-weight="700" fill="var(--g4)">Rule ${esc(gbp(on[on.length-1]))}</text><text x="${W-pr+6}" y="${y(all[all.length-1])+(Math.abs(y(all[all.length-1])-y(on[on.length-1]))<16?18:4)}" font-size="13" fill="var(--mute)">All ${esc(gbp(all[all.length-1]))}</text>`:''}`;
+  ${W>=520?`<text x="${W-pr+6}" y="${y(on[on.length-1])+4}" font-size="13" font-weight="700" fill="var(--g4)">Rule ${esc(gbp(on[on.length-1]))}</text>`:''}`;
   const byDay={};for(const r of mb){const d=byDay[r.date]||(byDay[r.date]={on:0,off:0,n:0});d[r.on_rule==='1'?'on':'off']+=+r.pl||0;d.n++}
-  $('days').innerHTML=`<table><tr><th>Day</th><th class="r">Bets</th><th class="r">Rule bets</th><th class="r">Off-rule</th><th class="r">Day total</th></tr>${Object.entries(byDay).reverse().map(([d,v])=>`<tr><td class="num">${esc(new Date(d+'T12:00').toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'}))}</td><td class="r num">${v.n}</td><td class="r num ${v.on>=0?'w':'l'}">${gbp(v.on)}</td><td class="r num ${v.off>=0?'w':'l'}">${v.off?gbp(v.off):'—'}</td><td class="r num ${v.on+v.off>=0?'w':'l'}"><b>${gbp(v.on+v.off)}</b></td></tr>`).join('')}</table>`;
+  $('days').innerHTML=`<table><tr><th>Day</th><th class="r">Rule bets</th><th class="r">Profit</th></tr>${Object.entries(byDay).reverse().map(([d,v])=>`<tr><td class="num">${esc(new Date(d+'T12:00').toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'}))}</td><td class="r num">${v.n}</td><td class="r num ${v.on>=0?'w':'l'}"><b>${gbp(v.on)}</b></td></tr>`).join('')}</table>`;
 }
 const hro=new ResizeObserver(drawHills);hro.observe($('hills'));
 
@@ -212,10 +213,10 @@ function renderIns(){
 
 function renderBets(){
   const rows=D.mb.map((r,i)=>[r,i]).filter(([r])=>filt==='all'||r.on_rule===filt).reverse();
-  $('betsSub').textContent=`Every real Betfair bet since 1 Dec, newest first (${rows.length} shown).`;
-  $('bets').innerHTML=`<tr><th>Date</th><th>Match</th><th>Tier</th><th>Bet</th><th class="r">Odds</th><th class="r">Stake</th><th class="r">P/L</th><th>Rules</th></tr>${rows.map(([r])=>`<tr><td class="num">${esc(r.date.slice(5))}</td><td>${esc(r.match)}</td><td>${r.tier&&r.tier!=='-'?tierPill(r.tier):'<span class="m">—</span>'}</td><td class="m">${esc(r.bet)}</td><td class="r num">${esc(r.odds)}</td><td class="r num">£${esc(Math.round(+r.stake))}</td><td class="r num ${+r.pl>0?'w':+r.pl<0?'l':'m'}"><b>${+r.pl?gbp(+r.pl):'void'}</b></td><td>${r.on_rule==='1'?'<span class="w">✓ rule</span>':'<span class="l">off-rule</span>'}</td></tr>`).join('')}`;
+  $('betsSub').textContent=`Every rule bet since 1 Dec, newest first (${rows.length}). Off-rule bets are still logged in the repo, just not shown here.`;
+  $('bets').innerHTML=`<tr><th>Date</th><th>Match</th><th>Tier</th><th>Bet</th><th class="r">Odds</th><th class="r">Stake</th><th class="r">P/L</th></tr>${rows.map(([r])=>`<tr><td class="num">${esc(r.date.slice(5))}</td><td>${esc(r.match)}</td><td>${r.tier&&r.tier!=='-'?tierPill(r.tier):'<span class="m">—</span>'}</td><td class="m">${esc(r.bet)}</td><td class="r num">${esc(r.odds)}</td><td class="r num">£${esc(Math.round(+r.stake))}</td><td class="r num ${+r.pl>0?'w':+r.pl<0?'l':'m'}"><b>${+r.pl?gbp(+r.pl):'void'}</b></td></tr>`).join('')}`;
 }
-document.querySelectorAll('[data-f]').forEach(b=>b.addEventListener('click',()=>{filt=b.dataset.f;renderBets()}));
+
 
 function renderToday(){
   const today=new Date().toLocaleDateString('en-CA'),t=D.log.filter(r=>(r.logged_utc||'').slice(0,10)===today).reverse();
