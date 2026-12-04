@@ -269,7 +269,8 @@ def evaluate(m, mn, od, S_):
         bet = (f"{fav} −0.5 / to win (≥{FLOOR:.2f}) · TEST: in-play dominance, not pre-match favourite ({pre}) — watching only, no bet yet"
                if tier == "D" else
                f"📊 TRACKING ONLY (control group, no bet) — {fav} −0.5 would need ≥1.75" if tier == "C" else
-               f"{fav} −0.5 / to win (≥{FLOOR:.2f}) · stake 7% of balance")
+               f"{fav} −0.5 / to win (≥{FLOOR:.2f}) · " + ("FULL stake (7% of balance)" if pre <= 1.5 else
+                                                       f"HALF stake (3.5%) — weaker favourite, pre {pre}"))
         if n > 65:
             tag = "window passed"
         elif n >= 55:
