@@ -1280,9 +1280,9 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-04T18:42+00:00,v1Nql0YQ,Leixoes v Feirense,PORTUGAL: Liga Portugal 2,C,4,level/behind,41,0-0,home,1.62,1.5,10-2,1-0,,57,,,
 2026-12-04T18:44+00:00,v1Nql0YQ,Leixoes v Feirense,PORTUGAL: Liga Portugal 2,C,4,level/behind,43,0-0,home,1.62,1.5,10-3,1-0,,54,,,
 2026-12-04T18:46+00:00,v1Nql0YQ,Leixoes v Feirense,PORTUGAL: Liga Portugal 2,C,4,level/behind,45,0-0,home,1.62,1.5,10-3,1-0,,53,,,
-2026-12-04T19:12+00:00,O68YNR2s,Duisburg v Mannheim,GERMANY: 3. Liga,C,4,BATTERING,55,1-0,home,1.73,1.8,10-2,5-0,,66,,,
-2026-12-04T19:14+00:00,O68YNR2s,Duisburg v Mannheim,GERMANY: 3. Liga,C,4,BATTERING,57,2-0,home,1.73,1.8,10-2,5-0,,66,,,
-2026-12-04T19:16+00:00,O68YNR2s,Duisburg v Mannheim,GERMANY: 3. Liga,C,4,BATTERING,59,2-0,home,1.73,1.8,10-2,5-0,,64,,,
+2026-12-04T19:12+00:00,O68YNR2s,Duisburg v Mannheim,GERMANY: 3. Liga,C,4,BATTERING,55,1-0,home,1.73,1.8,10-2,5-0,,66,3-1,1,1
+2026-12-04T19:14+00:00,O68YNR2s,Duisburg v Mannheim,GERMANY: 3. Liga,C,4,BATTERING,57,2-0,home,1.73,1.8,10-2,5-0,,66,3-1,0,0
+2026-12-04T19:16+00:00,O68YNR2s,Duisburg v Mannheim,GERMANY: 3. Liga,C,4,BATTERING,59,2-0,home,1.73,1.8,10-2,5-0,,64,3-1,0,0
 2026-12-04T19:26+00:00,dUDXpyeJ,Dijon v Sochaux,FRANCE: Ligue 2,B,5,level/behind,26,0-0,home,1.88,1.67,5-1,2-1,0.33-0.02,88,,,
 2026-12-04T19:26+00:00,nmnhKujK,Waalwijk v Jong AZ,NETHERLANDS: Eerste Divisie,B,6,level/behind,25,0-0,home,1.55,1.61,6-2,2-0,0.8-0.2,44,,,
 2026-12-04T19:28+00:00,dUDXpyeJ,Dijon v Sochaux,FRANCE: Ligue 2,B,5,level/behind,28,0-0,home,1.88,1.67,6-1,2-1,0.36-0.02,89,,,
@@ -1303,3 +1303,6 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-04T19:48+00:00,dUDXpyeJ,Dijon v Sochaux,FRANCE: Ligue 2,B,5,level/behind,HT,0-0,home,1.88,1.67,8-2,2-1,0.55-0.15,84,,,
 2026-12-04T19:50+00:00,UH4bs0EE,MC Alger (Alg) v Zamalek (Egy),AFRICA: CAF Champions League,C,4,level/behind,HT,0-0,home,1.98,1.8,5-2,3-0,0.24-0.39,70,,,
 2026-12-04T19:50+00:00,dUDXpyeJ,Dijon v Sochaux,FRANCE: Ligue 2,B,5,level/behind,HT,0-0,home,1.88,1.67,8-2,2-1,0.55-0.15,84,,,
+2026-12-04T19:52+00:00,UH4bs0EE,MC Alger (Alg) v Zamalek (Egy),AFRICA: CAF Champions League,C,4,level/behind,HT,0-0,home,1.98,1.8,5-2,3-0,0.24-0.39,70,,,
+2026-12-04T19:52+00:00,hY2AUMx9,Wimborne v Bradford City,ENGLAND: FA Cup,A,8,level/behind,22,0-0,away,1.2,1.25,6-0,3-0,0.55-0,68,,,
+2026-12-04T19:52+00:00,dUDXpyeJ,Dijon v Sochaux,FRANCE: Ligue 2,B,5,level/behind,HT,0-0,home,1.88,1.67,8-2,2-1,0.55-0.15,84,,,
