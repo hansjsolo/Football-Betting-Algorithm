@@ -1,9 +1,5 @@
 {
  "alerts": {
-  "8Kif8hCN2": {
-   "ok": true,
-   "ts": 1796160675.9801066
-  },
   "EuyVTUDT2": {
    "ok": false,
    "ts": 1796166976.1609848
@@ -789,6 +785,12 @@
    "sc": "1-1",
    "m": "Sporting CP v Maritimo",
    "void": 1
+  },
+  "v9iZHQq9hu55′": {
+   "hu": 1,
+   "ts": 1796419924.4286165,
+   "sc": "1-2",
+   "m": "Sporting CP v Maritimo"
   }
  },
  "digest_day": "2026-12-04"
