@@ -87,6 +87,7 @@ def _find(home, away):
              + difflib.SequenceMatcher(None, a, _norm(parts[1])).ratio()) / 2
         if s > score:
             best, score = eid, s
+    _S["last_find"] = (best and dict(_events()).get(best), round(score, 2))
     return best if score >= 0.6 else None
 
 

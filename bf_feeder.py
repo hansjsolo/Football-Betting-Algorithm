@@ -28,17 +28,18 @@ def git(cmd):
 
 def once():
     board = requests.get(RAW, params={"t": int(time.time())}, timeout=20).json().get("board", [])
-    prices = {}
+    prices, debug = {}, {"inplay_events": len(betfair._events())}
     for g in board:
         if g.get("tier") not in ("A", "B", "C", "D") or g.get("state") == "BATTERING":
             continue
         home, _, away = g["match"].partition(" v ")
         bo = betfair.match_odds(home, away)
+        debug[g["match"]] = {"closest": betfair._S.get("last_find"), "priced": bool(bo)}
         if bo:
             fav_home = g.get("fav", "") == home
             prices[g["id"]] = dict(match=g["match"], fav=g.get("fav"), fav_back=bo.get("home" if fav_home else "away"),
                                    home=bo.get("home"), away=bo.get("away"), draw=bo.get("draw"), matched=bo.get("matched"))
-    OUT.write_text(json.dumps(dict(ts=datetime.now(timezone.utc).isoformat(timespec="seconds"), prices=prices), indent=1))
+    OUT.write_text(json.dumps(dict(ts=datetime.now(timezone.utc).isoformat(timespec="seconds"), prices=prices, debug=debug), indent=1))
     return len(board), prices
 
 
