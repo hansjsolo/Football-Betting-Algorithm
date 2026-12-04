@@ -57,13 +57,14 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--g2);outline-off
   <div class="kpis" id="kpis"></div>
 </header>
 
-<section class="band" style="padding-top:0">
-  <h2 id="hillT">Your bankroll story</h2>
-  <p class="sub">Cumulative profit from rule bets, bet by bet, since 1 Dec.</p>
-  <div class="card"><div class="fig" id="hills"><svg id="hillSvg" role="img" aria-label="Cumulative profit chart"></svg></div>
-  <div id="days" style="margin-top:14px"></div></div>
-</section>
 
+
+<style>.al td{vertical-align:middle}.al .now{font-weight:600}</style>
+<section class="band" style="padding-top:0">
+  <h2>Recent alerts</h2>
+  <p class="sub">Every Telegram alert from the last 3 hours, with where that game stands now. Check these first.</p>
+  <div class="card scroll"><table class="al" id="alerts"></table></div>
+</section>
 <style>
 .live{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
 .g{border-left:6px solid var(--g2)}.g .st{font-weight:700;margin:4px 0}.g .bt{font-size:15px}.g .sx{font-size:13px;color:var(--mute)}
@@ -75,6 +76,13 @@ details summary{cursor:pointer;color:var(--g4);font-weight:600;min-height:32px}
   <p class="sub" id="liveSub">Games the cloud scanner qualified in its latest scan, with your stake already worked out.</p>
   <div class="live" id="live"></div>
   <details style="margin-top:12px"><summary id="rejT">Checked but not qualifying</summary><div id="rej" class="scroll"></div></details>
+</section>
+
+<section class="band" >
+  <h2 id="hillT">Your bankroll story</h2>
+  <p class="sub">Cumulative profit from rule bets, bet by bet, since 1 Dec.</p>
+  <div class="card"><div class="fig" id="hills"><svg id="hillSvg" role="img" aria-label="Cumulative profit chart"></svg></div>
+  <div id="days" style="margin-top:14px"></div></div>
 </section>
 
 <section class="band">
@@ -146,7 +154,7 @@ function status(g){
   if(live&&live<1.35)return['m',`No realistic price (to-win ${live}): skip`];
   const win=(n>=25&&n<=35)||(n>=55&&n<=65)||(ht&&(g.tier==='A'||(g.tier==='B'&&live>=1.7)));
   if(win&&live>=1.7)return['w',`BET NOW: live ${live}`];
-  if(win)return['',`Watch: live ${live||'?'}, resting order at 1.70, cancel at 65′`];
+  if(win)return['',`Watch: live ${live||'?'}, resting order at 1.70, cancel at ${n<=35?'35′':'65′'}`];
   return['m',`Next window ${n<25?'25′':n<55?(g.tier==='A'?'HT':'55′'):'—'} · live ${live||'?'}`];
 }
 function renderLive(){
@@ -226,13 +234,24 @@ function renderSrc(){
   $('src').innerHTML=D.src.length?`<tr><th>Date</th><th>Match</th><th>Min</th><th>Flashscore shots / SoT</th><th>bet365 shots / SoT</th><th>SofaScore shots / SoT / xG</th><th>AiScore</th><th>Tier: FS / bet365</th><th>Result</th></tr>${D.src.map(r=>`<tr><td class="num">${esc(r.date.slice(5))}</td><td>${esc(r.match)}</td><td class="num">${esc(r.minute)}′</td><td class="num">${esc(r.fs_shots||'—')} / ${esc(r.fs_sot||'—')}</td><td class="num">${esc(r.b365_shots||'—')} / ${esc(r.b365_sot||'—')}</td><td class="num">${r.sofa_sot?esc(r.sofa_shots+' / '+r.sofa_sot+(r.sofa_xg?' / '+r.sofa_xg:'')):'—'}</td><td class="num">${r.ai_sot?esc(r.ai_shots+' / '+r.ai_sot):'—'}</td><td>${esc(r.fs_tier)} / ${esc(r.b365_tier)}</td><td>${esc(r.final||'open')}</td></tr>`).join('')}`:'<tr><td class="m">No disagreements logged yet.</td></tr>';
 }
 
+function renderAlerts(){
+  const now=Date.now(),B=(D.live&&D.live.board)||[],by={};for(const g of B)by[g.id]=g;
+  const A=D.log.filter(r=>{const t=Date.parse(r.logged_utc);return t&&now-t<3*3600e3&&(r.tier!=='C'||!r.xg)}).reverse();
+  $('alerts').innerHTML=A.length?`<tr><th>Alert</th><th>Tier</th><th>Match</th><th>When alerted</th><th>Now</th></tr>${A.map(r=>{const g=by[r.id],o=outc(r);let now,c='m';
+    if(o){now=`Finished ${r.final}: ${o==='W'?'pick won':o==='L'?'pick lost':'void'}`;c=o==='W'?'w':'l'}
+    else if(!g)now='Outside 20–70′ or finished';
+    else if(g.tier){const[sc,st]=status(g);now=`${g.minute==='HT'?'HT':g.minute+'′'} ${g.score}: ${st}`;c=sc||''}
+    else{now=`${g.minute}′ ${g.score}: ${g.score!==r.score_at_log?'goal since alert, alert is OFF':'no longer qualifies'} (${g.reason})`;c='l'}
+    return `<tr><td class="num">${esc(new Date(r.logged_utc).toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'}))}</td><td>${tierPill(r.tier)}</td><td>${esc(r.match)}</td><td class="num">${esc(r.minute)}′ ${esc(r.score_at_log)} · live ${esc(r.live_price)}</td><td class="now ${c}">${esc(now)}</td></tr>`}).join('')}`:'<tr><td class="m">No alerts in the last 3 hours.</td></tr>';
+}
+
 async function load(){
   const [l,t,v,m,s]=await Promise.allSettled([get('live.json').then(JSON.parse),get('tracker_log.csv').then(csv),get('virtual_bets.csv').then(csv),get('my_bets.csv').then(csv),get('source_compare.csv').then(csv)]);
   const ok=x=>x.status==='fulfilled';
   if(ok(l))D.live=l.value;if(ok(t))D.log=t.value;if(ok(v))D.vb=v.value;if(ok(m))D.mb=m.value;if(ok(s))D.src=s.value;
   const fails=[l,t,v,m,s].filter(x=>!ok(x)).length;
   $('foot').textContent=`Data: scanner repo on GitHub · ${D.log.length} picks tracked · ${D.mb.length} real bets · refreshed ${new Date().toLocaleTimeString([],{hour:'2-digit',minute:'2-digit',second:'2-digit'})}${fails?` · ${fails} file(s) failed to load, retrying`:''}`;
-  renderLive();renderKpis();drawHills();renderTiers();renderIns();renderBets();renderToday();renderSrc();
+  renderLive();renderAlerts();renderKpis();drawHills();renderTiers();renderIns();renderBets();renderToday();renderSrc();
 }
 stakes();load();setInterval(()=>{if(!document.hidden)load()},30000);
 }
