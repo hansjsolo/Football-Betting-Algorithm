@@ -1,6 +1,6 @@
 ## Summary
 Tier | Picks win rate | Price reached ≥1.70 → P/L | Your on-rule bets
-A | 11/16 (69%) | 1 reached, 1–0, +0.8u | 6–0, £+2,346
+A | 11/16 (69%) | 1 reached, 1–0, +0.8u | 6–1, £+1,846
 B | 37/49 (76%) | 4 reached, 3–1, +1.5u | 11–3, £+2,757
 C | 17/35 (49%) | 8 reached, 4–4, -0.4u | 1–0, £+262
 D | 1/3 (33%) | 2 reached, 0–2, -2.0u | 1–0, £+400
