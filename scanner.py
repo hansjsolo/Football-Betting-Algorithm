@@ -208,6 +208,15 @@ def evaluate(m, mn, od, S_):
             return {"reject": f"no clear favourite (best pre-match {pre})"}
         fi = 0 if sot_[0] > sot_[1] else 1
         pre = od["ao"] if fi else od["ho"]
+    elif M.get("Shots on target") and M.get("Total shots"):
+        # test (4 Dec): an UNDERDOG dominating a clear favourite also goes to tier D (market anchored to pre-match)
+        ui = 1 - fi
+        st_, sh_, xg_ = M["Shots on target"], M["Total shots"], M.get("Expected goals (xG)")
+        ug, og_ = (m["ag"], m["hg"]) if ui else (m["hg"], m["ag"])
+        if (ug <= og_ and st_[ui] - st_[fi] >= 3 and sh_[ui] >= 3 * max(sh_[fi], 1) and sh_[ui] >= 6
+                and (not xg_ or (xg_[ui] - xg_[fi] >= 0.75 and xg_[ui] >= 2 * max(xg_[fi], 0.01)))):
+            fi, dmode = ui, True
+            pre = od["ao"] if fi else od["ho"]
 
     def pr(k, s=M):
         if k not in s:
@@ -598,6 +607,7 @@ def main():
         bar = 1.75 if e["tier"] == "C" else FLOOR
         ok = (e["live"] or 0) >= bar if e["level00"] else None
         status = ("📊 Tier C = tracking only, no bet" if e["tier"] == "C" else
+                  f"🚫 No realistic price — to-win {e['live']}, skip" if (e["state"] != "BATTERING" and e["live"] and e["live"] < 1.35) else
                   (f"✅ ≥{bar:.2f} — BET NOW" if ok else f"👀 WATCH — live {e['live']}, wait for {bar:.2f}") if e["level00"]
                   else "🔎 CHECK PRICE on Betfair")
         head = f"{'🟢' if e['tier'] == 'A' else '🟡' if e['tier'] == 'B' else '🔵' if e['tier'] == 'D' else '⚪'} TIER {e['tier']} · {mins} · {m['home']} {m['hg']}–{m['ag']} {m['away']}"

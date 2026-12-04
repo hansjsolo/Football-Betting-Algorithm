@@ -277,18 +277,20 @@ def tier_summary(log, vpath, mpath):
     v = [r for r in rd(vpath) if r.get("result")]
     mine = [r for r in rd(mpath) if r.get("on_rule") == "1"]
     off = [r for r in rd(mpath) if r.get("on_rule") == "0"]
-    out = ["Tier | Picks win rate | Price reached ≥1.70 → P/L | Your on-rule bets"]
+    out = ["Tier | Picks win rate (all; priceable = to-win ≥1.35) | Price reached ≥1.70 → P/L | Your on-rule bets"]
     for t in "ABCD":
         p = [r for r in log if r.get("tier") == t and outcome(r) in "WL" and outcome(r)]
         if not p and t == "D":
             continue
         w = sum(outcome(r) == "W" for r in p)
+        pb = [r for r in p if r.get("state") != "BATTERING" and float(r.get("live_price") or 0) >= 1.35]
+        wb = sum(outcome(r) == "W" for r in pb)  # picks with a realistic price (to-win >= 1.35 at entry)
         vt = [r for r in v if r["tier"] == t]
         vw = sum(r["result"] == "WIN" for r in vt)
         mt = [r for r in mine if r["tier"] == t]
         mw = sum(float(r["pl"]) > 0 for r in mt)
         ml = sum(float(r["pl"]) < 0 for r in mt)
-        out.append(f"{t} | {w}/{len(p)} ({w / max(len(p), 1):.0%}) | {len(vt)} reached, {vw}–{len(vt) - vw}, "
+        out.append(f"{t} | {w}/{len(p)} ({w / max(len(p), 1):.0%}); priceable {wb}/{len(pb)} ({wb / max(len(pb), 1):.0%}) | {len(vt)} reached, {vw}–{len(vt) - vw}, "
                    f"{sum(float(r['pl_units']) for r in vt):+.1f}u | {mw}–{ml}, £{sum(float(r['pl']) for r in mt):+,.0f}")
     if off:
         out.append(f"Off-rule bets: {sum(float(r['pl']) > 0 for r in off)}–{sum(float(r['pl']) < 0 for r in off)}, "
