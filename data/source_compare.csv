@@ -1,0 +1,5 @@
+date,match_id,match,minute,score,fav,fs_shots,fs_sot,fs_xg,b365_shots,b365_sot,b365_xg,ai_shots,ai_sot,ai_xg,fs_tier,b365_tier,ai_tier,final,fav_won_rest,notes
+2026-12-04,IVGspwKG,Al Khalidiyah v Malkia,43,1-0,Al Khalidiyah,6-1,5-0,,5-1,2-1,,,,,B (battering),not battering,,,,FS battering; bet365 not
+2026-12-04,WG5ZPSJO,Liefering v Amstetten,35,0-0,Amstetten,8-4,2-1,,14-2,4-0,,,,,C,B,,,,bet365 much higher shot counts
+2026-12-04,WG5ZPSJO,Liefering v Amstetten,45,0-1,Amstetten,,,,16-2,6-0,,,,,not battering,battering (C),,,,FS rejected; bet365 meets no-xG battering stats
+2026-12-04,6ovgibMH,APR v Amagaju,54,0-0,APR,5-2,2-1,,1-1,0-0,,,,,C,—,,,,bet365 shot count looks broken (70-11 dangerous attacks)
