@@ -566,7 +566,7 @@ def main():
                                 score=f"{m['hg']}-{m['ag']}", fav_side="away" if e["fi"] else "home",
                                 price=e["live"], not_on_betfair=int(e["nobf"])))
         hu = {"window 25′": (20, 24, "25′"), "window 55′": (50, 54, "55′"), "price at HT": (40, 44, "HT")}.get(e["tag"])
-        if hu and mn != "HT" and hu[0] <= n <= hu[1] and e["tier"] != "C":  # no Telegram for tier C (4 Dec)
+        if hu and mn != "HT" and hu[0] <= n <= hu[1] and (e["tier"] != "C" or not e["xg"]):  # no Telegram for tier C (4 Dec)
             hk = f"{m['id']}hu{hu[2]}"
             if hk not in st["alerts"]:
                 pending.append((hk, m["id"], m["hg"], m["ag"],
@@ -604,12 +604,12 @@ def main():
                             shots=e["sh"], sot=e["sot"], xg=e["xg"], poss=e["poss"],
                             not_on_betfair=int(e["nobf"]), shadow_score=e["shadow"], shadow_tier=e["shadow_tier"],
                             sot_gate=e["sot_gate"], **ctx))
-        if e["tier"] == "C":  # tracked in the log and panel, but no Telegram alerts (Hans, 4 Dec)
+        if e["tier"] == "C" and e["xg"]:  # tier C with xG: tracked only, no Telegram (Hans, 4 Dec). No-xG C may be B on bet365
             continue
         a = st["alerts"].get(key)
         bar = 1.75 if e["tier"] == "C" else FLOOR
         ok = (e["live"] or 0) >= bar if e["level00"] else None
-        status = ("📊 Tier C = tracking only, no bet" if e["tier"] == "C" else
+        status = ("⚠ Tier C on Flashscore (no xG) — check bet365 stats: if it scores tier B there, it's a bet (half stake if pre >1.50)" if e["tier"] == "C" else
                   f"🚫 No realistic price — to-win {e['live']}, skip" if (e["state"] != "BATTERING" and e["live"] and e["live"] < 1.35) else
                   (f"✅ ≥{bar:.2f} — BET NOW" if ok else f"👀 WATCH — live {e['live']}, wait for {bar:.2f}") if e["level00"]
                   else "🔎 CHECK PRICE on Betfair")
