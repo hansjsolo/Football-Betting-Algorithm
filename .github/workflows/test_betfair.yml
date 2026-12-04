@@ -1,0 +1,26 @@
+name: test-betfair
+on: workflow_dispatch
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install requests
+      - env:
+          BF_APP_KEY: ${{ secrets.BF_APP_KEY }}
+          BF_USERNAME: ${{ secrets.BF_USERNAME }}
+          BF_PASSWORD: ${{ secrets.BF_PASSWORD }}
+          BF_CERT: ${{ secrets.BF_CERT }}
+          BF_KEY: ${{ secrets.BF_KEY }}
+        run: |
+          python - <<'PY'
+          import betfair
+          print("enabled:", betfair.enabled())
+          ev = betfair._events()
+          print("in-play football events on Betfair:", len(ev))
+          for eid, name in ev[:5]:
+              h, a = (name.split(" v ") + [""])[:2]
+              print(name, "->", betfair.match_odds(h, a))
+          PY
