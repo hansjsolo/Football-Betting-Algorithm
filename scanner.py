@@ -21,6 +21,7 @@ from pathlib import Path
 
 import requests
 
+import betfair
 import learn
 
 FEED = "https://local-global.flashscore.ninja/2/x/feed/"
@@ -549,7 +550,18 @@ def main():
             print(f"   · {mn} {m['home']} {m['hg']}-{m['ag']} {m['away']}: {e['reject'] if e else 'no stats'}")
             continue
         seen += 1
-        board.append(dict(id=m["id"], match=f"{m['home']} v {m['away']}", league=m["league"], minute=mn,
+        e["bf"] = None
+        if e["tier"] in "ABD" and e["state"] != "BATTERING" and betfair.enabled():
+            bo = betfair.match_odds(m["home"], m["away"])
+            if bo:
+                e["bf"] = bo.get("away" if e["fi"] else "home")
+                with open(DATA / "bf_prices.csv", "a", newline="") as f:
+                    w = csv.writer(f)
+                    if f.tell() == 0:
+                        w.writerow(["ts", "id", "match", "minute", "score", "tier", "fav", "pre", "b365_live", "bf_back", "bf_matched"])
+                    w.writerow([datetime.now(timezone.utc).isoformat(timespec="minutes"), m["id"], f"{m['home']} v {m['away']}",
+                                mn, f"{m['hg']}-{m['ag']}", e["tier"], e["fav"], e["pre"], e["live"], e["bf"], bo.get("matched")])
+        board.append(dict(id=m["id"], match=f"{m['home']} v {m['away']}", league=m["league"], minute=mn, bf=e["bf"],
                           score=f"{m['hg']}-{m['ag']}", tier=e["tier"], sc=e["sc"], state=e["state"], tag=e["tag"],
                           bet=e["bet"], fav=e["fav"], pre=e["pre"], live=e["live"], sh=e["sh"], sot=e["sot"], xg=e["xg"],
                           nobf=int(e["nobf"]), sot_gate=e["sot_gate"], shadow_tier=e["shadow_tier"]))
@@ -561,12 +573,13 @@ def main():
         line = (f"[{e['tier']}] {e['tag']} · {mins} {m['home']} {m['hg']}-{m['ag']} {m['away']} · "
                 f"{e['state']} · score {e['sc']} · sh {e['sh']} sot {e['sot']} xG {e['xg']} · live {e['live']}")
         print(line)
-        if e["tag"] == "PRICE NOW" and e["state"] == "level/behind" and (e["live"] or 0) >= FLOOR:
+        e["px"] = e["bf"] or e["live"]  # Betfair price when we have it, else bet365's
+        if e["tag"] == "PRICE NOW" and e["state"] == "level/behind" and (e["px"] or 0) >= FLOOR:
             virtual.append(dict(ts=datetime.now(timezone.utc).isoformat(timespec="minutes"), id=m["id"],
                                 match=f"{m['home']} v {m['away']}", league=m["league"], tier=e["tier"],
                                 shadow_tier=e["shadow_tier"], sot_gate=e["sot_gate"], minute=mn,
                                 score=f"{m['hg']}-{m['ag']}", fav_side="away" if e["fi"] else "home",
-                                price=e["live"], not_on_betfair=int(e["nobf"])))
+                                price=e["px"], not_on_betfair=int(e["nobf"])))
         hu = {"window 25′": (20, 24, "25′"), "window 55′": (50, 54, "55′"), "price at HT": (40, 44, "HT")}.get(e["tag"])
         if hu and mn != "HT" and hu[0] <= n <= hu[1] and (e["tier"] != "C" or not e["xg"]):  # no Telegram for tier C (4 Dec)
             hk = f"{m['id']}hu{hu[2]}"
@@ -574,7 +587,7 @@ def main():
                 pending.append((hk, m["id"], m["hg"], m["ag"],
                                 f"👀 HEADS-UP · TIER {e['tier']} · {mn}′ · {m['home']} {m['hg']}–{m['ag']} {m['away']}\n"
                                 f"Window opens at {hu[2]} — get the market up\n▶ {e['bet']}\n"
-                                f"{e['state']} · score {e['sc']} · pre {e['pre']} · live {e['live']} · shots {e['sh']} · SoT {e['sot']}"
+                                f"{e['state']} · score {e['sc']} · pre {e['pre']} · live {e['live']}{' · Betfair ' + str(e['bf']) if e['bf'] else ''} · shots {e['sh']} · SoT {e['sot']}"
                                 f"{' · xG ' + e['xg'] if e['xg'] else ''}\n"
                                 + ("⚠ Probably NOT on Betfair (league list) — check before relying on it\n" if e["nobf"] else "")
                                 + f"{m['league']}",
@@ -610,14 +623,15 @@ def main():
             continue
         a = st["alerts"].get(key)
         bar = 1.75 if e["tier"] == "C" else FLOOR
-        ok = (e["live"] or 0) >= bar if e["level00"] else None
+        ok = (e["px"] or 0) >= bar if e["level00"] else None
         status = ("⚠ Tier C on Flashscore (no xG) — check bet365 stats: if it scores tier B there, it's a bet (half stake if pre >1.50)" if e["tier"] == "C" else
-                  f"🚫 No realistic price — to-win {e['live']}, skip" if (e["state"] != "BATTERING" and e["live"] and e["live"] < 1.35) else
-                  (f"✅ ≥{bar:.2f} — BET NOW" if ok else f"👀 WATCH — live {e['live']}, wait for {bar:.2f}") if e["level00"]
+                  f"🚫 No realistic price — to-win {e['px']}, skip" if (e["state"] != "BATTERING" and e["px"] and e["px"] < 1.35) else
+                  (f"✅ ≥{bar:.2f} — BET NOW" if ok else f"👀 WATCH — {'Betfair' if e['bf'] else 'bet365'} {e['px']}, wait for {bar:.2f}") if e["level00"]
                   else "🔎 CHECK PRICE on Betfair")
         head = f"{'🟢' if e['tier'] == 'A' else '🟡' if e['tier'] == 'B' else '🔵' if e['tier'] == 'D' else '⚪'} TIER {e['tier']} · {mins} · {m['home']} {m['hg']}–{m['ag']} {m['away']}"
         test = f"Test: shadow tier {e['shadow_tier']} · SoT lead ≥2: {'yes' if e['sot_gate'] else 'NO'}\n"
         body = (f"{head}\n▶ {e['bet']}\n{status}\n{test}"
+                f"Price: {'Betfair ' + str(e['bf']) if e['bf'] else 'bet365 ' + str(e['live']) + ' (no Betfair price)'}\n"
                 f"{e['state']} · score {e['sc']} · pre {e['pre']} · shots {e['sh']} · SoT {e['sot']}"
                 f"{' · xG ' + e['xg'] if e['xg'] else ''}{' · ' + e['poss'] + '% poss' if e['poss'] else ''}\n"
                 + (f"Table: {e['fav']} {ctx['fav_rank']}/{ctx['n_teams']} ({ctx['fav_ppg']} ppg, form {ctx['fav_form5'] or '-'}) v "
