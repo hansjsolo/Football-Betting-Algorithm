@@ -854,19 +854,19 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-04T01:25+00:00,OnlwTsA6,Aurora v Independiente,BOLIVIA: Division Profesional,A,7,level/behind,65,0-0,home,1.44,1.49,20-3,4-2,1.75-0.2,75,1-1,0,0
 2026-12-04T01:27+00:00,OnlwTsA6,Aurora v Independiente,BOLIVIA: Division Profesional,A,8,level/behind,67,0-0,home,1.44,1.49,21-4,5-2,1.77-0.23,74,1-1,0,0
 2026-12-04T01:29+00:00,OnlwTsA6,Aurora v Independiente,BOLIVIA: Division Profesional,A,8,level/behind,69,0-0,home,1.44,1.49,21-5,5-2,1.77-0.26,73,1-1,0,0
-2026-12-04T09:46+00:00,ppXPhHqH,Mohammedan v Bangladesh Police,BANGLADESH: BFL,C,3,level/behind,HT,0-0,home,2.0,2.1,11-6,3-3,,56,,,
-2026-12-04T09:48+00:00,ppXPhHqH,Mohammedan v Bangladesh Police,BANGLADESH: BFL,C,3,level/behind,48,0-0,home,2.0,2.1,11-6,3-3,,56,,,
-2026-12-04T09:50+00:00,ppXPhHqH,Mohammedan v Bangladesh Police,BANGLADESH: BFL,C,4,level/behind,50,0-0,home,2.0,2.1,12-6,4-3,,57,,,
-2026-12-04T09:52+00:00,ppXPhHqH,Mohammedan v Bangladesh Police,BANGLADESH: BFL,C,4,level/behind,52,0-0,home,2.0,2.1,12-6,4-3,,57,,,
-2026-12-04T09:54+00:00,ppXPhHqH,Mohammedan v Bangladesh Police,BANGLADESH: BFL,C,4,level/behind,54,0-0,home,2.0,2.1,12-6,4-3,,59,,,
-2026-12-04T09:56+00:00,ppXPhHqH,Mohammedan v Bangladesh Police,BANGLADESH: BFL,C,4,level/behind,56,0-0,home,2.0,2.1,13-6,4-3,,58,,,
-2026-12-04T09:58+00:00,ppXPhHqH,Mohammedan v Bangladesh Police,BANGLADESH: BFL,C,4,level/behind,58,0-0,home,2.0,2.1,13-6,4-3,,59,,,
-2026-12-04T10:00+00:00,ppXPhHqH,Mohammedan v Bangladesh Police,BANGLADESH: BFL,C,4,level/behind,60,0-0,home,2.0,2.1,14-6,5-3,,60,,,
-2026-12-04T10:02+00:00,ppXPhHqH,Mohammedan v Bangladesh Police,BANGLADESH: BFL,C,4,level/behind,62,0-0,home,2.0,2.1,14-6,5-3,,60,,,
-2026-12-04T10:04+00:00,ppXPhHqH,Mohammedan v Bangladesh Police,BANGLADESH: BFL,C,4,level/behind,64,0-0,home,2.0,2.1,14-6,5-3,,61,,,
-2026-12-04T10:06+00:00,ppXPhHqH,Mohammedan v Bangladesh Police,BANGLADESH: BFL,C,4,level/behind,66,0-0,home,2.0,2.1,14-6,5-3,,61,,,
-2026-12-04T10:08+00:00,ppXPhHqH,Mohammedan v Bangladesh Police,BANGLADESH: BFL,C,4,level/behind,68,0-0,home,2.0,2.1,14-6,5-3,,61,,,
-2026-12-04T10:10+00:00,ppXPhHqH,Mohammedan v Bangladesh Police,BANGLADESH: BFL,C,4,level/behind,70,0-0,home,2.0,2.1,15-6,5-3,,62,,,
+2026-12-04T09:46+00:00,ppXPhHqH,Mohammedan v Bangladesh Police,BANGLADESH: BFL,C,3,level/behind,HT,0-0,home,2.0,2.1,11-6,3-3,,56,0-0,0,0
+2026-12-04T09:48+00:00,ppXPhHqH,Mohammedan v Bangladesh Police,BANGLADESH: BFL,C,3,level/behind,48,0-0,home,2.0,2.1,11-6,3-3,,56,0-0,0,0
+2026-12-04T09:50+00:00,ppXPhHqH,Mohammedan v Bangladesh Police,BANGLADESH: BFL,C,4,level/behind,50,0-0,home,2.0,2.1,12-6,4-3,,57,0-0,0,0
+2026-12-04T09:52+00:00,ppXPhHqH,Mohammedan v Bangladesh Police,BANGLADESH: BFL,C,4,level/behind,52,0-0,home,2.0,2.1,12-6,4-3,,57,0-0,0,0
+2026-12-04T09:54+00:00,ppXPhHqH,Mohammedan v Bangladesh Police,BANGLADESH: BFL,C,4,level/behind,54,0-0,home,2.0,2.1,12-6,4-3,,59,0-0,0,0
+2026-12-04T09:56+00:00,ppXPhHqH,Mohammedan v Bangladesh Police,BANGLADESH: BFL,C,4,level/behind,56,0-0,home,2.0,2.1,13-6,4-3,,58,0-0,0,0
+2026-12-04T09:58+00:00,ppXPhHqH,Mohammedan v Bangladesh Police,BANGLADESH: BFL,C,4,level/behind,58,0-0,home,2.0,2.1,13-6,4-3,,59,0-0,0,0
+2026-12-04T10:00+00:00,ppXPhHqH,Mohammedan v Bangladesh Police,BANGLADESH: BFL,C,4,level/behind,60,0-0,home,2.0,2.1,14-6,5-3,,60,0-0,0,0
+2026-12-04T10:02+00:00,ppXPhHqH,Mohammedan v Bangladesh Police,BANGLADESH: BFL,C,4,level/behind,62,0-0,home,2.0,2.1,14-6,5-3,,60,0-0,0,0
+2026-12-04T10:04+00:00,ppXPhHqH,Mohammedan v Bangladesh Police,BANGLADESH: BFL,C,4,level/behind,64,0-0,home,2.0,2.1,14-6,5-3,,61,0-0,0,0
+2026-12-04T10:06+00:00,ppXPhHqH,Mohammedan v Bangladesh Police,BANGLADESH: BFL,C,4,level/behind,66,0-0,home,2.0,2.1,14-6,5-3,,61,0-0,0,0
+2026-12-04T10:08+00:00,ppXPhHqH,Mohammedan v Bangladesh Police,BANGLADESH: BFL,C,4,level/behind,68,0-0,home,2.0,2.1,14-6,5-3,,61,0-0,0,0
+2026-12-04T10:10+00:00,ppXPhHqH,Mohammedan v Bangladesh Police,BANGLADESH: BFL,C,4,level/behind,70,0-0,home,2.0,2.1,15-6,5-3,,62,0-0,0,0
 2026-12-04T10:10+00:00,0pSpH9HL,Dila Gori v Spaeri,GEORGIA: Crystalbet Erovnuli Liga,C,3,level/behind,39,0-1,home,1.8,1.42,6-3,3-1,,65,,,
 2026-12-04T10:12+00:00,0pSpH9HL,Dila Gori v Spaeri,GEORGIA: Crystalbet Erovnuli Liga,C,3,level/behind,41,0-1,home,1.8,1.42,6-3,3-1,,64,,,
 2026-12-04T10:14+00:00,0pSpH9HL,Dila Gori v Spaeri,GEORGIA: Crystalbet Erovnuli Liga,C,3,level/behind,43,1-1,home,1.8,1.42,6-3,3-1,,64,,,
@@ -895,3 +895,5 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-04T10:36+00:00,46kPm6ac,Nordia Jerusalem v Maccabi Yavne,ISRAEL: Liga Alef South,B,6,level/behind,38,0-0,away,1.19,1.18,6-1,4-1,,55,,,
 2026-12-04T10:38+00:00,SSIgVj2b,Araba v Beit Shean,ISRAEL: Liga Alef North,B,6,level/behind,39,0-0,away,1.2,1.12,6-0,3-0,,58,,,
 2026-12-04T10:38+00:00,46kPm6ac,Nordia Jerusalem v Maccabi Yavne,ISRAEL: Liga Alef South,B,6,level/behind,40,0-0,away,1.19,1.18,7-1,4-1,,57,,,
+2026-12-04T10:40+00:00,SSIgVj2b,Araba v Beit Shean,ISRAEL: Liga Alef North,B,6,level/behind,41,0-0,away,1.2,1.12,6-0,3-0,,58,,,
+2026-12-04T10:40+00:00,46kPm6ac,Nordia Jerusalem v Maccabi Yavne,ISRAEL: Liga Alef South,B,5,level/behind,42,0-0,away,1.19,1.18,7-2,4-2,,56,,,
