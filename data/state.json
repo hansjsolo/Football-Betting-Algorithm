@@ -1200,6 +1200,27 @@
    "main": 1,
    "sc": "0-0",
    "m": "Hibernians v Hamrun"
+  },
+  "rmPJGNc5@1-0": {
+   "ok": null,
+   "ts": 1796481253.208519,
+   "main": 1,
+   "sc": "1-0",
+   "m": "Valenciennes v Villefranche"
+  },
+  "lG2XlSu2@0-0": {
+   "ok": false,
+   "ts": 1796481256.234662,
+   "main": 1,
+   "sc": "0-0",
+   "m": "Inter Kashi v Mohun Bagan"
+  },
+  "K08iwDBc@0-0": {
+   "ok": false,
+   "ts": 1796481269.0862086,
+   "main": 1,
+   "sc": "0-0",
+   "m": "Faetano v Tre Penne"
   }
  },
  "digest_day": "2026-12-05"
