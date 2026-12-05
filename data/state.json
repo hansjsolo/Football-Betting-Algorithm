@@ -890,7 +890,8 @@
    "hu": 1,
    "ts": 1796467861.1796448,
    "sc": "0-0",
-   "m": "Dinamo Tbilisi v Samgurali"
+   "m": "Dinamo Tbilisi v Samgurali",
+   "void": 1
   },
   "jerrclQkhu25′": {
    "hu": 1,
@@ -903,7 +904,8 @@
    "ts": 1796468101.1112595,
    "main": 1,
    "sc": "0-0",
-   "m": "Dinamo Tbilisi v Samgurali"
+   "m": "Dinamo Tbilisi v Samgurali",
+   "void": 1
   },
   "jerrclQk@0-0": {
    "ok": true,
@@ -917,7 +919,8 @@
    "ts": 1796468460.7076128,
    "main": 1,
    "sc": "0-0",
-   "m": "Dinamo Tbilisi v Samgurali"
+   "m": "Dinamo Tbilisi v Samgurali",
+   "void": 1
   }
  },
  "digest_day": "2026-12-05"
