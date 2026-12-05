@@ -951,6 +951,13 @@
    "sc": "0-0",
    "m": "Politehnica UTM v Milsami",
    "void": 1
+  },
+  "tjus3TQb@1-1": {
+   "ok": true,
+   "ts": 1796471289.016084,
+   "main": 1,
+   "sc": "1-1",
+   "m": "Vihren v Hebar"
   }
  },
  "digest_day": "2026-12-05"
