@@ -933,7 +933,8 @@
    "ts": 1796469735.8481083,
    "main": 1,
    "sc": "0-1",
-   "m": "Gia Lai v Truong Tuoi Dong Nai"
+   "m": "Gia Lai v Truong Tuoi Dong Nai",
+   "void": 1
   },
   "O6hCtF8C@0-0": {
    "ok": false,
@@ -941,6 +942,13 @@
    "main": 1,
    "sc": "0-0",
    "m": "Naxara v Calamocha"
+  },
+  "dbm8v5Il@0-0:B": {
+   "ok": true,
+   "ts": 1796470213.4190643,
+   "main": 1,
+   "sc": "0-0",
+   "m": "Politehnica UTM v Milsami"
   }
  },
  "digest_day": "2026-12-05"
