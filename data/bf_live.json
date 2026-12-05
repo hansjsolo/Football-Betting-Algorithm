@@ -1,14 +1,14 @@
 {
- "ts": "2026-12-05T12:23:31+00:00",
+ "ts": "2026-12-05T12:24:31+00:00",
  "prices": {
   "S0WspDPq": {
    "match": "Bangkok Utd v Pattani",
    "fav": "Bangkok Utd",
-   "fav_back": 1.24,
-   "home": 1.24,
-   "away": 18.5,
+   "fav_back": 1.23,
+   "home": 1.23,
+   "away": 17.5,
    "draw": 6.6,
-   "matched": 3190
+   "matched": 3188
   }
  },
  "sofa": {
@@ -31,16 +31,16 @@
   "8pNP9Va6": {
    "Match": {
     "Ball possession": [
-     44.0,
-     56.0
+     43.0,
+     57.0
     ]
    }
   },
   "nZEAl6A7": {
    "Match": {
     "Ball possession": [
-     54.0,
-     46.0
+     53.0,
+     47.0
     ]
    }
   },
@@ -55,8 +55,8 @@
   "COQkozEL": {
    "Match": {
     "Ball possession": [
-     46.0,
-     54.0
+     44.0,
+     56.0
     ]
    }
   }
@@ -71,6 +71,10 @@
   "sofa:Varteks Varazdin v Trnje": {
    "sofa_status": 404,
    "event": 16560378
+  },
+  "sofa:Greifswald v Zwickau": {
+   "sofa_status": 404,
+   "event": 16481675
   },
   "sofa:Palermo U19 v Ascoli U19": {
    "sofa_status": 200,
@@ -135,6 +139,11 @@
    ],
    "priced": false
   },
+  "sofa:Inkilapspor v Beykoz Anadolu": {
+   "sofa_status": 200,
+   "event": 16537954,
+   "match_score": 0.73
+  },
   "sofa:Basaksehir U19 v Fenerbahce U19": {
    "sofa_status": 200,
    "event": 16730196,
@@ -143,6 +152,10 @@
   "sofa:Azerbaijan W v Saudi Arabia W": {
    "sofa_status": 404,
    "event": 17648055
+  },
+  "sofa:Montenegro W v Moldova W": {
+   "sofa_status": 404,
+   "event": 17648057
   }
  }
 }
