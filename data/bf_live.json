@@ -1,13 +1,8 @@
 {
- "ts": "2026-12-05T22:30:50+00:00",
+ "ts": "2026-12-05T23:46:37+00:00",
  "prices": {},
  "sofa": {},
  "debug": {
-  "inplay_events": 13,
-  "sofa:Fluminense U20 W v Corinthians U20 W": {
-   "sofa_status": 200,
-   "event": 17682136,
-   "match_score": 0.84
-  }
+  "inplay_events": 3
  }
 }
