@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-05T21:26:50+00:00",
+ "ts": "2026-12-05T21:27:50+00:00",
  "prices": {
   "hnrCOtv8": {
    "match": "USA W v Mexico W",
@@ -13,7 +13,7 @@
  },
  "sofa": {},
  "debug": {
-  "inplay_events": 30,
+  "inplay_events": 28,
   "USA W v Mexico W": {
    "closest": [
     "USA (W) v Mexico (W)",
