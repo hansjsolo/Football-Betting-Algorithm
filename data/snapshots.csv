@@ -1445,20 +1445,20 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-05T02:14+00:00,69YRXAi5,U. de Deportes v Sport Huancayo,PERU: Liga 1 - Play Offs,C,3,level/behind,45,1-1,home,1.45,1.55,6-3,1-1,1.25-0.84,64,3-1,2,1
 2026-12-05T02:16+00:00,69YRXAi5,U. de Deportes v Sport Huancayo,PERU: Liga 1 - Play Offs,C,4,level/behind,45,1-1,home,1.45,1.55,7-3,2-1,1.25-0.84,64,3-1,2,1
 2026-12-05T02:18+00:00,69YRXAi5,U. de Deportes v Sport Huancayo,PERU: Liga 1 - Play Offs,C,4,level/behind,45,1-1,home,1.45,1.55,8-3,3-1,1.57-0.84,62,3-1,2,1
-2026-12-05T04:50+00:00,tfyRDJ0d,Broadmeadow v South Melbourne,AUSTRALIA: Australian Championship - Play Offs,C,4,level/behind,44,0-0,away,1.5,1.5,5-2,1-0,,60,,,
-2026-12-05T04:52+00:00,tfyRDJ0d,Broadmeadow v South Melbourne,AUSTRALIA: Australian Championship - Play Offs,C,4,level/behind,45,0-0,away,1.5,1.5,5-2,1-0,,58,,,
-2026-12-05T04:54+00:00,tfyRDJ0d,Broadmeadow v South Melbourne,AUSTRALIA: Australian Championship - Play Offs,B,5,level/behind,45,0-0,away,1.5,1.5,6-2,1-0,,59,,,
-2026-12-05T04:56+00:00,tfyRDJ0d,Broadmeadow v South Melbourne,AUSTRALIA: Australian Championship - Play Offs,B,5,level/behind,HT,0-0,away,1.5,1.5,6-2,1-0,,59,,,
-2026-12-05T04:58+00:00,tfyRDJ0d,Broadmeadow v South Melbourne,AUSTRALIA: Australian Championship - Play Offs,B,5,level/behind,HT,0-0,away,1.5,1.5,6-2,1-0,,59,,,
-2026-12-05T05:00+00:00,tfyRDJ0d,Broadmeadow v South Melbourne,AUSTRALIA: Australian Championship - Play Offs,B,5,level/behind,HT,0-0,away,1.5,1.5,6-2,1-0,,59,,,
-2026-12-05T05:02+00:00,tfyRDJ0d,Broadmeadow v South Melbourne,AUSTRALIA: Australian Championship - Play Offs,B,5,level/behind,HT,0-0,away,1.5,1.5,6-2,1-0,,59,,,
-2026-12-05T05:04+00:00,tfyRDJ0d,Broadmeadow v South Melbourne,AUSTRALIA: Australian Championship - Play Offs,B,5,level/behind,HT,0-0,away,1.5,1.5,6-2,1-0,,59,,,
-2026-12-05T05:06+00:00,tfyRDJ0d,Broadmeadow v South Melbourne,AUSTRALIA: Australian Championship - Play Offs,B,5,level/behind,HT,0-0,away,1.5,1.5,6-2,1-0,,59,,,
-2026-12-05T05:08+00:00,tfyRDJ0d,Broadmeadow v South Melbourne,AUSTRALIA: Australian Championship - Play Offs,B,5,level/behind,HT,0-0,away,1.5,1.5,6-2,1-0,,59,,,
-2026-12-05T05:10+00:00,tfyRDJ0d,Broadmeadow v South Melbourne,AUSTRALIA: Australian Championship - Play Offs,B,5,level/behind,HT,0-0,away,1.5,1.5,6-2,1-0,,59,,,
-2026-12-05T05:12+00:00,tfyRDJ0d,Broadmeadow v South Melbourne,AUSTRALIA: Australian Championship - Play Offs,B,5,level/behind,47,0-0,away,1.5,1.5,7-2,2-0,,59,,,
-2026-12-05T05:26+00:00,tfyRDJ0d,Broadmeadow v South Melbourne,AUSTRALIA: Australian Championship - Play Offs,C,4,level/behind,61,1-1,away,1.5,1.5,9-4,3-2,,58,,,
-2026-12-05T05:28+00:00,tfyRDJ0d,Broadmeadow v South Melbourne,AUSTRALIA: Australian Championship - Play Offs,C,4,level/behind,63,1-1,away,1.5,1.5,11-4,4-2,,58,,,
+2026-12-05T04:50+00:00,tfyRDJ0d,Broadmeadow v South Melbourne,AUSTRALIA: Australian Championship - Play Offs,C,4,level/behind,44,0-0,away,1.5,1.5,5-2,1-0,,60,1-4,3,1
+2026-12-05T04:52+00:00,tfyRDJ0d,Broadmeadow v South Melbourne,AUSTRALIA: Australian Championship - Play Offs,C,4,level/behind,45,0-0,away,1.5,1.5,5-2,1-0,,58,1-4,3,1
+2026-12-05T04:54+00:00,tfyRDJ0d,Broadmeadow v South Melbourne,AUSTRALIA: Australian Championship - Play Offs,B,5,level/behind,45,0-0,away,1.5,1.5,6-2,1-0,,59,1-4,3,1
+2026-12-05T04:56+00:00,tfyRDJ0d,Broadmeadow v South Melbourne,AUSTRALIA: Australian Championship - Play Offs,B,5,level/behind,HT,0-0,away,1.5,1.5,6-2,1-0,,59,1-4,3,1
+2026-12-05T04:58+00:00,tfyRDJ0d,Broadmeadow v South Melbourne,AUSTRALIA: Australian Championship - Play Offs,B,5,level/behind,HT,0-0,away,1.5,1.5,6-2,1-0,,59,1-4,3,1
+2026-12-05T05:00+00:00,tfyRDJ0d,Broadmeadow v South Melbourne,AUSTRALIA: Australian Championship - Play Offs,B,5,level/behind,HT,0-0,away,1.5,1.5,6-2,1-0,,59,1-4,3,1
+2026-12-05T05:02+00:00,tfyRDJ0d,Broadmeadow v South Melbourne,AUSTRALIA: Australian Championship - Play Offs,B,5,level/behind,HT,0-0,away,1.5,1.5,6-2,1-0,,59,1-4,3,1
+2026-12-05T05:04+00:00,tfyRDJ0d,Broadmeadow v South Melbourne,AUSTRALIA: Australian Championship - Play Offs,B,5,level/behind,HT,0-0,away,1.5,1.5,6-2,1-0,,59,1-4,3,1
+2026-12-05T05:06+00:00,tfyRDJ0d,Broadmeadow v South Melbourne,AUSTRALIA: Australian Championship - Play Offs,B,5,level/behind,HT,0-0,away,1.5,1.5,6-2,1-0,,59,1-4,3,1
+2026-12-05T05:08+00:00,tfyRDJ0d,Broadmeadow v South Melbourne,AUSTRALIA: Australian Championship - Play Offs,B,5,level/behind,HT,0-0,away,1.5,1.5,6-2,1-0,,59,1-4,3,1
+2026-12-05T05:10+00:00,tfyRDJ0d,Broadmeadow v South Melbourne,AUSTRALIA: Australian Championship - Play Offs,B,5,level/behind,HT,0-0,away,1.5,1.5,6-2,1-0,,59,1-4,3,1
+2026-12-05T05:12+00:00,tfyRDJ0d,Broadmeadow v South Melbourne,AUSTRALIA: Australian Championship - Play Offs,B,5,level/behind,47,0-0,away,1.5,1.5,7-2,2-0,,59,1-4,3,1
+2026-12-05T05:26+00:00,tfyRDJ0d,Broadmeadow v South Melbourne,AUSTRALIA: Australian Championship - Play Offs,C,4,level/behind,61,1-1,away,1.5,1.5,9-4,3-2,,58,1-4,3,1
+2026-12-05T05:28+00:00,tfyRDJ0d,Broadmeadow v South Melbourne,AUSTRALIA: Australian Championship - Play Offs,C,4,level/behind,63,1-1,away,1.5,1.5,11-4,4-2,,58,1-4,3,1
 2026-12-05T05:29+00:00,GGcu6SOa,Anyang v Gwangju FC,SOUTH KOREA: K League 1 - Relegation Group,C,4,level/behind,29,0-0,home,1.8,1.67,6-2,2-0,,46,,,
 2026-12-05T05:31+00:00,AkXRryL7,Gifu v Reilac Shiga,JAPAN: J3 League,C,3,level/behind,28,0-0,home,1.57,1.44,5-2,2-1,,64,,,
 2026-12-05T05:31+00:00,GGcu6SOa,Anyang v Gwangju FC,SOUTH KOREA: K League 1 - Relegation Group,C,4,level/behind,31,0-0,home,1.8,1.67,6-2,2-0,,46,,,
@@ -1501,3 +1501,4 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-05T06:03+00:00,W64e2pOO,Jeju SK v Bucheon FC 1995,SOUTH KOREA: K League 1 - Relegation Group,B,5,level/behind,HT,0-0,home,1.75,1.65,7-1,3-0,,58,,,
 2026-12-05T06:05+00:00,AkXRryL7,Gifu v Reilac Shiga,JAPAN: J3 League,C,4,level/behind,HT,0-0,home,1.57,1.44,6-2,2-1,,61,,,
 2026-12-05T06:05+00:00,W64e2pOO,Jeju SK v Bucheon FC 1995,SOUTH KOREA: K League 1 - Relegation Group,B,5,level/behind,48,0-0,home,1.75,1.65,8-1,4-0,,59,,,
+2026-12-05T06:07+00:00,AkXRryL7,Gifu v Reilac Shiga,JAPAN: J3 League,C,4,level/behind,48,0-0,home,1.57,1.44,7-2,3-1,,62,,,
