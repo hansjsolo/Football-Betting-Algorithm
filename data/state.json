@@ -1028,6 +1028,13 @@
    "main": 1,
    "sc": "0-0",
    "m": "Petrovac v Buducnost"
+  },
+  "0EOa4uLM@1-1": {
+   "ok": false,
+   "ts": 1796477410.7860055,
+   "main": 1,
+   "sc": "1-1",
+   "m": "RC Kouba v Mostaganem"
   }
  },
  "digest_day": "2026-12-05"
