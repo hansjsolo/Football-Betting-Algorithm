@@ -1,14 +1,7 @@
 {
- "ts": "2026-12-05T00:04:25+00:00",
+ "ts": "2026-12-05T11:13:29+00:00",
  "prices": {},
  "debug": {
-  "inplay_events": 1,
-  "Palmeiras U20 v Atletico-MG U20": {
-   "closest": [
-    "Guarani (Par) v Sportivo Trinidense",
-    0.25
-   ],
-   "priced": false
-  }
+  "inplay_events": 27
  }
 }
