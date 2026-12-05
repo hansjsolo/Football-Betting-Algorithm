@@ -1513,7 +1513,8 @@
    "ts": 1796487714.7120986,
    "main": 1,
    "sc": "0-3",
-   "m": "Aston Villa v Crystal Palace"
+   "m": "Aston Villa v Crystal Palace",
+   "void": 1
   },
   "ruou701t@0-0": {
    "ok": false,
@@ -1543,7 +1544,8 @@
    "ts": 1796488038.9313564,
    "main": 1,
    "sc": "1-1",
-   "m": "Aduana v Dreams"
+   "m": "Aduana v Dreams",
+   "void": 1
   },
   "zi378ACs@0-0": {
    "ok": false,
