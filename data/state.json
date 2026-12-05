@@ -1,17 +1,5 @@
 {
  "alerts": {
-  "xdijXeCF2": {
-   "ok": true,
-   "ts": 1796235347.4547427
-  },
-  "UioJHlt22": {
-   "ok": false,
-   "ts": 1796235347.831514
-  },
-  "4hdfWHUG2": {
-   "ok": false,
-   "ts": 1796235348.060644
-  },
   "SYXHE5ln1": {
    "ok": false,
    "ts": 1796235952.1894412
