@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-05T20:22:50+00:00",
+ "ts": "2026-12-05T20:23:50+00:00",
  "prices": {
   "WdJS2TMr": {
    "match": "Universitario de Vinto v Oriente Petrolero",
@@ -7,26 +7,26 @@
    "fav_back": 1.92,
    "home": 1.92,
    "away": 5.3,
-   "draw": 3.3,
+   "draw": 3.35,
    "matched": 6749
   },
   "dnT7lYpC": {
    "match": "Monaco v Angers",
    "fav": "Monaco",
-   "fav_back": 1.44,
-   "home": 1.44,
+   "fav_back": 1.46,
+   "home": 1.46,
    "away": 11.5,
-   "draw": 4.4,
-   "matched": 148500
+   "draw": 4.3,
+   "matched": 151954
   },
   "QPusO49t": {
    "match": "Napoli v Lecce",
    "fav": "Napoli",
-   "fav_back": 2.08,
-   "home": 2.08,
-   "away": 4.1,
-   "draw": 3.55,
-   "matched": 535676
+   "fav_back": 2.1,
+   "home": 2.1,
+   "away": 4.0,
+   "draw": 3.5,
+   "matched": 538527
   }
  },
  "sofa": {},
