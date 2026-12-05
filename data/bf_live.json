@@ -1,9 +1,9 @@
 {
- "ts": "2026-12-05T12:16:30+00:00",
+ "ts": "2026-12-05T12:17:30+00:00",
  "prices": {},
  "sofa": {},
  "debug": {
-  "inplay_events": 40,
+  "inplay_events": 42,
   "sofa:Anse Reunion v La Passe": {
    "sofa_status": 200,
    "event": 17416651,
