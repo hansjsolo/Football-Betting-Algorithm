@@ -1,11 +1,11 @@
 {
- "ts": "2026-12-05T11:38:31+00:00",
+ "ts": "2026-12-05T11:39:31+00:00",
  "prices": {
   "dbm8v5Il": {
    "match": "Politehnica UTM v Milsami",
    "fav": "Milsami",
    "fav_back": 1.08,
-   "home": 1.11,
+   "home": 1.29,
    "away": 1.08,
    "draw": 2.12,
    "matched": 1539
@@ -47,8 +47,8 @@
   "nZEAl6A7": {
    "Match": {
     "Ball possession": [
-     52.0,
-     48.0
+     54.0,
+     46.0
     ]
    }
   },
