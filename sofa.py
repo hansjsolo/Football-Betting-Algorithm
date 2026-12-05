@@ -80,6 +80,6 @@ def stats(home, away):
                         o[k] = (float(it["homeValue"]), float(it.get("awayValue") or 0))
             if o:
                 out[name] = o
-        return (out if out.get("Match") else None), {"sofa_status": 200, "event": eid, "match_score": sc}
+        return (out if "Total shots" in out.get("Match", {}) else None), {"sofa_status": 200, "event": eid, "match_score": sc}
     except Exception as ex:  # noqa: BLE001
         return None, {"sofa_error": str(ex)[:120]}
