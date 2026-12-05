@@ -25,8 +25,17 @@ def _norm(s):
     return re.sub(r"[^a-z0-9 ]", "", s).strip()
 
 
+try:  # looks like real Chrome at the TLS level; plain requests gets 403 from SofaScore
+    from curl_cffi import requests as _cr
+except Exception:  # noqa: BLE001
+    _cr = None
+
+
 def _get(path):
-    r = requests.get(API + path, headers=H, timeout=15)
+    if _cr:
+        r = _cr.get(API + path, impersonate="chrome", timeout=15)
+    else:
+        r = requests.get(API + path, headers=H, timeout=15)
     _S["status"] = r.status_code
     return r.json() if r.status_code == 200 else None
 
