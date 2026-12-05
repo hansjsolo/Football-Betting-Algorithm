@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-05T11:20:33+00:00",
+ "ts": "2026-12-05T11:21:33+00:00",
  "prices": {},
  "sofa": {},
  "debug": {
@@ -24,6 +24,13 @@
    "sofa_status": 403,
    "match_score": 0.0
   },
+  "Naxara v Calamocha": {
+   "closest": [
+    "Nagaworld FC v Visakha FC",
+    0.45
+   ],
+   "priced": false
+  },
   "sofa:Guarnizo v Escobedo": {
    "sofa_status": 403,
    "match_score": 0.0
@@ -45,6 +52,10 @@
    "match_score": 0.0
   },
   "sofa:Trival Valderas v Mexico FC": {
+   "sofa_status": 403,
+   "match_score": 0.0
+  },
+  "sofa:Cenicero v Anguiano": {
    "sofa_status": 403,
    "match_score": 0.0
   },
