@@ -1450,7 +1450,8 @@
    "ts": 1796487280.6234415,
    "main": 1,
    "sc": "0-0",
-   "m": "Norwich v Wrexham"
+   "m": "Norwich v Wrexham",
+   "void": 1
   },
   "Ghqm5vWh@0-1": {
    "ok": null,
@@ -1519,6 +1520,13 @@
    "main": 1,
    "sc": "0-0",
    "m": "Elgin City v Annan"
+  },
+  "A7J6heRj@1-1:A": {
+   "ok": false,
+   "ts": 1796487894.5958333,
+   "main": 1,
+   "sc": "1-1",
+   "m": "Aalesund v Bodo/Glimt"
   }
  },
  "digest_day": "2026-12-05"
