@@ -1,9 +1,5 @@
 {
  "alerts": {
-  "lhp4L2mAH": {
-   "ok": null,
-   "ts": 1796233845.0367243
-  },
   "pbj4IIlKH": {
    "ok": null,
    "ts": 1796235045.6587563
@@ -1613,6 +1609,12 @@
    "main": 1,
    "sc": "0-0",
    "m": "Ammanford v Flint"
+  },
+  "zcW5NghUhu25′": {
+   "hu": 1,
+   "ts": 1796493097.1194346,
+   "sc": "0-0",
+   "m": "St. Mirren v Hearts"
   }
  },
  "digest_day": "2026-12-05"
