@@ -1171,7 +1171,21 @@
    "hu": 1,
    "ts": 1796480547.5234056,
    "sc": "0-0",
-   "m": "Modena v Arezzo"
+   "m": "Modena v Arezzo",
+   "void": 1
+  },
+  "rmPJGNc5huHT": {
+   "hu": 1,
+   "ts": 1796480776.8736777,
+   "sc": "1-0",
+   "m": "Valenciennes v Villefranche"
+  },
+  "nHkb8TH8@1-0": {
+   "ok": null,
+   "ts": 1796480799.8071198,
+   "main": 1,
+   "sc": "1-0",
+   "m": "Spakenburg v Hardenberg"
   }
  },
  "digest_day": "2026-12-05"
