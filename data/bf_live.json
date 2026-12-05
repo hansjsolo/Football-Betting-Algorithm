@@ -1,46 +1,46 @@
 {
- "ts": "2026-12-05T21:12:50+00:00",
+ "ts": "2026-12-05T21:13:50+00:00",
  "prices": {
   "WI4KAO1E": {
    "match": "Lens v Le Havre",
    "fav": "Lens",
-   "fav_back": 5.4,
-   "home": 5.4,
-   "away": 2.06,
+   "fav_back": 5.6,
+   "home": 5.6,
+   "away": 2.04,
    "draw": 2.96,
-   "matched": 303793
+   "matched": 305833
   },
   "4CWFnCFO": {
    "match": "Paris FC v Le Mans",
    "fav": "Paris FC",
-   "fav_back": 2.2,
-   "home": 2.2,
-   "away": 11.5,
-   "draw": 2.14,
-   "matched": 190068
+   "fav_back": 2.48,
+   "home": 2.48,
+   "away": 12.0,
+   "draw": 1.92,
+   "matched": 225658
   },
   "QPusO49t": {
    "match": "Napoli v Lecce",
    "fav": "Napoli",
-   "fav_back": 4.9,
-   "home": 4.9,
-   "away": 2.26,
+   "fav_back": 5.1,
+   "home": 5.1,
+   "away": 2.22,
    "draw": 2.8,
-   "matched": 781311
+   "matched": 794149
   },
   "hnrCOtv8": {
    "match": "USA W v Mexico W",
    "fav": "USA W",
-   "fav_back": 1.37,
-   "home": 1.37,
+   "fav_back": 1.38,
+   "home": 1.38,
    "away": 22.0,
-   "draw": 4.1,
-   "matched": 11056
+   "draw": 4.0,
+   "matched": 11162
   }
  },
  "sofa": {},
  "debug": {
-  "inplay_events": 34,
+  "inplay_events": 33,
   "Lens v Le Havre": {
    "closest": [
     "Lens v Le Havre",
