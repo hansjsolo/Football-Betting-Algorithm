@@ -1,9 +1,5 @@
 {
  "alerts": {
-  "251w6VVN2": {
-   "ok": false,
-   "ts": 1796228430.035363
-  },
   "AwFTMzfC1": {
    "ok": false,
    "ts": 1796231129.7336411
@@ -1488,6 +1484,19 @@
    "main": 1,
    "sc": "1-1",
    "m": "Horsham FC v Weston-super-Mare"
+  },
+  "dlppADAO@1-1": {
+   "ok": false,
+   "ts": 1796487600.559787,
+   "main": 1,
+   "sc": "1-1",
+   "m": "Farnborough v Truro"
+  },
+  "zi378ACshu25′": {
+   "hu": 1,
+   "ts": 1796487662.2081406,
+   "sc": "0-0",
+   "m": "Basaksehir v Fenerbahce"
   }
  },
  "digest_day": "2026-12-05"
