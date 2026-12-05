@@ -1,14 +1,14 @@
 {
- "ts": "2026-12-05T22:16:50+00:00",
+ "ts": "2026-12-05T22:17:50+00:00",
  "prices": {
   "YaDIsGeT": {
    "match": "La Serena v A. Italiano",
    "fav": "La Serena",
-   "fav_back": 2.34,
-   "home": 2.34,
-   "away": 5.9,
+   "fav_back": 2.28,
+   "home": 2.28,
+   "away": 6.2,
    "draw": 2.42,
-   "matched": 14230
+   "matched": 14463
   }
  },
  "sofa": {},
