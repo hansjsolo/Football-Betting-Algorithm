@@ -1,109 +1,12 @@
 {
- "ts": "2026-12-05T11:39:31+00:00",
- "prices": {
-  "dbm8v5Il": {
-   "match": "Politehnica UTM v Milsami",
-   "fav": "Milsami",
-   "fav_back": 1.08,
-   "home": 1.29,
-   "away": 1.08,
-   "draw": 2.12,
-   "matched": 1539
-  }
- },
- "sofa": {
-  "ImYziC8m": {
-   "Match": {
-    "Ball possession": [
-     49.0,
-     51.0
-    ]
-   }
-  },
-  "QDyqkjw0": {
-   "Match": {
-    "Ball possession": [
-     78.0,
-     22.0
-    ]
-   }
-  },
-  "8pNP9Va6": {
-   "Match": {
-    "Ball possession": [
-     44.0,
-     56.0
-    ]
-   }
-  },
-  "OSVxkLqQ": {
-   "Match": {
-    "Ball possession": [
-     46.0,
-     54.0
-    ]
-   }
-  },
-  "nZEAl6A7": {
-   "Match": {
-    "Ball possession": [
-     54.0,
-     46.0
-    ]
-   }
-  },
-  "AHBfuvMt": {
-   "Match": {
-    "Ball possession": [
-     40.0,
-     60.0
-    ]
-   }
-  },
-  "CxAu86gU": {
-   "Match": {
-    "Ball possession": [
-     35.0,
-     65.0
-    ]
-   }
-  },
-  "6sGxhKDl": {
-   "Match": {
-    "Ball possession": [
-     56.0,
-     44.0
-    ]
-   }
-  }
- },
+ "ts": "2026-12-05T11:40:30+00:00",
+ "prices": {},
+ "sofa": {},
  "debug": {
   "inplay_events": 28,
-  "sofa:Palermo U19 v Ascoli U19": {
-   "sofa_status": 200,
-   "event": 16827441,
-   "match_score": 1.0
-  },
-  "sofa:Perugia U19 v Cosenza U19": {
-   "sofa_status": 200,
-   "event": 16827445,
-   "match_score": 1.0
-  },
-  "Politehnica UTM v Milsami": {
-   "closest": [
-    "FC Politehnica UTM v FC Milsami",
-    1.0
-   ],
-   "priced": true
-  },
   "sofa:Manila Digger v Philippine Army": {
    "sofa_status": 404,
    "event": 17053319
-  },
-  "sofa:Famalicao U19 v FC Porto U19": {
-   "sofa_status": 200,
-   "event": 17049026,
-   "match_score": 0.97
   },
   "sofa:Anse Reunion v La Passe": {
    "sofa_status": 200,
@@ -114,11 +17,6 @@
    "sofa_status": 200,
    "match_score": 0.65
   },
-  "sofa:Guarnizo v Escobedo": {
-   "sofa_status": 200,
-   "event": 16776817,
-   "match_score": 0.74
-  },
   "sofa:Derio v Alaves C": {
    "sofa_status": 200,
    "event": 16777133,
@@ -127,11 +25,6 @@
   "sofa:San Ignacio v Touring KE": {
    "sofa_status": 404,
    "event": 16777128
-  },
-  "sofa:Durango v Sodupe": {
-   "sofa_status": 200,
-   "event": 16777132,
-   "match_score": 0.79
   },
   "sofa:Pasaia v Amurrio Club": {
    "sofa_status": 200,
@@ -142,11 +35,6 @@
    "sofa_status": 200,
    "event": 17367272,
    "match_score": 0.73
-  },
-  "sofa:Soneja v Roda": {
-   "sofa_status": 200,
-   "event": 17367262,
-   "match_score": 1.0
   },
   "sofa:Trival Valderas v Mexico FC": {
    "sofa_status": 200,
@@ -161,16 +49,6 @@
   "sofa:Tomares UD v Dos Hermanas": {
    "sofa_status": 404,
    "event": 17365883
-  },
-  "sofa:Cenicero v Anguiano": {
-   "sofa_status": 200,
-   "event": 16778058,
-   "match_score": 1.0
-  },
-  "sofa:Beyoglu Yeni Carsi v Fethiyespor": {
-   "sofa_status": 200,
-   "event": 16525379,
-   "match_score": 0.9
   },
   "sofa:Azerbaijan W v Saudi Arabia W": {
    "sofa_status": 404,
