@@ -1,23 +1,32 @@
 {
- "ts": "2026-12-05T20:28:06+00:00",
+ "ts": "2026-12-05T20:28:50+00:00",
  "prices": {
+  "WdJS2TMr": {
+   "match": "Universitario de Vinto v Oriente Petrolero",
+   "fav": "Universitario de Vinto",
+   "fav_back": 1.93,
+   "home": 1.93,
+   "away": 5.3,
+   "draw": 3.3,
+   "matched": 6753
+  },
   "4CWFnCFO": {
    "match": "Paris FC v Le Mans",
    "fav": "Paris FC",
-   "fav_back": 1.66,
-   "home": 1.66,
-   "away": 8.6,
-   "draw": 3.5,
-   "matched": 106252
+   "fav_back": 1.7,
+   "home": 1.7,
+   "away": 8.4,
+   "draw": 3.4,
+   "matched": 111531
   },
   "QPusO49t": {
    "match": "Napoli v Lecce",
    "fav": "Napoli",
-   "fav_back": 2.06,
-   "home": 2.06,
-   "away": 4.2,
-   "draw": 3.45,
-   "matched": 560270
+   "fav_back": 2.22,
+   "home": 2.22,
+   "away": 3.95,
+   "draw": 3.3,
+   "matched": 568825
   }
  },
  "sofa": {},
@@ -28,7 +37,7 @@
     "Universitario de Vinto v Oriente Petrolero",
     1.0
    ],
-   "priced": false
+   "priced": true
   },
   "sofa:San Juan FC v Mineros Potosi": {
    "sofa_status": 200,
