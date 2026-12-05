@@ -1,50 +1,151 @@
 {
- "ts": "2026-12-05T11:32:33+00:00",
+ "ts": "2026-12-05T11:33:31+00:00",
  "prices": {
   "EoO1g2TO": {
    "match": "Gia Lai v Truong Tuoi Dong Nai",
    "fav": "Gia Lai",
-   "fav_back": 48.0,
-   "home": 48.0,
-   "away": 1.1,
-   "draw": 11.0,
-   "matched": 8450
+   "fav_back": 36.0,
+   "home": 36.0,
+   "away": 1.13,
+   "draw": 9.6,
+   "matched": 8322
   }
  },
- "sofa": {},
+ "sofa": {
+  "ImYziC8m": {
+   "Match": {
+    "Ball possession": [
+     48.0,
+     52.0
+    ]
+   }
+  },
+  "QDyqkjw0": {
+   "Match": {
+    "Ball possession": [
+     77.0,
+     23.0
+    ]
+   }
+  },
+  "8pNP9Va6": {
+   "Match": {
+    "Ball possession": [
+     42.0,
+     58.0
+    ]
+   }
+  },
+  "OSVxkLqQ": {
+   "Match": {
+    "Ball possession": [
+     46.0,
+     54.0
+    ]
+   }
+  },
+  "nZEAl6A7": {
+   "Match": {
+    "Ball possession": [
+     51.0,
+     49.0
+    ]
+   }
+  },
+  "AHBfuvMt": {
+   "Match": {
+    "Ball possession": [
+     40.0,
+     60.0
+    ]
+   }
+  },
+  "CxAu86gU": {
+   "Match": {
+    "Ball possession": [
+     36.0,
+     64.0
+    ]
+   }
+  },
+  "jmVaWYM0": {
+   "Match": {
+    "Ball possession": [
+     48.0,
+     52.0
+    ]
+   }
+  },
+  "297uvQO9": {
+   "Match": {
+    "Ball possession": [
+     44.0,
+     56.0
+    ]
+   }
+  },
+  "6uZCLH8r": {
+   "Match": {
+    "Ball possession": [
+     56.0,
+     44.0
+    ]
+   }
+  },
+  "6sGxhKDl": {
+   "Match": {
+    "Ball possession": [
+     56.0,
+     44.0
+    ]
+   }
+  },
+  "Iu0TpwOM": {
+   "Match": {
+    "Ball possession": [
+     57.0,
+     43.0
+    ]
+   }
+  }
+ },
  "debug": {
-  "inplay_events": 27,
+  "inplay_events": 28,
   "sofa:Como U20 v Lazio U20": {
-   "sofa_status": 403,
-   "match_score": 0.0
+   "sofa_status": 404,
+   "event": 16411733
   },
   "sofa:Latina U19 v Pisa U19": {
-   "sofa_status": 403,
-   "match_score": 0.0
+   "sofa_status": 404,
+   "event": 16827442
   },
   "sofa:Palermo U19 v Ascoli U19": {
-   "sofa_status": 403,
-   "match_score": 0.0
+   "sofa_status": 200,
+   "event": 16827441,
+   "match_score": 1.0
   },
   "sofa:Perugia U19 v Cosenza U19": {
-   "sofa_status": 403,
-   "match_score": 0.0
+   "sofa_status": 200,
+   "event": 16827445,
+   "match_score": 1.0
   },
   "sofa:Manila Digger v Philippine Army": {
-   "sofa_status": 403,
-   "match_score": 0.0
+   "sofa_status": 404,
+   "event": 17053319
   },
   "sofa:Famalicao U19 v FC Porto U19": {
-   "sofa_status": 403,
-   "match_score": 0.0
+   "sofa_status": 200,
+   "event": 17049026,
+   "match_score": 0.97
   },
   "sofa:Anse Reunion v La Passe": {
-   "sofa_status": 403,
-   "match_score": 0.0
+   "sofa_status": 200,
+   "event": 17416651,
+   "match_score": 0.98
   },
   "sofa:Polokwane U23 v Kaizer Chiefs U23": {
-   "sofa_status": 403,
-   "match_score": 0.0
+   "sofa_status": 200,
+   "match_score": 0.65
   },
   "Naxara v Calamocha": {
    "closest": [
@@ -54,72 +155,86 @@
    "priced": false
   },
   "sofa:Guarnizo v Escobedo": {
-   "sofa_status": 403,
-   "match_score": 0.0
+   "sofa_status": 200,
+   "event": 16776817,
+   "match_score": 0.74
   },
   "sofa:Derio v Alaves C": {
-   "sofa_status": 403,
-   "match_score": 0.0
+   "sofa_status": 200,
+   "event": 16777133,
+   "match_score": 0.78
   },
   "sofa:San Ignacio v Touring KE": {
-   "sofa_status": 403,
-   "match_score": 0.0
+   "sofa_status": 404,
+   "event": 16777128
   },
   "sofa:Durango v Sodupe": {
-   "sofa_status": 403,
-   "match_score": 0.0
+   "sofa_status": 200,
+   "event": 16777132,
+   "match_score": 0.79
   },
   "sofa:Pasaia v Amurrio Club": {
-   "sofa_status": 403,
-   "match_score": 0.0
+   "sofa_status": 200,
+   "event": 16777135,
+   "match_score": 0.9
   },
   "sofa:Vall de Uxo v Levante B": {
-   "sofa_status": 403,
-   "match_score": 0.0
+   "sofa_status": 200,
+   "event": 17367272,
+   "match_score": 0.73
   },
   "sofa:Soneja v Roda": {
-   "sofa_status": 403,
-   "match_score": 0.0
+   "sofa_status": 200,
+   "event": 17367262,
+   "match_score": 1.0
   },
   "sofa:Trival Valderas v Mexico FC": {
-   "sofa_status": 403,
-   "match_score": 0.0
+   "sofa_status": 200,
+   "event": 17367496,
+   "match_score": 0.85
   },
   "sofa:Las Rozas v Pozuelo de Alarcon": {
-   "sofa_status": 403,
-   "match_score": 0.0
+   "sofa_status": 200,
+   "event": 17367490,
+   "match_score": 0.99
   },
   "sofa:Tomares UD v Dos Hermanas": {
-   "sofa_status": 403,
-   "match_score": 0.0
+   "sofa_status": 404,
+   "event": 17365883
   },
   "sofa:Cenicero v Anguiano": {
-   "sofa_status": 403,
-   "match_score": 0.0
+   "sofa_status": 200,
+   "event": 16778058,
+   "match_score": 1.0
   },
   "sofa:Adana Demirspor v Corluspor": {
-   "sofa_status": 403,
-   "match_score": 0.0
+   "sofa_status": 200,
+   "event": 16525091,
+   "match_score": 0.86
   },
   "sofa:Aksaray Bld. v Sanliurfaspor": {
-   "sofa_status": 403,
-   "match_score": 0.0
+   "sofa_status": 200,
+   "event": 16525085,
+   "match_score": 0.74
   },
   "sofa:Inegol Kafkas v Elazigspor": {
-   "sofa_status": 403,
-   "match_score": 0.0
+   "sofa_status": 200,
+   "event": 16525087,
+   "match_score": 0.78
   },
   "sofa:Beyoglu Yeni Carsi v Fethiyespor": {
-   "sofa_status": 403,
-   "match_score": 0.0
+   "sofa_status": 200,
+   "event": 16525379,
+   "match_score": 0.9
   },
   "sofa:Galata v Karabuk Idmanyurdu": {
-   "sofa_status": 403,
-   "match_score": 0.0
+   "sofa_status": 200,
+   "event": 16537957,
+   "match_score": 0.97
   },
   "sofa:Kepez Bld. v Bursa Yildirimspor": {
-   "sofa_status": 403,
-   "match_score": 0.0
+   "sofa_status": 200,
+   "match_score": 0.65
   },
   "Gia Lai v Truong Tuoi Dong Nai": {
    "closest": [
@@ -129,8 +244,8 @@
    "priced": true
   },
   "sofa:Azerbaijan W v Saudi Arabia W": {
-   "sofa_status": 403,
-   "match_score": 0.0
+   "sofa_status": 404,
+   "event": 17648055
   }
  }
 }
