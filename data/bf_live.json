@@ -1,19 +1,24 @@
 {
- "ts": "2026-12-05T22:20:50+00:00",
+ "ts": "2026-12-05T22:21:50+00:00",
  "prices": {
   "YaDIsGeT": {
    "match": "La Serena v A. Italiano",
    "fav": "La Serena",
-   "fav_back": 2.78,
-   "home": 2.78,
-   "away": 1.11,
-   "draw": 1.17,
-   "matched": 14497
+   "fav_back": 2.22,
+   "home": 2.22,
+   "away": 4.3,
+   "draw": 2.14,
+   "matched": 14521
   }
  },
  "sofa": {},
  "debug": {
   "inplay_events": 13,
+  "sofa:Fluminense U20 W v Corinthians U20 W": {
+   "sofa_status": 200,
+   "event": 17682136,
+   "match_score": 0.84
+  },
   "La Serena v A. Italiano": {
    "closest": [
     "La Serena v Audax Italiano",
