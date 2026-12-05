@@ -1,17 +1,5 @@
 {
  "alerts": {
-  "0dZ8hgs02": {
-   "ok": false,
-   "ts": 1796244647.506996
-  },
-  "rRXxPyATH": {
-   "ok": false,
-   "ts": 1796244648.235967
-  },
-  "riRYod0EH": {
-   "ok": false,
-   "ts": 1796244652.3565247
-  },
   "jkUwTx7e2": {
    "ok": false,
    "ts": 1796245249.1576538
@@ -1722,6 +1710,13 @@
    "ts": 1796503410.811149,
    "sc": "1-1",
    "m": "USA W v Mexico W"
+  },
+  "QPusO49t@0-1:A": {
+   "ok": null,
+   "ts": 1796503891.0153844,
+   "main": 1,
+   "sc": "0-1",
+   "m": "Napoli v Lecce"
   }
  },
  "digest_day": "2026-12-05"
