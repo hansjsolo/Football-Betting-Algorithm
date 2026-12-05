@@ -1,6 +1,16 @@
 {
- "ts": "2026-12-05T11:25:33+00:00",
- "prices": {},
+ "ts": "2026-12-05T11:26:33+00:00",
+ "prices": {
+  "EoO1g2TO": {
+   "match": "Gia Lai v Truong Tuoi Dong Nai",
+   "fav": "Gia Lai",
+   "fav_back": 5.4,
+   "home": 5.4,
+   "away": 1.01,
+   "draw": 3.0,
+   "matched": 6528
+  }
+ },
  "sofa": {},
  "debug": {
   "inplay_events": 27,
@@ -13,6 +23,14 @@
    "match_score": 0.0
   },
   "sofa:Latina U19 v Pisa U19": {
+   "sofa_status": 403,
+   "match_score": 0.0
+  },
+  "sofa:Perugia U19 v Cosenza U19": {
+   "sofa_status": 403,
+   "match_score": 0.0
+  },
+  "sofa:Famalicao U19 v FC Porto U19": {
    "sofa_status": 403,
    "match_score": 0.0
   },
@@ -40,6 +58,14 @@
    "match_score": 0.0
   },
   "sofa:San Ignacio v Touring KE": {
+   "sofa_status": 403,
+   "match_score": 0.0
+  },
+  "sofa:Durango v Sodupe": {
+   "sofa_status": 403,
+   "match_score": 0.0
+  },
+  "sofa:Pasaia v Amurrio Club": {
    "sofa_status": 403,
    "match_score": 0.0
   },
@@ -80,6 +106,17 @@
    "match_score": 0.0
   },
   "sofa:Kepez Bld. v Bursa Yildirimspor": {
+   "sofa_status": 403,
+   "match_score": 0.0
+  },
+  "Gia Lai v Truong Tuoi Dong Nai": {
+   "closest": [
+    "Hoang Anh Gia Lai v Truong Tuoi Dong Nai",
+    0.79
+   ],
+   "priced": true
+  },
+  "sofa:Azerbaijan W v Saudi Arabia W": {
    "sofa_status": 403,
    "match_score": 0.0
   }
