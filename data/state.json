@@ -1059,13 +1059,22 @@
    "hu": 1,
    "ts": 1796478139.2104056,
    "sc": "0-4",
-   "m": "Wurzburger Kickers v Viktoria Koln"
+   "m": "Wurzburger Kickers v Viktoria Koln",
+   "void": 1
   },
   "hS9C7LMchuHT": {
    "hu": 1,
    "ts": 1796478277.546755,
    "sc": "5-0",
-   "m": "Denmark W v Zambia W"
+   "m": "Denmark W v Zambia W",
+   "void": 1
+  },
+  "nscptuLQ@0-1": {
+   "ok": null,
+   "ts": 1796478391.9243503,
+   "main": 1,
+   "sc": "0-1",
+   "m": "Steaua Bucuresti v Unirea Slobozia"
   }
  },
  "digest_day": "2026-12-05"
