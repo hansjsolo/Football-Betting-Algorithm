@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-05T11:48:31+00:00",
+ "ts": "2026-12-05T11:49:31+00:00",
  "prices": {},
  "sofa": {
   "ImYziC8m": {
@@ -21,8 +21,8 @@
   "8pNP9Va6": {
    "Match": {
     "Ball possession": [
-     43.0,
-     57.0
+     42.0,
+     58.0
     ]
    }
   },
@@ -45,8 +45,8 @@
   "AHBfuvMt": {
    "Match": {
     "Ball possession": [
-     42.0,
-     58.0
+     43.0,
+     57.0
     ]
    }
   },
@@ -60,7 +60,7 @@
   }
  },
  "debug": {
-  "inplay_events": 28,
+  "inplay_events": 29,
   "sofa:Palermo U19 v Ascoli U19": {
    "sofa_status": 200,
    "event": 16827441,
