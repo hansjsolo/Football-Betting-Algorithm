@@ -1581,15 +1581,15 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-05T11:02+00:00,jerrclQk,Iberia 1999 v Rustavi,GEORGIA: Crystalbet Erovnuli Liga,C,3,level/behind,31,0-0,home,1.91,2.25,5-2,2-0,,64,0-3,-3,0
 2026-12-05T11:04+00:00,jerrclQk,Iberia 1999 v Rustavi,GEORGIA: Crystalbet Erovnuli Liga,C,3,level/behind,33,0-0,home,1.91,2.25,5-2,2-0,,65,0-3,-3,0
 2026-12-05T11:06+00:00,jerrclQk,Iberia 1999 v Rustavi,GEORGIA: Crystalbet Erovnuli Liga,C,3,level/behind,35,0-0,home,1.91,2.25,5-2,2-0,,65,0-3,-3,0
-2026-12-05T11:20+00:00,O6hCtF8C,Naxara v Calamocha,SPAIN: Segunda RFEF - Group 2,C,4,level/behind,21,0-0,home,1.78,1.7,5-1,2-0,,68,,,
-2026-12-05T11:22+00:00,O6hCtF8C,Naxara v Calamocha,SPAIN: Segunda RFEF - Group 2,C,3,level/behind,23,0-0,home,1.78,1.7,5-2,2-0,,64,,,
+2026-12-05T11:20+00:00,O6hCtF8C,Naxara v Calamocha,SPAIN: Segunda RFEF - Group 2,C,4,level/behind,21,0-0,home,1.78,1.7,5-1,2-0,,68,0-0,0,0
+2026-12-05T11:22+00:00,O6hCtF8C,Naxara v Calamocha,SPAIN: Segunda RFEF - Group 2,C,3,level/behind,23,0-0,home,1.78,1.7,5-2,2-0,,64,0-0,0,0
 2026-12-05T11:22+00:00,EoO1g2TO,Gia Lai v Truong Tuoi Dong Nai,VIETNAM: V.League 1,C,3,level/behind,62,0-1,home,1.83,1.85,8-4,3-2,,60,0-2,-1,0
-2026-12-05T11:24+00:00,O6hCtF8C,Naxara v Calamocha,SPAIN: Segunda RFEF - Group 2,C,3,level/behind,25,0-0,home,1.78,1.7,5-2,2-0,,65,,,
+2026-12-05T11:24+00:00,O6hCtF8C,Naxara v Calamocha,SPAIN: Segunda RFEF - Group 2,C,3,level/behind,25,0-0,home,1.78,1.7,5-2,2-0,,65,0-0,0,0
 2026-12-05T11:24+00:00,EoO1g2TO,Gia Lai v Truong Tuoi Dong Nai,VIETNAM: V.League 1,C,3,level/behind,65,0-1,home,1.83,1.85,8-4,3-2,,60,0-2,-1,0
 2026-12-05T11:26+00:00,dbm8v5Il,Politehnica UTM v Milsami,MOLDOVA: Super Liga,C,4,level/behind,26,0-0,away,1.96,1.91,5-2,4-1,,64,,,
-2026-12-05T11:26+00:00,O6hCtF8C,Naxara v Calamocha,SPAIN: Segunda RFEF - Group 2,C,3,level/behind,27,0-0,home,1.78,1.7,5-2,2-0,,65,,,
+2026-12-05T11:26+00:00,O6hCtF8C,Naxara v Calamocha,SPAIN: Segunda RFEF - Group 2,C,3,level/behind,27,0-0,home,1.78,1.7,5-2,2-0,,65,0-0,0,0
 2026-12-05T11:26+00:00,EoO1g2TO,Gia Lai v Truong Tuoi Dong Nai,VIETNAM: V.League 1,C,3,level/behind,67,0-1,home,1.83,1.85,8-4,3-2,,59,0-2,-1,0
-2026-12-05T11:28+00:00,O6hCtF8C,Naxara v Calamocha,SPAIN: Segunda RFEF - Group 2,C,3,level/behind,29,0-0,home,1.78,1.7,5-2,2-0,,64,,,
+2026-12-05T11:28+00:00,O6hCtF8C,Naxara v Calamocha,SPAIN: Segunda RFEF - Group 2,C,3,level/behind,29,0-0,home,1.78,1.7,5-2,2-0,,64,0-0,0,0
 2026-12-05T11:28+00:00,EoO1g2TO,Gia Lai v Truong Tuoi Dong Nai,VIETNAM: V.League 1,C,3,level/behind,69,0-1,home,1.83,1.85,8-4,3-2,,59,0-2,-1,0
 2026-12-05T11:30+00:00,dbm8v5Il,Politehnica UTM v Milsami,MOLDOVA: Super Liga,B,5,level/behind,30,0-0,away,1.96,1.91,6-2,4-1,,61,,,
 2026-12-05T11:32+00:00,dbm8v5Il,Politehnica UTM v Milsami,MOLDOVA: Super Liga,B,5,level/behind,32,0-0,away,1.96,1.91,6-2,4-1,,61,,,
@@ -1629,3 +1629,5 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-05T12:46+00:00,przV0SfS,Java United v PSIM Yogyakarta,INDONESIA: Super League,C,4,level/behind,45,0-0,home,1.6,1.57,7-2,1-0,,55,,,
 2026-12-05T12:46+00:00,2ggT2vfp,Mahasarakham v Police Tero,THAILAND: Thai League 2,C,2,level/behind,58,0-0,home,1.6,1.62,7-3,2-2,,67,,,
 2026-12-05T12:48+00:00,przV0SfS,Java United v PSIM Yogyakarta,INDONESIA: Super League,C,4,level/behind,45,0-0,home,1.6,1.57,7-2,1-0,,54,,,
+2026-12-05T12:50+00:00,przV0SfS,Java United v PSIM Yogyakarta,INDONESIA: Super League,C,4,level/behind,HT,0-0,home,1.6,1.57,7-2,1-0,,54,,,
+2026-12-05T12:50+00:00,2ggT2vfp,Mahasarakham v Police Tero,THAILAND: Thai League 2,C,2,level/behind,62,0-0,home,1.6,1.62,8-4,2-2,,67,,,
