@@ -1514,13 +1514,13 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-05T06:21+00:00,W64e2pOO,Jeju SK v Bucheon FC 1995,SOUTH KOREA: K League 1 - Relegation Group,C,4,BATTERING,65,2-0,home,1.75,1.65,11-2,5-0,,58,3-0,1,1
 2026-12-05T06:23+00:00,W64e2pOO,Jeju SK v Bucheon FC 1995,SOUTH KOREA: K League 1 - Relegation Group,C,4,BATTERING,67,2-0,home,1.75,1.65,12-2,6-0,,58,3-0,1,1
 2026-12-05T06:25+00:00,W64e2pOO,Jeju SK v Bucheon FC 1995,SOUTH KOREA: K League 1 - Relegation Group,C,4,BATTERING,69,3-0,home,1.75,1.65,12-2,6-0,,58,3-0,0,0
-2026-12-05T06:36+00:00,SE5uFWm1,Cerezo Osaka v Mito,JAPAN: J1 League,C,3,level/behind,34,0-0,home,1.78,1.9,5-2,0-0,0.22-0.05,68,,,
-2026-12-05T06:38+00:00,SE5uFWm1,Cerezo Osaka v Mito,JAPAN: J1 League,C,3,level/behind,36,0-0,home,1.78,1.9,5-2,0-0,0.22-0.05,70,,,
-2026-12-05T06:40+00:00,SE5uFWm1,Cerezo Osaka v Mito,JAPAN: J1 League,C,4,level/behind,38,0-0,home,1.78,1.9,6-2,0-0,0.22-0.05,71,,,
-2026-12-05T06:42+00:00,SE5uFWm1,Cerezo Osaka v Mito,JAPAN: J1 League,C,4,level/behind,40,0-0,home,1.78,1.9,7-2,0-0,0.32-0.05,72,,,
-2026-12-05T06:44+00:00,SE5uFWm1,Cerezo Osaka v Mito,JAPAN: J1 League,C,4,level/behind,42,0-0,home,1.78,1.9,8-2,0-0,0.32-0.05,71,,,
-2026-12-05T06:46+00:00,SE5uFWm1,Cerezo Osaka v Mito,JAPAN: J1 League,C,4,level/behind,44,0-0,home,1.78,1.9,8-2,0-0,0.34-0.05,70,,,
-2026-12-05T06:49+00:00,SE5uFWm1,Cerezo Osaka v Mito,JAPAN: J1 League,C,4,level/behind,45,0-0,home,1.78,1.9,8-2,0-0,0.34-0.05,70,,,
-2026-12-05T07:25+00:00,SE5uFWm1,Cerezo Osaka v Mito,JAPAN: J1 League,C,2,level/behind,64,0-1,home,1.78,1.9,10-5,2-2,0.42-0.86,66,,,
-2026-12-05T07:26+00:00,SE5uFWm1,Cerezo Osaka v Mito,JAPAN: J1 League,C,2,level/behind,66,0-1,home,1.78,1.9,10-5,2-2,0.56-0.86,66,,,
-2026-12-05T07:30+00:00,SE5uFWm1,Cerezo Osaka v Mito,JAPAN: J1 League,C,2,level/behind,70,0-1,home,1.78,1.9,11-6,2-2,0.56-0.86,67,,,
+2026-12-05T06:36+00:00,SE5uFWm1,Cerezo Osaka v Mito,JAPAN: J1 League,C,3,level/behind,34,0-0,home,1.78,1.9,5-2,0-0,0.22-0.05,68,1-1,0,0
+2026-12-05T06:38+00:00,SE5uFWm1,Cerezo Osaka v Mito,JAPAN: J1 League,C,3,level/behind,36,0-0,home,1.78,1.9,5-2,0-0,0.22-0.05,70,1-1,0,0
+2026-12-05T06:40+00:00,SE5uFWm1,Cerezo Osaka v Mito,JAPAN: J1 League,C,4,level/behind,38,0-0,home,1.78,1.9,6-2,0-0,0.22-0.05,71,1-1,0,0
+2026-12-05T06:42+00:00,SE5uFWm1,Cerezo Osaka v Mito,JAPAN: J1 League,C,4,level/behind,40,0-0,home,1.78,1.9,7-2,0-0,0.32-0.05,72,1-1,0,0
+2026-12-05T06:44+00:00,SE5uFWm1,Cerezo Osaka v Mito,JAPAN: J1 League,C,4,level/behind,42,0-0,home,1.78,1.9,8-2,0-0,0.32-0.05,71,1-1,0,0
+2026-12-05T06:46+00:00,SE5uFWm1,Cerezo Osaka v Mito,JAPAN: J1 League,C,4,level/behind,44,0-0,home,1.78,1.9,8-2,0-0,0.34-0.05,70,1-1,0,0
+2026-12-05T06:49+00:00,SE5uFWm1,Cerezo Osaka v Mito,JAPAN: J1 League,C,4,level/behind,45,0-0,home,1.78,1.9,8-2,0-0,0.34-0.05,70,1-1,0,0
+2026-12-05T07:25+00:00,SE5uFWm1,Cerezo Osaka v Mito,JAPAN: J1 League,C,2,level/behind,64,0-1,home,1.78,1.9,10-5,2-2,0.42-0.86,66,1-1,1,1
+2026-12-05T07:26+00:00,SE5uFWm1,Cerezo Osaka v Mito,JAPAN: J1 League,C,2,level/behind,66,0-1,home,1.78,1.9,10-5,2-2,0.56-0.86,66,1-1,1,1
+2026-12-05T07:30+00:00,SE5uFWm1,Cerezo Osaka v Mito,JAPAN: J1 League,C,2,level/behind,70,0-1,home,1.78,1.9,11-6,2-2,0.56-0.86,67,1-1,1,1
