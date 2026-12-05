@@ -1,7 +1,76 @@
 {
- "ts": "2026-12-05T11:18:29+00:00",
+ "ts": "2026-12-05T11:19:33+00:00",
  "prices": {},
+ "sofa": {},
  "debug": {
-  "inplay_events": 27
+  "inplay_events": 27,
+  "sofa:Como U20 v Lazio U20": {
+   "sofa_status": 403,
+   "match_score": 0.0
+  },
+  "sofa:Frosinone U19 v Spezia U19": {
+   "sofa_status": 403,
+   "match_score": 0.0
+  },
+  "sofa:Latina U19 v Pisa U19": {
+   "sofa_status": 403,
+   "match_score": 0.0
+  },
+  "sofa:Anse Reunion v La Passe": {
+   "sofa_status": 403,
+   "match_score": 0.0
+  },
+  "sofa:Polokwane U23 v Kaizer Chiefs U23": {
+   "sofa_status": 403,
+   "match_score": 0.0
+  },
+  "sofa:Guarnizo v Escobedo": {
+   "sofa_status": 403,
+   "match_score": 0.0
+  },
+  "sofa:Derio v Alaves C": {
+   "sofa_status": 403,
+   "match_score": 0.0
+  },
+  "sofa:San Ignacio v Touring KE": {
+   "sofa_status": 403,
+   "match_score": 0.0
+  },
+  "sofa:Vall de Uxo v Levante B": {
+   "sofa_status": 403,
+   "match_score": 0.0
+  },
+  "sofa:Soneja v Roda": {
+   "sofa_status": 403,
+   "match_score": 0.0
+  },
+  "sofa:Trival Valderas v Mexico FC": {
+   "sofa_status": 403,
+   "match_score": 0.0
+  },
+  "sofa:Adana Demirspor v Corluspor": {
+   "sofa_status": 403,
+   "match_score": 0.0
+  },
+  "sofa:Aksaray Bld. v Sanliurfaspor": {
+   "sofa_status": 403,
+   "match_score": 0.0
+  },
+  "sofa:Inegol Kafkas v Elazigspor": {
+   "sofa_status": 403,
+   "match_score": 0.0
+  },
+  "sofa:Beyoglu Yeni Carsi v Fethiyespor": {
+   "sofa_status": 403,
+   "match_score": 0.0
+  },
+  "sofa:Galata v Karabuk Idmanyurdu": {
+   "sofa_status": 403,
+   "match_score": 0.0
+  },
+  "sofa:Kepez Bld. v Bursa Yildirimspor": {
+   "sofa_status": 403,
+   "match_score": 0.0
+  }
  }
 }
