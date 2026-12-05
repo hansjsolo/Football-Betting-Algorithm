@@ -1,19 +1,19 @@
 {
- "ts": "2026-12-05T21:32:50+00:00",
+ "ts": "2026-12-05T21:33:50+00:00",
  "prices": {
   "hnrCOtv8": {
    "match": "USA W v Mexico W",
    "fav": "USA W",
-   "fav_back": 1.01,
-   "home": 1.01,
-   "away": 1.01,
-   "draw": 1.1,
-   "matched": 13253
+   "fav_back": 1.07,
+   "home": 1.07,
+   "away": 29.0,
+   "draw": 10.5,
+   "matched": 13319
   }
  },
  "sofa": {},
  "debug": {
-  "inplay_events": 28,
+  "inplay_events": 30,
   "USA W v Mexico W": {
    "closest": [
     "USA (W) v Mexico (W)",
