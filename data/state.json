@@ -1249,7 +1249,8 @@
    "ts": 1796483665.2057893,
    "main": 1,
    "sc": "1-0",
-   "m": "Faetano v Tre Penne"
+   "m": "Faetano v Tre Penne",
+   "void": 1
   },
   "EJ5UI6dJ@2-2": {
    "ok": true,
@@ -1271,7 +1272,8 @@
    "ts": 1796483922.5907109,
    "main": 1,
    "sc": "1-1",
-   "m": "Inter Kashi v Mohun Bagan"
+   "m": "Inter Kashi v Mohun Bagan",
+   "void": 1
   },
   "0xTZUJgthu25′": {
    "hu": 1,
@@ -1283,14 +1285,16 @@
    "hu": 1,
    "ts": 1796484133.755553,
    "sc": "0-0",
-   "m": "Bournemouth v Hull"
+   "m": "Bournemouth v Hull",
+   "void": 1
   },
   "Qg1JI3Hd@0-0": {
    "ok": false,
    "ts": 1796484263.4624932,
    "main": 1,
    "sc": "0-0",
-   "m": "Bournemouth v Hull"
+   "m": "Bournemouth v Hull",
+   "void": 1
   },
   "KQN1SfQhhu25′": {
    "hu": 1,
@@ -1317,13 +1321,15 @@
    "ts": 1796484598.4570544,
    "main": 1,
    "sc": "0-0",
-   "m": "Grimsby v Oldham"
+   "m": "Grimsby v Oldham",
+   "void": 1
   },
   "boC5L9kfhu55′": {
    "hu": 1,
    "ts": 1796484606.940083,
    "sc": "0-0",
-   "m": "Al Shabab v Al Kuwait"
+   "m": "Al Shabab v Al Kuwait",
+   "void": 1
   },
   "fsg667nL@0-0": {
    "ok": true,
@@ -1331,6 +1337,13 @@
    "main": 1,
    "sc": "0-0",
    "m": "AFC v Quick Boys"
+  },
+  "Y9mJJfpQ@0-0": {
+   "ok": true,
+   "ts": 1796484787.4447105,
+   "main": 1,
+   "sc": "0-0",
+   "m": "Stenhousemuir v Ayr"
   }
  },
  "digest_day": "2026-12-05"
