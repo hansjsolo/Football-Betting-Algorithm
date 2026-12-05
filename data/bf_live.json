@@ -1,14 +1,14 @@
 {
- "ts": "2026-12-05T11:29:33+00:00",
+ "ts": "2026-12-05T11:30:33+00:00",
  "prices": {
   "EoO1g2TO": {
    "match": "Gia Lai v Truong Tuoi Dong Nai",
    "fav": "Gia Lai",
-   "fav_back": 5.5,
-   "home": 5.5,
-   "away": 1.55,
-   "draw": 1.15,
-   "matched": 7056
+   "fav_back": 7.2,
+   "home": 7.2,
+   "away": 1.72,
+   "draw": 3.25,
+   "matched": 7058
   }
  },
  "sofa": {},
