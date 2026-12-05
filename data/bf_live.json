@@ -1,14 +1,14 @@
 {
- "ts": "2026-12-05T12:25:31+00:00",
+ "ts": "2026-12-05T12:26:30+00:00",
  "prices": {
   "S0WspDPq": {
    "match": "Bangkok Utd v Pattani",
    "fav": "Bangkok Utd",
    "fav_back": 1.24,
    "home": 1.24,
-   "away": 18.5,
+   "away": 17.5,
    "draw": 6.6,
-   "matched": 3190
+   "matched": 3548
   }
  },
  "sofa": {
@@ -23,8 +23,8 @@
   "QDyqkjw0": {
    "Match": {
     "Ball possession": [
-     73.0,
-     27.0
+     72.0,
+     28.0
     ]
    }
   },
@@ -39,8 +39,8 @@
   "nZEAl6A7": {
    "Match": {
     "Ball possession": [
-     53.0,
-     47.0
+     55.0,
+     45.0
     ]
    }
   },
@@ -55,8 +55,8 @@
   "COQkozEL": {
    "Match": {
     "Ball possession": [
-     43.0,
-     57.0
+     44.0,
+     56.0
     ]
    }
   }
