@@ -1657,11 +1657,11 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-05T13:20+00:00,n1T55bwe,Maccabi Tel Aviv v Ironi Tiberias,ISRAEL: Ligat ha'Al,A,7,level/behind,20,0-0,home,1.08,1.13,10-5,4-1,1.07-0.28,59,,,
 2026-12-05T13:20+00:00,dWUaZeWs,Gudja v Attard,MALTA: Challenge League,C,3,level/behind,22,0-0,away,1.75,1.8,7-3,1-0,,58,,,
 2026-12-05T13:22+00:00,2eKoKFQp,Kaiserslautern v Greuther Furth,GERMANY: 2. Bundesliga,C,2,level/behind,62,1-1,home,1.75,1.85,16-11,5-5,1.39-0.93,52,3-2,1,1
-2026-12-05T13:22+00:00,4IFstROP,Stuttgart II v Grossaspach,GERMANY: 3. Liga,C,4,level/behind,23,0-0,home,2.0,2.3,5-1,2-0,,63,,,
+2026-12-05T13:22+00:00,4IFstROP,Stuttgart II v Grossaspach,GERMANY: 3. Liga,C,4,level/behind,23,0-0,home,2.0,2.3,5-1,2-0,,63,0-4,-4,0
 2026-12-05T13:22+00:00,n1T55bwe,Maccabi Tel Aviv v Ironi Tiberias,ISRAEL: Ligat ha'Al,A,7,level/behind,22,0-0,home,1.08,1.13,11-5,4-1,1.07-0.28,59,,,
 2026-12-05T13:22+00:00,dWUaZeWs,Gudja v Attard,MALTA: Challenge League,C,3,level/behind,24,0-0,away,1.75,1.8,7-3,1-0,,63,,,
 2026-12-05T13:24+00:00,2eKoKFQp,Kaiserslautern v Greuther Furth,GERMANY: 2. Bundesliga,C,3,level/behind,64,1-1,home,1.75,1.85,19-11,7-5,1.44-0.93,52,3-2,1,1
-2026-12-05T13:24+00:00,4IFstROP,Stuttgart II v Grossaspach,GERMANY: 3. Liga,C,3,level/behind,25,0-0,home,2.0,2.3,5-2,2-0,,63,,,
+2026-12-05T13:24+00:00,4IFstROP,Stuttgart II v Grossaspach,GERMANY: 3. Liga,C,3,level/behind,25,0-0,home,2.0,2.3,5-2,2-0,,63,0-4,-4,0
 2026-12-05T13:24+00:00,n1T55bwe,Maccabi Tel Aviv v Ironi Tiberias,ISRAEL: Ligat ha'Al,A,7,level/behind,24,0-0,home,1.08,1.13,12-5,4-1,1.13-0.28,60,,,
 2026-12-05T13:24+00:00,dWUaZeWs,Gudja v Attard,MALTA: Challenge League,C,3,level/behind,26,0-0,away,1.75,1.8,7-3,1-0,,64,,,
 2026-12-05T13:24+00:00,hS9C7LMc,Denmark W v Zambia W,WORLD: Friendly International Women,A,7,BATTERING,21,2-0,home,1.14,1.07,6-1,4-1,1.47-0.08,52,,,
@@ -1961,3 +1961,8 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-05T14:50+00:00,CSzQku2M,Hibernians v Hamrun,MALTA: Premier League - First stage - Top 6,C,2,level/behind,HT,1-1,away,1.6,1.8,8-4,2-2,,64,,,
 2026-12-05T14:50+00:00,nHkb8TH8,Spakenburg v Hardenberg,NETHERLANDS: Tweede Divisie,C,4,BATTERING,55,1-0,home,1.95,1.93,8-0,5-0,,63,,,
 2026-12-05T14:50+00:00,K08iwDBc,Faetano v Tre Penne,SAN MARINO: Campionato Sammarinese,C,4,level/behind,HT,0-0,away,1.07,1.08,6-3,3-1,,64,,,
+2026-12-05T14:52+00:00,rmPJGNc5,Valenciennes v Villefranche,FRANCE: Ligue 3,C,4,BATTERING,HT,1-0,home,1.73,1.67,12-2,7-0,,58,,,
+2026-12-05T14:52+00:00,OGa0CdQ6,RB Leipzig v Mainz,GERMANY: Bundesliga,C,4,level/behind,23,1-1,home,1.55,1.73,9-2,2-1,0.58-0.43,63,,,
+2026-12-05T14:52+00:00,Cx8V5qY9,Sambenedettese v Ravenna,ITALY: Serie C - Group B,A,7,level/behind,65,0-0,away,1.55,1.44,16-5,6-1,1.84-0.36,68,,,
+2026-12-05T14:52+00:00,CSzQku2M,Hibernians v Hamrun,MALTA: Premier League - First stage - Top 6,C,2,level/behind,HT,1-1,away,1.6,1.8,8-4,2-2,,64,,,
+2026-12-05T14:53+00:00,K08iwDBc,Faetano v Tre Penne,SAN MARINO: Campionato Sammarinese,C,4,level/behind,HT,0-0,away,1.07,1.08,6-3,3-1,,64,,,
