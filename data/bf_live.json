@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-05T21:02:50+00:00",
+ "ts": "2026-12-05T21:03:50+00:00",
  "prices": {
   "4CWFnCFO": {
    "match": "Paris FC v Le Mans",
@@ -8,16 +8,16 @@
    "home": 1.92,
    "away": 10.5,
    "draw": 2.58,
-   "matched": 163680
+   "matched": 163682
   },
   "QPusO49t": {
    "match": "Napoli v Lecce",
    "fav": "Napoli",
-   "fav_back": 2.86,
-   "home": 2.86,
-   "away": 3.3,
+   "fav_back": 2.94,
+   "home": 2.94,
+   "away": 3.15,
    "draw": 2.86,
-   "matched": 702762
+   "matched": 705350
   },
   "hnrCOtv8": {
    "match": "USA W v Mexico W",
@@ -26,12 +26,12 @@
    "home": 1.33,
    "away": 21.0,
    "draw": 4.6,
-   "matched": 10710
+   "matched": 10720
   }
  },
  "sofa": {},
  "debug": {
-  "inplay_events": 28,
+  "inplay_events": 31,
   "Paris FC v Le Mans": {
    "closest": [
     "Paris FC v Le Mans",
