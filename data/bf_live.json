@@ -1,23 +1,23 @@
 {
- "ts": "2026-12-05T20:28:50+00:00",
+ "ts": "2026-12-05T20:29:50+00:00",
  "prices": {
   "WdJS2TMr": {
    "match": "Universitario de Vinto v Oriente Petrolero",
    "fav": "Universitario de Vinto",
-   "fav_back": 1.93,
-   "home": 1.93,
+   "fav_back": 1.94,
+   "home": 1.94,
    "away": 5.3,
    "draw": 3.3,
-   "matched": 6753
+   "matched": 6761
   },
   "4CWFnCFO": {
    "match": "Paris FC v Le Mans",
    "fav": "Paris FC",
-   "fav_back": 1.7,
-   "home": 1.7,
+   "fav_back": 1.67,
+   "home": 1.67,
    "away": 8.4,
    "draw": 3.4,
-   "matched": 111531
+   "matched": 110734
   },
   "QPusO49t": {
    "match": "Napoli v Lecce",
@@ -31,7 +31,7 @@
  },
  "sofa": {},
  "debug": {
-  "inplay_events": 30,
+  "inplay_events": 29,
   "Universitario de Vinto v Oriente Petrolero": {
    "closest": [
     "Universitario de Vinto v Oriente Petrolero",
