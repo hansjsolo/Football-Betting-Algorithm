@@ -1399,7 +1399,8 @@
    "hu": 1,
    "ts": 1796486901.0259998,
    "sc": "0-0",
-   "m": "Cliftonville v Bangor FC"
+   "m": "Cliftonville v Bangor FC",
+   "void": 1
   },
   "vT75yt6jhu55′": {
    "hu": 1,
@@ -1540,7 +1541,8 @@
    "ts": 1796487894.5958333,
    "main": 1,
    "sc": "1-1",
-   "m": "Aalesund v Bodo/Glimt"
+   "m": "Aalesund v Bodo/Glimt",
+   "void": 1
   },
   "824d3gmF@1-1": {
    "ok": false,
@@ -1583,6 +1585,20 @@
    "main": 1,
    "sc": "1-0",
    "m": "Willem II v Feyenoord"
+  },
+  "KOvtCqQ7@5-0": {
+   "ok": null,
+   "ts": 1796489445.152448,
+   "main": 1,
+   "sc": "5-0",
+   "m": "Norway W v Wales W"
+  },
+  "2BS1bdfd@2-0": {
+   "ok": null,
+   "ts": 1796489457.1891158,
+   "main": 1,
+   "sc": "2-0",
+   "m": "Mamelodi Sundowns v Polokwane"
   }
  },
  "digest_day": "2026-12-05"
