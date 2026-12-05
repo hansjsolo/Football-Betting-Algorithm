@@ -1,9 +1,5 @@
 {
  "alerts": {
-  "IgyTbNa4H": {
-   "ok": null,
-   "ts": 1796224827.800145
-  },
   "CKIQwbFL1": {
    "ok": false,
    "ts": 1796225129.6219234
@@ -1283,6 +1279,12 @@
    "main": 1,
    "sc": "1-1",
    "m": "Inter Kashi v Mohun Bagan"
+  },
+  "0xTZUJgthu25′": {
+   "hu": 1,
+   "ts": 1796484050.834246,
+   "sc": "0-0",
+   "m": "Celtic v St Johnstone"
   }
  },
  "digest_day": "2026-12-05"
