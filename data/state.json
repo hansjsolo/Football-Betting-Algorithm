@@ -1263,7 +1263,8 @@
    "ts": 1796483804.3579144,
    "main": 1,
    "sc": "0-0",
-   "m": "O. Ljubljana v Koper"
+   "m": "O. Ljubljana v Koper",
+   "void": 1
   },
   "lG2XlSu2@1-1": {
    "ok": false,
@@ -1303,6 +1304,13 @@
    "main": 1,
    "sc": "0-0",
    "m": "Celtic v St Johnstone"
+  },
+  "KQN1SfQh@0-0": {
+   "ok": true,
+   "ts": 1796484418.9804702,
+   "main": 1,
+   "sc": "0-0",
+   "m": "Horsham FC v Weston-super-Mare"
   }
  },
  "digest_day": "2026-12-05"
