@@ -1590,7 +1590,8 @@
    "ts": 1796492249.245205,
    "main": 1,
    "sc": "0-1",
-   "m": "Lille v Auxerre"
+   "m": "Lille v Auxerre",
+   "void": 1
   },
   "8YIQ5cyBhu55′": {
    "hu": 1,
@@ -1602,7 +1603,8 @@
    "hu": 1,
    "ts": 1796492501.0869684,
    "sc": "0-2",
-   "m": "Papua New Guinea W v Ghana W"
+   "m": "Papua New Guinea W v Ghana W",
+   "void": 1
   },
   "Yc5xV3sm@0-0": {
    "ok": false,
