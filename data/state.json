@@ -1469,7 +1469,8 @@
    "hu": 1,
    "ts": 1796487294.2657251,
    "sc": "1-1",
-   "m": "Farnborough v Truro"
+   "m": "Farnborough v Truro",
+   "void": 1
   },
   "AyARfjdS@0-0": {
    "ok": false,
@@ -1497,13 +1498,15 @@
    "ts": 1796487600.559787,
    "main": 1,
    "sc": "1-1",
-   "m": "Farnborough v Truro"
+   "m": "Farnborough v Truro",
+   "void": 1
   },
   "zi378ACshu25′": {
    "hu": 1,
    "ts": 1796487662.2081406,
    "sc": "0-0",
-   "m": "Basaksehir v Fenerbahce"
+   "m": "Basaksehir v Fenerbahce",
+   "void": 1
   },
   "fTu3QFz3@0-3": {
    "ok": null,
@@ -1517,7 +1520,8 @@
    "ts": 1796487723.2044687,
    "main": 1,
    "sc": "0-0",
-   "m": "Hereford v Hebburn Town"
+   "m": "Hereford v Hebburn Town",
+   "void": 1
   },
   "vT75yt6j@0-0:B": {
    "ok": true,
@@ -1546,7 +1550,8 @@
    "ts": 1796488072.624639,
    "main": 1,
    "sc": "0-0",
-   "m": "Basaksehir v Fenerbahce"
+   "m": "Basaksehir v Fenerbahce",
+   "void": 1
   }
  },
  "digest_day": "2026-12-05"
