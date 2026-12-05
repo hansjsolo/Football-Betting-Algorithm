@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "bwtECLGMH": {
-   "ok": null,
-   "ts": 1796215829.8498094
-  },
-  "KpSv6QEUH": {
-   "ok": null,
-   "ts": 1796215831.635521
-  },
   "YP7zo0og2": {
    "ok": false,
    "ts": 1796219428.2296202
