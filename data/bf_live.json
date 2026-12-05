@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-05T11:51:31+00:00",
+ "ts": "2026-12-05T11:52:30+00:00",
  "prices": {},
  "sofa": {
   "ImYziC8m": {
@@ -45,8 +45,8 @@
   "AHBfuvMt": {
    "Match": {
     "Ball possession": [
-     42.0,
-     58.0
+     44.0,
+     56.0
     ]
    }
   },
@@ -61,6 +61,13 @@
  },
  "debug": {
   "inplay_events": 29,
+  "Vihren v Hebar": {
+   "closest": [
+    "Elche B v Real Murcia B",
+    0.37
+   ],
+   "priced": false
+  },
   "sofa:Palermo U19 v Ascoli U19": {
    "sofa_status": 200,
    "event": 16827441,
@@ -70,10 +77,6 @@
    "sofa_status": 200,
    "event": 16827445,
    "match_score": 1.0
-  },
-  "sofa:Manila Digger v Philippine Army": {
-   "sofa_status": 404,
-   "event": 17053319
   },
   "sofa:Famalicao U19 v FC Porto U19": {
    "sofa_status": 200,
