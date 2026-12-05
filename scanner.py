@@ -38,13 +38,14 @@ NOT_ON_BETFAIR = ["IRAQ", "LEBANON", "RWANDA", "SAN MARINO", "U23", "I.LEAGUE CU
 DATA = Path(__file__).parent / "data"
 LOG = DATA / "tracker_log.csv"
 BF = {}
+SOFA = {}  # SofaScore stats from the PC feeder for games Flashscore has none for (5 Dec)
 MYBETS = DATA / "my_bets.csv"  # Hans's real Betfair bets, logged from his screenshots
 STATE = DATA / "state.json"
 FIELDS = ["key", "id", "logged_utc", "tier", "score", "state", "entry", "league", "match", "minute",
           "score_at_log", "fav_side", "fav", "lead", "prematch", "live_price", "shots", "sot", "xg",
           "poss", "not_on_betfair", "shadow_score", "shadow_tier", "sot_gate", "n_teams", "fav_rank", "opp_rank", "fav_ppg", "opp_ppg", "fav_gd_pg",
           "opp_gd_pg", "fav_form5", "opp_form5", "fav_form_pts", "opp_form_pts", "final", "rest_margin", "fav_scored_again", "result", "settled_utc",
-          "xg_after", "shots_after", "fav_goal_mins", "opp_goal_mins", "why_tag", "why"]
+          "xg_after", "shots_after", "fav_goal_mins", "opp_goal_mins", "why_tag", "why", "stats_src"]
 
 _ODDS_DEBUG = False
 S = requests.Session()
@@ -517,14 +518,14 @@ def load_bf():
     try:
         j = json.loads((DATA / "bf_live.json").read_text())
         age = (datetime.now(timezone.utc) - datetime.fromisoformat(j["ts"])).total_seconds()
-        return j.get("prices", {}) if age < 300 else {}
+        return (j.get("prices", {}), j.get("sofa", {})) if age < 300 else ({}, {})
     except Exception:  # noqa: BLE001
-        return {}
+        return {}, {}
 
 
 def main():
-    global BF
-    BF = load_bf()
+    global BF, SOFA
+    BF, SOFA = load_bf()
     st = load_state()
     log = load_log()
     keys = {r["key"] for r in log}
@@ -551,8 +552,14 @@ def main():
                 continue
             got_odds += 1
             st_ = stats(m["id"])
+            src = "Flashscore"
+            if not st_.get("Match") and SOFA.get(m["id"], {}).get("Match"):
+                st_ = {k: {kk: tuple(vv) for kk, vv in v.items()} for k, v in SOFA[m["id"]].items()}
+                src = "SofaScore"
             got_stats += bool(st_.get("Match"))
             e = evaluate(m, mn, od, st_) if st_.get("Match") else {"reject": "no stats feed for this match"}
+            if e and "reject" not in e:
+                e["src"] = src
         except Exception as ex:  # noqa: BLE001
             print("skip", m["home"], m["away"], ex)
             continue
@@ -576,7 +583,7 @@ def main():
         board.append(dict(id=m["id"], match=f"{m['home']} v {m['away']}", league=m["league"], minute=mn, bf=e["bf"],
                           score=f"{m['hg']}-{m['ag']}", tier=e["tier"], sc=e["sc"], state=e["state"], tag=e["tag"],
                           bet=e["bet"], fav=e["fav"], pre=e["pre"], live=e["live"], sh=e["sh"], sot=e["sot"], xg=e["xg"],
-                          nobf=int(e["nobf"]), sot_gate=e["sot_gate"], shadow_tier=e["shadow_tier"]))
+                          nobf=int(e["nobf"]), sot_gate=e["sot_gate"], shadow_tier=e["shadow_tier"], src=e.get("src", "Flashscore")))
         snaps.append(dict(ts=datetime.now(timezone.utc).isoformat(timespec="minutes"), id=m["id"], match=f"{m['home']} v {m['away']}",
                           league=m["league"], tier=e["tier"], score_pts=e["sc"], state=e["state"], minute=mn,
                           score=f"{m['hg']}-{m['ag']}", fav_side="away" if e["fi"] else "home", prematch=e["pre"],
@@ -622,7 +629,7 @@ def main():
             key = min(same, key=lambda r: rank.get(r.get("tier"), 9))["key"]
         if key not in keys and upgrade:
             keys.add(key)
-            log.append(dict(key=key, id=m["id"], logged_utc=datetime.now(timezone.utc).isoformat(timespec="minutes"),
+            log.append(dict(key=key, id=m["id"], stats_src=e.get("src", "Flashscore"), logged_utc=datetime.now(timezone.utc).isoformat(timespec="minutes"),
                             tier=e["tier"], score=e["sc"], state=e["state"],
                             entry={"1": "1H", "H": "HT/46-54", "2": "55-65"}[phase(mn)],
                             league=m["league"], match=f"{m['home']} v {m['away']}", minute=mn,
@@ -648,7 +655,8 @@ def main():
                 f"{' · xG ' + e['xg'] if e['xg'] else ''}{' · ' + e['poss'] + '% poss' if e['poss'] else ''}\n"
                 + (f"Table: {e['fav']} {ctx['fav_rank']}/{ctx['n_teams']} ({ctx['fav_ppg']} ppg, form {ctx['fav_form5'] or '-'}) v "
                    f"{ctx['opp_rank']}/{ctx['n_teams']} ({ctx['opp_ppg']} ppg, form {ctx['opp_form5'] or '-'})\n" if ctx else "")
-                + ("⚠ Thin data (no xG on Flashscore): check bet365's stats before deciding\n" if not e["xg"] else "")
+                + (f"📊 Stats from SofaScore (Flashscore has none)\n" if e.get("src") == "SofaScore" else "")
+                + ("⚠ Thin data (no xG): check bet365's stats before deciding\n" if not e["xg"] else "")
                 + ("⚠ Probably NOT on Betfair (league list) — check before relying on it\n" if e["nobf"] else "")
                 + f"{m['league']}")
         if a is None:

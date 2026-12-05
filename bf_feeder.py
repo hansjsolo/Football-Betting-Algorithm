@@ -17,6 +17,7 @@ from pathlib import Path
 import requests
 
 import betfair
+import sofa
 
 RAW = "https://raw.githubusercontent.com/hansjsolo/Football-Betting-Algorithm/main/data/live.json"
 OUT = Path(__file__).parent / "data" / "bf_live.json"
@@ -28,8 +29,14 @@ def git(cmd):
 
 def once():
     board = requests.get(RAW, params={"t": int(time.time())}, timeout=20).json().get("board", [])
-    prices, debug = {}, {"inplay_events": len(betfair._events())}
+    prices, debug, sofa_stats = {}, {"inplay_events": len(betfair._events())}, {}
     for g in board:
+        if g.get("reason") == "no stats feed for this match":  # Flashscore has nothing: try SofaScore
+            h, _, a = g["match"].partition(" v ")
+            st, dbg = sofa.stats(h, a)
+            if st:
+                sofa_stats[g["id"]] = st
+            debug["sofa:" + g["match"]] = dbg
         if g.get("tier") not in ("A", "B", "C", "D") or g.get("state") == "BATTERING":
             continue
         home, _, away = g["match"].partition(" v ")
@@ -39,7 +46,7 @@ def once():
             fav_home = g.get("fav", "") == home
             prices[g["id"]] = dict(match=g["match"], fav=g.get("fav"), fav_back=bo.get("home" if fav_home else "away"),
                                    home=bo.get("home"), away=bo.get("away"), draw=bo.get("draw"), matched=bo.get("matched"))
-    OUT.write_text(json.dumps(dict(ts=datetime.now(timezone.utc).isoformat(timespec="seconds"), prices=prices, debug=debug), indent=1))
+    OUT.write_text(json.dumps(dict(ts=datetime.now(timezone.utc).isoformat(timespec="seconds"), prices=prices, sofa=sofa_stats, debug=debug), indent=1))
     return len(board), prices
 
 
@@ -54,7 +61,7 @@ def main(minutes):
         try:
             n, prices = once()
             print(f"{datetime.now():%H:%M} board {n} · Betfair prices for {len(prices)}: "
-                  + ", ".join(f"{p['fav']} {p['fav_back']}" for p in prices.values()))
+                  + ", ".join(f"{p['fav']} {p['fav_back']}" for p in prices.values()), flush=True)
             git("git add data/bf_live.json")
             git('git diff --cached --quiet || git commit -qm "betfair prices"')
             git("git pull -q --rebase -X theirs || git rebase --abort")
