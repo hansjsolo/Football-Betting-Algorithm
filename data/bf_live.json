@@ -1,13 +1,87 @@
 {
- "ts": "2026-12-05T12:09:30+00:00",
+ "ts": "2026-12-05T12:10:31+00:00",
  "prices": {},
- "sofa": {},
+ "sofa": {
+  "ImYziC8m": {
+   "Match": {
+    "Ball possession": [
+     49.0,
+     51.0
+    ]
+   }
+  },
+  "QDyqkjw0": {
+   "Match": {
+    "Ball possession": [
+     76.0,
+     24.0
+    ]
+   }
+  },
+  "8pNP9Va6": {
+   "Match": {
+    "Ball possession": [
+     44.0,
+     56.0
+    ]
+   }
+  },
+  "OSVxkLqQ": {
+   "Match": {
+    "Ball possession": [
+     43.0,
+     57.0
+    ]
+   }
+  },
+  "nZEAl6A7": {
+   "Match": {
+    "Ball possession": [
+     52.0,
+     48.0
+    ]
+   }
+  },
+  "CxAu86gU": {
+   "Match": {
+    "Ball possession": [
+     35.0,
+     65.0
+    ]
+   }
+  }
+ },
  "debug": {
   "inplay_events": 40,
+  "sofa:Palermo U19 v Ascoli U19": {
+   "sofa_status": 200,
+   "event": 16827441,
+   "match_score": 1.0
+  },
+  "sofa:Perugia U19 v Cosenza U19": {
+   "sofa_status": 200,
+   "event": 16827445,
+   "match_score": 1.0
+  },
+  "sofa:Famalicao U19 v FC Porto U19": {
+   "sofa_status": 200,
+   "event": 17049026,
+   "match_score": 0.97
+  },
   "sofa:Anse Reunion v La Passe": {
    "sofa_status": 200,
    "event": 17416651,
    "match_score": 0.98
+  },
+  "sofa:Guarnizo v Escobedo": {
+   "sofa_status": 200,
+   "event": 16776817,
+   "match_score": 0.74
+  },
+  "sofa:Durango v Sodupe": {
+   "sofa_status": 200,
+   "event": 16777132,
+   "match_score": 0.79
   },
   "sofa:Pasaia v Amurrio Club": {
    "sofa_status": 200,
@@ -27,6 +101,18 @@
   "sofa:Tomares UD v Dos Hermanas": {
    "sofa_status": 404,
    "event": 17365883
+  },
+  "sofa:Cenicero v Anguiano": {
+   "sofa_status": 200,
+   "event": 16778058,
+   "match_score": 1.0
+  },
+  "Mahasarakham v Police Tero": {
+   "closest": [
+    "Garudayaksa FC v Pusamania Borneo FC",
+    0.32
+   ],
+   "priced": false
   },
   "sofa:Azerbaijan W v Saudi Arabia W": {
    "sofa_status": 404,
