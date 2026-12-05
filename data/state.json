@@ -1,9 +1,5 @@
 {
  "alerts": {
-  "QVdHgU1d2": {
-   "ok": true,
-   "ts": 1796224528.5180547
-  },
   "IgyTbNa4H": {
    "ok": null,
    "ts": 1796224827.800145
@@ -1266,6 +1262,20 @@
    "main": 1,
    "sc": "1-0",
    "m": "Faetano v Tre Penne"
+  },
+  "EJ5UI6dJ@2-2": {
+   "ok": true,
+   "ts": 1796483794.2497344,
+   "main": 1,
+   "sc": "2-2",
+   "m": "Mantova v Ascoli"
+  },
+  "SO8i44KU@0-0": {
+   "ok": true,
+   "ts": 1796483804.3579144,
+   "main": 1,
+   "sc": "0-0",
+   "m": "O. Ljubljana v Koper"
   }
  },
  "digest_day": "2026-12-05"
