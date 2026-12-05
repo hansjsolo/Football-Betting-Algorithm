@@ -1,14 +1,14 @@
 {
- "ts": "2026-12-05T12:22:31+00:00",
+ "ts": "2026-12-05T12:23:31+00:00",
  "prices": {
   "S0WspDPq": {
    "match": "Bangkok Utd v Pattani",
    "fav": "Bangkok Utd",
    "fav_back": 1.24,
    "home": 1.24,
-   "away": 16.5,
-   "draw": 6.8,
-   "matched": 3172
+   "away": 18.5,
+   "draw": 6.6,
+   "matched": 3190
   }
  },
  "sofa": {
@@ -55,14 +55,14 @@
   "COQkozEL": {
    "Match": {
     "Ball possession": [
-     47.0,
-     53.0
+     46.0,
+     54.0
     ]
    }
   }
  },
  "debug": {
-  "inplay_events": 42,
+  "inplay_events": 41,
   "sofa:Grobnican v Dugo Selo": {
    "sofa_status": 200,
    "event": 16560375,
