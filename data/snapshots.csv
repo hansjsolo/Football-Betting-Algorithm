@@ -2060,45 +2060,45 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-05T15:29+00:00,8jUTUVWi,Grimsby v Oldham,ENGLAND: FA Cup,D,4,level/behind,30,0-0,away,3.6,3.6,6-1,5-0,,40,3-2,-1,0
 2026-12-05T15:30+00:00,boC5L9kf,Al Shabab v Al Kuwait,KUWAIT: Premier League,B,5,level/behind,50,0-0,away,1.08,1.08,7-1,2-1,,72,0-2,2,1
 2026-12-05T15:30+00:00,fsg667nL,AFC v Quick Boys,NETHERLANDS: Tweede Divisie,D,4,level/behind,56,0-0,home,4.5,4.2,6-2,4-1,,52,0-1,-1,0
-2026-12-05T15:30+00:00,A7J6heRj,Aalesund v Bodo/Glimt,NORWAY: Eliteserien,C,4,level/behind,30,1-1,away,1.22,1.2,5-2,2-1,0.58-0.42,68,,,
+2026-12-05T15:30+00:00,A7J6heRj,Aalesund v Bodo/Glimt,NORWAY: Eliteserien,C,4,level/behind,30,1-1,away,1.22,1.2,5-2,2-1,0.58-0.42,68,1-4,3,1
 2026-12-05T15:30+00:00,0xTZUJgt,Celtic v St Johnstone,SCOTLAND: Premiership,B,5,level/behind,30,0-0,home,1.17,1.22,9-2,1-1,0.2-0.07,80,5-1,4,1
 2026-12-05T15:31+00:00,KQN1SfQh,Horsham FC v Weston-super-Mare,ENGLAND: National League South,C,4,level/behind,30,0-0,home,2.0,1.75,7-2,1-0,,,2-1,1,1
 2026-12-05T15:32+00:00,fsg667nL,AFC v Quick Boys,NETHERLANDS: Tweede Divisie,D,4,level/behind,58,0-0,home,4.5,4.2,6-2,4-1,,52,0-1,-1,0
-2026-12-05T15:32+00:00,A7J6heRj,Aalesund v Bodo/Glimt,NORWAY: Eliteserien,C,4,level/behind,33,1-1,away,1.22,1.2,5-2,2-1,0.58-0.42,71,,,
+2026-12-05T15:32+00:00,A7J6heRj,Aalesund v Bodo/Glimt,NORWAY: Eliteserien,C,4,level/behind,33,1-1,away,1.22,1.2,5-2,2-1,0.58-0.42,71,1-4,3,1
 2026-12-05T15:33+00:00,0xTZUJgt,Celtic v St Johnstone,SCOTLAND: Premiership,B,5,level/behind,32,0-0,home,1.17,1.22,9-2,1-1,0.41-0.07,80,5-1,4,1
 2026-12-05T15:33+00:00,Y9mJJfpQ,Stenhousemuir v Ayr,SCOTLAND: Championship,D,4,level/behind,32,0-0,away,2.63,2.3,6-0,3-0,,54,1-0,-1,0
 2026-12-05T15:34+00:00,KQN1SfQh,Horsham FC v Weston-super-Mare,ENGLAND: National League South,C,4,level/behind,33,0-0,home,2.0,1.75,7-2,1-0,,,2-1,1,1
-2026-12-05T15:35+00:00,A7J6heRj,Aalesund v Bodo/Glimt,NORWAY: Eliteserien,C,4,level/behind,36,1-1,away,1.22,1.2,5-2,2-1,0.58-0.42,71,,,
+2026-12-05T15:35+00:00,A7J6heRj,Aalesund v Bodo/Glimt,NORWAY: Eliteserien,C,4,level/behind,36,1-1,away,1.22,1.2,5-2,2-1,0.58-0.42,71,1-4,3,1
 2026-12-05T15:35+00:00,0xTZUJgt,Celtic v St Johnstone,SCOTLAND: Premiership,B,5,level/behind,35,0-0,home,1.17,1.22,9-2,1-1,0.41-0.07,80,5-1,4,1
 2026-12-05T15:35+00:00,Y9mJJfpQ,Stenhousemuir v Ayr,SCOTLAND: Championship,D,4,level/behind,35,0-0,away,2.63,2.3,6-0,3-0,,58,1-0,-1,0
 2026-12-05T15:36+00:00,KQN1SfQh,Horsham FC v Weston-super-Mare,ENGLAND: National League South,C,4,level/behind,35,0-0,home,2.0,1.75,8-2,1-0,,,2-1,1,1
-2026-12-05T15:37+00:00,A7J6heRj,Aalesund v Bodo/Glimt,NORWAY: Eliteserien,B,5,level/behind,37,1-1,away,1.22,1.2,6-2,2-1,0.58-0.42,72,,,
+2026-12-05T15:37+00:00,A7J6heRj,Aalesund v Bodo/Glimt,NORWAY: Eliteserien,B,5,level/behind,37,1-1,away,1.22,1.2,6-2,2-1,0.58-0.42,72,1-4,3,1
 2026-12-05T15:37+00:00,0xTZUJgt,Celtic v St Johnstone,SCOTLAND: Premiership,B,5,level/behind,37,0-0,home,1.17,1.22,9-2,1-1,0.41-0.07,80,5-1,4,1
 2026-12-05T15:37+00:00,Y9mJJfpQ,Stenhousemuir v Ayr,SCOTLAND: Championship,D,4,level/behind,36,0-0,away,2.63,2.3,6-0,3-0,,58,1-0,-1,0
 2026-12-05T15:38+00:00,Ghqm5vWh,Macclesfield v Chorley,ENGLAND: National League North,B,5,level/behind,39,0-1,home,1.6,2.1,5-1,4-1,,62,0-1,0,0
 2026-12-05T15:38+00:00,biHbFmV6,AFC Totton v Maidstone,ENGLAND: National League South,C,4,level/behind,41,0-0,away,1.67,1.87,5-2,3-0,,61,0-1,1,1
 2026-12-05T15:38+00:00,KQN1SfQh,Horsham FC v Weston-super-Mare,ENGLAND: National League South,C,4,level/behind,37,0-0,home,2.0,1.75,9-2,1-0,,,2-1,1,1
-2026-12-05T15:39+00:00,A7J6heRj,Aalesund v Bodo/Glimt,NORWAY: Eliteserien,B,6,level/behind,40,1-1,away,1.22,1.2,7-2,3-1,1.21-0.42,72,,,
+2026-12-05T15:39+00:00,A7J6heRj,Aalesund v Bodo/Glimt,NORWAY: Eliteserien,B,6,level/behind,40,1-1,away,1.22,1.2,7-2,3-1,1.21-0.42,72,1-4,3,1
 2026-12-05T15:39+00:00,S4EvLSTI,Lusitano GC v Caldas,PORTUGAL: Liga 3,C,4,BATTERING,39,1-0,home,1.92,1.95,6-1,5-0,,44,2-2,-1,0
 2026-12-05T15:39+00:00,0xTZUJgt,Celtic v St Johnstone,SCOTLAND: Premiership,B,5,level/behind,39,0-0,home,1.17,1.22,9-2,1-1,0.41-0.07,79,5-1,4,1
 2026-12-05T15:39+00:00,vT75yt6j,Elgin City v Annan,SCOTLAND: League Two,C,4,level/behind,38,0-0,home,1.73,1.73,6-0,2-0,,46,1-0,1,1
 2026-12-05T15:39+00:00,zsIi1gDd,Michalovce v Slovan Bratislava,SLOVAKIA: Nike liga,B,5,level/behind,53,1-1,away,1.45,1.36,11-4,2-1,0.95-0.32,69,1-1,0,0
 2026-12-05T15:41+00:00,Ghqm5vWh,Macclesfield v Chorley,ENGLAND: National League North,B,5,level/behind,41,0-1,home,1.6,2.1,6-1,4-1,,63,0-1,0,0
 2026-12-05T15:41+00:00,KQN1SfQh,Horsham FC v Weston-super-Mare,ENGLAND: National League South,C,4,level/behind,40,0-0,home,2.0,1.75,9-2,1-0,,,2-1,1,1
-2026-12-05T15:42+00:00,824d3gmF,Aduana v Dreams,GHANA: Premier League,C,4,level/behind,39,1-1,home,1.5,1.6,5-2,3-1,,58,,,
+2026-12-05T15:42+00:00,824d3gmF,Aduana v Dreams,GHANA: Premier League,C,4,level/behind,39,1-1,home,1.5,1.6,5-2,3-1,,58,2-1,1,1
 2026-12-05T15:42+00:00,xOBJdCRF,Carrick Rangers v Ballymena,NORTHERN IRELAND: NIFL Premiership,B,5,level/behind,37,1-1,home,1.91,1.91,5-1,3-0,,56,1-3,-2,0
 2026-12-05T15:42+00:00,AyARfjdS,Cliftonville v Bangor FC,NORTHERN IRELAND: NIFL Premiership,C,4,level/behind,37,0-0,home,1.53,1.53,5-1,2-0,,66,1-0,1,1
-2026-12-05T15:42+00:00,A7J6heRj,Aalesund v Bodo/Glimt,NORWAY: Eliteserien,B,6,level/behind,42,1-1,away,1.22,1.2,7-2,3-1,1.21-0.42,72,,,
+2026-12-05T15:42+00:00,A7J6heRj,Aalesund v Bodo/Glimt,NORWAY: Eliteserien,B,6,level/behind,42,1-1,away,1.22,1.2,7-2,3-1,1.21-0.42,72,1-4,3,1
 2026-12-05T15:42+00:00,S4EvLSTI,Lusitano GC v Caldas,PORTUGAL: Liga 3,C,4,BATTERING,41,2-0,home,1.92,1.95,6-1,5-0,,47,2-2,-2,0
 2026-12-05T15:42+00:00,0xTZUJgt,Celtic v St Johnstone,SCOTLAND: Premiership,B,5,level/behind,42,0-0,home,1.17,1.22,9-2,1-1,0.41-0.07,76,5-1,4,1
 2026-12-05T15:42+00:00,vT75yt6j,Elgin City v Annan,SCOTLAND: League Two,C,4,level/behind,40,0-0,home,1.73,1.73,6-0,2-0,,46,1-0,1,1
 2026-12-05T15:42+00:00,zsIi1gDd,Michalovce v Slovan Bratislava,SLOVAKIA: Nike liga,B,5,level/behind,56,1-1,away,1.45,1.36,11-4,2-1,0.95-0.32,70,1-1,0,0
 2026-12-05T15:43+00:00,Ghqm5vWh,Macclesfield v Chorley,ENGLAND: National League North,B,5,level/behind,44,0-1,home,1.6,2.1,6-1,4-1,,64,0-1,0,0
 2026-12-05T15:43+00:00,KQN1SfQh,Horsham FC v Weston-super-Mare,ENGLAND: National League South,C,4,level/behind,42,0-0,home,2.0,1.75,9-2,1-0,,,2-1,1,1
-2026-12-05T15:43+00:00,824d3gmF,Aduana v Dreams,GHANA: Premier League,B,5,level/behind,41,1-1,home,1.5,1.6,6-2,3-1,,59,,,
+2026-12-05T15:43+00:00,824d3gmF,Aduana v Dreams,GHANA: Premier League,B,5,level/behind,41,1-1,home,1.5,1.6,6-2,3-1,,59,2-1,1,1
 2026-12-05T15:44+00:00,xOBJdCRF,Carrick Rangers v Ballymena,NORTHERN IRELAND: NIFL Premiership,B,5,level/behind,39,1-1,home,1.91,1.91,5-1,3-0,,56,1-3,-2,0
 2026-12-05T15:44+00:00,AyARfjdS,Cliftonville v Bangor FC,NORTHERN IRELAND: NIFL Premiership,C,4,level/behind,39,0-0,home,1.53,1.53,5-1,2-0,,69,1-0,1,1
-2026-12-05T15:44+00:00,A7J6heRj,Aalesund v Bodo/Glimt,NORWAY: Eliteserien,B,6,level/behind,44,1-1,away,1.22,1.2,7-2,3-1,1.21-0.42,72,,,
+2026-12-05T15:44+00:00,A7J6heRj,Aalesund v Bodo/Glimt,NORWAY: Eliteserien,B,6,level/behind,44,1-1,away,1.22,1.2,7-2,3-1,1.21-0.42,72,1-4,3,1
 2026-12-05T15:44+00:00,S4EvLSTI,Lusitano GC v Caldas,PORTUGAL: Liga 3,C,4,BATTERING,43,2-0,home,1.92,1.95,6-1,5-0,,46,2-2,-2,0
 2026-12-05T15:44+00:00,0xTZUJgt,Celtic v St Johnstone,SCOTLAND: Premiership,B,6,level/behind,43,0-0,home,1.17,1.22,10-2,2-1,0.41-0.07,77,5-1,4,1
 2026-12-05T15:44+00:00,SWScPFNH,Motherwell v Kilmarnock,SCOTLAND: Premiership,D,6,level/behind,45,0-0,away,4.33,3.6,9-2,5-1,0.83-0.06,35,0-1,1,1
@@ -2107,9 +2107,9 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-05T15:45+00:00,Ghqm5vWh,Macclesfield v Chorley,ENGLAND: National League North,B,5,level/behind,45,0-1,home,1.6,2.1,6-1,4-1,,62,0-1,0,0
 2026-12-05T15:46+00:00,KQN1SfQh,Horsham FC v Weston-super-Mare,ENGLAND: National League South,C,4,level/behind,44,0-0,home,2.0,1.75,9-3,1-0,,,2-1,1,1
 2026-12-05T15:46+00:00,r5tjs0ME,Exeter v Stevenage,ENGLAND: FA Cup,D,4,level/behind,45,1-1,home,3.1,3.0,9-3,6-1,,58,3-1,2,1
-2026-12-05T15:46+00:00,824d3gmF,Aduana v Dreams,GHANA: Premier League,C,4,level/behind,43,1-1,home,1.5,1.6,6-3,3-1,,58,,,
+2026-12-05T15:46+00:00,824d3gmF,Aduana v Dreams,GHANA: Premier League,C,4,level/behind,43,1-1,home,1.5,1.6,6-3,3-1,,58,2-1,1,1
 2026-12-05T15:46+00:00,AyARfjdS,Cliftonville v Bangor FC,NORTHERN IRELAND: NIFL Premiership,C,4,level/behind,41,0-0,home,1.53,1.53,5-1,2-0,,68,1-0,1,1
-2026-12-05T15:46+00:00,A7J6heRj,Aalesund v Bodo/Glimt,NORWAY: Eliteserien,B,6,level/behind,45,1-1,away,1.22,1.2,7-2,3-1,1.21-0.42,72,,,
+2026-12-05T15:46+00:00,A7J6heRj,Aalesund v Bodo/Glimt,NORWAY: Eliteserien,B,6,level/behind,45,1-1,away,1.22,1.2,7-2,3-1,1.21-0.42,72,1-4,3,1
 2026-12-05T15:46+00:00,S4EvLSTI,Lusitano GC v Caldas,PORTUGAL: Liga 3,C,4,BATTERING,45,2-0,home,1.92,1.95,7-1,5-0,,44,2-2,-2,0
 2026-12-05T15:46+00:00,0xTZUJgt,Celtic v St Johnstone,SCOTLAND: Premiership,B,6,level/behind,45,0-0,home,1.17,1.22,11-2,2-1,0.48-0.07,76,5-1,4,1
 2026-12-05T15:46+00:00,vT75yt6j,Elgin City v Annan,SCOTLAND: League Two,C,4,level/behind,45,0-0,home,1.73,1.73,6-0,2-0,,47,1-0,1,1
@@ -2117,9 +2117,9 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-05T15:47+00:00,Qg1JI3Hd,Bournemouth v Hull,ENGLAND: Premier League,C,3,level/behind,45,0-1,home,1.36,1.36,8-3,2-2,0.47-0.31,67,0-2,-1,0
 2026-12-05T15:47+00:00,Ghqm5vWh,Macclesfield v Chorley,ENGLAND: National League North,B,5,level/behind,45,0-1,home,1.6,2.1,6-1,4-1,,62,0-1,0,0
 2026-12-05T15:47+00:00,dlppADAO,Farnborough v Truro,ENGLAND: National League South,C,4,level/behind,45,1-1,away,1.62,1.57,8-1,2-1,,54,1-2,1,1
-2026-12-05T15:48+00:00,824d3gmF,Aduana v Dreams,GHANA: Premier League,C,4,level/behind,45,1-1,home,1.5,1.6,6-3,3-1,,56,,,
+2026-12-05T15:48+00:00,824d3gmF,Aduana v Dreams,GHANA: Premier League,C,4,level/behind,45,1-1,home,1.5,1.6,6-3,3-1,,56,2-1,1,1
 2026-12-05T15:48+00:00,AyARfjdS,Cliftonville v Bangor FC,NORTHERN IRELAND: NIFL Premiership,C,4,level/behind,43,0-0,home,1.53,1.53,5-1,2-0,,68,1-0,1,1
-2026-12-05T15:48+00:00,A7J6heRj,Aalesund v Bodo/Glimt,NORWAY: Eliteserien,B,6,level/behind,45,1-1,away,1.22,1.2,7-2,3-1,1.21-0.42,71,,,
+2026-12-05T15:48+00:00,A7J6heRj,Aalesund v Bodo/Glimt,NORWAY: Eliteserien,B,6,level/behind,45,1-1,away,1.22,1.2,7-2,3-1,1.21-0.42,71,1-4,3,1
 2026-12-05T15:48+00:00,S4EvLSTI,Lusitano GC v Caldas,PORTUGAL: Liga 3,C,4,BATTERING,45,2-0,home,1.92,1.95,7-1,5-0,,44,2-2,-2,0
 2026-12-05T15:48+00:00,0xTZUJgt,Celtic v St Johnstone,SCOTLAND: Premiership,B,6,level/behind,45,0-0,home,1.17,1.22,11-2,2-1,0.48-0.07,76,5-1,4,1
 2026-12-05T15:48+00:00,vT75yt6j,Elgin City v Annan,SCOTLAND: League Two,C,4,level/behind,45,0-0,home,1.73,1.73,6-0,2-0,,47,1-0,1,1
@@ -2127,9 +2127,9 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-05T15:49+00:00,Qg1JI3Hd,Bournemouth v Hull,ENGLAND: Premier League,B,5,level/behind,45,0-1,home,1.36,1.36,11-3,4-2,0.51-0.31,67,0-2,-1,0
 2026-12-05T15:49+00:00,Ghqm5vWh,Macclesfield v Chorley,ENGLAND: National League North,B,5,level/behind,45,0-1,home,1.6,2.1,6-1,4-1,,62,0-1,0,0
 2026-12-05T15:49+00:00,dlppADAO,Farnborough v Truro,ENGLAND: National League South,C,4,level/behind,45,1-1,away,1.62,1.57,8-1,2-1,,55,1-2,1,1
-2026-12-05T15:50+00:00,824d3gmF,Aduana v Dreams,GHANA: Premier League,C,4,level/behind,45,1-1,home,1.5,1.6,7-3,3-1,,58,,,
+2026-12-05T15:50+00:00,824d3gmF,Aduana v Dreams,GHANA: Premier League,C,4,level/behind,45,1-1,home,1.5,1.6,7-3,3-1,,58,2-1,1,1
 2026-12-05T15:50+00:00,AyARfjdS,Cliftonville v Bangor FC,NORTHERN IRELAND: NIFL Premiership,C,4,level/behind,45,0-0,home,1.53,1.53,5-1,2-0,,68,1-0,1,1
-2026-12-05T15:50+00:00,A7J6heRj,Aalesund v Bodo/Glimt,NORWAY: Eliteserien,B,5,level/behind,45,1-1,away,1.22,1.2,7-3,3-1,1.21-0.44,71,,,
+2026-12-05T15:50+00:00,A7J6heRj,Aalesund v Bodo/Glimt,NORWAY: Eliteserien,B,5,level/behind,45,1-1,away,1.22,1.2,7-3,3-1,1.21-0.44,71,1-4,3,1
 2026-12-05T15:50+00:00,W6xWnjhe,Grodzisk M. v Odra Opole,POLAND: Division 1,D,4,level/behind,61,1-1,away,2.5,2.55,12-4,5-1,,55,1-2,1,1
 2026-12-05T15:50+00:00,S4EvLSTI,Lusitano GC v Caldas,PORTUGAL: Liga 3,C,4,BATTERING,45,2-0,home,1.92,1.95,7-1,5-0,,44,2-2,-2,0
 2026-12-05T15:50+00:00,0xTZUJgt,Celtic v St Johnstone,SCOTLAND: Premiership,B,6,level/behind,45,0-0,home,1.17,1.22,11-2,2-1,0.48-0.07,76,5-1,4,1
@@ -2139,9 +2139,9 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-05T15:51+00:00,Ghqm5vWh,Macclesfield v Chorley,ENGLAND: National League North,B,5,level/behind,HT,0-1,home,1.6,2.1,6-1,4-1,,62,0-1,0,0
 2026-12-05T15:51+00:00,dlppADAO,Farnborough v Truro,ENGLAND: National League South,C,4,level/behind,45,1-1,away,1.62,1.57,8-1,2-1,,56,1-2,1,1
 2026-12-05T15:51+00:00,KQN1SfQh,Horsham FC v Weston-super-Mare,ENGLAND: National League South,C,3,level/behind,45,1-1,home,2.0,1.75,11-5,3-2,,,2-1,1,1
-2026-12-05T15:52+00:00,824d3gmF,Aduana v Dreams,GHANA: Premier League,C,4,level/behind,45,1-1,home,1.5,1.6,7-3,3-1,,58,,,
+2026-12-05T15:52+00:00,824d3gmF,Aduana v Dreams,GHANA: Premier League,C,4,level/behind,45,1-1,home,1.5,1.6,7-3,3-1,,58,2-1,1,1
 2026-12-05T15:52+00:00,AyARfjdS,Cliftonville v Bangor FC,NORTHERN IRELAND: NIFL Premiership,C,4,level/behind,HT,0-0,home,1.53,1.53,5-1,2-0,,68,1-0,1,1
-2026-12-05T15:52+00:00,A7J6heRj,Aalesund v Bodo/Glimt,NORWAY: Eliteserien,B,5,level/behind,45,1-1,away,1.22,1.2,7-3,3-1,1.21-0.44,71,,,
+2026-12-05T15:52+00:00,A7J6heRj,Aalesund v Bodo/Glimt,NORWAY: Eliteserien,B,5,level/behind,45,1-1,away,1.22,1.2,7-3,3-1,1.21-0.44,71,1-4,3,1
 2026-12-05T15:52+00:00,S4EvLSTI,Lusitano GC v Caldas,PORTUGAL: Liga 3,C,4,BATTERING,HT,2-0,home,1.92,1.95,7-1,5-0,,44,2-2,-2,0
 2026-12-05T15:52+00:00,0xTZUJgt,Celtic v St Johnstone,SCOTLAND: Premiership,B,6,level/behind,HT,0-0,home,1.17,1.22,11-2,2-1,0.48-0.07,76,5-1,4,1
 2026-12-05T15:52+00:00,vT75yt6j,Elgin City v Annan,SCOTLAND: League Two,C,4,level/behind,HT,0-0,home,1.73,1.73,6-0,2-0,,47,1-0,1,1
@@ -2150,9 +2150,9 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-05T15:53+00:00,Ghqm5vWh,Macclesfield v Chorley,ENGLAND: National League North,B,5,level/behind,HT,0-1,home,1.6,2.1,6-1,4-1,,62,0-1,0,0
 2026-12-05T15:53+00:00,dlppADAO,Farnborough v Truro,ENGLAND: National League South,C,4,level/behind,45,1-1,away,1.62,1.57,8-1,2-1,,56,1-2,1,1
 2026-12-05T15:53+00:00,KQN1SfQh,Horsham FC v Weston-super-Mare,ENGLAND: National League South,C,3,level/behind,HT,1-1,home,2.0,1.75,11-5,3-2,,,2-1,1,1
-2026-12-05T15:54+00:00,824d3gmF,Aduana v Dreams,GHANA: Premier League,C,4,level/behind,HT,1-1,home,1.5,1.6,7-3,3-1,,58,,,
+2026-12-05T15:54+00:00,824d3gmF,Aduana v Dreams,GHANA: Premier League,C,4,level/behind,HT,1-1,home,1.5,1.6,7-3,3-1,,58,2-1,1,1
 2026-12-05T15:54+00:00,AyARfjdS,Cliftonville v Bangor FC,NORTHERN IRELAND: NIFL Premiership,C,4,level/behind,HT,0-0,home,1.53,1.53,5-1,2-0,,68,1-0,1,1
-2026-12-05T15:54+00:00,A7J6heRj,Aalesund v Bodo/Glimt,NORWAY: Eliteserien,B,5,level/behind,45,1-1,away,1.22,1.2,8-3,3-1,1.28-0.44,72,,,
+2026-12-05T15:54+00:00,A7J6heRj,Aalesund v Bodo/Glimt,NORWAY: Eliteserien,B,5,level/behind,45,1-1,away,1.22,1.2,8-3,3-1,1.28-0.44,72,1-4,3,1
 2026-12-05T15:54+00:00,S4EvLSTI,Lusitano GC v Caldas,PORTUGAL: Liga 3,C,4,BATTERING,HT,2-0,home,1.92,1.95,7-1,5-0,,44,2-2,-2,0
 2026-12-05T15:54+00:00,0xTZUJgt,Celtic v St Johnstone,SCOTLAND: Premiership,B,6,level/behind,HT,0-0,home,1.17,1.22,11-2,2-1,0.48-0.07,76,5-1,4,1
 2026-12-05T15:54+00:00,vT75yt6j,Elgin City v Annan,SCOTLAND: League Two,C,4,level/behind,HT,0-0,home,1.73,1.73,6-0,2-0,,47,1-0,1,1
@@ -2161,9 +2161,9 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-05T15:55+00:00,Ghqm5vWh,Macclesfield v Chorley,ENGLAND: National League North,B,5,level/behind,HT,0-1,home,1.6,2.1,6-1,4-1,,62,0-1,0,0
 2026-12-05T15:55+00:00,dlppADAO,Farnborough v Truro,ENGLAND: National League South,C,4,level/behind,45,1-1,away,1.62,1.57,8-1,2-1,,56,1-2,1,1
 2026-12-05T15:55+00:00,KQN1SfQh,Horsham FC v Weston-super-Mare,ENGLAND: National League South,C,3,level/behind,HT,1-1,home,2.0,1.75,11-5,3-2,,,2-1,1,1
-2026-12-05T15:56+00:00,824d3gmF,Aduana v Dreams,GHANA: Premier League,C,4,level/behind,HT,1-1,home,1.5,1.6,7-3,3-1,,58,,,
+2026-12-05T15:56+00:00,824d3gmF,Aduana v Dreams,GHANA: Premier League,C,4,level/behind,HT,1-1,home,1.5,1.6,7-3,3-1,,58,2-1,1,1
 2026-12-05T15:56+00:00,AyARfjdS,Cliftonville v Bangor FC,NORTHERN IRELAND: NIFL Premiership,C,4,level/behind,HT,0-0,home,1.53,1.53,5-1,2-0,,68,1-0,1,1
-2026-12-05T15:56+00:00,A7J6heRj,Aalesund v Bodo/Glimt,NORWAY: Eliteserien,B,5,level/behind,45,1-1,away,1.22,1.2,8-4,3-1,1.28-0.55,71,,,
+2026-12-05T15:56+00:00,A7J6heRj,Aalesund v Bodo/Glimt,NORWAY: Eliteserien,B,5,level/behind,45,1-1,away,1.22,1.2,8-4,3-1,1.28-0.55,71,1-4,3,1
 2026-12-05T15:56+00:00,S4EvLSTI,Lusitano GC v Caldas,PORTUGAL: Liga 3,C,4,BATTERING,HT,2-0,home,1.92,1.95,7-1,5-0,,44,2-2,-2,0
 2026-12-05T15:56+00:00,0xTZUJgt,Celtic v St Johnstone,SCOTLAND: Premiership,B,6,level/behind,HT,0-0,home,1.17,1.22,11-2,2-1,0.48-0.07,76,5-1,4,1
 2026-12-05T15:56+00:00,vT75yt6j,Elgin City v Annan,SCOTLAND: League Two,C,4,level/behind,HT,0-0,home,1.73,1.73,6-0,2-0,,47,1-0,1,1
@@ -2173,7 +2173,7 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-05T15:57+00:00,Ghqm5vWh,Macclesfield v Chorley,ENGLAND: National League North,B,5,level/behind,HT,0-1,home,1.6,2.1,6-1,4-1,,62,0-1,0,0
 2026-12-05T15:57+00:00,dlppADAO,Farnborough v Truro,ENGLAND: National League South,C,4,level/behind,HT,1-1,away,1.62,1.57,8-1,2-1,,56,1-2,1,1
 2026-12-05T15:57+00:00,KQN1SfQh,Horsham FC v Weston-super-Mare,ENGLAND: National League South,C,3,level/behind,HT,1-1,home,2.0,1.75,11-5,3-2,,,2-1,1,1
-2026-12-05T15:58+00:00,824d3gmF,Aduana v Dreams,GHANA: Premier League,C,4,level/behind,HT,1-1,home,1.5,1.6,7-3,3-1,,58,,,
+2026-12-05T15:58+00:00,824d3gmF,Aduana v Dreams,GHANA: Premier League,C,4,level/behind,HT,1-1,home,1.5,1.6,7-3,3-1,,58,2-1,1,1
 2026-12-05T15:58+00:00,vFEJCGl2,Ghaz Al Shamal v Karbala,IRAQ: Stars League,B,5,level/behind,30,0-0,home,1.5,1.57,6-1,2-0,,52,,,
 2026-12-05T15:58+00:00,AyARfjdS,Cliftonville v Bangor FC,NORTHERN IRELAND: NIFL Premiership,C,4,level/behind,HT,0-0,home,1.53,1.53,5-1,2-0,,68,1-0,1,1
 2026-12-05T15:58+00:00,S4EvLSTI,Lusitano GC v Caldas,PORTUGAL: Liga 3,C,4,BATTERING,HT,2-0,home,1.92,1.95,7-1,5-0,,44,2-2,-2,0
@@ -2184,10 +2184,10 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-05T16:00+00:00,Ghqm5vWh,Macclesfield v Chorley,ENGLAND: National League North,B,5,level/behind,HT,0-1,home,1.6,2.1,6-1,4-1,,62,0-1,0,0
 2026-12-05T16:00+00:00,dlppADAO,Farnborough v Truro,ENGLAND: National League South,C,4,level/behind,HT,1-1,away,1.62,1.57,8-1,2-1,,56,1-2,1,1
 2026-12-05T16:00+00:00,KQN1SfQh,Horsham FC v Weston-super-Mare,ENGLAND: National League South,C,3,level/behind,HT,1-1,home,2.0,1.75,11-5,3-2,,,2-1,1,1
-2026-12-05T16:00+00:00,824d3gmF,Aduana v Dreams,GHANA: Premier League,C,4,level/behind,HT,1-1,home,1.5,1.6,7-3,3-1,,58,,,
+2026-12-05T16:00+00:00,824d3gmF,Aduana v Dreams,GHANA: Premier League,C,4,level/behind,HT,1-1,home,1.5,1.6,7-3,3-1,,58,2-1,1,1
 2026-12-05T16:00+00:00,vFEJCGl2,Ghaz Al Shamal v Karbala,IRAQ: Stars League,B,5,level/behind,32,0-0,home,1.5,1.57,7-1,2-0,,49,,,
 2026-12-05T16:00+00:00,AyARfjdS,Cliftonville v Bangor FC,NORTHERN IRELAND: NIFL Premiership,C,4,level/behind,HT,0-0,home,1.53,1.53,5-1,2-0,,68,1-0,1,1
-2026-12-05T16:00+00:00,A7J6heRj,Aalesund v Bodo/Glimt,NORWAY: Eliteserien,B,5,level/behind,HT,1-1,away,1.22,1.2,9-5,3-1,1.57-0.65,71,,,
+2026-12-05T16:00+00:00,A7J6heRj,Aalesund v Bodo/Glimt,NORWAY: Eliteserien,B,5,level/behind,HT,1-1,away,1.22,1.2,9-5,3-1,1.57-0.65,71,1-4,3,1
 2026-12-05T16:00+00:00,S4EvLSTI,Lusitano GC v Caldas,PORTUGAL: Liga 3,C,4,BATTERING,HT,2-0,home,1.92,1.95,7-1,5-0,,44,2-2,-2,0
 2026-12-05T16:00+00:00,0xTZUJgt,Celtic v St Johnstone,SCOTLAND: Premiership,B,6,level/behind,HT,0-0,home,1.17,1.22,11-2,2-1,0.48-0.07,76,5-1,4,1
 2026-12-05T16:01+00:00,vT75yt6j,Elgin City v Annan,SCOTLAND: League Two,C,4,level/behind,HT,0-0,home,1.73,1.73,6-0,2-0,,47,1-0,1,1
@@ -2196,10 +2196,10 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-05T16:01+00:00,Ghqm5vWh,Macclesfield v Chorley,ENGLAND: National League North,B,5,level/behind,HT,0-1,home,1.6,2.1,6-1,4-1,,62,0-1,0,0
 2026-12-05T16:01+00:00,dlppADAO,Farnborough v Truro,ENGLAND: National League South,C,4,level/behind,HT,1-1,away,1.62,1.57,8-1,2-1,,56,1-2,1,1
 2026-12-05T16:01+00:00,KQN1SfQh,Horsham FC v Weston-super-Mare,ENGLAND: National League South,C,3,level/behind,HT,1-1,home,2.0,1.75,11-5,3-2,,,2-1,1,1
-2026-12-05T16:02+00:00,824d3gmF,Aduana v Dreams,GHANA: Premier League,C,4,level/behind,HT,1-1,home,1.5,1.6,7-3,3-1,,58,,,
+2026-12-05T16:02+00:00,824d3gmF,Aduana v Dreams,GHANA: Premier League,C,4,level/behind,HT,1-1,home,1.5,1.6,7-3,3-1,,58,2-1,1,1
 2026-12-05T16:02+00:00,vFEJCGl2,Ghaz Al Shamal v Karbala,IRAQ: Stars League,B,5,level/behind,34,0-0,home,1.5,1.57,7-1,2-0,,49,,,
 2026-12-05T16:02+00:00,AyARfjdS,Cliftonville v Bangor FC,NORTHERN IRELAND: NIFL Premiership,C,4,level/behind,HT,0-0,home,1.53,1.53,5-1,2-0,,68,1-0,1,1
-2026-12-05T16:02+00:00,A7J6heRj,Aalesund v Bodo/Glimt,NORWAY: Eliteserien,B,5,level/behind,HT,1-1,away,1.22,1.2,9-5,3-1,1.57-0.65,72,,,
+2026-12-05T16:02+00:00,A7J6heRj,Aalesund v Bodo/Glimt,NORWAY: Eliteserien,B,5,level/behind,HT,1-1,away,1.22,1.2,9-5,3-1,1.57-0.65,72,1-4,3,1
 2026-12-05T16:02+00:00,S4EvLSTI,Lusitano GC v Caldas,PORTUGAL: Liga 3,C,4,BATTERING,HT,2-0,home,1.92,1.95,7-1,5-0,,44,2-2,-2,0
 2026-12-05T16:02+00:00,0xTZUJgt,Celtic v St Johnstone,SCOTLAND: Premiership,B,6,level/behind,HT,0-0,home,1.17,1.22,11-2,2-1,0.48-0.07,76,5-1,4,1
 2026-12-05T16:02+00:00,vT75yt6j,Elgin City v Annan,SCOTLAND: League Two,C,4,level/behind,HT,0-0,home,1.73,1.73,6-0,2-0,,47,1-0,1,1
@@ -2208,10 +2208,10 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-05T16:03+00:00,Ghqm5vWh,Macclesfield v Chorley,ENGLAND: National League North,B,5,level/behind,HT,0-1,home,1.6,2.1,6-1,4-1,,62,0-1,0,0
 2026-12-05T16:03+00:00,dlppADAO,Farnborough v Truro,ENGLAND: National League South,C,4,level/behind,HT,1-1,away,1.62,1.57,8-1,2-1,,56,1-2,1,1
 2026-12-05T16:03+00:00,KQN1SfQh,Horsham FC v Weston-super-Mare,ENGLAND: National League South,C,3,level/behind,HT,1-1,home,2.0,1.75,11-5,3-2,,,2-1,1,1
-2026-12-05T16:04+00:00,824d3gmF,Aduana v Dreams,GHANA: Premier League,C,4,level/behind,HT,1-1,home,1.5,1.6,7-3,3-1,,58,,,
+2026-12-05T16:04+00:00,824d3gmF,Aduana v Dreams,GHANA: Premier League,C,4,level/behind,HT,1-1,home,1.5,1.6,7-3,3-1,,58,2-1,1,1
 2026-12-05T16:04+00:00,vFEJCGl2,Ghaz Al Shamal v Karbala,IRAQ: Stars League,B,5,level/behind,36,0-0,home,1.5,1.57,7-2,2-0,,49,,,
 2026-12-05T16:04+00:00,AyARfjdS,Cliftonville v Bangor FC,NORTHERN IRELAND: NIFL Premiership,C,4,level/behind,HT,0-0,home,1.53,1.53,5-1,2-0,,68,1-0,1,1
-2026-12-05T16:04+00:00,A7J6heRj,Aalesund v Bodo/Glimt,NORWAY: Eliteserien,B,5,level/behind,HT,1-1,away,1.22,1.2,9-5,3-1,1.57-0.65,71,,,
+2026-12-05T16:04+00:00,A7J6heRj,Aalesund v Bodo/Glimt,NORWAY: Eliteserien,B,5,level/behind,HT,1-1,away,1.22,1.2,9-5,3-1,1.57-0.65,71,1-4,3,1
 2026-12-05T16:04+00:00,S4EvLSTI,Lusitano GC v Caldas,PORTUGAL: Liga 3,C,4,BATTERING,HT,2-0,home,1.92,1.95,7-1,5-0,,44,2-2,-2,0
 2026-12-05T16:04+00:00,0xTZUJgt,Celtic v St Johnstone,SCOTLAND: Premiership,B,6,level/behind,HT,0-0,home,1.17,1.22,11-2,2-1,0.48-0.07,75,5-1,4,1
 2026-12-05T16:04+00:00,vT75yt6j,Elgin City v Annan,SCOTLAND: League Two,C,4,level/behind,HT,0-0,home,1.73,1.73,6-0,2-0,,32,1-0,1,1
@@ -2220,11 +2220,11 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-05T16:05+00:00,Ghqm5vWh,Macclesfield v Chorley,ENGLAND: National League North,B,5,level/behind,48,0-1,home,1.6,2.1,6-1,4-1,,61,0-1,0,0
 2026-12-05T16:05+00:00,dlppADAO,Farnborough v Truro,ENGLAND: National League South,C,4,level/behind,HT,1-1,away,1.62,1.57,8-1,2-1,,56,1-2,1,1
 2026-12-05T16:05+00:00,KQN1SfQh,Horsham FC v Weston-super-Mare,ENGLAND: National League South,C,3,level/behind,HT,1-1,home,2.0,1.75,11-5,3-2,,,2-1,1,1
-2026-12-05T16:06+00:00,824d3gmF,Aduana v Dreams,GHANA: Premier League,C,4,level/behind,HT,1-1,home,1.5,1.6,7-3,3-1,,58,,,
+2026-12-05T16:06+00:00,824d3gmF,Aduana v Dreams,GHANA: Premier League,C,4,level/behind,HT,1-1,home,1.5,1.6,7-3,3-1,,58,2-1,1,1
 2026-12-05T16:06+00:00,vFEJCGl2,Ghaz Al Shamal v Karbala,IRAQ: Stars League,B,5,level/behind,38,0-0,home,1.5,1.57,8-2,2-0,,51,,,
 2026-12-05T16:06+00:00,xOBJdCRF,Carrick Rangers v Ballymena,NORTHERN IRELAND: NIFL Premiership,B,5,level/behind,50,1-1,home,1.91,1.91,5-1,3-0,,56,1-3,-2,0
 2026-12-05T16:06+00:00,AyARfjdS,Cliftonville v Bangor FC,NORTHERN IRELAND: NIFL Premiership,C,4,level/behind,48,0-0,home,1.53,1.53,5-1,2-0,,68,1-0,1,1
-2026-12-05T16:06+00:00,A7J6heRj,Aalesund v Bodo/Glimt,NORWAY: Eliteserien,B,5,level/behind,HT,1-1,away,1.22,1.2,9-5,3-1,1.57-0.65,71,,,
+2026-12-05T16:06+00:00,A7J6heRj,Aalesund v Bodo/Glimt,NORWAY: Eliteserien,B,5,level/behind,HT,1-1,away,1.22,1.2,9-5,3-1,1.57-0.65,71,1-4,3,1
 2026-12-05T16:06+00:00,S4EvLSTI,Lusitano GC v Caldas,PORTUGAL: Liga 3,C,4,BATTERING,HT,2-0,home,1.92,1.95,7-1,5-0,,44,2-2,-2,0
 2026-12-05T16:06+00:00,0xTZUJgt,Celtic v St Johnstone,SCOTLAND: Premiership,B,6,level/behind,50,0-0,home,1.17,1.22,11-3,2-1,0.48-0.07,73,5-1,4,1
 2026-12-05T16:06+00:00,vT75yt6j,Elgin City v Annan,SCOTLAND: League Two,C,4,level/behind,49,0-0,home,1.73,1.73,6-0,2-0,,32,1-0,1,1
@@ -2233,10 +2233,10 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-05T16:07+00:00,Ghqm5vWh,Macclesfield v Chorley,ENGLAND: National League North,B,5,level/behind,50,0-1,home,1.6,2.1,6-1,4-1,,58,0-1,0,0
 2026-12-05T16:07+00:00,dlppADAO,Farnborough v Truro,ENGLAND: National League South,C,4,level/behind,HT,1-1,away,1.62,1.57,8-1,2-1,,56,1-2,1,1
 2026-12-05T16:07+00:00,KQN1SfQh,Horsham FC v Weston-super-Mare,ENGLAND: National League South,C,3,level/behind,47,1-1,home,2.0,1.75,11-5,3-2,,,2-1,1,1
-2026-12-05T16:08+00:00,824d3gmF,Aduana v Dreams,GHANA: Premier League,C,4,level/behind,HT,1-1,home,1.5,1.6,7-3,3-1,,58,,,
+2026-12-05T16:08+00:00,824d3gmF,Aduana v Dreams,GHANA: Premier League,C,4,level/behind,HT,1-1,home,1.5,1.6,7-3,3-1,,58,2-1,1,1
 2026-12-05T16:08+00:00,xOBJdCRF,Carrick Rangers v Ballymena,NORTHERN IRELAND: NIFL Premiership,B,5,level/behind,52,1-1,home,1.91,1.91,5-1,3-0,,58,1-3,-2,0
 2026-12-05T16:08+00:00,AyARfjdS,Cliftonville v Bangor FC,NORTHERN IRELAND: NIFL Premiership,C,4,level/behind,50,0-0,home,1.53,1.53,5-1,2-0,,68,1-0,1,1
-2026-12-05T16:08+00:00,A7J6heRj,Aalesund v Bodo/Glimt,NORWAY: Eliteserien,B,5,level/behind,HT,1-1,away,1.22,1.2,9-5,3-1,1.57-0.65,71,,,
+2026-12-05T16:08+00:00,A7J6heRj,Aalesund v Bodo/Glimt,NORWAY: Eliteserien,B,5,level/behind,HT,1-1,away,1.22,1.2,9-5,3-1,1.57-0.65,71,1-4,3,1
 2026-12-05T16:08+00:00,S4EvLSTI,Lusitano GC v Caldas,PORTUGAL: Liga 3,C,4,BATTERING,48,2-0,home,1.92,1.95,8-1,6-0,,44,2-2,-2,0
 2026-12-05T16:08+00:00,0xTZUJgt,Celtic v St Johnstone,SCOTLAND: Premiership,B,6,level/behind,52,0-0,home,1.17,1.22,12-3,2-1,0.48-0.12,72,5-1,4,1
 2026-12-05T16:08+00:00,vT75yt6j,Elgin City v Annan,SCOTLAND: League Two,C,4,level/behind,51,0-0,home,1.73,1.73,6-0,2-0,,32,1-0,1,1
@@ -2245,11 +2245,11 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-05T16:09+00:00,Ghqm5vWh,Macclesfield v Chorley,ENGLAND: National League North,B,5,level/behind,52,0-1,home,1.6,2.1,6-1,4-1,,58,0-1,0,0
 2026-12-05T16:09+00:00,dlppADAO,Farnborough v Truro,ENGLAND: National League South,C,4,level/behind,HT,1-1,away,1.62,1.57,8-1,2-1,,56,1-2,1,1
 2026-12-05T16:09+00:00,KQN1SfQh,Horsham FC v Weston-super-Mare,ENGLAND: National League South,C,3,level/behind,49,1-1,home,2.0,1.75,11-5,3-2,,,2-1,1,1
-2026-12-05T16:10+00:00,824d3gmF,Aduana v Dreams,GHANA: Premier League,C,4,level/behind,HT,1-1,home,1.5,1.6,7-3,3-1,,58,,,
+2026-12-05T16:10+00:00,824d3gmF,Aduana v Dreams,GHANA: Premier League,C,4,level/behind,HT,1-1,home,1.5,1.6,7-3,3-1,,58,2-1,1,1
 2026-12-05T16:10+00:00,vFEJCGl2,Ghaz Al Shamal v Karbala,IRAQ: Stars League,B,5,level/behind,42,0-0,home,1.5,1.57,9-3,2-0,,50,,,
 2026-12-05T16:10+00:00,xOBJdCRF,Carrick Rangers v Ballymena,NORTHERN IRELAND: NIFL Premiership,B,5,level/behind,53,1-1,home,1.91,1.91,5-1,3-0,,58,1-3,-2,0
 2026-12-05T16:10+00:00,AyARfjdS,Cliftonville v Bangor FC,NORTHERN IRELAND: NIFL Premiership,C,4,level/behind,52,0-0,home,1.53,1.53,5-1,2-0,,68,1-0,1,1
-2026-12-05T16:10+00:00,A7J6heRj,Aalesund v Bodo/Glimt,NORWAY: Eliteserien,B,5,level/behind,HT,1-1,away,1.22,1.2,9-5,3-1,1.57-0.65,71,,,
+2026-12-05T16:10+00:00,A7J6heRj,Aalesund v Bodo/Glimt,NORWAY: Eliteserien,B,5,level/behind,HT,1-1,away,1.22,1.2,9-5,3-1,1.57-0.65,71,1-4,3,1
 2026-12-05T16:10+00:00,S4EvLSTI,Lusitano GC v Caldas,PORTUGAL: Liga 3,C,4,BATTERING,50,2-0,home,1.92,1.95,9-1,6-0,,44,2-2,-2,0
 2026-12-05T16:10+00:00,0xTZUJgt,Celtic v St Johnstone,SCOTLAND: Premiership,B,6,level/behind,54,0-0,home,1.17,1.22,12-3,2-1,0.5-0.12,73,5-1,4,1
 2026-12-05T16:10+00:00,vT75yt6j,Elgin City v Annan,SCOTLAND: League Two,C,4,level/behind,53,0-0,home,1.73,1.73,6-0,2-0,,32,1-0,1,1
@@ -2259,11 +2259,11 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-05T16:11+00:00,Ghqm5vWh,Macclesfield v Chorley,ENGLAND: National League North,B,5,level/behind,54,0-1,home,1.6,2.1,7-1,5-1,,58,0-1,0,0
 2026-12-05T16:11+00:00,dlppADAO,Farnborough v Truro,ENGLAND: National League South,C,4,level/behind,48,1-1,away,1.62,1.57,8-1,2-1,,57,1-2,1,1
 2026-12-05T16:11+00:00,KQN1SfQh,Horsham FC v Weston-super-Mare,ENGLAND: National League South,C,3,level/behind,51,1-1,home,2.0,1.75,11-5,3-2,,,2-1,1,1
-2026-12-05T16:12+00:00,824d3gmF,Aduana v Dreams,GHANA: Premier League,C,4,level/behind,HT,1-1,home,1.5,1.6,7-3,3-1,,59,,,
+2026-12-05T16:12+00:00,824d3gmF,Aduana v Dreams,GHANA: Premier League,C,4,level/behind,HT,1-1,home,1.5,1.6,7-3,3-1,,59,2-1,1,1
 2026-12-05T16:12+00:00,vFEJCGl2,Ghaz Al Shamal v Karbala,IRAQ: Stars League,B,5,level/behind,44,0-0,home,1.5,1.57,9-3,2-0,,51,,,
 2026-12-05T16:12+00:00,xOBJdCRF,Carrick Rangers v Ballymena,NORTHERN IRELAND: NIFL Premiership,B,5,level/behind,56,1-1,home,1.91,1.91,5-1,3-0,,59,1-3,-2,0
 2026-12-05T16:12+00:00,AyARfjdS,Cliftonville v Bangor FC,NORTHERN IRELAND: NIFL Premiership,C,4,level/behind,54,0-0,home,1.53,1.53,5-1,2-0,,68,1-0,1,1
-2026-12-05T16:12+00:00,A7J6heRj,Aalesund v Bodo/Glimt,NORWAY: Eliteserien,B,5,level/behind,HT,1-1,away,1.22,1.2,9-5,3-1,1.57-0.65,73,,,
+2026-12-05T16:12+00:00,A7J6heRj,Aalesund v Bodo/Glimt,NORWAY: Eliteserien,B,5,level/behind,HT,1-1,away,1.22,1.2,9-5,3-1,1.57-0.65,73,1-4,3,1
 2026-12-05T16:12+00:00,S4EvLSTI,Lusitano GC v Caldas,PORTUGAL: Liga 3,C,4,BATTERING,52,2-0,home,1.92,1.95,9-1,6-0,,43,2-2,-2,0
 2026-12-05T16:12+00:00,vT75yt6j,Elgin City v Annan,SCOTLAND: League Two,C,4,level/behind,55,0-0,home,1.73,1.73,6-0,2-0,,32,1-0,1,1
 2026-12-05T16:13+00:00,KIk13zEc,Teruel v Torremolinos,SPAIN: Primera RFEF - Group 2,C,3,level/behind,42,0-0,home,1.95,2.3,7-3,1-1,0.47-0.03,64,,,
@@ -2276,7 +2276,7 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-05T16:15+00:00,vFEJCGl2,Ghaz Al Shamal v Karbala,IRAQ: Stars League,B,5,level/behind,45,0-0,home,1.5,1.57,9-3,2-0,,50,,,
 2026-12-05T16:15+00:00,xOBJdCRF,Carrick Rangers v Ballymena,NORTHERN IRELAND: NIFL Premiership,B,5,level/behind,59,1-1,home,1.91,1.91,5-1,3-0,,57,1-3,-2,0
 2026-12-05T16:15+00:00,AyARfjdS,Cliftonville v Bangor FC,NORTHERN IRELAND: NIFL Premiership,C,4,level/behind,58,0-0,home,1.53,1.53,5-1,2-0,,68,1-0,1,1
-2026-12-05T16:15+00:00,A7J6heRj,Aalesund v Bodo/Glimt,NORWAY: Eliteserien,B,6,level/behind,51,1-1,away,1.22,1.2,10-5,4-1,1.57-0.65,70,,,
+2026-12-05T16:15+00:00,A7J6heRj,Aalesund v Bodo/Glimt,NORWAY: Eliteserien,B,6,level/behind,51,1-1,away,1.22,1.2,10-5,4-1,1.57-0.65,70,1-4,3,1
 2026-12-05T16:15+00:00,S4EvLSTI,Lusitano GC v Caldas,PORTUGAL: Liga 3,C,4,BATTERING,56,2-0,home,1.92,1.95,9-1,6-0,,43,2-2,-2,0
 2026-12-05T16:15+00:00,GC9ME6qd,Sanjoanense v Castro Daire,PORTUGAL: Campeonato de Portugal - Group B,C,3,level/behind,54,0-0,home,1.91,1.8,5-1,1-1,,62,2-0,2,1
 2026-12-05T16:16+00:00,vT75yt6j,Elgin City v Annan,SCOTLAND: League Two,C,4,level/behind,58,0-0,home,1.73,1.73,6-1,2-0,,34,1-0,1,1
@@ -2290,7 +2290,7 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-05T16:17+00:00,vFEJCGl2,Ghaz Al Shamal v Karbala,IRAQ: Stars League,B,5,level/behind,HT,0-0,home,1.5,1.57,9-3,2-0,,50,,,
 2026-12-05T16:17+00:00,xOBJdCRF,Carrick Rangers v Ballymena,NORTHERN IRELAND: NIFL Premiership,B,5,level/behind,61,1-1,home,1.91,1.91,5-1,3-0,,56,1-3,-2,0
 2026-12-05T16:17+00:00,AyARfjdS,Cliftonville v Bangor FC,NORTHERN IRELAND: NIFL Premiership,C,4,level/behind,60,0-0,home,1.53,1.53,5-1,2-0,,68,1-0,1,1
-2026-12-05T16:17+00:00,A7J6heRj,Aalesund v Bodo/Glimt,NORWAY: Eliteserien,B,6,level/behind,53,1-1,away,1.22,1.2,11-5,4-1,1.82-0.65,70,,,
+2026-12-05T16:17+00:00,A7J6heRj,Aalesund v Bodo/Glimt,NORWAY: Eliteserien,B,6,level/behind,53,1-1,away,1.22,1.2,11-5,4-1,1.82-0.65,70,1-4,3,1
 2026-12-05T16:17+00:00,S4EvLSTI,Lusitano GC v Caldas,PORTUGAL: Liga 3,C,4,BATTERING,58,2-0,home,1.92,1.95,9-1,6-0,,41,2-2,-2,0
 2026-12-05T16:17+00:00,0xTZUJgt,Celtic v St Johnstone,SCOTLAND: Premiership,A,7,BATTERING,61,2-0,home,1.17,1.22,15-3,4-1,1.38-0.12,73,5-1,2,1
 2026-12-05T16:18+00:00,vT75yt6j,Elgin City v Annan,SCOTLAND: League Two,C,4,level/behind,60,0-0,home,1.73,1.73,6-1,2-0,,34,1-0,1,1
@@ -2304,7 +2304,7 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-05T16:20+00:00,vFEJCGl2,Ghaz Al Shamal v Karbala,IRAQ: Stars League,B,5,level/behind,HT,0-0,home,1.5,1.57,9-3,2-0,,50,,,
 2026-12-05T16:20+00:00,xOBJdCRF,Carrick Rangers v Ballymena,NORTHERN IRELAND: NIFL Premiership,B,5,level/behind,64,1-1,home,1.91,1.91,5-1,3-0,,56,1-3,-2,0
 2026-12-05T16:20+00:00,AyARfjdS,Cliftonville v Bangor FC,NORTHERN IRELAND: NIFL Premiership,C,4,level/behind,63,0-0,home,1.53,1.53,5-1,2-0,,68,1-0,1,1
-2026-12-05T16:20+00:00,A7J6heRj,Aalesund v Bodo/Glimt,NORWAY: Eliteserien,B,5,level/behind,55,1-1,away,1.22,1.2,11-5,4-1,1.98-1.1,70,,,
+2026-12-05T16:20+00:00,A7J6heRj,Aalesund v Bodo/Glimt,NORWAY: Eliteserien,B,5,level/behind,55,1-1,away,1.22,1.2,11-5,4-1,1.98-1.1,70,1-4,3,1
 2026-12-05T16:20+00:00,0xTZUJgt,Celtic v St Johnstone,SCOTLAND: Premiership,A,7,BATTERING,64,2-0,home,1.17,1.22,15-3,4-1,1.39-0.12,73,5-1,2,1
 2026-12-05T16:20+00:00,4pt29K7L,Hamilton v East Kilbride,SCOTLAND: League One,B,5,level/behind,63,0-0,home,1.95,1.95,7-2,4-1,,32,1-1,0,0
 2026-12-05T16:20+00:00,vT75yt6j,Elgin City v Annan,SCOTLAND: League Two,C,4,level/behind,63,0-0,home,1.73,1.73,6-1,2-0,,34,1-0,1,1
@@ -2322,7 +2322,7 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-05T16:22+00:00,vFEJCGl2,Ghaz Al Shamal v Karbala,IRAQ: Stars League,B,5,level/behind,HT,0-0,home,1.5,1.57,9-3,2-0,,50,,,
 2026-12-05T16:22+00:00,xOBJdCRF,Carrick Rangers v Ballymena,NORTHERN IRELAND: NIFL Premiership,B,5,level/behind,66,1-1,home,1.91,1.91,5-1,3-0,,56,1-3,-2,0
 2026-12-05T16:22+00:00,AyARfjdS,Cliftonville v Bangor FC,NORTHERN IRELAND: NIFL Premiership,C,4,level/behind,65,0-0,home,1.53,1.53,5-1,2-0,,68,1-0,1,1
-2026-12-05T16:22+00:00,A7J6heRj,Aalesund v Bodo/Glimt,NORWAY: Eliteserien,A,7,level/behind,57,2-1,away,1.22,1.2,11-5,4-1,1.98-0.65,70,,,
+2026-12-05T16:22+00:00,A7J6heRj,Aalesund v Bodo/Glimt,NORWAY: Eliteserien,A,7,level/behind,57,2-1,away,1.22,1.2,11-5,4-1,1.98-0.65,70,1-4,4,1
 2026-12-05T16:22+00:00,0xTZUJgt,Celtic v St Johnstone,SCOTLAND: Premiership,A,7,BATTERING,66,2-0,home,1.17,1.22,17-3,5-1,1.39-0.12,73,5-1,2,1
 2026-12-05T16:22+00:00,vT75yt6j,Elgin City v Annan,SCOTLAND: League Two,B,5,level/behind,65,0-0,home,1.73,1.73,7-1,3-0,,34,1-0,1,1
 2026-12-05T16:22+00:00,2FWuGKvn,Crvena zvezda v Zeleznicar Pancevo,SERBIA: Mozzart Bet Super Liga,A,7,BATTERING,58,2-0,home,1.3,1.33,5-1,4-1,1.7-0.16,59,3-0,1,1
@@ -2341,7 +2341,7 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-05T16:24+00:00,vFEJCGl2,Ghaz Al Shamal v Karbala,IRAQ: Stars League,B,5,level/behind,HT,0-0,home,1.5,1.57,9-3,2-0,,50,,,
 2026-12-05T16:24+00:00,xOBJdCRF,Carrick Rangers v Ballymena,NORTHERN IRELAND: NIFL Premiership,B,5,level/behind,68,1-1,home,1.91,1.91,5-1,3-0,,56,1-3,-2,0
 2026-12-05T16:24+00:00,AyARfjdS,Cliftonville v Bangor FC,NORTHERN IRELAND: NIFL Premiership,C,4,level/behind,67,0-0,home,1.53,1.53,5-1,2-0,,68,1-0,1,1
-2026-12-05T16:24+00:00,A7J6heRj,Aalesund v Bodo/Glimt,NORWAY: Eliteserien,A,7,level/behind,60,1-1,away,1.22,1.2,12-5,4-1,2.01-0.65,69,,,
+2026-12-05T16:24+00:00,A7J6heRj,Aalesund v Bodo/Glimt,NORWAY: Eliteserien,A,7,level/behind,60,1-1,away,1.22,1.2,12-5,4-1,2.01-0.65,69,1-4,3,1
 2026-12-05T16:25+00:00,vT75yt6j,Elgin City v Annan,SCOTLAND: League Two,B,5,level/behind,67,0-0,home,1.73,1.73,8-1,3-0,,38,1-0,1,1
 2026-12-05T16:25+00:00,2FWuGKvn,Crvena zvezda v Zeleznicar Pancevo,SERBIA: Mozzart Bet Super Liga,A,7,BATTERING,60,2-0,home,1.3,1.33,5-1,4-1,1.7-0.16,60,3-0,1,1
 2026-12-05T16:25+00:00,KIk13zEc,Teruel v Torremolinos,SPAIN: Primera RFEF - Group 2,B,5,level/behind,HT,0-0,home,1.95,2.3,9-3,1-1,1.3-0.03,62,,,
@@ -2355,10 +2355,10 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-05T16:26+00:00,Ghqm5vWh,Macclesfield v Chorley,ENGLAND: National League North,B,5,level/behind,69,0-1,home,1.6,2.1,8-2,6-2,,61,0-1,0,0
 2026-12-05T16:26+00:00,dlppADAO,Farnborough v Truro,ENGLAND: National League South,C,4,level/behind,63,1-1,away,1.62,1.57,9-1,2-1,,56,1-2,1,1
 2026-12-05T16:27+00:00,KOvtCqQ7,Norway W v Wales W,EUROPE: World Cup Women - Qualification - Promotion - Play Offs,A,7,BATTERING,25,3-0,home,1.17,1.18,6-1,4-1,1.91-0.17,63,,,
-2026-12-05T16:27+00:00,824d3gmF,Aduana v Dreams,GHANA: Premier League,C,4,level/behind,61,1-1,home,1.5,1.6,9-5,3-2,,59,,,
+2026-12-05T16:27+00:00,824d3gmF,Aduana v Dreams,GHANA: Premier League,C,4,level/behind,61,1-1,home,1.5,1.6,9-5,3-2,,59,2-1,1,1
 2026-12-05T16:27+00:00,vFEJCGl2,Ghaz Al Shamal v Karbala,IRAQ: Stars League,B,5,level/behind,HT,0-0,home,1.5,1.57,9-3,2-0,,50,,,
 2026-12-05T16:27+00:00,AyARfjdS,Cliftonville v Bangor FC,NORTHERN IRELAND: NIFL Premiership,C,4,level/behind,69,0-0,home,1.53,1.53,5-1,2-0,,68,1-0,1,1
-2026-12-05T16:27+00:00,A7J6heRj,Aalesund v Bodo/Glimt,NORWAY: Eliteserien,A,7,level/behind,62,1-1,away,1.22,1.2,14-5,5-1,2.05-0.65,68,,,
+2026-12-05T16:27+00:00,A7J6heRj,Aalesund v Bodo/Glimt,NORWAY: Eliteserien,A,7,level/behind,62,1-1,away,1.22,1.2,14-5,5-1,2.05-0.65,68,1-4,3,1
 2026-12-05T16:27+00:00,vT75yt6j,Elgin City v Annan,SCOTLAND: League Two,B,5,level/behind,70,0-0,home,1.73,1.73,9-1,4-0,,38,1-0,1,1
 2026-12-05T16:27+00:00,2FWuGKvn,Crvena zvezda v Zeleznicar Pancevo,SERBIA: Mozzart Bet Super Liga,A,7,BATTERING,63,2-0,home,1.3,1.33,5-1,4-1,1.7-0.16,61,3-0,1,1
 2026-12-05T16:27+00:00,KIk13zEc,Teruel v Torremolinos,SPAIN: Primera RFEF - Group 2,B,5,level/behind,HT,0-0,home,1.95,2.3,10-3,1-1,1.3-0.03,62,,,
@@ -2368,28 +2368,28 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-05T16:28+00:00,rqPxG3pS,Norwich v Wrexham,ENGLAND: Championship,C,4,level/behind,70,0-1,home,1.75,1.83,8-3,5-1,0.64-1.06,64,1-1,1,1
 2026-12-05T16:28+00:00,dlppADAO,Farnborough v Truro,ENGLAND: National League South,C,4,level/behind,65,1-1,away,1.62,1.57,9-1,2-1,,56,1-2,1,1
 2026-12-05T16:29+00:00,KOvtCqQ7,Norway W v Wales W,EUROPE: World Cup Women - Qualification - Promotion - Play Offs,A,7,BATTERING,27,3-0,home,1.17,1.18,6-1,4-1,1.91-0.17,65,,,
-2026-12-05T16:29+00:00,824d3gmF,Aduana v Dreams,GHANA: Premier League,C,4,level/behind,63,1-1,home,1.5,1.6,9-5,3-2,,59,,,
+2026-12-05T16:29+00:00,824d3gmF,Aduana v Dreams,GHANA: Premier League,C,4,level/behind,63,1-1,home,1.5,1.6,9-5,3-2,,59,2-1,1,1
 2026-12-05T16:29+00:00,vFEJCGl2,Ghaz Al Shamal v Karbala,IRAQ: Stars League,B,5,level/behind,HT,0-0,home,1.5,1.57,9-3,2-0,,50,,,
-2026-12-05T16:29+00:00,A7J6heRj,Aalesund v Bodo/Glimt,NORWAY: Eliteserien,A,7,level/behind,64,1-1,away,1.22,1.2,14-5,5-1,2.17-0.65,70,,,
+2026-12-05T16:29+00:00,A7J6heRj,Aalesund v Bodo/Glimt,NORWAY: Eliteserien,A,7,level/behind,64,1-1,away,1.22,1.2,14-5,5-1,2.17-0.65,70,1-4,3,1
 2026-12-05T16:29+00:00,2FWuGKvn,Crvena zvezda v Zeleznicar Pancevo,SERBIA: Mozzart Bet Super Liga,A,7,BATTERING,65,2-0,home,1.3,1.33,5-1,4-1,1.7-0.16,61,3-0,1,1
 2026-12-05T16:29+00:00,KIk13zEc,Teruel v Torremolinos,SPAIN: Primera RFEF - Group 2,B,5,level/behind,HT,0-0,home,1.95,2.3,10-3,1-1,1.31-0.03,62,,,
 2026-12-05T16:29+00:00,zi378ACs,Basaksehir v Fenerbahce,TURKEY: Super Lig,B,5,level/behind,30,0-0,away,1.88,1.62,8-3,4-2,1.12-0.2,56,,,
 2026-12-05T16:30+00:00,dlppADAO,Farnborough v Truro,ENGLAND: National League South,C,4,level/behind,67,1-1,away,1.62,1.57,9-1,2-1,,57,1-2,1,1
 2026-12-05T16:30+00:00,KOvtCqQ7,Norway W v Wales W,EUROPE: World Cup Women - Qualification - Promotion - Play Offs,A,7,BATTERING,29,3-0,home,1.17,1.18,7-1,5-1,1.91-0.17,66,,,
-2026-12-05T16:30+00:00,824d3gmF,Aduana v Dreams,GHANA: Premier League,C,4,level/behind,65,1-1,home,1.5,1.6,9-5,3-2,,59,,,
+2026-12-05T16:30+00:00,824d3gmF,Aduana v Dreams,GHANA: Premier League,C,4,level/behind,65,1-1,home,1.5,1.6,9-5,3-2,,59,2-1,1,1
 2026-12-05T16:31+00:00,vFEJCGl2,Ghaz Al Shamal v Karbala,IRAQ: Stars League,B,5,level/behind,HT,0-0,home,1.5,1.57,9-3,2-0,,50,,,
-2026-12-05T16:31+00:00,A7J6heRj,Aalesund v Bodo/Glimt,NORWAY: Eliteserien,A,8,level/behind,66,1-1,away,1.22,1.2,15-5,5-1,2.17-0.65,70,,,
+2026-12-05T16:31+00:00,A7J6heRj,Aalesund v Bodo/Glimt,NORWAY: Eliteserien,A,8,level/behind,66,1-1,away,1.22,1.2,15-5,5-1,2.17-0.65,70,1-4,3,1
 2026-12-05T16:31+00:00,2FWuGKvn,Crvena zvezda v Zeleznicar Pancevo,SERBIA: Mozzart Bet Super Liga,A,7,BATTERING,66,2-0,home,1.3,1.33,5-1,4-1,1.7-0.16,61,3-0,1,1
 2026-12-05T16:31+00:00,KIk13zEc,Teruel v Torremolinos,SPAIN: Primera RFEF - Group 2,B,5,level/behind,HT,0-0,home,1.95,2.3,10-3,1-1,1.31-0.03,62,,,
 2026-12-05T16:32+00:00,KOvtCqQ7,Norway W v Wales W,EUROPE: World Cup Women - Qualification - Promotion - Play Offs,A,7,BATTERING,31,4-0,home,1.17,1.18,8-1,5-1,2.41-0.17,64,,,
-2026-12-05T16:32+00:00,824d3gmF,Aduana v Dreams,GHANA: Premier League,C,4,level/behind,67,1-1,home,1.5,1.6,9-5,3-2,,60,,,
+2026-12-05T16:32+00:00,824d3gmF,Aduana v Dreams,GHANA: Premier League,C,4,level/behind,67,1-1,home,1.5,1.6,9-5,3-2,,60,2-1,1,1
 2026-12-05T16:32+00:00,vFEJCGl2,Ghaz Al Shamal v Karbala,IRAQ: Stars League,B,5,level/behind,HT,0-0,home,1.5,1.57,9-3,2-0,,50,,,
-2026-12-05T16:32+00:00,A7J6heRj,Aalesund v Bodo/Glimt,NORWAY: Eliteserien,A,8,level/behind,68,1-1,away,1.22,1.2,16-5,5-1,2.19-0.65,71,,,
+2026-12-05T16:32+00:00,A7J6heRj,Aalesund v Bodo/Glimt,NORWAY: Eliteserien,A,8,level/behind,68,1-1,away,1.22,1.2,16-5,5-1,2.19-0.65,71,1-4,3,1
 2026-12-05T16:33+00:00,KIk13zEc,Teruel v Torremolinos,SPAIN: Primera RFEF - Group 2,B,5,level/behind,47,0-0,home,1.95,2.3,10-3,1-1,1.41-0.03,61,,,
 2026-12-05T16:34+00:00,KOvtCqQ7,Norway W v Wales W,EUROPE: World Cup Women - Qualification - Promotion - Play Offs,A,7,BATTERING,33,4-0,home,1.17,1.18,8-1,5-1,2.41-0.17,65,,,
-2026-12-05T16:34+00:00,824d3gmF,Aduana v Dreams,GHANA: Premier League,C,4,level/behind,69,1-1,home,1.5,1.6,9-5,3-2,,60,,,
+2026-12-05T16:34+00:00,824d3gmF,Aduana v Dreams,GHANA: Premier League,C,4,level/behind,69,1-1,home,1.5,1.6,9-5,3-2,,60,2-1,1,1
 2026-12-05T16:34+00:00,vFEJCGl2,Ghaz Al Shamal v Karbala,IRAQ: Stars League,B,5,level/behind,HT,0-0,home,1.5,1.57,9-3,2-0,,50,,,
-2026-12-05T16:34+00:00,A7J6heRj,Aalesund v Bodo/Glimt,NORWAY: Eliteserien,A,8,level/behind,70,1-1,away,1.22,1.2,16-5,5-1,2.31-0.65,72,,,
+2026-12-05T16:34+00:00,A7J6heRj,Aalesund v Bodo/Glimt,NORWAY: Eliteserien,A,8,level/behind,70,1-1,away,1.22,1.2,16-5,5-1,2.31-0.65,72,1-4,3,1
 2026-12-05T16:34+00:00,KIk13zEc,Teruel v Torremolinos,SPAIN: Primera RFEF - Group 2,B,5,level/behind,49,0-0,home,1.95,2.3,10-3,1-1,1.41-0.03,61,,,
 2026-12-05T16:36+00:00,GjSENGQ8,Aarhus v Randers FC,DENMARK: Superliga,C,2,level/behind,36,0-1,home,1.53,1.49,10-4,2-2,0.68-0.79,65,,,
 2026-12-05T16:36+00:00,vFEJCGl2,Ghaz Al Shamal v Karbala,IRAQ: Stars League,B,5,level/behind,48,0-0,home,1.5,1.57,10-3,2-0,,49,,,
@@ -2441,3 +2441,8 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-05T17:00+00:00,KOvtCqQ7,Norway W v Wales W,EUROPE: World Cup Women - Qualification - Promotion - Play Offs,A,7,BATTERING,HT,5-0,home,1.17,1.18,12-2,6-2,2.97-0.18,71,,,
 2026-12-05T17:00+00:00,8YIQ5cyB,Rayon Sport v Etincelles,RWANDA: Premier League,B,6,level/behind,30,0-0,home,1.36,1.3,6-0,3-0,,65,,,
 2026-12-05T17:00+00:00,2BS1bdfd,Mamelodi Sundowns v Polokwane,SOUTH AFRICA: Betway Premiership,A,7,BATTERING,HT,2-0,home,1.17,1.3,17-2,6-0,2.06-0.13,77,,,
+2026-12-05T17:02+00:00,GjSENGQ8,Aarhus v Randers FC,DENMARK: Superliga,C,4,level/behind,HT,0-1,home,1.53,1.49,13-4,2-2,1.97-0.79,68,,,
+2026-12-05T17:02+00:00,KOvtCqQ7,Norway W v Wales W,EUROPE: World Cup Women - Qualification - Promotion - Play Offs,A,7,BATTERING,HT,5-0,home,1.17,1.18,12-2,6-2,2.97-0.18,71,,,
+2026-12-05T17:02+00:00,G8RihGom,Lille v Auxerre,FRANCE: Ligue 1,C,3,level/behind,45,0-1,home,1.5,1.38,6-3,1-1,0.44-1.05,67,,,
+2026-12-05T17:02+00:00,8YIQ5cyB,Rayon Sport v Etincelles,RWANDA: Premier League,B,6,level/behind,32,0-0,home,1.36,1.3,6-0,3-0,,64,,,
+2026-12-05T17:02+00:00,2BS1bdfd,Mamelodi Sundowns v Polokwane,SOUTH AFRICA: Betway Premiership,A,7,BATTERING,HT,2-0,home,1.17,1.3,17-2,6-0,2.06-0.13,77,,,
