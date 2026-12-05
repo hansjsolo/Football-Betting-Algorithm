@@ -1181,7 +1181,8 @@
    "hu": 1,
    "ts": 1796480776.8736777,
    "sc": "1-0",
-   "m": "Valenciennes v Villefranche"
+   "m": "Valenciennes v Villefranche",
+   "void": 1
   },
   "nHkb8TH8@1-0": {
    "ok": null,
@@ -1211,7 +1212,8 @@
    "ts": 1796481253.208519,
    "main": 1,
    "sc": "1-0",
-   "m": "Valenciennes v Villefranche"
+   "m": "Valenciennes v Villefranche",
+   "void": 1
   },
   "lG2XlSu2@0-0": {
    "ok": false,
