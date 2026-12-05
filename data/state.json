@@ -1,9 +1,5 @@
 {
  "alerts": {
-  "KOrysdwh2": {
-   "ok": false,
-   "ts": 1796228130.751935
-  },
   "251w6VVN2": {
    "ok": false,
    "ts": 1796228430.035363
@@ -1452,6 +1448,39 @@
    "main": 1,
    "sc": "0-0",
    "m": "Elgin City v Annan"
+  },
+  "rqPxG3pS@0-0": {
+   "ok": true,
+   "ts": 1796487280.6234415,
+   "main": 1,
+   "sc": "0-0",
+   "m": "Norwich v Wrexham"
+  },
+  "Ghqm5vWh@0-1": {
+   "ok": null,
+   "ts": 1796487290.6678796,
+   "main": 1,
+   "sc": "0-1",
+   "m": "Macclesfield v Chorley"
+  },
+  "dlppADAOhu55′": {
+   "hu": 1,
+   "ts": 1796487294.2657251,
+   "sc": "1-1",
+   "m": "Farnborough v Truro"
+  },
+  "AyARfjdS@0-0": {
+   "ok": false,
+   "ts": 1796487351.6576197,
+   "main": 1,
+   "sc": "0-0",
+   "m": "Cliftonville v Bangor FC"
+  },
+  "A7J6heRjhu55′": {
+   "hu": 1,
+   "ts": 1796487355.1506617,
+   "sc": "1-1",
+   "m": "Aalesund v Bodo/Glimt"
   }
  },
  "digest_day": "2026-12-05"
