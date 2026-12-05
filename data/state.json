@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "CKIQwbFL1": {
-   "ok": false,
-   "ts": 1796225129.6219234
-  },
-  "I9ZZGOng1": {
-   "ok": false,
-   "ts": 1796225132.8117208
-  },
   "251w6VVN1": {
    "ok": null,
    "ts": 1796225730.0711277
@@ -1291,6 +1283,26 @@
    "ts": 1796484133.755553,
    "sc": "0-0",
    "m": "Bournemouth v Hull"
+  },
+  "Qg1JI3Hd@0-0": {
+   "ok": false,
+   "ts": 1796484263.4624932,
+   "main": 1,
+   "sc": "0-0",
+   "m": "Bournemouth v Hull"
+  },
+  "KQN1SfQhhu25′": {
+   "hu": 1,
+   "ts": 1796484279.1358454,
+   "sc": "0-0",
+   "m": "Horsham FC v Weston-super-Mare"
+  },
+  "0xTZUJgt@0-0": {
+   "ok": false,
+   "ts": 1796484331.8577597,
+   "main": 1,
+   "sc": "0-0",
+   "m": "Celtic v St Johnstone"
   }
  },
  "digest_day": "2026-12-05"
