@@ -267,14 +267,13 @@ def evaluate(m, mn, od, S_):
     fav = m["away"] if fi else m["home"]
     ht = mn == "HT"
     if state == "BATTERING":
-        bet = f"{fav} next goal / 2H over 0.5, else Betfair AH −{lead + 0.5} (≥{FLOOR:.2f})"
+        bet = f"{fav} Betfair AH −{lead + 0.5} at ≥{FLOOR:.2f} · £100 flat · AH only: no line, no bet"
         tag = "PRICE NOW" if ht or 46 <= n <= 50 else ("price at HT" if n <= 45 else "HT window passed")
     else:
         bet = (f"{fav} −0.5 / to win (≥{FLOOR:.2f}) · TEST: in-play dominance, not pre-match favourite ({pre}) — watching only, no bet yet"
                if tier == "D" else
                f"📊 TRACKING ONLY (control group, no bet) — {fav} −0.5 would need ≥1.75" if tier == "C" else
-               f"{fav} −0.5 / to win (≥{FLOOR:.2f}) · " + ("FULL stake (7% of balance)" if pre <= 1.5 else
-                                                       f"HALF stake (3.5%) — weaker favourite, pre {pre}"))
+               f"{fav} −0.5 / to win (≥{FLOOR:.2f}) · £100 flat stake")
         if n > 65:
             tag = "window passed"
         elif n >= 55:
@@ -643,7 +642,7 @@ def main():
         a = st["alerts"].get(key)
         bar = 1.75 if e["tier"] == "C" else FLOOR
         ok = (e["px"] or 0) >= bar if e["level00"] else None
-        status = ("⚠ Tier C on Flashscore (no xG) — check bet365 stats: if it scores tier B there, it's a bet (half stake if pre >1.50)" if e["tier"] == "C" else
+        status = ("⚠ Tier C on Flashscore (no xG) — check bet365 stats: if it scores tier B there, it's a bet (£100)" if e["tier"] == "C" else
                   f"🚫 No realistic price — to-win {e['px']}, skip" if (e["state"] != "BATTERING" and e["px"] and e["px"] < 1.35) else
                   (f"✅ ≥{bar:.2f} — BET NOW" if ok else f"👀 WATCH — {'Betfair' if e['bf'] else 'bet365'} {e['px']}, wait for {bar:.2f}") if e["level00"]
                   else "🔎 CHECK PRICE on Betfair")
