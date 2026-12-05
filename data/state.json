@@ -1,21 +1,5 @@
 {
  "alerts": {
-  "pbj4IIlK1": {
-   "ok": false,
-   "ts": 1796232628.0148647
-  },
-  "xdijXeCF1": {
-   "ok": true,
-   "ts": 1796232629.3429835
-  },
-  "UioJHlt21": {
-   "ok": false,
-   "ts": 1796232629.850814
-  },
-  "AwFTMzfCH": {
-   "ok": null,
-   "ts": 1796232632.259924
-  },
   "lhp4L2mAH": {
    "ok": null,
    "ts": 1796233845.0367243
