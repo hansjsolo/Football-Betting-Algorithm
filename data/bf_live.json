@@ -1,14 +1,14 @@
 {
- "ts": "2026-12-05T20:09:50+00:00",
+ "ts": "2026-12-05T20:10:50+00:00",
  "prices": {
   "WdJS2TMr": {
    "match": "Universitario de Vinto v Oriente Petrolero",
    "fav": "Universitario de Vinto",
    "fav_back": 1.8,
    "home": 1.8,
-   "away": 5.3,
-   "draw": 3.75,
-   "matched": 6353
+   "away": 5.0,
+   "draw": 3.7,
+   "matched": 6137
   }
  },
  "sofa": {},
@@ -29,11 +29,6 @@
   "sofa:Mosconia v Caudal Deportivo": {
    "sofa_status": 404,
    "event": 16776648
-  },
-  "sofa:Club Siero v Llanes": {
-   "sofa_status": 200,
-   "event": 16776399,
-   "match_score": 1.0
   }
  }
 }
