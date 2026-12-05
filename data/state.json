@@ -1,9 +1,5 @@
 {
  "alerts": {
-  "YuCIIdcM1": {
-   "ok": null,
-   "ts": 1796242248.0650947
-  },
   "rRXxPyAT1": {
    "ok": false,
    "ts": 1796243147.868793
