@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "WQYaD8uH2": {
-   "ok": null,
-   "ts": 1796244345.1652126
-  },
-  "2TFPTTPc2": {
-   "ok": false,
-   "ts": 1796244345.6533115
-  },
   "0dZ8hgs02": {
    "ok": false,
    "ts": 1796244647.506996
@@ -1716,7 +1708,8 @@
    "ts": 1796502933.0187984,
    "main": 1,
    "sc": "0-0",
-   "m": "Barcelona v Celta Vigo"
+   "m": "Barcelona v Celta Vigo",
+   "void": 1
   },
   "WdJS2TMrhu55′": {
    "hu": 1,
