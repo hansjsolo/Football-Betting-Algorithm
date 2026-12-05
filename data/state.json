@@ -1476,7 +1476,8 @@
    "hu": 1,
    "ts": 1796487355.1506617,
    "sc": "1-1",
-   "m": "Aalesund v Bodo/Glimt"
+   "m": "Aalesund v Bodo/Glimt",
+   "void": 1
   },
   "KQN1SfQh@1-1": {
    "ok": true,
@@ -1497,6 +1498,27 @@
    "ts": 1796487662.2081406,
    "sc": "0-0",
    "m": "Basaksehir v Fenerbahce"
+  },
+  "fTu3QFz3@0-3": {
+   "ok": null,
+   "ts": 1796487714.7120986,
+   "main": 1,
+   "sc": "0-3",
+   "m": "Aston Villa v Crystal Palace"
+  },
+  "ruou701t@0-0": {
+   "ok": false,
+   "ts": 1796487723.2044687,
+   "main": 1,
+   "sc": "0-0",
+   "m": "Hereford v Hebburn Town"
+  },
+  "vT75yt6j@0-0:B": {
+   "ok": true,
+   "ts": 1796487770.1766565,
+   "main": 1,
+   "sc": "0-0",
+   "m": "Elgin City v Annan"
   }
  },
  "digest_day": "2026-12-05"
