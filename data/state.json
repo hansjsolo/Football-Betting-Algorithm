@@ -1693,7 +1693,8 @@
    "hu": 1,
    "ts": 1796503410.811149,
    "sc": "1-1",
-   "m": "USA W v Mexico W"
+   "m": "USA W v Mexico W",
+   "void": 1
   },
   "QPusO49t@0-1:A": {
    "ok": null,
@@ -1713,7 +1714,8 @@
    "hu": 1,
    "ts": 1796504970.8015823,
    "sc": "1-1",
-   "m": "USA W v Mexico W"
+   "m": "USA W v Mexico W",
+   "void": 1
   },
   "YaDIsGeT@0-0": {
    "ok": false,
