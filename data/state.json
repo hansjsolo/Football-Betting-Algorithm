@@ -1000,6 +1000,20 @@
    "ts": 1796476942.9357889,
    "sc": "0-0",
    "m": "Stuttgart II v Grossaspach"
+  },
+  "4IFstROP@0-0": {
+   "ok": true,
+   "ts": 1796477067.9466598,
+   "main": 1,
+   "sc": "0-0",
+   "m": "Stuttgart II v Grossaspach"
+  },
+  "dWUaZeWs@0-0": {
+   "ok": true,
+   "ts": 1796477080.6967578,
+   "main": 1,
+   "sc": "0-0",
+   "m": "Gudja v Attard"
   }
  },
  "digest_day": "2026-12-05"
