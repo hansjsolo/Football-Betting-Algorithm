@@ -49,7 +49,7 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--g2);outline-off
       <p class="sub" id="lede">Live picks, your real results and what's actually winning, read straight from the scanner's GitHub data.</p>
     </div>
     <div class="card">
-      <div class="m" style="font-size:14px">Betfair balance (sets today's stakes)</div>
+      <div class="m" style="font-size:14px">Betfair balance (stake is £100 flat until 100 bets)</div>
       <div class="bal"><span>£</span><input id="balIn" inputmode="decimal" aria-label="Betfair balance"><button id="balBtn">Save</button></div>
       <div id="stakes" style="margin-top:10px;font-size:15px"></div>
     </div>
@@ -124,7 +124,7 @@ details summary{cursor:pointer;color:var(--g4);font-weight:600;min-height:32px}
 </section>
 
 <footer class="band m" style="font-size:14px">
-  <b style="color:var(--ink)">Rules in force.</b> Level games: favourite to win (−0.5) at 1.70+, windows 25–35′ and 55–65′ (tier A also HT–65′, tier B at HT only if already 1.70+). Batterings: HT only, Betfair AH −(lead+0.5) at 1.70+. Nothing bigger than −1 otherwise, no bets after 65′. Stakes: 7% of balance if the favourite was 1.50 or shorter pre-match, 3.5% if longer. Tier C tracking only, tier D watching only.
+  <b style="color:var(--ink)">Rules in force.</b> Level games: favourite to win (−0.5) at 1.70+, windows 25–35′ and 55–65′ (tier A also HT–65′, tier B at HT only if already 1.70+). Batterings: HT only, Betfair AH −(lead+0.5) at 1.70+. Nothing bigger than −1 otherwise, no bets after 65′. Stake: £100 flat on every rule bet until 100 bets are logged (agreed 5 Dec). Asian handicap only: if the line isn't on Betfair, no bet. Tier C tracking only, tier D watching only.
   <div id="foot" style="margin-top:8px"></div>
 </footer>
 
@@ -142,12 +142,12 @@ const tierPill=t=>`<span class="pill t${esc(t)}">${esc(t)}</span>`;
 let bal=1531.51;try{const s=localStorage.getItem('mx_bal');if(s)bal=+s}catch(e){}
 let D={live:null,log:[],vb:[],mb:[],src:[]},filt='1';
 
-function stakes(){$('balIn').value=bal.toFixed(2);$('stakes').innerHTML=`Full stake (pre ≤1.50): <b class="num">£${Math.round(bal*.07)}</b> &nbsp;·&nbsp; Half (pre >1.50): <b class="num">£${Math.round(bal*.035)}</b>`}
+function stakes(){$('balIn').value=bal.toFixed(2);$('stakes').innerHTML=`Stake per rule bet: <b class="num">£100</b> <span class="m">(${(100/bal*100).toFixed(1)}% of balance)</span>`}
 $('balBtn').addEventListener('click',()=>{const v=parseFloat($('balIn').value.replace(/[£,]/g,''));if(v>0){bal=v;try{localStorage.setItem('mx_bal',String(v))}catch(e){}stakes();renderLive()}});
 
 function status(g){
   const n=g.minute==='HT'?45:+g.minute,ht=g.minute==='HT'||(n>=46&&n<=54),live=+g.live||0;
-  if(g.tier==='C')return g.xg?['m','Tracking only — no bet']:['w','Tier C on Flashscore, no xG: check bet365. If it scores tier B there, it is a half-stake bet'];
+  if(g.tier==='C')return g.xg?['m','Tracking only — no bet']:['w','Tier C on Flashscore, no xG: check bet365. If it scores tier B there, it is a £100 bet'];
   if(g.tier==='D')return['m','Tier D: watching only'];
   if(g.state==='BATTERING')return ht&&n<=50?['w','Battering: next goal / 2H over 0.5, else Betfair AH −'+(+g.score.split('-').reduce((a,b)=>Math.abs(a-b))+0.5)+' at 1.70+']:['m','Battering: HT window only'];
   if(n>65)return['m','Window passed'];
@@ -161,7 +161,7 @@ function renderLive(){
   const L=D.live,B=(L&&L.board)||[];
   if(L){const ago=Math.round((Date.now()-Date.parse(L.ts))/60000);$('dot').className='dot'+(ago>6?' off':'');$('cloud').textContent=`Cloud scanner: last scan ${new Date(L.ts).toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'})} (${ago} min ago) · ${L.live} games live`}
   const q=B.filter(g=>g.tier).sort((a,b)=>'ABDC'.indexOf(a.tier)-'ABDC'.indexOf(b.tier)),rej=B.filter(g=>!g.tier);
-  $('live').innerHTML=q.length?q.map(g=>{const[c,s]=status(g);const full=+g.pre<=1.5,st=g.tier==='A'||g.tier==='B'?`${full?'Full':'Half'} stake £${Math.round(bal*(full?.07:.035))}`:'';
+  $('live').innerHTML=q.length?q.map(g=>{const[c,s]=status(g);const st=g.tier==='A'||g.tier==='B'?'Stake £100':'';
     return `<div class="card g"><div>${tierPill(g.tier)} <b class="num">${esc(g.minute==='HT'?'HT':g.minute+'′')}</b> ${esc(g.match)} <b class="num">${esc(g.score)}</b></div>
     <div class="st ${c}">${esc(s)}</div><div class="bt">${esc(g.fav)} to win${st?' · <b>'+esc(st)+'</b>':''}</div>
     <div class="sx">pre ${esc(g.pre)} · shots ${esc(g.sh)} · on target ${esc(g.sot)}${g.xg?' · xG '+esc(g.xg):' · no xG'}${g.nobf?' · probably not on Betfair':''}</div></div>`}).join('')
