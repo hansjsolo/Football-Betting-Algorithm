@@ -1,19 +1,28 @@
 {
- "ts": "2026-12-05T20:16:50+00:00",
+ "ts": "2026-12-05T20:17:50+00:00",
  "prices": {
   "WdJS2TMr": {
    "match": "Universitario de Vinto v Oriente Petrolero",
    "fav": "Universitario de Vinto",
-   "fav_back": 1.86,
-   "home": 1.86,
+   "fav_back": 1.88,
+   "home": 1.88,
    "away": 5.3,
-   "draw": 3.4,
+   "draw": 3.35,
    "matched": 6671
+  },
+  "dnT7lYpC": {
+   "match": "Monaco v Angers",
+   "fav": "Monaco",
+   "fav_back": 1.39,
+   "home": 1.39,
+   "away": 12.5,
+   "draw": 4.8,
+   "matched": 139019
   }
  },
  "sofa": {},
  "debug": {
-  "inplay_events": 29,
+  "inplay_events": 30,
   "Universitario de Vinto v Oriente Petrolero": {
    "closest": [
     "Universitario de Vinto v Oriente Petrolero",
@@ -26,9 +35,17 @@
    "event": 17697426,
    "match_score": 0.9
   },
-  "sofa:Mosconia v Caudal Deportivo": {
-   "sofa_status": 404,
-   "event": 16776648
+  "sofa:Internacional U20 W v Vasco U20 W": {
+   "sofa_status": 200,
+   "event": 17682135,
+   "match_score": 0.75
+  },
+  "Monaco v Angers": {
+   "closest": [
+    "Monaco v Angers",
+    1.0
+   ],
+   "priced": true
   }
  }
 }
