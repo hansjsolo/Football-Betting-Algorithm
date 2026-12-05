@@ -1,67 +1,19 @@
 {
- "ts": "2026-12-05T21:17:50+00:00",
+ "ts": "2026-12-05T21:18:50+00:00",
  "prices": {
-  "WI4KAO1E": {
-   "match": "Lens v Le Havre",
-   "fav": "Lens",
-   "fav_back": 7.8,
-   "home": 7.8,
-   "away": 1.81,
-   "draw": 3.1,
-   "matched": 323201
-  },
-  "4CWFnCFO": {
-   "match": "Paris FC v Le Mans",
-   "fav": "Paris FC",
-   "fav_back": 2.6,
-   "home": 2.6,
-   "away": 13.0,
-   "draw": 1.83,
-   "matched": 238705
-  },
-  "QPusO49t": {
-   "match": "Napoli v Lecce",
-   "fav": "Napoli",
-   "fav_back": 6.4,
-   "home": 6.4,
-   "away": 1.97,
-   "draw": 2.92,
-   "matched": 837518
-  },
   "hnrCOtv8": {
    "match": "USA W v Mexico W",
    "fav": "USA W",
-   "fav_back": 1.43,
-   "home": 1.43,
-   "away": 23.0,
-   "draw": 3.55,
-   "matched": 11559
+   "fav_back": 1.45,
+   "home": 1.45,
+   "away": 25.0,
+   "draw": 3.5,
+   "matched": 11584
   }
  },
  "sofa": {},
  "debug": {
   "inplay_events": 33,
-  "Lens v Le Havre": {
-   "closest": [
-    "Lens v Le Havre",
-    1.0
-   ],
-   "priced": true
-  },
-  "Paris FC v Le Mans": {
-   "closest": [
-    "Paris FC v Le Mans",
-    1.0
-   ],
-   "priced": true
-  },
-  "Napoli v Lecce": {
-   "closest": [
-    "Napoli v Lecce",
-    1.0
-   ],
-   "priced": true
-  },
   "USA W v Mexico W": {
    "closest": [
     "USA (W) v Mexico (W)",
