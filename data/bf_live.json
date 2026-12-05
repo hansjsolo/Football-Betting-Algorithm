@@ -1,19 +1,19 @@
 {
- "ts": "2026-12-05T11:26:33+00:00",
+ "ts": "2026-12-05T11:27:33+00:00",
  "prices": {
   "EoO1g2TO": {
    "match": "Gia Lai v Truong Tuoi Dong Nai",
    "fav": "Gia Lai",
-   "fav_back": 5.4,
-   "home": 5.4,
-   "away": 1.01,
-   "draw": 3.0,
-   "matched": 6528
+   "fav_back": 6.4,
+   "home": 6.4,
+   "away": 1.81,
+   "draw": 3.1,
+   "matched": 6559
   }
  },
  "sofa": {},
  "debug": {
-  "inplay_events": 27,
+  "inplay_events": 26,
   "sofa:Como U20 v Lazio U20": {
    "sofa_status": 403,
    "match_score": 0.0
