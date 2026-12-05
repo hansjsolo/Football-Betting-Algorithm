@@ -1339,11 +1339,25 @@
    "ts": 1796484787.4447105,
    "main": 1,
    "sc": "0-0",
-   "m": "Stenhousemuir v Ayr"
+   "m": "Stenhousemuir v Ayr",
+   "void": 1
   },
   "zsIi1gDdhu55′": {
    "hu": 1,
    "ts": 1796485192.0327556,
+   "sc": "1-1",
+   "m": "Michalovce v Slovan Bratislava"
+  },
+  "S4EvLSTIhuHT": {
+   "hu": 1,
+   "ts": 1796485329.321517,
+   "sc": "2-0",
+   "m": "Lusitano GC v Caldas"
+  },
+  "zsIi1gDd@1-1": {
+   "ok": false,
+   "ts": 1796485345.7239447,
+   "main": 1,
    "sc": "1-1",
    "m": "Michalovce v Slovan Bratislava"
   }
