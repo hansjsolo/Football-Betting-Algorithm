@@ -1565,22 +1565,22 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-05T10:25+00:00,ANStbsb6,CSM Slatina v CSM Satu Mare,ROMANIA: Liga 2,B,5,BATTERING,23,2-0,home,1.5,1.33,9-1,5-0,,67,3-0,1,1
 2026-12-05T10:27+00:00,ANStbsb6,CSM Slatina v CSM Satu Mare,ROMANIA: Liga 2,B,5,BATTERING,25,2-0,home,1.5,1.33,9-1,5-0,,63,3-0,1,1
 2026-12-05T10:45+00:00,EoO1g2TO,Gia Lai v Truong Tuoi Dong Nai,VIETNAM: V.League 1,C,3,level/behind,45,0-1,home,1.83,1.85,6-3,3-2,,59,0-2,-1,0
-2026-12-05T10:51+00:00,pdGAFdtH,Dinamo Tbilisi v Samgurali,GEORGIA: Crystalbet Erovnuli Liga,C,3,level/behind,22,0-0,home,1.29,1.21,8-3,2-2,,60,,,
-2026-12-05T10:51+00:00,jerrclQk,Iberia 1999 v Rustavi,GEORGIA: Crystalbet Erovnuli Liga,C,4,level/behind,20,0-0,home,1.91,2.25,5-1,2-0,,68,,,
-2026-12-05T10:53+00:00,pdGAFdtH,Dinamo Tbilisi v Samgurali,GEORGIA: Crystalbet Erovnuli Liga,C,3,level/behind,24,0-0,home,1.29,1.21,8-3,2-2,,62,,,
-2026-12-05T10:53+00:00,jerrclQk,Iberia 1999 v Rustavi,GEORGIA: Crystalbet Erovnuli Liga,C,4,level/behind,22,0-0,home,1.91,2.25,5-1,2-0,,70,,,
-2026-12-05T10:55+00:00,pdGAFdtH,Dinamo Tbilisi v Samgurali,GEORGIA: Crystalbet Erovnuli Liga,C,3,level/behind,26,0-0,home,1.29,1.21,8-3,2-2,,60,,,
-2026-12-05T10:55+00:00,jerrclQk,Iberia 1999 v Rustavi,GEORGIA: Crystalbet Erovnuli Liga,C,4,level/behind,24,0-0,home,1.91,2.25,5-1,2-0,,67,,,
-2026-12-05T10:57+00:00,pdGAFdtH,Dinamo Tbilisi v Samgurali,GEORGIA: Crystalbet Erovnuli Liga,C,3,level/behind,28,0-0,home,1.29,1.21,8-3,2-2,,59,,,
-2026-12-05T10:57+00:00,jerrclQk,Iberia 1999 v Rustavi,GEORGIA: Crystalbet Erovnuli Liga,C,4,level/behind,26,0-0,home,1.91,2.25,5-1,2-0,,68,,,
-2026-12-05T10:59+00:00,pdGAFdtH,Dinamo Tbilisi v Samgurali,GEORGIA: Crystalbet Erovnuli Liga,C,3,level/behind,30,0-0,home,1.29,1.21,8-3,2-2,,61,,,
-2026-12-05T10:59+00:00,jerrclQk,Iberia 1999 v Rustavi,GEORGIA: Crystalbet Erovnuli Liga,C,3,level/behind,28,0-0,home,1.91,2.25,5-2,2-0,,64,,,
-2026-12-05T11:01+00:00,pdGAFdtH,Dinamo Tbilisi v Samgurali,GEORGIA: Crystalbet Erovnuli Liga,B,5,level/behind,32,0-0,home,1.29,1.21,9-3,3-2,,62,,,
-2026-12-05T11:01+00:00,jerrclQk,Iberia 1999 v Rustavi,GEORGIA: Crystalbet Erovnuli Liga,C,3,level/behind,30,0-0,home,1.91,2.25,5-2,2-0,,64,,,
-2026-12-05T11:02+00:00,pdGAFdtH,Dinamo Tbilisi v Samgurali,GEORGIA: Crystalbet Erovnuli Liga,B,5,level/behind,33,0-0,home,1.29,1.21,9-3,3-2,,62,,,
-2026-12-05T11:02+00:00,jerrclQk,Iberia 1999 v Rustavi,GEORGIA: Crystalbet Erovnuli Liga,C,3,level/behind,31,0-0,home,1.91,2.25,5-2,2-0,,64,,,
-2026-12-05T11:04+00:00,jerrclQk,Iberia 1999 v Rustavi,GEORGIA: Crystalbet Erovnuli Liga,C,3,level/behind,33,0-0,home,1.91,2.25,5-2,2-0,,65,,,
-2026-12-05T11:06+00:00,jerrclQk,Iberia 1999 v Rustavi,GEORGIA: Crystalbet Erovnuli Liga,C,3,level/behind,35,0-0,home,1.91,2.25,5-2,2-0,,65,,,
+2026-12-05T10:51+00:00,pdGAFdtH,Dinamo Tbilisi v Samgurali,GEORGIA: Crystalbet Erovnuli Liga,C,3,level/behind,22,0-0,home,1.29,1.21,8-3,2-2,,60,2-1,1,1
+2026-12-05T10:51+00:00,jerrclQk,Iberia 1999 v Rustavi,GEORGIA: Crystalbet Erovnuli Liga,C,4,level/behind,20,0-0,home,1.91,2.25,5-1,2-0,,68,0-3,-3,0
+2026-12-05T10:53+00:00,pdGAFdtH,Dinamo Tbilisi v Samgurali,GEORGIA: Crystalbet Erovnuli Liga,C,3,level/behind,24,0-0,home,1.29,1.21,8-3,2-2,,62,2-1,1,1
+2026-12-05T10:53+00:00,jerrclQk,Iberia 1999 v Rustavi,GEORGIA: Crystalbet Erovnuli Liga,C,4,level/behind,22,0-0,home,1.91,2.25,5-1,2-0,,70,0-3,-3,0
+2026-12-05T10:55+00:00,pdGAFdtH,Dinamo Tbilisi v Samgurali,GEORGIA: Crystalbet Erovnuli Liga,C,3,level/behind,26,0-0,home,1.29,1.21,8-3,2-2,,60,2-1,1,1
+2026-12-05T10:55+00:00,jerrclQk,Iberia 1999 v Rustavi,GEORGIA: Crystalbet Erovnuli Liga,C,4,level/behind,24,0-0,home,1.91,2.25,5-1,2-0,,67,0-3,-3,0
+2026-12-05T10:57+00:00,pdGAFdtH,Dinamo Tbilisi v Samgurali,GEORGIA: Crystalbet Erovnuli Liga,C,3,level/behind,28,0-0,home,1.29,1.21,8-3,2-2,,59,2-1,1,1
+2026-12-05T10:57+00:00,jerrclQk,Iberia 1999 v Rustavi,GEORGIA: Crystalbet Erovnuli Liga,C,4,level/behind,26,0-0,home,1.91,2.25,5-1,2-0,,68,0-3,-3,0
+2026-12-05T10:59+00:00,pdGAFdtH,Dinamo Tbilisi v Samgurali,GEORGIA: Crystalbet Erovnuli Liga,C,3,level/behind,30,0-0,home,1.29,1.21,8-3,2-2,,61,2-1,1,1
+2026-12-05T10:59+00:00,jerrclQk,Iberia 1999 v Rustavi,GEORGIA: Crystalbet Erovnuli Liga,C,3,level/behind,28,0-0,home,1.91,2.25,5-2,2-0,,64,0-3,-3,0
+2026-12-05T11:01+00:00,pdGAFdtH,Dinamo Tbilisi v Samgurali,GEORGIA: Crystalbet Erovnuli Liga,B,5,level/behind,32,0-0,home,1.29,1.21,9-3,3-2,,62,2-1,1,1
+2026-12-05T11:01+00:00,jerrclQk,Iberia 1999 v Rustavi,GEORGIA: Crystalbet Erovnuli Liga,C,3,level/behind,30,0-0,home,1.91,2.25,5-2,2-0,,64,0-3,-3,0
+2026-12-05T11:02+00:00,pdGAFdtH,Dinamo Tbilisi v Samgurali,GEORGIA: Crystalbet Erovnuli Liga,B,5,level/behind,33,0-0,home,1.29,1.21,9-3,3-2,,62,2-1,1,1
+2026-12-05T11:02+00:00,jerrclQk,Iberia 1999 v Rustavi,GEORGIA: Crystalbet Erovnuli Liga,C,3,level/behind,31,0-0,home,1.91,2.25,5-2,2-0,,64,0-3,-3,0
+2026-12-05T11:04+00:00,jerrclQk,Iberia 1999 v Rustavi,GEORGIA: Crystalbet Erovnuli Liga,C,3,level/behind,33,0-0,home,1.91,2.25,5-2,2-0,,65,0-3,-3,0
+2026-12-05T11:06+00:00,jerrclQk,Iberia 1999 v Rustavi,GEORGIA: Crystalbet Erovnuli Liga,C,3,level/behind,35,0-0,home,1.91,2.25,5-2,2-0,,65,0-3,-3,0
 2026-12-05T11:20+00:00,O6hCtF8C,Naxara v Calamocha,SPAIN: Segunda RFEF - Group 2,C,4,level/behind,21,0-0,home,1.78,1.7,5-1,2-0,,68,,,
 2026-12-05T11:22+00:00,O6hCtF8C,Naxara v Calamocha,SPAIN: Segunda RFEF - Group 2,C,3,level/behind,23,0-0,home,1.78,1.7,5-2,2-0,,64,,,
 2026-12-05T11:22+00:00,EoO1g2TO,Gia Lai v Truong Tuoi Dong Nai,VIETNAM: V.League 1,C,3,level/behind,62,0-1,home,1.83,1.85,8-4,3-2,,60,0-2,-1,0
@@ -1610,3 +1610,5 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-05T12:24+00:00,2ggT2vfp,Mahasarakham v Police Tero,THAILAND: Thai League 2,C,2,level/behind,HT,0-0,home,1.6,1.62,5-2,2-2,,69,,,
 2026-12-05T12:26+00:00,S0WspDPq,Bangkok Utd v Pattani,THAILAND: Thai League 1,A,7,level/behind,26,0-0,home,1.18,1.17,6-2,3-0,0.42-0.1,62,,,
 2026-12-05T12:26+00:00,2ggT2vfp,Mahasarakham v Police Tero,THAILAND: Thai League 2,C,2,level/behind,HT,0-0,home,1.6,1.62,5-2,2-2,,69,,,
+2026-12-05T12:28+00:00,S0WspDPq,Bangkok Utd v Pattani,THAILAND: Thai League 1,A,7,level/behind,28,0-0,home,1.18,1.17,6-2,3-0,0.42-0.1,62,,,
+2026-12-05T12:28+00:00,2ggT2vfp,Mahasarakham v Police Tero,THAILAND: Thai League 2,C,2,level/behind,HT,0-0,home,1.6,1.62,5-2,2-2,,69,,,
