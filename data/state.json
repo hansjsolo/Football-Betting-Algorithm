@@ -1271,7 +1271,8 @@
    "hu": 1,
    "ts": 1796484050.834246,
    "sc": "0-0",
-   "m": "Celtic v St Johnstone"
+   "m": "Celtic v St Johnstone",
+   "void": 1
   },
   "Qg1JI3Hdhu25′": {
    "hu": 1,
@@ -1391,7 +1392,8 @@
    "hu": 1,
    "ts": 1796486790.7458105,
    "sc": "0-0",
-   "m": "Celtic v St Johnstone"
+   "m": "Celtic v St Johnstone",
+   "void": 1
   },
   "Ghqm5vWhhu55′": {
    "hu": 1,
@@ -1416,6 +1418,40 @@
    "ts": 1796486984.0145938,
    "sc": "0-1",
    "m": "Bournemouth v Hull"
+  },
+  "Qg1JI3Hd@0-1": {
+   "ok": null,
+   "ts": 1796487104.6270616,
+   "main": 1,
+   "sc": "0-1",
+   "m": "Bournemouth v Hull"
+  },
+  "Yo9FjuHa@0-0": {
+   "ok": true,
+   "ts": 1796487111.6372857,
+   "main": 1,
+   "sc": "0-0",
+   "m": "Chester v Oxford City"
+  },
+  "KQN1SfQhhu55′": {
+   "hu": 1,
+   "ts": 1796487117.1731708,
+   "sc": "1-1",
+   "m": "Horsham FC v Weston-super-Mare"
+  },
+  "xOBJdCRF@1-1": {
+   "ok": true,
+   "ts": 1796487142.3084106,
+   "main": 1,
+   "sc": "1-1",
+   "m": "Carrick Rangers v Ballymena"
+  },
+  "vT75yt6j@0-0": {
+   "ok": false,
+   "ts": 1796487157.2130783,
+   "main": 1,
+   "sc": "0-0",
+   "m": "Elgin City v Annan"
   }
  },
  "digest_day": "2026-12-05"
