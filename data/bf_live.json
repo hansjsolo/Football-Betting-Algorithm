@@ -1,14 +1,14 @@
 {
- "ts": "2026-12-05T11:27:33+00:00",
+ "ts": "2026-12-05T11:28:33+00:00",
  "prices": {
   "EoO1g2TO": {
    "match": "Gia Lai v Truong Tuoi Dong Nai",
    "fav": "Gia Lai",
-   "fav_back": 6.4,
-   "home": 6.4,
+   "fav_back": 6.2,
+   "home": 6.2,
    "away": 1.81,
-   "draw": 3.1,
-   "matched": 6559
+   "draw": 3.15,
+   "matched": 6562
   }
  },
  "sofa": {},
@@ -18,15 +18,19 @@
    "sofa_status": 403,
    "match_score": 0.0
   },
-  "sofa:Frosinone U19 v Spezia U19": {
-   "sofa_status": 403,
-   "match_score": 0.0
-  },
   "sofa:Latina U19 v Pisa U19": {
    "sofa_status": 403,
    "match_score": 0.0
   },
+  "sofa:Palermo U19 v Ascoli U19": {
+   "sofa_status": 403,
+   "match_score": 0.0
+  },
   "sofa:Perugia U19 v Cosenza U19": {
+   "sofa_status": 403,
+   "match_score": 0.0
+  },
+  "sofa:Manila Digger v Philippine Army": {
    "sofa_status": 403,
    "match_score": 0.0
   },
@@ -78,6 +82,14 @@
    "match_score": 0.0
   },
   "sofa:Trival Valderas v Mexico FC": {
+   "sofa_status": 403,
+   "match_score": 0.0
+  },
+  "sofa:Las Rozas v Pozuelo de Alarcon": {
+   "sofa_status": 403,
+   "match_score": 0.0
+  },
+  "sofa:Tomares UD v Dos Hermanas": {
    "sofa_status": 403,
    "match_score": 0.0
   },
