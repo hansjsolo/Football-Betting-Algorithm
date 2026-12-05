@@ -1,12 +1,84 @@
 {
- "ts": "2026-12-05T11:45:30+00:00",
+ "ts": "2026-12-05T11:46:31+00:00",
  "prices": {},
- "sofa": {},
+ "sofa": {
+  "ImYziC8m": {
+   "Match": {
+    "Ball possession": [
+     49.0,
+     51.0
+    ]
+   }
+  },
+  "QDyqkjw0": {
+   "Match": {
+    "Ball possession": [
+     76.0,
+     24.0
+    ]
+   }
+  },
+  "8pNP9Va6": {
+   "Match": {
+    "Ball possession": [
+     41.0,
+     59.0
+    ]
+   }
+  },
+  "OSVxkLqQ": {
+   "Match": {
+    "Ball possession": [
+     46.0,
+     54.0
+    ]
+   }
+  },
+  "nZEAl6A7": {
+   "Match": {
+    "Ball possession": [
+     55.0,
+     45.0
+    ]
+   }
+  },
+  "AHBfuvMt": {
+   "Match": {
+    "Ball possession": [
+     41.0,
+     59.0
+    ]
+   }
+  },
+  "CxAu86gU": {
+   "Match": {
+    "Ball possession": [
+     34.0,
+     66.0
+    ]
+   }
+  }
+ },
  "debug": {
   "inplay_events": 28,
+  "sofa:Palermo U19 v Ascoli U19": {
+   "sofa_status": 200,
+   "event": 16827441,
+   "match_score": 1.0
+  },
+  "sofa:Perugia U19 v Cosenza U19": {
+   "sofa_status": 200,
+   "event": 16827445,
+   "match_score": 1.0
+  },
   "sofa:Manila Digger v Philippine Army": {
    "sofa_status": 404,
    "event": 17053319
+  },
+  "sofa:Famalicao U19 v FC Porto U19": {
+   "sofa_status": 200,
+   "event": 17049026,
+   "match_score": 0.97
   },
   "sofa:Anse Reunion v La Passe": {
    "sofa_status": 200,
@@ -17,6 +89,11 @@
    "sofa_status": 200,
    "match_score": 0.65
   },
+  "sofa:Guarnizo v Escobedo": {
+   "sofa_status": 200,
+   "event": 16776817,
+   "match_score": 0.74
+  },
   "sofa:Derio v Alaves C": {
    "sofa_status": 200,
    "event": 16777133,
@@ -25,6 +102,11 @@
   "sofa:San Ignacio v Touring KE": {
    "sofa_status": 404,
    "event": 16777128
+  },
+  "sofa:Durango v Sodupe": {
+   "sofa_status": 200,
+   "event": 16777132,
+   "match_score": 0.79
   },
   "sofa:Pasaia v Amurrio Club": {
    "sofa_status": 200,
@@ -35,6 +117,11 @@
    "sofa_status": 200,
    "event": 17367272,
    "match_score": 0.73
+  },
+  "sofa:Soneja v Roda": {
+   "sofa_status": 200,
+   "event": 17367262,
+   "match_score": 1.0
   },
   "sofa:Trival Valderas v Mexico FC": {
    "sofa_status": 200,
@@ -49,6 +136,11 @@
   "sofa:Tomares UD v Dos Hermanas": {
    "sofa_status": 404,
    "event": 17365883
+  },
+  "sofa:Cenicero v Anguiano": {
+   "sofa_status": 200,
+   "event": 16778058,
+   "match_score": 1.0
   },
   "sofa:Azerbaijan W v Saudi Arabia W": {
    "sofa_status": 404,
