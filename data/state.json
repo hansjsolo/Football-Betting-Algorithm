@@ -1404,7 +1404,8 @@
    "hu": 1,
    "ts": 1796486912.583921,
    "sc": "0-0",
-   "m": "Elgin City v Annan"
+   "m": "Elgin City v Annan",
+   "void": 1
   },
   "Qg1JI3Hdhu55′": {
    "hu": 1,
@@ -1446,7 +1447,8 @@
    "ts": 1796487157.2130783,
    "main": 1,
    "sc": "0-0",
-   "m": "Elgin City v Annan"
+   "m": "Elgin City v Annan",
+   "void": 1
   },
   "rqPxG3pS@0-0": {
    "ok": true,
@@ -1522,7 +1524,8 @@
    "ts": 1796487770.1766565,
    "main": 1,
    "sc": "0-0",
-   "m": "Elgin City v Annan"
+   "m": "Elgin City v Annan",
+   "void": 1
   },
   "A7J6heRj@1-1:A": {
    "ok": false,
