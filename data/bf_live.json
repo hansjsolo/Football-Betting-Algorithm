@@ -1,15 +1,25 @@
 {
- "ts": "2026-12-05T20:03:50+00:00",
- "prices": {},
+ "ts": "2026-12-05T20:04:50+00:00",
+ "prices": {
+  "WdJS2TMr": {
+   "match": "Universitario de Vinto v Oriente Petrolero",
+   "fav": "Universitario de Vinto",
+   "fav_back": 1.74,
+   "home": 1.74,
+   "away": 5.3,
+   "draw": 3.95,
+   "matched": 5710
+  }
+ },
  "sofa": {},
  "debug": {
   "inplay_events": 26,
-  "Royal Union SG 2 v Flenu": {
+  "Universitario de Vinto v Oriente Petrolero": {
    "closest": [
-    "Strasbourg v Lorient",
-    0.42
+    "Universitario de Vinto v Oriente Petrolero",
+    1.0
    ],
-   "priced": false
+   "priced": true
   },
   "sofa:San Juan FC v Mineros Potosi": {
    "sofa_status": 200,
@@ -23,11 +33,6 @@
   "sofa:Club Siero v Llanes": {
    "sofa_status": 200,
    "event": 16776399,
-   "match_score": 1.0
-  },
-  "sofa:Velarde v Castro": {
-   "sofa_status": 200,
-   "event": 16776820,
    "match_score": 1.0
   }
  }
