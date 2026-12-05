@@ -821,7 +821,8 @@
    "ts": 1796448419.5390105,
    "main": 1,
    "sc": "1-1",
-   "m": "Broadmeadow v South Melbourne"
+   "m": "Broadmeadow v South Melbourne",
+   "void": 1
   },
   "GGcu6SOa@0-0": {
    "ok": false,
@@ -829,6 +830,13 @@
    "main": 1,
    "sc": "0-0",
    "m": "Anyang v Gwangju FC"
+  },
+  "AkXRryL7@0-0": {
+   "ok": false,
+   "ts": 1796448663.3425007,
+   "main": 1,
+   "sc": "0-0",
+   "m": "Gifu v Reilac Shiga"
   }
  },
  "digest_day": "2026-12-04"
