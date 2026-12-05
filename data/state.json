@@ -1344,7 +1344,8 @@
    "hu": 1,
    "ts": 1796485329.321517,
    "sc": "2-0",
-   "m": "Lusitano GC v Caldas"
+   "m": "Lusitano GC v Caldas",
+   "void": 1
   },
   "zsIi1gDd@1-1": {
    "ok": false,
@@ -1409,14 +1410,16 @@
    "hu": 1,
    "ts": 1796486984.0145938,
    "sc": "0-1",
-   "m": "Bournemouth v Hull"
+   "m": "Bournemouth v Hull",
+   "void": 1
   },
   "Qg1JI3Hd@0-1": {
    "ok": null,
    "ts": 1796487104.6270616,
    "main": 1,
    "sc": "0-1",
-   "m": "Bournemouth v Hull"
+   "m": "Bournemouth v Hull",
+   "void": 1
   },
   "Yo9FjuHa@0-0": {
    "ok": true,
@@ -1527,6 +1530,20 @@
    "main": 1,
    "sc": "1-1",
    "m": "Aalesund v Bodo/Glimt"
+  },
+  "824d3gmF@1-1": {
+   "ok": false,
+   "ts": 1796488038.9313564,
+   "main": 1,
+   "sc": "1-1",
+   "m": "Aduana v Dreams"
+  },
+  "zi378ACs@0-0": {
+   "ok": false,
+   "ts": 1796488072.624639,
+   "main": 1,
+   "sc": "0-0",
+   "m": "Basaksehir v Fenerbahce"
   }
  },
  "digest_day": "2026-12-05"
