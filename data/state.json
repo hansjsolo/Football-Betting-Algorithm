@@ -1695,6 +1695,20 @@
    "main": 1,
    "sc": "0-1",
    "m": "Napoli v Lecce"
+  },
+  "WdJS2TMr@0-0:A": {
+   "ok": true,
+   "ts": 1796501968.6592858,
+   "main": 1,
+   "sc": "0-0",
+   "m": "Universitario de Vinto v Oriente Petrolero"
+  },
+  "4CWFnCFO@0-0": {
+   "ok": false,
+   "ts": 1796501970.8074963,
+   "main": 1,
+   "sc": "0-0",
+   "m": "Paris FC v Le Mans"
   }
  },
  "digest_day": "2026-12-05"
