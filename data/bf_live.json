@@ -1,19 +1,19 @@
 {
- "ts": "2026-12-05T19:56:50+00:00",
+ "ts": "2026-12-05T19:57:50+00:00",
  "prices": {
   "WdJS2TMr": {
    "match": "Universitario de Vinto v Oriente Petrolero",
    "fav": "Universitario de Vinto",
-   "fav_back": 1.43,
-   "home": 1.43,
-   "away": 3.45,
-   "draw": 3.6,
+   "fav_back": 1.75,
+   "home": 1.75,
+   "away": 4.8,
+   "draw": 3.95,
    "matched": 3532
   }
  },
  "sofa": {},
  "debug": {
-  "inplay_events": 23,
+  "inplay_events": 22,
   "Universitario de Vinto v Oriente Petrolero": {
    "closest": [
     "Universitario de Vinto v Oriente Petrolero",
