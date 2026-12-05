@@ -1,16 +1,6 @@
 {
- "ts": "2026-12-05T20:02:50+00:00",
- "prices": {
-  "WdJS2TMr": {
-   "match": "Universitario de Vinto v Oriente Petrolero",
-   "fav": "Universitario de Vinto",
-   "fav_back": 1.74,
-   "home": 1.74,
-   "away": 5.3,
-   "draw": 4.0,
-   "matched": 5496
-  }
- },
+ "ts": "2026-12-05T20:03:50+00:00",
+ "prices": {},
  "sofa": {},
  "debug": {
   "inplay_events": 26,
@@ -20,13 +10,6 @@
     0.42
    ],
    "priced": false
-  },
-  "Universitario de Vinto v Oriente Petrolero": {
-   "closest": [
-    "Universitario de Vinto v Oriente Petrolero",
-    1.0
-   ],
-   "priced": true
   },
   "sofa:San Juan FC v Mineros Potosi": {
    "sofa_status": 200,
@@ -40,6 +23,11 @@
   "sofa:Club Siero v Llanes": {
    "sofa_status": 200,
    "event": 16776399,
+   "match_score": 1.0
+  },
+  "sofa:Velarde v Castro": {
+   "sofa_status": 200,
+   "event": 16776820,
    "match_score": 1.0
   }
  }
