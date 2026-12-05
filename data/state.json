@@ -993,7 +993,8 @@
    "hu": 1,
    "ts": 1796476824.4526036,
    "sc": "0-0",
-   "m": "Maccabi Tel Aviv v Ironi Tiberias"
+   "m": "Maccabi Tel Aviv v Ironi Tiberias",
+   "void": 1
   },
   "4IFstROPhu25′": {
    "hu": 1,
@@ -1022,7 +1023,8 @@
    "ts": 1796477190.2068052,
    "main": 1,
    "sc": "0-0",
-   "m": "Maccabi Tel Aviv v Ironi Tiberias"
+   "m": "Maccabi Tel Aviv v Ironi Tiberias",
+   "void": 1
   },
   "tCIH0bln@0-0": {
    "ok": true,
