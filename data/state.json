@@ -1233,7 +1233,14 @@
    "ts": 1796482245.4273653,
    "main": 1,
    "sc": "0-0",
-   "m": "Sambenedettese v Ravenna"
+   "m": "Sambenedettese v Ravenna",
+   "void": 1
+  },
+  "tAsatl45hu25′": {
+   "hu": 1,
+   "ts": 1796482449.7774148,
+   "sc": "0-0",
+   "m": "Wacker Innsbruck v Hertha Wels"
   }
  },
  "digest_day": "2026-12-05"
