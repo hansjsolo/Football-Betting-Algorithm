@@ -1192,14 +1192,16 @@
    "ts": 1796480920.9749947,
    "main": 1,
    "sc": "0-1",
-   "m": "Sp. Subotica v Jedinstvo U."
+   "m": "Sp. Subotica v Jedinstvo U.",
+   "void": 1
   },
   "CSzQku2M@0-0": {
    "ok": true,
    "ts": 1796481055.7351837,
    "main": 1,
    "sc": "0-0",
-   "m": "Hibernians v Hamrun"
+   "m": "Hibernians v Hamrun",
+   "void": 1
   },
   "rmPJGNc5@1-0": {
    "ok": null,
@@ -1213,7 +1215,8 @@
    "ts": 1796481256.234662,
    "main": 1,
    "sc": "0-0",
-   "m": "Inter Kashi v Mohun Bagan"
+   "m": "Inter Kashi v Mohun Bagan",
+   "void": 1
   },
   "K08iwDBc@0-0": {
    "ok": false,
