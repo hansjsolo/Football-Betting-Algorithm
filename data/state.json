@@ -1708,7 +1708,8 @@
    "hu": 1,
    "ts": 1796555187.636604,
    "sc": "0-0",
-   "m": "Arda v Dunav Ruse"
+   "m": "Arda v Dunav Ruse",
+   "void": 1
   },
   "zwp9QTMP@0-0": {
    "ok": false,
@@ -1764,7 +1765,8 @@
    "hu": 1,
    "ts": 1796558066.9337769,
    "sc": "0-0",
-   "m": "Arda v Dunav Ruse"
+   "m": "Arda v Dunav Ruse",
+   "void": 1
   },
   "Qul9CSlUhu55′": {
    "hu": 1,
@@ -1790,6 +1792,12 @@
    "ts": 1796559166.5747187,
    "sc": "0-0",
    "m": "Kaohsiung v Taichung"
+  },
+  "O853ylEahu55′": {
+   "hu": 1,
+   "ts": 1796559272.1188715,
+   "sc": "0-1",
+   "m": "Os Belenenses v Louletano"
   }
  },
  "digest_day": "2026-12-06"
