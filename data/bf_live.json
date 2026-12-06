@@ -1,25 +1,8 @@
 {
- "ts": "2026-12-06T21:21:03+00:00",
- "prices": {
-  "GfM0GD84": {
-   "match": "Famalicao v Academico Viseu",
-   "fav": "Famalicao",
-   "fav_back": 1.34,
-   "home": 1.34,
-   "away": 17.0,
-   "draw": 4.9,
-   "matched": 57290
-  }
- },
+ "ts": "2026-12-06T21:22:03+00:00",
+ "prices": {},
  "sofa": {},
  "debug": {
-  "inplay_events": 18,
-  "Famalicao v Academico Viseu": {
-   "closest": [
-    "Famalicao v Academico de Viseu",
-    0.97
-   ],
-   "priced": true
-  }
+  "inplay_events": 18
  }
 }
