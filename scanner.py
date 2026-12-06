@@ -607,7 +607,7 @@ def main():
                                 score=f"{m['hg']}-{m['ag']}", fav_side="away" if e["fi"] else "home",
                                 price=e["px"], not_on_betfair=int(e["nobf"])))
         hu = {"window 25′": (20, 24, "25′"), "window 55′": (50, 54, "55′"), "price at HT": (40, 44, "HT")}.get(e["tag"])
-        if hu and mn != "HT" and hu[0] <= n <= hu[1] and (e["tier"] == "A" or (e["tier"] == "C" and not e["xg"])):  # heads-ups: A, and C without xG (6 Dec)
+        if hu and mn != "HT" and hu[0] <= n <= hu[1] and e["tier"] == "A":  # heads-ups: tier A only (6 Dec, Hans: too much noise)
             hk = f"{m['id']}hu{hu[2]}"
             if hk not in st["alerts"]:
                 pending.append((hk, m["id"], m["hg"], m["ag"],
@@ -645,7 +645,7 @@ def main():
                             shots=e["sh"], sot=e["sot"], xg=e["xg"], poss=e["poss"],
                             not_on_betfair=int(e["nobf"]), shadow_score=e["shadow"], shadow_tier=e["shadow_tier"],
                             sot_gate=e["sot_gate"], bf_back=e["bf"] or "", bf_lay=e["bf_lay"] or "", **ctx))
-        if e["tier"] in ("D", "E") or (e["tier"] == "C" and e["xg"]):  # D lay test (paper) / E / C with xG: no Telegram
+        if e["tier"] not in ("A", "B"):  # Telegram = A and B+ only; C, D (lay test), E tracked silently (6 Dec, Hans)
             continue
         a = st["alerts"].get(key)
         bar = 1.75 if e["tier"] == "C" else FLOOR
@@ -710,13 +710,13 @@ def main():
     if settled:
         (DATA / "lessons.md").write_text("## Summary\n" + learn.tier_summary(log, VBET, MYBETS) + "\n\n" + learn.virtual_report(VBET) + learn.report(log))
         for r in log:
-            if r.get("result") and r["key"] not in before and r["key"] in st["alerts"]:
+            if r.get("result") and r["key"] not in before and r["key"] in st["alerts"] and r.get("tier") in ("A", "B"):
                 tg_send(st, f"{'✅ WON' if r['result'].startswith('WIN') else '❌ LOST'} [{r['tier']}] {r['match']} {r['final']}\n{r.get('why', '')}")
     now = datetime.now(timezone.utc)
     if now.hour == 8 and st.get("digest_day") != now.date().isoformat():
         st["digest_day"] = now.date().isoformat()
         since = (now - timedelta(days=1)).isoformat(timespec="minutes")
-        lines = learn.recent_lines(log, since)
+        lines = learn.recent_lines([r for r in log if r.get("tier") in ("A", "B")], since)
         (DATA / "lessons.md").write_text("## Summary\n" + learn.tier_summary(log, VBET, MYBETS) + "\n\n" + learn.virtual_report(VBET) + learn.report(log))
         top = [l for l in learn.report(log).splitlines() if l.startswith(("✅ **", "❌ **", "Most common loss"))]
         tg_send(st, "☀️ Overnight results\n" + ("\n".join(lines[-25:]) or "No settled picks.") +
