@@ -2443,7 +2443,8 @@
    "ts": 1796582299.79109,
    "main": 1,
    "sc": "0-0",
-   "m": "Plymouth Parkway v Barnet"
+   "m": "Plymouth Parkway v Barnet",
+   "void": 1
   }
  },
  "digest_day": "2026-12-06"
