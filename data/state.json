@@ -1893,7 +1893,8 @@
    "ts": 1796563591.5209374,
    "main": 1,
    "sc": "0-0",
-   "m": "Vejle v Hobro"
+   "m": "Vejle v Hobro",
+   "void": 1
   },
   "lWfwWssmhu25′": {
    "hu": 1,
@@ -1913,7 +1914,8 @@
    "ts": 1796563722.211293,
    "main": 1,
    "sc": "0-0",
-   "m": "Mornar Bar v Decic"
+   "m": "Mornar Bar v Decic",
+   "void": 1
   },
   "UPhsBr3U@2-0": {
    "ok": null,
@@ -1927,7 +1929,8 @@
    "ts": 1796563950.1699972,
    "main": 1,
    "sc": "0-0",
-   "m": "Vejle v Hobro"
+   "m": "Vejle v Hobro",
+   "void": 1
   },
   "KnHhGYIr@0-0": {
    "ok": false,
@@ -1953,7 +1956,35 @@
    "hu": 1,
    "ts": 1796564429.2301257,
    "sc": "0-0",
-   "m": "Vejle v Hobro"
+   "m": "Vejle v Hobro",
+   "void": 1
+  },
+  "6wQPrVLM@0-0:B": {
+   "ok": false,
+   "ts": 1796564546.6598036,
+   "main": 1,
+   "sc": "0-0",
+   "m": "Oriku v Besa Kavaje"
+  },
+  "pMMmmZEG@1-0": {
+   "ok": null,
+   "ts": 1796564547.968613,
+   "main": 1,
+   "sc": "1-0",
+   "m": "Union Rochefortoise v KV Mechelen"
+  },
+  "llEGgTJG@1-0": {
+   "ok": null,
+   "ts": 1796564549.7353978,
+   "main": 1,
+   "sc": "1-0",
+   "m": "St. George v Halaba Ketema"
+  },
+  "UsK6uh8shuHT": {
+   "hu": 1,
+   "ts": 1796564553.8225799,
+   "sc": "2-0",
+   "m": "Panserraikos v PAOK B"
   }
  },
  "digest_day": "2026-12-06"
