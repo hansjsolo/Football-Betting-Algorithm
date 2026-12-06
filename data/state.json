@@ -1,10 +1,5 @@
 {
  "alerts": {
-  "dAeWMXIr@0-0": {
-   "ok": false,
-   "ts": 1796316161.6373367,
-   "void": 1
-  },
   "zo8O5u5Ehu25′": {
    "hu": 1,
    "ts": 1796318561.156938,
@@ -2457,6 +2452,13 @@
    "sc": "0-0",
    "m": "Kara (Tog) v Al Ahly (Egy)",
    "void": 1
+  },
+  "zTUmEb9bhuHT": {
+   "hu": 1,
+   "tier": "A",
+   "ts": 1796575469.098221,
+   "sc": "1-1",
+   "m": "Vojvodina v Novi Pazar"
   }
  },
  "digest_day": "2026-12-06"
