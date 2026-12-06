@@ -2250,6 +2250,20 @@
    "ts": 1796573643.8977616,
    "sc": "0-0",
    "m": "GD Alcochetense v Real SC"
+  },
+  "4Y99cOGg@1-1:B": {
+   "ok": false,
+   "ts": 1796573872.3739057,
+   "main": 1,
+   "sc": "1-1",
+   "m": "Medeama v Karela"
+  },
+  "SYZFUHq2@0-0": {
+   "ok": true,
+   "ts": 1796573884.1254632,
+   "main": 1,
+   "sc": "0-0",
+   "m": "GD Alcochetense v Real SC"
   }
  },
  "digest_day": "2026-12-06"
