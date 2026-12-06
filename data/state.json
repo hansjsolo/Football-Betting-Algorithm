@@ -1,9 +1,5 @@
 {
  "alerts": {
-  "KKEN4TR6hu55′": {
-   "hu": 1,
-   "ts": 1796306922.3718572
-  },
   "AFdYfdkK@0-0": {
    "ok": false,
    "ts": 1796307040.6896822
@@ -2060,6 +2056,12 @@
    "ts": 1796566014.3230405,
    "sc": "0-0",
    "m": "Musanze v Mukura Victory Sports"
+  },
+  "ATNAkYuohu55′": {
+   "hu": 1,
+   "ts": 1796566130.123968,
+   "sc": "1-0",
+   "m": "Mornar Bar v Decic"
   }
  },
  "digest_day": "2026-12-06"
