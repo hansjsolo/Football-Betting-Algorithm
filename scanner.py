@@ -617,7 +617,7 @@ def main():
                                 f"{' · xG ' + e['xg'] if e['xg'] else ''}\n"
                                 + ("⚠ Probably NOT on Betfair (league list) — check before relying on it\n" if e["nobf"] else "")
                                 + f"{m['league']}",
-                                {"hu": 1, "ts": time.time(), "sc": f"{m['hg']}-{m['ag']}",
+                                {"hu": 1, "tier": e["tier"], "ts": time.time(), "sc": f"{m['hg']}-{m['ag']}",
                                  "m": f"{m['home']} v {m['away']}"}, None))
         if e["tag"] != "PRICE NOW":
             continue
@@ -667,13 +667,16 @@ def main():
                 + ("⚠ Probably NOT on Betfair (league list) — check before relying on it\n" if e["nobf"] else "")
                 + f"{m['league']}")
         if a is None:
-            pending.append((key, m["id"], m["hg"], m["ag"], body, {"ok": ok, "ts": time.time(), "main": 1,
+            pending.append((key, m["id"], m["hg"], m["ag"], body, {"ok": ok, "tier": e["tier"], "ts": time.time(), "main": 1,
                                                                      "sc": f"{m['hg']}-{m['ag']}",
                                                                      "m": f"{m['home']} v {m['away']}"}, None))
         elif ok and not a.get("ok"):
             pending.append((key, m["id"], m["hg"], m["ag"], f"✅ {bar:.2f} REACHED\n" + body, None, True))
     cur = {m["id"]: f"{m['hg']}-{m['ag']}" for m in live}
     for k, a in list(st["alerts"].items()):  # a goal after a heads-up: say so, so it isn't acted on (3 Dec, Al Taawon)
+        if isinstance(a, dict) and a.get("tier") not in ("A", "B"):  # goal messages only for A/B+ alerts (6 Dec)
+            a["void"] = 1
+            continue
         if isinstance(a, dict) and a.get("hu") and a.get("sc") and not a.get("void"):
             mid = k.rsplit("hu", 1)[0]
             if mid in cur and cur[mid] != a["sc"]:
