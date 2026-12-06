@@ -2197,7 +2197,8 @@
    "ts": 1796572593.2093484,
    "main": 1,
    "sc": "0-0",
-   "m": "Panathinaikos v Aris"
+   "m": "Panathinaikos v Aris",
+   "void": 1
   },
   "jVRL1Z3khu55′": {
    "hu": 1,
@@ -2222,7 +2223,8 @@
    "hu": 1,
    "ts": 1796573512.9093475,
    "sc": "0-0",
-   "m": "Panathinaikos v Aris"
+   "m": "Panathinaikos v Aris",
+   "void": 1
   },
   "fJQVwT5D@0-1": {
    "ok": null,
