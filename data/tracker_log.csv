@@ -294,7 +294,7 @@ pMMmmZEG@0-0,pMMmmZEG,2026-12-06T13:00+00:00,C,4,level/behind,1H,BELGIUM: Belgia
 pMMmmZEG@0-0:B,pMMmmZEG,2026-12-06T13:02+00:00,B,5,level/behind,1H,BELGIUM: Belgian Cup,Union Rochefortoise v KV Mechelen,31,0-0,away,KV Mechelen,0,1.57,1.45,7-0,3-0,,66,0,4,B,1,,,,,,,,,,,,,,,,,,,,,,,Flashscore
 llEGgTJG@0-0:B,llEGgTJG,2026-12-06T13:04+00:00,B,5,level/behind,1H,ETHIOPIA: Premier League,St. George v Halaba Ketema,32,0-0,home,St. George,0,1.72,1.7,8-0,3-0,,61,0,4,B,1,,,,,,,,,,,,,,,,,,,,,,,Flashscore
 K2yOO9Uj@3-0,K2yOO9Uj,2026-12-06T13:20+00:00,B,5,BATTERING,HT/46-54,ALBANIA: Kategoria e Parë,Pogradeci v Kukesi,HT,3-0,home,Pogradeci,3,1.25,1.05,12-2,6-0,,60,0,3,B,1,,,,,,,,,,,,,,,,,,,,,,,Flashscore
-IkPEHSuh@1-1,IkPEHSuh,2026-12-06T13:20+00:00,C,2,level/behind,55-65,BULGARIA: Vtora liga,Marek v Spartak Pleven,64,1-1,home,Marek,0,1.9,1.57,9-4,3-3,,68,0,1,C,0,,,,,,,,,,,,,,,,,,,,,,,Flashscore
+IkPEHSuh@1-1,IkPEHSuh,2026-12-06T13:20+00:00,C,2,level/behind,55-65,BULGARIA: Vtora liga,Marek v Spartak Pleven,64,1-1,home,Marek,0,1.9,1.57,9-4,3-3,,68,0,1,C,0,,,,,,,,,,,,2-1,1,1,WIN,2026-12-06T13:53+00:00,,2-2,86,,late_winner,Won late (first goal after the pick at 86′): dominance held but it went close.,Flashscore
 x22xOi6k@0-0,x22xOi6k,2026-12-06T13:26+00:00,B,6,level/behind,1H,DENMARK: 1st Division,Vejle v Hobro,28,0-0,home,Vejle,0,1.36,1.3,5-1,2-0,0.42-0.04,67,0,4,B,1,,,,,,,,,,,,,,,,,,,,,,,Flashscore
 lWfwWssm@0-0,lWfwWssm,2026-12-06T13:28+00:00,D,4,level/behind,1H,MALTA: Challenge League,Santa Lucia v Sirens,25,0-0,away,Sirens,0,2.8,3.3,6-1,4-0,,40,0,4,B,1,,,,,,,,,,,,,,,,,,,,,,,Flashscore
 ATNAkYuo@0-0,ATNAkYuo,2026-12-06T13:28+00:00,D,4,level/behind,1H,MONTENEGRO: Prva Crnogorska Liga,Mornar Bar v Decic,29,0-0,away,Decic,0,3.25,3.25,6-1,3-0,,45,0,4,B,1,,,,,,,,,,,,,,,,,,,,,,,Flashscore
@@ -308,3 +308,5 @@ pMMmmZEG@1-0:B,pMMmmZEG,2026-12-06T13:48+00:00,B,5,level/behind,55-65,BELGIUM: B
 KnHhGYIr@0-0:A,KnHhGYIr,2026-12-06T13:48+00:00,A,7,level/behind,HT/46-54,DENMARK: Superliga,Nordsjaelland v Lyngby,HT,0-0,home,Nordsjaelland,0,1.4,1.27,9-2,4-1,0.62-0.29,58,0,5,A,1,,,,,,,,,,,,,,,,,,,,,,,Flashscore
 llEGgTJG@1-1,llEGgTJG,2026-12-06T13:48+00:00,B,5,level/behind,55-65,ETHIOPIA: Premier League,St. George v Halaba Ketema,55,1-1,home,St. George,0,1.72,1.7,11-2,5-1,,52,0,4,B,1,,,,,,,,,,,,,,,,,,,,,,,Flashscore
 pCVvL7pm@0-0,pCVvL7pm,2026-12-06T13:50+00:00,C,4,level/behind,1H,BULGARIA: efbet League,Lok. Plovdiv v Levski Sofia,25,0-0,away,Levski Sofia,0,1.4,1.51,5-0,0-0,,67,0,2,C,0,,,,,,,,,,,,,,,,,,,,,,,Flashscore
+UsK6uh8s@2-0,UsK6uh8s,2026-12-06T13:52+00:00,B,5,BATTERING,HT/46-54,GREECE: Super League 2,Panserraikos v PAOK B,HT,2-0,home,Panserraikos,2,1.25,1.29,7-0,5-0,,47,0,3,B,1,,,,,,,,,,,,,,,,,,,,,,,Flashscore
+CYenLmdm@1-0,CYenLmdm,2026-12-06T13:52+00:00,A,8,BATTERING,HT/46-54,TURKEY: Super Lig,Besiktas v Samsunspor,HT,1-0,home,Besiktas,1,1.22,1.19,11-2,6-1,1.34-0.1,72,0,6,A,1,,,,,,,,,,,,,,,,,,,,,,,Flashscore
