@@ -2,15 +2,18 @@
  "alerts": {
   "dAeWMXIr@0-0": {
    "ok": false,
-   "ts": 1796316161.6373367
+   "ts": 1796316161.6373367,
+   "void": 1
   },
   "zo8O5u5Ehu25′": {
    "hu": 1,
-   "ts": 1796318561.156938
+   "ts": 1796318561.156938,
+   "void": 1
   },
   "zo8O5u5E@0-0": {
    "ok": true,
-   "ts": 1796318801.4551024
+   "ts": 1796318801.4551024,
+   "void": 1
   },
   "Iq2C5DS9hu55′": {
    "hu": 1,
@@ -21,7 +24,8 @@
   },
   "Iq2C5DS9@0-0": {
    "ok": true,
-   "ts": 1796319897.2921994
+   "ts": 1796319897.2921994,
+   "void": 1
   },
   "SfBwCem4hu25′": {
    "hu": 1,
@@ -32,13 +36,15 @@
   },
   "SfBwCem4@0-0": {
    "ok": false,
-   "ts": 1796320621.1470032
+   "ts": 1796320621.1470032,
+   "void": 1
   },
   "zo8O5u5Ehu55′": {
    "hu": 1,
    "ts": 1796321458.3195672,
    "sc": "0-0",
-   "m": "Omonia v Pafos"
+   "m": "Omonia v Pafos",
+   "void": 1
   },
   "E5ns90odhu55′": {
    "hu": 1,
@@ -49,19 +55,23 @@
   },
   "E5ns90od@0-0": {
    "ok": false,
-   "ts": 1796321819.726216
+   "ts": 1796321819.726216,
+   "void": 1
   },
   "jwCMknlf@2-0": {
    "ok": null,
-   "ts": 1796321940.4665492
+   "ts": 1796321940.4665492,
+   "void": 1
   },
   "E5ns90od@1-0": {
    "ok": null,
-   "ts": 1796322180.1133547
+   "ts": 1796322180.1133547,
+   "void": 1
   },
   "zPEidwKj@0-0": {
    "ok": false,
-   "ts": 1796322781.0370426
+   "ts": 1796322781.0370426,
+   "void": 1
   },
   "zPEidwKjhu55′": {
    "hu": 1,
@@ -72,11 +82,13 @@
   },
   "zPEidwKj@1-0": {
    "ok": null,
-   "ts": 1796325207.4581015
+   "ts": 1796325207.4581015,
+   "void": 1
   },
   "8MxHjXBC@1-1": {
    "ok": false,
-   "ts": 1796326045.1559987
+   "ts": 1796326045.1559987,
+   "void": 1
   },
   "8MxHjXBChu55′": {
    "hu": 1,
@@ -87,7 +99,8 @@
   },
   "8MxHjXBC@3-3": {
    "ok": false,
-   "ts": 1796329165.2156477
+   "ts": 1796329165.2156477,
+   "void": 1
   },
   "4KE3JIzBhu25′": {
    "hu": 1,
@@ -98,15 +111,18 @@
   },
   "WUlgv5b5@0-0": {
    "ok": false,
-   "ts": 1796329527.339182
+   "ts": 1796329527.339182,
+   "void": 1
   },
   "4KE3JIzB@1-1": {
    "ok": false,
-   "ts": 1796329765.7883615
+   "ts": 1796329765.7883615,
+   "void": 1
   },
   "WUlgv5b5@0-0:A": {
    "ok": false,
-   "ts": 1796329766.0591576
+   "ts": 1796329766.0591576,
+   "void": 1
   },
   "WUlgv5b5huHT": {
    "hu": 1,
@@ -117,15 +133,18 @@
   },
   "WUlgv5b5@0-1": {
    "ok": null,
-   "ts": 1796330965.8021944
+   "ts": 1796330965.8021944,
+   "void": 1
   },
   "OnlwTsA6@0-0": {
    "ok": false,
-   "ts": 1796344197.4433434
+   "ts": 1796344197.4433434,
+   "void": 1
   },
   "OnlwTsA6@0-0:A": {
    "ok": false,
-   "ts": 1796344437.3667867
+   "ts": 1796344437.3667867,
+   "void": 1
   },
   "OnlwTsA6huHT": {
    "hu": 1,
@@ -138,27 +157,33 @@
    "hu": 1,
    "ts": 1796377820.3362052,
    "sc": "0-0",
-   "m": "Mohammedan v Bangladesh Police"
+   "m": "Mohammedan v Bangladesh Police",
+   "void": 1
   },
   "ppXPhHqH@0-0": {
    "ok": true,
-   "ts": 1796378180.471276
+   "ts": 1796378180.471276,
+   "void": 1
   },
   "46kPm6ac@0-0": {
    "ok": false,
-   "ts": 1796380102.3267214
+   "ts": 1796380102.3267214,
+   "void": 1
   },
   "SSIgVj2b@0-0": {
    "ok": false,
-   "ts": 1796380342.336587
+   "ts": 1796380342.336587,
+   "void": 1
   },
   "0pSpH9HL@1-1": {
    "ok": false,
-   "ts": 1796381180.5448241
+   "ts": 1796381180.5448241,
+   "void": 1
   },
   "0pSpH9HL@1-2": {
    "ok": null,
-   "ts": 1796381781.0794885
+   "ts": 1796381781.0794885,
+   "void": 1
   },
   "SSIgVj2bhu55′": {
    "hu": 1,
@@ -169,25 +194,30 @@
   },
   "EZBqyTFi@0-0": {
    "ok": true,
-   "ts": 1796382742.9762323
+   "ts": 1796382742.9762323,
+   "void": 1
   },
   "f15nXCXo@0-0": {
    "ok": false,
-   "ts": 1796383581.6948328
+   "ts": 1796383581.6948328,
+   "void": 1
   },
   "EZBqyTFi@1-0": {
    "ok": null,
-   "ts": 1796384182.5752308
+   "ts": 1796384182.5752308,
+   "void": 1
   },
   "EZBqyTFihu55′": {
    "hu": 1,
    "ts": 1796385400.636825,
    "sc": "1-1",
-   "m": "M. Ironi Ashdod v Tzeirei Tira"
+   "m": "M. Ironi Ashdod v Tzeirei Tira",
+   "void": 1
   },
   "EZBqyTFi@1-1": {
    "ok": true,
-   "ts": 1796385759.8645632
+   "ts": 1796385759.8645632,
+   "void": 1
   },
   "f15nXCXohu55′": {
    "hu": 1,
@@ -198,23 +228,28 @@
   },
   "bLAWeqc6@0-0": {
    "ok": true,
-   "ts": 1796389602.664622
+   "ts": 1796389602.664622,
+   "void": 1
   },
   "YcTzjpso@0-0": {
    "ok": false,
-   "ts": 1796390682.787957
+   "ts": 1796390682.787957,
+   "void": 1
   },
   "nLJUBR34@0-0": {
    "ok": false,
-   "ts": 1796390920.7044492
+   "ts": 1796390920.7044492,
+   "void": 1
   },
   "YcTzjpso@0-0:B": {
    "ok": false,
-   "ts": 1796390921.4049764
+   "ts": 1796390921.4049764,
+   "void": 1
   },
   "dEBG2NQj@0-0": {
    "ok": false,
-   "ts": 1796391281.4750433
+   "ts": 1796391281.4750433,
+   "void": 1
   },
   "hS5YT9fAhu55′": {
    "hu": 1,
@@ -227,41 +262,49 @@
    "hu": 1,
    "ts": 1796392366.4555192,
    "sc": "1-1",
-   "m": "Al Hamriyah v Al Jazira Hamra"
+   "m": "Al Hamriyah v Al Jazira Hamra",
+   "void": 1
   },
   "hS5YT9fA@0-0": {
    "ok": false,
-   "ts": 1796392598.7378387
+   "ts": 1796392598.7378387,
+   "void": 1
   },
   "2VhJGnZh@1-1": {
    "ok": false,
-   "ts": 1796392606.666948
+   "ts": 1796392606.666948,
+   "void": 1
   },
   "0fIaagwQhu55′": {
    "hu": 1,
    "ts": 1796396679.5797968,
    "sc": "0-0",
-   "m": "MSP Batna v Beni Oulbane"
+   "m": "MSP Batna v Beni Oulbane",
+   "void": 1
   },
   "CGAojk0Chu55′": {
    "hu": 1,
    "ts": 1796397158.6020188,
    "sc": "0-0",
-   "m": "Azazga v Telaghema"
+   "m": "Azazga v Telaghema",
+   "void": 1
   },
   "CGAojk0C@0-0": {
    "ok": true,
-   "ts": 1796397519.516116
+   "ts": 1796397519.516116,
+   "void": 1
   },
   "2omwwBPihu25′": {
    "hu": 1,
    "ts": 1796397759.9286287,
    "sc": "0-0",
-   "m": "BKMA v FC Gandzasar"
+   "m": "BKMA v FC Gandzasar",
+   "void": 1
   },
   "2omwwBPi@0-0": {
    "ok": false,
-   "ts": 1796397999.5543764
+   "ts": 1796397999.5543764,
+   "void": 1
   },
   "IVGspwKGhuHT": {
    "hu": 1,
@@ -272,7 +315,8 @@
   },
   "IVGspwKG@1-0": {
    "ok": null,
-   "ts": 1796399439.1912475
+   "ts": 1796399439.1912475,
+   "void": 1
   },
   "xdeu721nhu25′": {
    "hu": 1,
@@ -283,21 +327,25 @@
   },
   "xdeu721n@1-1": {
    "ok": false,
-   "ts": 1796399680.826799
+   "ts": 1796399680.826799,
+   "void": 1
   },
   "zsYOzTzh@1-2": {
    "ok": null,
-   "ts": 1796400280.5210745
+   "ts": 1796400280.5210745,
+   "void": 1
   },
   "2omwwBPihu55′": {
    "hu": 1,
    "ts": 1796400638.6384706,
    "sc": "0-0",
-   "m": "BKMA v FC Gandzasar"
+   "m": "BKMA v FC Gandzasar",
+   "void": 1
   },
   "QeKkrHlT@0-0": {
    "ok": false,
-   "ts": 1796400759.3474061
+   "ts": 1796400759.3474061,
+   "void": 1
   },
   "AwLJ2kiDhu25′": {
    "hu": 1,
@@ -308,11 +356,13 @@
   },
   "xdeu721n@1-2": {
    "ok": null,
-   "ts": 1796401362.4335773
+   "ts": 1796401362.4335773,
+   "void": 1
   },
   "AwLJ2kiD@1-1": {
    "ok": false,
-   "ts": 1796401480.8426542
+   "ts": 1796401480.8426542,
+   "void": 1
   },
   "zsYOzTzhhu55′": {
    "hu": 1,
@@ -330,15 +380,18 @@
   },
   "AwLJ2kiD@1-2": {
    "ok": null,
-   "ts": 1796402919.28929
+   "ts": 1796402919.28929,
+   "void": 1
   },
   "zsYOzTzh@2-2": {
    "ok": false,
-   "ts": 1796402919.5082092
+   "ts": 1796402919.5082092,
+   "void": 1
   },
   "AwLJ2kiD@1-3": {
    "ok": null,
-   "ts": 1796403879.3367224
+   "ts": 1796403879.3367224,
+   "void": 1
   },
   "WG5ZPSJOhu25′": {
    "hu": 1,
@@ -356,11 +409,13 @@
   },
   "6ovgibMH@0-0": {
    "ok": false,
-   "ts": 1796408286.5853913
+   "ts": 1796408286.5853913,
+   "void": 1
   },
   "6ovgibMH@0-0:B": {
    "ok": false,
-   "ts": 1796408408.0811918
+   "ts": 1796408408.0811918,
+   "void": 1
   },
   "v1Nql0YQhu25′": {
    "hu": 1,
@@ -371,15 +426,18 @@
   },
   "v1Nql0YQ@0-0": {
    "ok": false,
-   "ts": 1796408768.8135931
+   "ts": 1796408768.8135931,
+   "void": 1
   },
   "dUDXpyeJ@0-0": {
    "ok": false,
-   "ts": 1796412368.5758235
+   "ts": 1796412368.5758235,
+   "void": 1
   },
   "nmnhKujK@0-0": {
    "ok": false,
-   "ts": 1796412373.827883
+   "ts": 1796412373.827883,
+   "void": 1
   },
   "hY2AUMx9hu25′": {
    "hu": 1,
@@ -390,21 +448,25 @@
   },
   "hY2AUMx9@0-0": {
    "ok": false,
-   "ts": 1796414165.7536652
+   "ts": 1796414165.7536652,
+   "void": 1
   },
   "Oj63dZSG@1-1": {
    "ok": true,
-   "ts": 1796414649.7376866
+   "ts": 1796414649.7376866,
+   "void": 1
   },
   "bLWcngvK@1-0": {
    "ok": null,
-   "ts": 1796414767.1072164
+   "ts": 1796414767.1072164,
+   "void": 1
   },
   "dUDXpyeJhu55′": {
    "hu": 1,
    "ts": 1796414888.8628914,
    "sc": "0-0",
-   "m": "Dijon v Sochaux"
+   "m": "Dijon v Sochaux",
+   "void": 1
   },
   "vTcbQ74Shu25′": {
    "hu": 1,
@@ -422,7 +484,8 @@
   },
   "hY2AUMx9@0-1": {
    "ok": null,
-   "ts": 1796415605.3041153
+   "ts": 1796415605.3041153,
+   "void": 1
   },
   "0OqIaZhfhu55′": {
    "hu": 1,
@@ -433,7 +496,8 @@
   },
   "0OqIaZhf@1-1": {
    "ok": false,
-   "ts": 1796417170.2586405
+   "ts": 1796417170.2586405,
+   "void": 1
   },
   "v9iZHQq9huHT": {
    "hu": 1,
@@ -451,11 +515,13 @@
   },
   "v9iZHQq9@1-2": {
    "ok": null,
-   "ts": 1796420164.8370886
+   "ts": 1796420164.8370886,
+   "void": 1
   },
   "v9iZHQq9@2-2": {
    "ok": false,
-   "ts": 1796420283.9993265
+   "ts": 1796420283.9993265,
+   "void": 1
   },
   "2se7JhED@0-1": {
    "ok": null,
@@ -501,14 +567,16 @@
    "ts": 1796448663.3425007,
    "main": 1,
    "sc": "0-0",
-   "m": "Gifu v Reilac Shiga"
+   "m": "Gifu v Reilac Shiga",
+   "void": 1
   },
   "W64e2pOO@0-0": {
    "ok": false,
    "ts": 1796448905.5897346,
    "main": 1,
    "sc": "0-0",
-   "m": "Jeju SK v Bucheon FC 1995"
+   "m": "Jeju SK v Bucheon FC 1995",
+   "void": 1
   },
   "AkXRryL7hu55′": {
    "hu": 1,
@@ -529,26 +597,30 @@
    "ts": 1796461143.706976,
    "main": 1,
    "sc": "0-0",
-   "m": "FarDU v Olimpik-Mobiuz"
+   "m": "FarDU v Olimpik-Mobiuz",
+   "void": 1
   },
   "McE4T1yLhu25′": {
    "hu": 1,
    "ts": 1796462586.4410138,
    "sc": "0-0",
-   "m": "CSC Dumbravita v Metalul Buzau"
+   "m": "CSC Dumbravita v Metalul Buzau",
+   "void": 1
   },
   "McE4T1yL@0-0": {
    "ok": false,
    "ts": 1796462704.6901531,
    "main": 1,
    "sc": "0-0",
-   "m": "CSC Dumbravita v Metalul Buzau"
+   "m": "CSC Dumbravita v Metalul Buzau",
+   "void": 1
   },
   "McE4T1yLhu55′": {
    "hu": 1,
    "ts": 1796465221.786516,
    "sc": "0-0",
-   "m": "CSC Dumbravita v Metalul Buzau"
+   "m": "CSC Dumbravita v Metalul Buzau",
+   "void": 1
   },
   "pdGAFdtHhu25′": {
    "hu": 1,
@@ -577,7 +649,8 @@
    "ts": 1796468221.057056,
    "main": 1,
    "sc": "0-0",
-   "m": "Iberia 1999 v Rustavi"
+   "m": "Iberia 1999 v Rustavi",
+   "void": 1
   },
   "pdGAFdtH@0-0:B": {
    "ok": false,
@@ -591,7 +664,8 @@
    "hu": 1,
    "ts": 1796469609.1997936,
    "sc": "0-0",
-   "m": "Naxara v Calamocha"
+   "m": "Naxara v Calamocha",
+   "void": 1
   },
   "EoO1g2TO@0-1": {
    "ok": null,
@@ -606,7 +680,8 @@
    "ts": 1796469864.0822976,
    "main": 1,
    "sc": "0-0",
-   "m": "Naxara v Calamocha"
+   "m": "Naxara v Calamocha",
+   "void": 1
   },
   "dbm8v5Il@0-0:B": {
    "ok": true,
@@ -643,14 +718,16 @@
    "hu": 1,
    "ts": 1796474418.6316533,
    "sc": "0-0",
-   "m": "Mahasarakham v Police Tero"
+   "m": "Mahasarakham v Police Tero",
+   "void": 1
   },
   "2ggT2vfp@0-0": {
    "ok": false,
    "ts": 1796474659.6548836,
    "main": 1,
    "sc": "0-0",
-   "m": "Mahasarakham v Police Tero"
+   "m": "Mahasarakham v Police Tero",
+   "void": 1
   },
   "przV0SfShu55′": {
    "hu": 1,
@@ -693,7 +770,8 @@
    "ts": 1796477080.6967578,
    "main": 1,
    "sc": "0-0",
-   "m": "Gudja v Attard"
+   "m": "Gudja v Attard",
+   "void": 1
   },
   "n1T55bwe@0-0": {
    "ok": false,
@@ -708,21 +786,24 @@
    "ts": 1796477313.2129436,
    "main": 1,
    "sc": "0-0",
-   "m": "Petrovac v Buducnost"
+   "m": "Petrovac v Buducnost",
+   "void": 1
   },
   "0EOa4uLM@1-1": {
    "ok": false,
    "ts": 1796477410.7860055,
    "main": 1,
    "sc": "1-1",
-   "m": "RC Kouba v Mostaganem"
+   "m": "RC Kouba v Mostaganem",
+   "void": 1
   },
   "hlLi61jA@0-1": {
    "ok": null,
    "ts": 1796477529.028706,
    "main": 1,
    "sc": "0-1",
-   "m": "ASM Oran v Arba"
+   "m": "ASM Oran v Arba",
+   "void": 1
   },
   "hxZnJoFa@0-0": {
    "ok": false,
@@ -751,7 +832,8 @@
    "ts": 1796478391.9243503,
    "main": 1,
    "sc": "0-1",
-   "m": "Steaua Bucuresti v Unirea Slobozia"
+   "m": "Steaua Bucuresti v Unirea Slobozia",
+   "void": 1
   },
   "zwSFbTIU@1-1": {
    "ok": true,
@@ -795,13 +877,15 @@
    "hu": 1,
    "ts": 1796479842.1454558,
    "sc": "0-0",
-   "m": "Manisa FK v Bandirmaspor"
+   "m": "Manisa FK v Bandirmaspor",
+   "void": 1
   },
   "0EOa4uLMhu55′": {
    "hu": 1,
    "ts": 1796479930.0902414,
    "sc": "1-1",
-   "m": "RC Kouba v Mostaganem"
+   "m": "RC Kouba v Mostaganem",
+   "void": 1
   },
   "hlLi61jAhu55′": {
    "hu": 1,
@@ -815,21 +899,24 @@
    "ts": 1796480080.7022145,
    "main": 1,
    "sc": "0-0",
-   "m": "Manisa FK v Bandirmaspor"
+   "m": "Manisa FK v Bandirmaspor",
+   "void": 1
   },
   "fNpJ4lF5@0-1": {
    "ok": null,
    "ts": 1796480290.5492582,
    "main": 1,
    "sc": "0-1",
-   "m": "CR Beni Thour v Paradou"
+   "m": "CR Beni Thour v Paradou",
+   "void": 1
   },
   "0EOa4uLM@1-1:B": {
    "ok": false,
    "ts": 1796480291.2089872,
    "main": 1,
    "sc": "1-1",
-   "m": "RC Kouba v Mostaganem"
+   "m": "RC Kouba v Mostaganem",
+   "void": 1
   },
   "pOHq8NLchu55′": {
    "hu": 1,
@@ -873,7 +960,8 @@
    "ts": 1796480799.8071198,
    "main": 1,
    "sc": "1-0",
-   "m": "Spakenburg v Hardenberg"
+   "m": "Spakenburg v Hardenberg",
+   "void": 1
   },
   "GhwR6olR@0-1": {
    "ok": null,
@@ -912,7 +1000,8 @@
    "ts": 1796481269.0862086,
    "main": 1,
    "sc": "0-0",
-   "m": "Faetano v Tre Penne"
+   "m": "Faetano v Tre Penne",
+   "void": 1
   },
   "Cx8V5qY9@0-0:A": {
    "ok": false,
@@ -957,7 +1046,8 @@
    "ts": 1796483794.2497344,
    "main": 1,
    "sc": "2-2",
-   "m": "Mantova v Ascoli"
+   "m": "Mantova v Ascoli",
+   "void": 1
   },
   "SO8i44KU@0-0": {
    "ok": true,
@@ -1009,7 +1099,8 @@
    "ts": 1796484331.8577597,
    "main": 1,
    "sc": "0-0",
-   "m": "Celtic v St Johnstone"
+   "m": "Celtic v St Johnstone",
+   "void": 1
   },
   "KQN1SfQh@0-0": {
    "ok": true,
@@ -1054,7 +1145,8 @@
    "hu": 1,
    "ts": 1796485192.0327556,
    "sc": "1-1",
-   "m": "Michalovce v Slovan Bratislava"
+   "m": "Michalovce v Slovan Bratislava",
+   "void": 1
   },
   "S4EvLSTIhuHT": {
    "hu": 1,
@@ -1068,28 +1160,32 @@
    "ts": 1796485345.7239447,
    "main": 1,
    "sc": "1-1",
-   "m": "Michalovce v Slovan Bratislava"
+   "m": "Michalovce v Slovan Bratislava",
+   "void": 1
   },
   "S4EvLSTI@2-0": {
    "ok": null,
    "ts": 1796485933.5938747,
    "main": 1,
    "sc": "2-0",
-   "m": "Lusitano GC v Caldas"
+   "m": "Lusitano GC v Caldas",
+   "void": 1
   },
   "KIk13zEc@0-0": {
    "ok": true,
    "ts": 1796486196.9321141,
    "main": 1,
    "sc": "0-0",
-   "m": "Teruel v Torremolinos"
+   "m": "Teruel v Torremolinos",
+   "void": 1
   },
   "vFEJCGl2@0-0": {
    "ok": false,
    "ts": 1796486298.77346,
    "main": 1,
    "sc": "0-0",
-   "m": "Ghaz Al Shamal v Karbala"
+   "m": "Ghaz Al Shamal v Karbala",
+   "void": 1
   },
   "xOBJdCRFhu55′": {
    "hu": 1,
@@ -1109,7 +1205,8 @@
    "hu": 1,
    "ts": 1796486872.5923488,
    "sc": "0-1",
-   "m": "Macclesfield v Chorley"
+   "m": "Macclesfield v Chorley",
+   "void": 1
   },
   "AyARfjdShu55′": {
    "hu": 1,
@@ -1145,7 +1242,8 @@
    "ts": 1796487111.6372857,
    "main": 1,
    "sc": "0-0",
-   "m": "Chester v Oxford City"
+   "m": "Chester v Oxford City",
+   "void": 1
   },
   "KQN1SfQhhu55′": {
    "hu": 1,
@@ -1159,7 +1257,8 @@
    "ts": 1796487142.3084106,
    "main": 1,
    "sc": "1-1",
-   "m": "Carrick Rangers v Ballymena"
+   "m": "Carrick Rangers v Ballymena",
+   "void": 1
   },
   "vT75yt6j@0-0": {
    "ok": false,
@@ -1182,7 +1281,8 @@
    "ts": 1796487290.6678796,
    "main": 1,
    "sc": "0-1",
-   "m": "Macclesfield v Chorley"
+   "m": "Macclesfield v Chorley",
+   "void": 1
   },
   "dlppADAOhu55′": {
    "hu": 1,
@@ -1196,7 +1296,8 @@
    "ts": 1796487351.6576197,
    "main": 1,
    "sc": "0-0",
-   "m": "Cliftonville v Bangor FC"
+   "m": "Cliftonville v Bangor FC",
+   "void": 1
   },
   "A7J6heRjhu55′": {
    "hu": 1,
@@ -1302,7 +1403,8 @@
    "ts": 1796489210.0337124,
    "main": 1,
    "sc": "1-0",
-   "m": "Willem II v Feyenoord"
+   "m": "Willem II v Feyenoord",
+   "void": 1
   },
   "KOvtCqQ7@5-0": {
    "ok": null,
@@ -1317,14 +1419,16 @@
    "ts": 1796489457.1891158,
    "main": 1,
    "sc": "2-0",
-   "m": "Mamelodi Sundowns v Polokwane"
+   "m": "Mamelodi Sundowns v Polokwane",
+   "void": 1
   },
   "8YIQ5cyB@0-0": {
    "ok": false,
    "ts": 1796489827.0322356,
    "main": 1,
    "sc": "0-0",
-   "m": "Rayon Sport v Etincelles"
+   "m": "Rayon Sport v Etincelles",
+   "void": 1
   },
   "G8RihGom@0-1:B": {
    "ok": null,
@@ -1353,7 +1457,8 @@
    "ts": 1796492619.9775686,
    "main": 1,
    "sc": "0-0",
-   "m": "Ammanford v Flint"
+   "m": "Ammanford v Flint",
+   "void": 1
   },
   "zcW5NghUhu25′": {
    "hu": 1,
@@ -1389,28 +1494,32 @@
    "ts": 1796495008.3760345,
    "main": 1,
    "sc": "1-0",
-   "m": "England W v Ukraine W"
+   "m": "England W v Ukraine W",
+   "void": 1
   },
   "0ScX09Li@0-0": {
    "ok": true,
    "ts": 1796495245.941856,
    "main": 1,
    "sc": "0-0",
-   "m": "Serrano FC v Niteroiense"
+   "m": "Serrano FC v Niteroiense",
+   "void": 1
   },
   "0ScX09Li@0-0:B": {
    "ok": true,
    "ts": 1796495366.35442,
    "main": 1,
    "sc": "0-0",
-   "m": "Serrano FC v Niteroiense"
+   "m": "Serrano FC v Niteroiense",
+   "void": 1
   },
   "nF4mfNi2@0-0:B": {
    "ok": false,
    "ts": 1796495490.0646136,
    "main": 1,
    "sc": "0-0",
-   "m": "Santa Clara v FC Porto"
+   "m": "Santa Clara v FC Porto",
+   "void": 1
   },
   "IVYXSRYFhu55′": {
    "hu": 1,
@@ -1439,20 +1548,23 @@
    "ts": 1796498128.7297616,
    "main": 1,
    "sc": "0-0",
-   "m": "Kfar Saba 1928 v M. Ironi Kiryat Malachi"
+   "m": "Kfar Saba 1928 v M. Ironi Kiryat Malachi",
+   "void": 1
   },
   "nTJcDPNp@0-0:B": {
    "ok": true,
    "ts": 1796498368.7494485,
    "main": 1,
    "sc": "0-0",
-   "m": "Kfar Saba 1928 v M. Ironi Kiryat Malachi"
+   "m": "Kfar Saba 1928 v M. Ironi Kiryat Malachi",
+   "void": 1
   },
   "WdJS2TMrhu25′": {
    "hu": 1,
    "ts": 1796500169.338511,
    "sc": "0-0",
-   "m": "Universitario de Vinto v Oriente Petrolero"
+   "m": "Universitario de Vinto v Oriente Petrolero",
+   "void": 1
   },
   "nyYrTukT@1-2": {
    "ok": null,
@@ -1467,41 +1579,47 @@
    "ts": 1796500769.109029,
    "main": 1,
    "sc": "0-0",
-   "m": "Universitario de Vinto v Oriente Petrolero"
+   "m": "Universitario de Vinto v Oriente Petrolero",
+   "void": 1
   },
   "QPusO49t@0-1": {
    "ok": null,
    "ts": 1796501852.0963922,
    "main": 1,
    "sc": "0-1",
-   "m": "Napoli v Lecce"
+   "m": "Napoli v Lecce",
+   "void": 1
   },
   "WdJS2TMr@0-0:A": {
    "ok": true,
    "ts": 1796501968.6592858,
    "main": 1,
    "sc": "0-0",
-   "m": "Universitario de Vinto v Oriente Petrolero"
+   "m": "Universitario de Vinto v Oriente Petrolero",
+   "void": 1
   },
   "4CWFnCFO@0-0": {
    "ok": true,
    "ts": 1796501970.8074963,
    "main": 1,
    "sc": "0-0",
-   "m": "Paris FC v Le Mans"
+   "m": "Paris FC v Le Mans",
+   "void": 1
   },
   "4CWFnCFOhuHT": {
    "hu": 1,
    "ts": 1796502331.0835233,
    "sc": "0-0",
-   "m": "Paris FC v Le Mans"
+   "m": "Paris FC v Le Mans",
+   "void": 1
   },
   "hnrCOtv8@1-1": {
    "ok": false,
    "ts": 1796502572.9328413,
    "main": 1,
    "sc": "1-1",
-   "m": "USA W v Mexico W"
+   "m": "USA W v Mexico W",
+   "void": 1
   },
   "YNxoIAKc@0-0": {
    "ok": false,
@@ -1515,7 +1633,8 @@
    "hu": 1,
    "ts": 1796503167.0627298,
    "sc": "0-0",
-   "m": "Universitario de Vinto v Oriente Petrolero"
+   "m": "Universitario de Vinto v Oriente Petrolero",
+   "void": 1
   },
   "hnrCOtv8huHT": {
    "hu": 1,
@@ -1529,14 +1648,16 @@
    "ts": 1796503891.0153844,
    "main": 1,
    "sc": "0-1",
-   "m": "Napoli v Lecce"
+   "m": "Napoli v Lecce",
+   "void": 1
   },
   "WI4KAO1E@0-1": {
    "ok": null,
    "ts": 1796504728.4635472,
    "main": 1,
    "sc": "0-1",
-   "m": "Lens v Le Havre"
+   "m": "Lens v Le Havre",
+   "void": 1
   },
   "hnrCOtv8hu55′": {
    "hu": 1,
@@ -1550,7 +1671,8 @@
    "ts": 1796506526.1922839,
    "main": 1,
    "sc": "0-0",
-   "m": "La Serena v A. Italiano"
+   "m": "La Serena v A. Italiano",
+   "void": 1
   },
   "hpw3eMrShu25′": {
    "hu": 1,
@@ -1579,7 +1701,8 @@
    "ts": 1796531624.090885,
    "main": 1,
    "sc": "1-1",
-   "m": "Omiya Ardija W v Inac Kobe Leonesa W"
+   "m": "Omiya Ardija W v Inac Kobe Leonesa W",
+   "void": 1
   },
   "EDMs7jnmhuHT": {
    "hu": 1,
@@ -1593,7 +1716,8 @@
    "ts": 1796537641.232065,
    "main": 1,
    "sc": "0-0",
-   "m": "Gainare Tottori v Kagoshima Utd"
+   "m": "Gainare Tottori v Kagoshima Utd",
+   "void": 1
   },
   "44680XY7hu25′": {
    "hu": 1,
@@ -1622,7 +1746,8 @@
    "ts": 1796544841.307843,
    "main": 1,
    "sc": "0-0",
-   "m": "Machida v Okayama"
+   "m": "Machida v Okayama",
+   "void": 1
   },
   "zwp9QTMPhu25′": {
    "hu": 1,
@@ -1636,14 +1761,16 @@
    "ts": 1796555547.949319,
    "main": 1,
    "sc": "0-0",
-   "m": "Arda v Dunav Ruse"
+   "m": "Arda v Dunav Ruse",
+   "void": 1
   },
   "O853ylEa@0-0": {
    "ok": false,
    "ts": 1796556511.7067895,
    "main": 1,
    "sc": "0-0",
-   "m": "Os Belenenses v Louletano"
+   "m": "Os Belenenses v Louletano",
+   "void": 1
   },
   "GzjwLwGS@0-0": {
    "ok": true,
@@ -1664,7 +1791,8 @@
    "hu": 1,
    "ts": 1796557238.6457188,
    "sc": "3-0",
-   "m": "Navalcarnero v Puertollano C.F."
+   "m": "Navalcarnero v Puertollano C.F.",
+   "void": 1
   },
   "ABrt0ajt@0-1": {
    "ok": null,
@@ -1679,7 +1807,8 @@
    "ts": 1796557840.0778894,
    "main": 1,
    "sc": "3-0",
-   "m": "Navalcarnero v Puertollano C.F."
+   "m": "Navalcarnero v Puertollano C.F.",
+   "void": 1
   },
   "zwp9QTMPhu55′": {
    "hu": 1,
@@ -1692,7 +1821,8 @@
    "hu": 1,
    "ts": 1796558910.886357,
    "sc": "0-0",
-   "m": "3K FC v Mathare Utd."
+   "m": "3K FC v Mathare Utd.",
+   "void": 1
   },
   "OtZNlCNrhu55′": {
    "hu": 1,
@@ -1706,7 +1836,8 @@
    "ts": 1796559150.6055872,
    "main": 1,
    "sc": "0-0",
-   "m": "3K FC v Mathare Utd."
+   "m": "3K FC v Mathare Utd.",
+   "void": 1
   },
   "OOBHn1Tphu55′": {
    "hu": 1,
@@ -1719,7 +1850,8 @@
    "hu": 1,
    "ts": 1796559272.1188715,
    "sc": "0-1",
-   "m": "Os Belenenses v Louletano"
+   "m": "Os Belenenses v Louletano",
+   "void": 1
   },
   "OtZNlCNr@0-1": {
    "ok": null,
@@ -1742,7 +1874,8 @@
    "ts": 1796559637.9752567,
    "main": 1,
    "sc": "0-1",
-   "m": "Os Belenenses v Louletano"
+   "m": "Os Belenenses v Louletano",
+   "void": 1
   },
   "nFCVxBOOhu55′": {
    "hu": 1,
@@ -1795,7 +1928,8 @@
    "ts": 1796561906.8954842,
    "main": 1,
    "sc": "0-0",
-   "m": "Oriku v Besa Kavaje"
+   "m": "Oriku v Besa Kavaje",
+   "void": 1
   },
   "llEGgTJG@0-0": {
    "ok": false,
@@ -1810,14 +1944,16 @@
    "ts": 1796562028.8072622,
    "main": 1,
    "sc": "0-0",
-   "m": "Union Rochefortoise v KV Mechelen"
+   "m": "Union Rochefortoise v KV Mechelen",
+   "void": 1
   },
   "pMMmmZEG@0-0:B": {
    "ok": false,
    "ts": 1796562148.279721,
    "main": 1,
    "sc": "0-0",
-   "m": "Union Rochefortoise v KV Mechelen"
+   "m": "Union Rochefortoise v KV Mechelen",
+   "void": 1
   },
   "llEGgTJG@0-0:B": {
    "ok": true,
@@ -1870,7 +2006,8 @@
    "ts": 1796563721.3093758,
    "main": 1,
    "sc": "0-0",
-   "m": "Santa Lucia v Sirens"
+   "m": "Santa Lucia v Sirens",
+   "void": 1
   },
   "ATNAkYuo@0-0": {
    "ok": true,
@@ -1885,7 +2022,8 @@
    "ts": 1796563849.6705492,
    "main": 1,
    "sc": "2-0",
-   "m": "Al Bataeh v Dubai City"
+   "m": "Al Bataeh v Dubai City",
+   "void": 1
   },
   "x22xOi6k@0-0:A": {
    "ok": false,
@@ -1900,7 +2038,8 @@
    "ts": 1796564068.996059,
    "main": 1,
    "sc": "0-0",
-   "m": "Nordsjaelland v Lyngby"
+   "m": "Nordsjaelland v Lyngby",
+   "void": 1
   },
   "pMMmmZEGhu55′": {
    "hu": 1,
@@ -1936,7 +2075,8 @@
    "ts": 1796564547.968613,
    "main": 1,
    "sc": "1-0",
-   "m": "Union Rochefortoise v KV Mechelen"
+   "m": "Union Rochefortoise v KV Mechelen",
+   "void": 1
   },
   "llEGgTJG@1-0": {
    "ok": null,
@@ -1958,7 +2098,8 @@
    "ts": 1796564909.1090894,
    "main": 1,
    "sc": "1-0",
-   "m": "Union Rochefortoise v KV Mechelen"
+   "m": "Union Rochefortoise v KV Mechelen",
+   "void": 1
   },
   "pCVvL7pmhu25′": {
    "hu": 1,
@@ -1972,21 +2113,24 @@
    "ts": 1796564910.17723,
    "main": 1,
    "sc": "0-0",
-   "m": "Nordsjaelland v Lyngby"
+   "m": "Nordsjaelland v Lyngby",
+   "void": 1
   },
   "llEGgTJG@1-1": {
    "ok": true,
    "ts": 1796564910.859859,
    "main": 1,
    "sc": "1-1",
-   "m": "St. George v Halaba Ketema"
+   "m": "St. George v Halaba Ketema",
+   "void": 1
   },
   "pCVvL7pm@0-0": {
    "ok": false,
    "ts": 1796565030.014252,
    "main": 1,
    "sc": "0-0",
-   "m": "Lok. Plovdiv v Levski Sofia"
+   "m": "Lok. Plovdiv v Levski Sofia",
+   "void": 1
   },
   "UsK6uh8s@2-0": {
    "ok": null,
@@ -2024,7 +2168,8 @@
    "ts": 1796565629.514213,
    "main": 1,
    "sc": "0-0",
-   "m": "Lok. Plovdiv v Levski Sofia"
+   "m": "Lok. Plovdiv v Levski Sofia",
+   "void": 1
   },
   "GbMY3y6Nhu55′": {
    "hu": 1,
@@ -2076,7 +2221,8 @@
    "ts": 1796567104.72418,
    "main": 1,
    "sc": "0-0",
-   "m": "Vizela v SC Farense"
+   "m": "Vizela v SC Farense",
+   "void": 1
   },
   "zs0FKp4s@0-0": {
    "ok": true,
@@ -2098,7 +2244,8 @@
    "ts": 1796567670.9144933,
    "main": 1,
    "sc": "0-0",
-   "m": "Varazdin v Gorica"
+   "m": "Varazdin v Gorica",
+   "void": 1
   },
   "rs06ekng@2-0": {
    "ok": null,
@@ -2112,7 +2259,8 @@
    "hu": 1,
    "ts": 1796568059.763866,
    "sc": "1-1",
-   "m": "Bukovyna v Ch. Odesa"
+   "m": "Bukovyna v Ch. Odesa",
+   "void": 1
   },
   "MmigNXgnhuHT": {
    "hu": 1,
@@ -2172,7 +2320,8 @@
    "ts": 1796571033.795994,
    "main": 1,
    "sc": "1-1",
-   "m": "Medeama v Karela"
+   "m": "Medeama v Karela",
+   "void": 1
   },
   "tpdP6Jp2hu25′": {
    "hu": 1,
@@ -2186,7 +2335,8 @@
    "ts": 1796571398.0157738,
    "main": 1,
    "sc": "0-0",
-   "m": "Bendel v Enyimba"
+   "m": "Bendel v Enyimba",
+   "void": 1
   },
   "Aq6KyTfl@0-0": {
    "ok": false,
@@ -2207,7 +2357,8 @@
    "hu": 1,
    "ts": 1796573389.0261767,
    "sc": "0-1",
-   "m": "KF Tirana v Partizani"
+   "m": "KF Tirana v Partizani",
+   "void": 1
   },
   "4Y99cOGghu55′": {
    "hu": 1,
@@ -2228,19 +2379,22 @@
    "ts": 1796573629.215589,
    "main": 1,
    "sc": "0-1",
-   "m": "KF Tirana v Partizani"
+   "m": "KF Tirana v Partizani",
+   "void": 1
   },
   "d861apnshu55′": {
    "hu": 1,
    "ts": 1796573632.2098682,
    "sc": "0-0",
-   "m": "Heart of Lions v Vision"
+   "m": "Heart of Lions v Vision",
+   "void": 1
   },
   "2DL1l25mhu55′": {
    "hu": 1,
    "ts": 1796573637.8945947,
    "sc": "0-0",
-   "m": "Bendel v Enyimba"
+   "m": "Bendel v Enyimba",
+   "void": 1
   },
   "SYZFUHq2hu55′": {
    "hu": 1,
@@ -2269,28 +2423,32 @@
    "hu": 1,
    "ts": 1796574012.0693982,
    "sc": "0-0",
-   "m": "Kara (Tog) v Al Ahly (Egy)"
+   "m": "Kara (Tog) v Al Ahly (Egy)",
+   "void": 1
   },
   "4Y99cOGg@1-2": {
    "ok": null,
    "ts": 1796574137.233777,
    "main": 1,
    "sc": "1-2",
-   "m": "Medeama v Karela"
+   "m": "Medeama v Karela",
+   "void": 1
   },
   "Aq6KyTfl@1-0": {
    "ok": null,
    "ts": 1796574137.8496516,
    "main": 1,
    "sc": "1-0",
-   "m": "Panathinaikos v Aris"
+   "m": "Panathinaikos v Aris",
+   "void": 1
   },
   "CUBCy17C@0-0": {
    "ok": false,
    "ts": 1796574250.596762,
    "main": 1,
    "sc": "0-0",
-   "m": "Kara (Tog) v Al Ahly (Egy)"
+   "m": "Kara (Tog) v Al Ahly (Egy)",
+   "void": 1
   }
  },
  "digest_day": "2026-12-06"
