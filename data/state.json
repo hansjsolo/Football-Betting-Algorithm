@@ -1,9 +1,5 @@
 {
  "alerts": {
-  "rsIaeklohu25′": {
-   "hu": 1,
-   "ts": 1796302720.724852
-  },
   "rsIaeklo@1-1": {
    "ok": true,
    "ts": 1796302840.4695632
@@ -1850,6 +1846,20 @@
    "main": 1,
    "sc": "1-1",
    "m": "Ratchaburi v Uthai Thani"
+  },
+  "6wQPrVLM@0-0": {
+   "ok": false,
+   "ts": 1796561906.8954842,
+   "main": 1,
+   "sc": "0-0",
+   "m": "Oriku v Besa Kavaje"
+  },
+  "llEGgTJG@0-0": {
+   "ok": false,
+   "ts": 1796561911.2744722,
+   "main": 1,
+   "sc": "0-0",
+   "m": "St. George v Halaba Ketema"
   }
  },
  "digest_day": "2026-12-06"
