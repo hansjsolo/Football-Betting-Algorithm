@@ -1,12 +1,5 @@
 {
  "alerts": {
-  "SfBwCem4hu25′": {
-   "hu": 1,
-   "ts": 1796320260.041542,
-   "sc": "0-0",
-   "m": "Al Hilal v Al Diriyah",
-   "void": 1
-  },
   "SfBwCem4@0-0": {
    "ok": false,
    "ts": 1796320621.1470032,
@@ -2464,6 +2457,22 @@
    "sc": "1-1",
    "m": "Horsens v FC Copenhagen",
    "void": 1
+  },
+  "ppoFazFq@3-0": {
+   "ok": null,
+   "tier": "A",
+   "ts": 1796579539.7445707,
+   "main": 1,
+   "sc": "3-0",
+   "m": "Din. Zagreb v Osijek"
+  },
+  "SCK0ECme@1-1": {
+   "ok": false,
+   "tier": "A",
+   "ts": 1796579540.5950003,
+   "main": 1,
+   "sc": "1-1",
+   "m": "Horsens v FC Copenhagen"
   }
  },
  "digest_day": "2026-12-06"
