@@ -1,9 +1,5 @@
 {
  "alerts": {
-  "Ai2mQuV8@0-1": {
-   "ok": null,
-   "ts": 1796296328.8659403
-  },
   "4GhNncZAhu25′": {
    "hu": 1,
    "ts": 1796297890.195982
@@ -1723,6 +1719,13 @@
   "zwp9QTMPhu25′": {
    "hu": 1,
    "ts": 1796555187.636604,
+   "sc": "0-0",
+   "m": "Arda v Dunav Ruse"
+  },
+  "zwp9QTMP@0-0": {
+   "ok": false,
+   "ts": 1796555547.949319,
+   "main": 1,
    "sc": "0-0",
    "m": "Arda v Dunav Ruse"
   }
