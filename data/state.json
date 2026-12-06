@@ -2217,7 +2217,8 @@
    "hu": 1,
    "ts": 1796573392.7202847,
    "sc": "1-1",
-   "m": "Medeama v Karela"
+   "m": "Medeama v Karela",
+   "void": 1
   },
   "Aq6KyTflhuHT": {
    "hu": 1,
@@ -2256,7 +2257,8 @@
    "ts": 1796573872.3739057,
    "main": 1,
    "sc": "1-1",
-   "m": "Medeama v Karela"
+   "m": "Medeama v Karela",
+   "void": 1
   },
   "SYZFUHq2@0-0": {
    "ok": true,
@@ -2270,6 +2272,20 @@
    "ts": 1796574012.0693982,
    "sc": "0-0",
    "m": "Kara (Tog) v Al Ahly (Egy)"
+  },
+  "4Y99cOGg@1-2": {
+   "ok": null,
+   "ts": 1796574137.233777,
+   "main": 1,
+   "sc": "1-2",
+   "m": "Medeama v Karela"
+  },
+  "Aq6KyTfl@1-0": {
+   "ok": null,
+   "ts": 1796574137.8496516,
+   "main": 1,
+   "sc": "1-0",
+   "m": "Panathinaikos v Aris"
   }
  },
  "digest_day": "2026-12-06"
