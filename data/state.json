@@ -2084,7 +2084,8 @@
    "hu": 1,
    "ts": 1796566988.8032684,
    "sc": "0-0",
-   "m": "Vizela v SC Farense"
+   "m": "Vizela v SC Farense",
+   "void": 1
   },
   "S6PlpiXh@0-0": {
    "ok": true,
@@ -2151,6 +2152,13 @@
   "KCvizD8k@0-0": {
    "ok": false,
    "ts": 1796569959.804682,
+   "main": 1,
+   "sc": "0-0",
+   "m": "Ruch Chorzow v Puszcza"
+  },
+  "KCvizD8k@0-0:B": {
+   "ok": false,
+   "ts": 1796570321.1087623,
    "main": 1,
    "sc": "0-0",
    "m": "Ruch Chorzow v Puszcza"
