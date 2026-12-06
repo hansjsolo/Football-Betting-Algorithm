@@ -1,10 +1,5 @@
 {
  "alerts": {
-  "Iq2C5DS9@0-0": {
-   "ok": true,
-   "ts": 1796319897.2921994,
-   "void": 1
-  },
   "SfBwCem4hu25′": {
    "hu": 1,
    "ts": 1796320260.041542,
@@ -2461,6 +2456,13 @@
    "sc": "1-1",
    "m": "Bursaspor v Boluspor",
    "void": 1
+  },
+  "SCK0ECmehuHT": {
+   "hu": 1,
+   "tier": "A",
+   "ts": 1796579060.596559,
+   "sc": "1-1",
+   "m": "Horsens v FC Copenhagen"
   }
  },
  "digest_day": "2026-12-06"
