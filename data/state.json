@@ -1,12 +1,5 @@
 {
  "alerts": {
-  "WUlgv5b5huHT": {
-   "hu": 1,
-   "ts": 1796330606.0990229,
-   "sc": "0-1",
-   "m": "Amorebieta v Osasuna",
-   "void": 1
-  },
   "WUlgv5b5@0-1": {
    "ok": null,
    "ts": 1796330965.8021944,
