@@ -4179,7 +4179,7 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-06T19:26+00:00,E5vFQZnJ,Gremio v Palmeiras,BRAZIL: Copa do Brasil,D,6,level/behind,23,0-0,away,1.7,1.53,5-1,1-0,0.73-0.19,76,,,
 2026-12-06T19:26+00:00,MctzcQQ9,Dep. Cuenca v Delfin,ECUADOR: Liga Pro - Relegation Group,D,5,level/behind,26,0-0,home,2.0,2.0,7-2,2-0,1-0.36,56,,,
 2026-12-06T19:26+00:00,IFnsdqEF,Petrolul v Univ. Craiova,ROMANIA: Superliga,D,3,level/behind,64,0-0,away,1.55,1.65,8-4,2-2,0.35-0.23,60,,,
-2026-12-06T19:26+00:00,IablOpE6,Torrelavega v Compostela,SPAIN: Segunda RFEF - Group 1,D,4,level/behind,69,0-0,away,2.0,2.02,7-3,6-1,,64,,,
+2026-12-06T19:26+00:00,IablOpE6,Torrelavega v Compostela,SPAIN: Segunda RFEF - Group 1,D,4,level/behind,69,0-0,away,2.0,2.02,7-3,6-1,,64,0-0,0,0
 2026-12-06T19:28+00:00,MctzcQQ9,Dep. Cuenca v Delfin,ECUADOR: Liga Pro - Relegation Group,D,5,level/behind,28,0-0,home,2.0,2.0,7-2,2-0,1-0.36,56,,,
 2026-12-06T19:28+00:00,IFnsdqEF,Petrolul v Univ. Craiova,ROMANIA: Superliga,D,4,level/behind,66,0-0,away,1.55,1.65,9-4,2-2,0.62-0.23,61,,,
 2026-12-06T19:30+00:00,MctzcQQ9,Dep. Cuenca v Delfin,ECUADOR: Liga Pro - Relegation Group,D,5,level/behind,30,0-0,home,2.0,2.0,8-2,2-0,1-0.36,54,,,
@@ -4187,3 +4187,4 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-06T19:32+00:00,IFnsdqEF,Petrolul v Univ. Craiova,ROMANIA: Superliga,C,4,level/behind,70,0-0,away,1.55,1.65,10-4,2-2,0.62-0.23,61,,,
 2026-12-06T19:36+00:00,MctzcQQ9,Dep. Cuenca v Delfin,ECUADOR: Liga Pro - Relegation Group,C,6,level/behind,36,0-0,home,2.0,2.0,10-3,3-1,1.5-0.38,53,,,
 2026-12-06T19:44+00:00,6kAK3cSF,Plymouth Parkway v Barnet,ENGLAND: FA Cup,A,8,level/behind,HT,0-0,away,1.3,1.36,26-2,5-0,2.93-0.07,76,,,
+2026-12-06T19:56+00:00,dtCqogbT,UD Ibiza v Gimnastic,SPAIN: Primera RFEF - Group 2,D,5,level/behind,25,0-0,home,1.67,1.7,6-0,1-0,0.14-0,61,,,
