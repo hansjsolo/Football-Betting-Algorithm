@@ -2436,6 +2436,14 @@
    "sc": "1-1",
    "m": "Horsens v FC Copenhagen",
    "void": 1
+  },
+  "6kAK3cSF@0-0": {
+   "ok": false,
+   "tier": "A",
+   "ts": 1796582299.79109,
+   "main": 1,
+   "sc": "0-0",
+   "m": "Plymouth Parkway v Barnet"
   }
  },
  "digest_day": "2026-12-06"
