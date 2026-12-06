@@ -1,9 +1,5 @@
 {
  "alerts": {
-  "AFdYfdkKhu55′": {
-   "hu": 1,
-   "ts": 1796306801.661723
-  },
   "KKEN4TR6hu55′": {
    "hu": 1,
    "ts": 1796306922.3718572
@@ -2058,6 +2054,12 @@
    "main": 1,
    "sc": "0-0",
    "m": "Lok. Plovdiv v Levski Sofia"
+  },
+  "GbMY3y6Nhu55′": {
+   "hu": 1,
+   "ts": 1796566014.3230405,
+   "sc": "0-0",
+   "m": "Musanze v Mukura Victory Sports"
   }
  },
  "digest_day": "2026-12-06"
