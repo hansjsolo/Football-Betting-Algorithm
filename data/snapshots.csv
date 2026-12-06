@@ -2897,10 +2897,10 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-05T22:19+00:00,YaDIsGeT,La Serena v A. Italiano,CHILE: Liga de Primera,C,3,level/behind,59,0-0,home,1.73,1.62,7-3,1-1,0.34-0.07,67,0-0,0,0
 2026-12-05T22:21+00:00,YaDIsGeT,La Serena v A. Italiano,CHILE: Liga de Primera,C,3,level/behind,61,0-0,home,1.73,1.62,7-3,1-1,0.34-0.07,66,0-0,0,0
 2026-12-06T01:19+00:00,hpw3eMrS,Wellington Olympic v Napier City,NEW ZEALAND: National League - Championship Group,B,5,level/behind,20,0-0,home,1.8,1.6,7-2,4-1,,47,,,
-2026-12-06T01:21+00:00,OSTYk06k,Eastern Suburbs v Auckland FC 2,NEW ZEALAND: National League - Championship Group,C,4,level/behind,24,0-0,home,1.2,1.22,5-2,1-0,,67,,,
-2026-12-06T01:23+00:00,OSTYk06k,Eastern Suburbs v Auckland FC 2,NEW ZEALAND: National League - Championship Group,B,5,level/behind,26,0-0,home,1.2,1.22,6-2,1-0,,70,,,
-2026-12-06T01:25+00:00,OSTYk06k,Eastern Suburbs v Auckland FC 2,NEW ZEALAND: National League - Championship Group,B,5,level/behind,28,0-0,home,1.2,1.22,7-2,2-0,,66,,,
-2026-12-06T01:27+00:00,OSTYk06k,Eastern Suburbs v Auckland FC 2,NEW ZEALAND: National League - Championship Group,B,5,level/behind,30,0-0,home,1.2,1.22,7-2,2-0,,60,,,
+2026-12-06T01:21+00:00,OSTYk06k,Eastern Suburbs v Auckland FC 2,NEW ZEALAND: National League - Championship Group,C,4,level/behind,24,0-0,home,1.2,1.22,5-2,1-0,,67,7-0,7,1
+2026-12-06T01:23+00:00,OSTYk06k,Eastern Suburbs v Auckland FC 2,NEW ZEALAND: National League - Championship Group,B,5,level/behind,26,0-0,home,1.2,1.22,6-2,1-0,,70,7-0,7,1
+2026-12-06T01:25+00:00,OSTYk06k,Eastern Suburbs v Auckland FC 2,NEW ZEALAND: National League - Championship Group,B,5,level/behind,28,0-0,home,1.2,1.22,7-2,2-0,,66,7-0,7,1
+2026-12-06T01:27+00:00,OSTYk06k,Eastern Suburbs v Auckland FC 2,NEW ZEALAND: National League - Championship Group,B,5,level/behind,30,0-0,home,1.2,1.22,7-2,2-0,,60,7-0,7,1
 2026-12-06T01:37+00:00,t4vS4iFs,Motagua v UPNFM,HONDURAS: Liga Nacional - Apertura - Play Offs,B,6,level/behind,36,0-0,home,1.5,1.55,6-1,4-1,,42,,,
 2026-12-06T01:39+00:00,t4vS4iFs,Motagua v UPNFM,HONDURAS: Liga Nacional - Apertura - Play Offs,B,6,level/behind,38,0-0,home,1.5,1.55,6-1,4-1,,39,,,
 2026-12-06T01:41+00:00,t4vS4iFs,Motagua v UPNFM,HONDURAS: Liga Nacional - Apertura - Play Offs,B,5,level/behind,40,0-0,home,1.5,1.55,6-2,4-2,,39,,,
@@ -2910,3 +2910,4 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-06T01:49+00:00,t4vS4iFs,Motagua v UPNFM,HONDURAS: Liga Nacional - Apertura - Play Offs,B,5,level/behind,45,0-0,home,1.5,1.55,6-2,4-2,,40,,,
 2026-12-06T01:51+00:00,t4vS4iFs,Motagua v UPNFM,HONDURAS: Liga Nacional - Apertura - Play Offs,B,5,level/behind,45,0-0,home,1.5,1.55,6-2,4-2,,40,,,
 2026-12-06T01:53+00:00,t4vS4iFs,Motagua v UPNFM,HONDURAS: Liga Nacional - Apertura - Play Offs,B,6,level/behind,45,0-0,home,1.5,1.55,7-2,5-2,,40,,,
+2026-12-06T02:49+00:00,j3PaRjAL,FAS v Metapan,EL SALVADOR: Primera Division - Apertura - Play Offs,C,4,level/behind,45,0-0,home,1.91,1.73,6-2,2-0,,26,,,
