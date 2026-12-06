@@ -1762,7 +1762,8 @@
    "hu": 1,
    "ts": 1796559031.844987,
    "sc": "0-1",
-   "m": "Polonia Warszawa v Podbeskidzie"
+   "m": "Polonia Warszawa v Podbeskidzie",
+   "void": 1
   },
   "Qul9CSlU@0-0": {
    "ok": true,
@@ -1789,7 +1790,8 @@
    "ts": 1796559391.8749688,
    "main": 1,
    "sc": "0-1",
-   "m": "Polonia Warszawa v Podbeskidzie"
+   "m": "Polonia Warszawa v Podbeskidzie",
+   "void": 1
   },
   "OOBHn1Tp@0-0": {
    "ok": true,
@@ -1810,7 +1812,8 @@
    "hu": 1,
    "ts": 1796560599.5043979,
    "sc": "2-2",
-   "m": "Geylang II v Tampines II"
+   "m": "Geylang II v Tampines II",
+   "void": 1
   },
   "vwk55675@0-0": {
    "ok": false,
