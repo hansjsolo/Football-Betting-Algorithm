@@ -1,14 +1,14 @@
 {
- "ts": "2026-12-06T21:15:04+00:00",
+ "ts": "2026-12-06T21:16:03+00:00",
  "prices": {
   "GfM0GD84": {
    "match": "Famalicao v Academico Viseu",
    "fav": "Famalicao",
-   "fav_back": 2.44,
-   "home": 2.44,
+   "fav_back": 2.48,
+   "home": 2.48,
    "away": 5.1,
-   "draw": 2.5,
-   "matched": 51872
+   "draw": 2.44,
+   "matched": 53914
   }
  },
  "sofa": {},
