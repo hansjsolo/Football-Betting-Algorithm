@@ -1,9 +1,5 @@
 {
  "alerts": {
-  "EJHNlLoIhuHT": {
-   "hu": 1,
-   "ts": 1796314244.2481139
-  },
   "SpIV27dJ@1-0": {
    "ok": null,
    "ts": 1796315446.9220402
@@ -2207,7 +2203,20 @@
    "hu": 1,
    "ts": 1796573189.1480803,
    "sc": "0-0",
-   "m": "Brondby v Odense"
+   "m": "Brondby v Odense",
+   "void": 1
+  },
+  "fJQVwT5Dhu55′": {
+   "hu": 1,
+   "ts": 1796573389.0261767,
+   "sc": "0-1",
+   "m": "KF Tirana v Partizani"
+  },
+  "4Y99cOGghu55′": {
+   "hu": 1,
+   "ts": 1796573392.7202847,
+   "sc": "1-1",
+   "m": "Medeama v Karela"
   }
  },
  "digest_day": "2026-12-06"
