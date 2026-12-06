@@ -1,9 +1,5 @@
 {
  "alerts": {
-  "4GhNncZA@0-2": {
-   "ok": null,
-   "ts": 1796298129.8457508
-  },
   "KnPBXOOMhuHT": {
    "hu": 1,
    "ts": 1796299121.2711103
@@ -1737,7 +1733,8 @@
    "ts": 1796556765.8343103,
    "main": 1,
    "sc": "0-0",
-   "m": "Muang Thong Utd v Khonkaen Utd."
+   "m": "Muang Thong Utd v Khonkaen Utd.",
+   "void": 1
   },
   "ABrt0ajthu55′": {
    "hu": 1,
