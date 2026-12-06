@@ -124,7 +124,7 @@ details summary{cursor:pointer;color:var(--g4);font-weight:600;min-height:32px}
 </section>
 
 <footer class="band m" style="font-size:14px">
-  <b style="color:var(--ink)">Rules in force.</b> Level games: favourite to win (−0.5) at 1.70+, windows 25–35′ and 55–65′ (tier A also HT–65′). Tier B = B+ only: 55–65′, favourite ≥10 shots and SoT lead ≥2 (from 6 Dec). Batterings: HT only, Betfair AH −(lead+0.5) at 1.70+. Nothing bigger than −1 otherwise, no bets after 65′. Stake: £100 flat on every rule bet until 100 bets are logged (agreed 5 Dec). Asian handicap only: if the line isn't on Betfair, no bet. Tier C tracking only. Tier D = lay test (paper): level game, favourite under 10 shots — lay the favourite, no real bets yet.
+  <b style="color:var(--ink)">Rules in force.</b> Level games: favourite to win (−0.5) at 1.70+, windows 25–35′ and 55–65′ (tier A also HT–65′). Tiers from 6 Dec: A = back · B = tracked (bet only as HT battering) · C = B+: 55–65′, favourite ≥10 shots and SoT lead ≥2, back · D = lay test (paper) · E = tracked. Batterings: HT only, Betfair AH −(lead+0.5) at 1.70+. Nothing bigger than −1 otherwise, no bets after 65′. Stake: £100 flat on every rule bet until 100 bets are logged (agreed 5 Dec). Asian handicap only: if the line isn't on Betfair, no bet. Tier C tracking only. Tier D = lay test (paper): level game, favourite under 10 shots — lay the favourite, no real bets yet.
   <div id="foot" style="margin-top:8px"></div>
 </footer>
 
@@ -147,8 +147,8 @@ $('balBtn').addEventListener('click',()=>{const v=parseFloat($('balIn').value.re
 
 function status(g){
   const n=g.minute==='HT'?45:+g.minute,ht=g.minute==='HT'||(n>=46&&n<=54),live=+g.live||0;
-  if(g.tier==='C')return g.xg?['m','Tracking only — no bet']:['w','Tier C on Flashscore, no xG: check bet365. If it scores tier B there, it is a £100 bet'];
-  if(g.tier==='D')return['m','Tier D: LAY TEST — paper only, no bet'];if(g.tier==='E')return['m','Retired test — tracking only'];
+  if(g.tier==='B'&&g.state!=='BATTERING')return['m','Tier B: tracking only — bet only if it becomes tier C (B+)'];
+  if(g.tier==='D')return['m','Tier D: LAY TEST — paper only, no bet'];if(g.tier==='E')return['m','Tracking only — control group'];
   if(g.state==='BATTERING')return ht&&n<=50?['w','Battering: next goal / 2H over 0.5, else Betfair AH −'+(+g.score.split('-').reduce((a,b)=>Math.abs(a-b))+0.5)+' at 1.70+']:['m','Battering: HT window only'];
   if(n>65)return['m','Window passed'];
   if(live&&live<1.35)return['m',`No realistic price (to-win ${live}): skip`];
@@ -200,7 +200,7 @@ function drawHills(){
 const hro=new ResizeObserver(drawHills);hro.observe($('hills'));
 
 function renderTiers(){
-  const rows=['A','B','C','D'].map(t=>{const p=D.log.filter(r=>r.tier===t&&'WL'.includes(outc(r))&&outc(r)),w=p.filter(r=>outc(r)==='W').length;
+  const rows=['A','B','C','D','E'].map(t=>{const p=D.log.filter(r=>r.tier===t&&'WL'.includes(outc(r))&&outc(r)),w=p.filter(r=>outc(r)==='W').length;
     const pb=p.filter(r=>r.state!=='BATTERING'&&+r.live_price>=1.35),wb=pb.filter(r=>outc(r)==='W').length;const p5=pb.filter(r=>+r.live_price>=1.5);
     const v=D.vb.filter(r=>r.tier===t&&r.result),vw=v.filter(r=>r.result==='WIN').length,vu=v.reduce((a,r)=>a+(+r.pl_units||0),0);
     const m=D.mb.filter(r=>r.tier===t&&r.on_rule==='1'),mp=m.reduce((a,r)=>a+(+r.pl||0),0);
@@ -236,7 +236,7 @@ function renderSrc(){
 
 function renderAlerts(){
   const now=Date.now(),B=(D.live&&D.live.board)||[],by={};for(const g of B)by[g.id]=g;
-  const A=D.log.filter(r=>{const t=Date.parse(r.logged_utc);return t&&now-t<3*3600e3&&(r.tier==='A'||r.tier==='B'||(r.tier==='C'&&!r.xg))}).reverse();
+  const A=D.log.filter(r=>{const t=Date.parse(r.logged_utc);return t&&now-t<3*3600e3&&(r.tier==='A'||r.tier==='C'||(r.tier==='B'&&r.state==='BATTERING'))}).reverse();
   $('alerts').innerHTML=A.length?`<tr><th>Alert</th><th>Tier</th><th>Match</th><th>When alerted</th><th>Now</th></tr>${A.map(r=>{const g=by[r.id],o=outc(r);let now,c='m';
     if(o){now=`Finished ${r.final}: ${o==='W'?'pick won':o==='L'?'pick lost':'void'}`;c=o==='W'?'w':'l'}
     else if(!g)now='Outside 20–70′ or finished';
