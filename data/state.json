@@ -2391,6 +2391,14 @@
    "sc": "0-0",
    "m": "Sestao v Ourense CF",
    "void": 1
+  },
+  "2m2P5NgC@0-0:B": {
+   "ok": true,
+   "tier": "B",
+   "ts": 1796591061.0239255,
+   "main": 1,
+   "sc": "0-0",
+   "m": "AC Milan v Parma"
   }
  },
  "digest_day": "2026-12-06"
