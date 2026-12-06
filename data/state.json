@@ -1940,13 +1940,20 @@
    "hu": 1,
    "ts": 1796564188.3484378,
    "sc": "1-0",
-   "m": "Union Rochefortoise v KV Mechelen"
+   "m": "Union Rochefortoise v KV Mechelen",
+   "void": 1
   },
   "6wQPrVLMhu55′": {
    "hu": 1,
    "ts": 1796564307.0944743,
    "sc": "0-0",
    "m": "Oriku v Besa Kavaje"
+  },
+  "x22xOi6khuHT": {
+   "hu": 1,
+   "ts": 1796564429.2301257,
+   "sc": "0-0",
+   "m": "Vejle v Hobro"
   }
  },
  "digest_day": "2026-12-06"
