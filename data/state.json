@@ -2134,7 +2134,8 @@
    "hu": 1,
    "ts": 1796568150.984567,
    "sc": "3-0",
-   "m": "Plzen v Teplice"
+   "m": "Plzen v Teplice",
+   "void": 1
   },
   "KCvizD8khu55′": {
    "hu": 1,
@@ -2147,7 +2148,8 @@
    "ts": 1796569830.8405821,
    "main": 1,
    "sc": "3-0",
-   "m": "Plzen v Teplice"
+   "m": "Plzen v Teplice",
+   "void": 1
   },
   "KCvizD8k@0-0": {
    "ok": false,
@@ -2189,7 +2191,15 @@
    "hu": 1,
    "ts": 1796571270.982176,
    "sc": "0-0",
-   "m": "Crewe v Plymouth"
+   "m": "Crewe v Plymouth",
+   "void": 1
+  },
+  "2DL1l25m@0-0": {
+   "ok": false,
+   "ts": 1796571398.0157738,
+   "main": 1,
+   "sc": "0-0",
+   "m": "Bendel v Enyimba"
   }
  },
  "digest_day": "2026-12-06"
