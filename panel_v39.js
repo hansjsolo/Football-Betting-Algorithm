@@ -27,11 +27,11 @@ function status(g){
  return['#9ca3af',`⏳ Next window ${n<25?'25′':n<55?(g.tier==='A'?'HT':'55′'):'—'} · live ${live||'?'}`];
 }
 function summary(log,vb,mb){
- const rows=[];for(const t of 'ABCDE'){const p=log.filter(r=>r.tier===t&&'WL'.includes(outc(r))&&outc(r));
+ const rows=[];for(const t of 'ABCDE'){const WIN=t==='D'?'L':'W',p=log.filter(r=>r.tier===t&&'WL'.includes(outc(r))&&outc(r)&&('AB'.includes(t)||r.logged_utc>='2026-12-06T18:40'));
   const v=vb.filter(r=>r.tier===t&&r.result),m=mb.filter(r=>r.tier===t&&r.on_rule==='1');
-  if(!p.length&&!v.length&&!m.length&&t==='D'){rows.push(`<tr><td>${badge('D')}</td><td colspan=3 style="color:#9ca3af">test running — no picks yet</td></tr>`);continue}
-  const pb=p.filter(r=>r.state!=='BATTERING'&&+r.live_price>=1.35),wb=pb.filter(r=>outc(r)==='W').length;
-  const w=p.filter(r=>outc(r)==='W').length,vw=v.filter(r=>r.result==='WIN').length,vu=v.reduce((a,r)=>a+(+r.pl_units||0),0);
+  if(!p.length&&'CDE'.includes(t)){rows.push(`<tr><td>${badge(t)}</td><td colspan=3 style="color:#9ca3af">${{C:'B+ back',D:'lay test',E:'control'}[t]} — new from 6 Dec 18:40, no settled picks yet</td></tr>`);continue}
+  const pb=p.filter(r=>r.state!=='BATTERING'&&+r.live_price>=1.35),wb=pb.filter(r=>outc(r)===WIN).length;
+  const w=p.filter(r=>outc(r)===WIN).length,vw=v.filter(r=>r.result==='WIN').length,vu=v.reduce((a,r)=>a+(+r.pl_units||0),0);
   const mw=m.filter(r=>+r.pl>0).length,ml=m.filter(r=>+r.pl<0).length,mp=m.reduce((a,r)=>a+(+r.pl||0),0);
   rows.push(`<tr><td>${badge(t)}</td><td>${w}/${p.length} <b>${p.length?Math.round(100*w/p.length):0}%</b><div style="color:#9ca3af;font-size:11px">priceable ${wb}/${pb.length}${pb.length?' · '+Math.round(100*wb/pb.length)+'%':''}</div></td><td>${v.length?`${vw}–${v.length-vw} · ${vu>=0?'+':''}${vu.toFixed(1)}u`:'—'}</td><td style="color:${mp>=0?'#22c55e':'#ef4444'}">${m.length?`${mw}–${ml} · £${Math.round(mp).toLocaleString()}`:'—'}</td></tr>`)}
  const off=mb.filter(r=>r.on_rule==='0'),op=off.reduce((a,r)=>a+(+r.pl||0),0);
