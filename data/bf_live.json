@@ -1,8 +1,57 @@
 {
- "ts": "2026-12-06T00:11:37+00:00",
- "prices": {},
+ "ts": "2026-12-06T20:57:04+00:00",
+ "prices": {
+  "2m2P5NgC": {
+   "match": "AC Milan v Parma",
+   "fav": "AC Milan",
+   "fav_back": 1.66,
+   "home": 1.66,
+   "away": 10.0,
+   "draw": 3.25,
+   "matched": 1222700
+  },
+  "Y9oYc8H6": {
+   "match": "Girona v Valladolid",
+   "fav": "Girona",
+   "fav_back": 2.28,
+   "home": 2.28,
+   "away": 4.9,
+   "draw": 2.72,
+   "matched": 23411
+  },
+  "dQD4B4PO": {
+   "match": "Pontevedra v Unionistas",
+   "fav": "Pontevedra",
+   "fav_back": 2.92,
+   "home": 2.92,
+   "away": 9.2,
+   "draw": 1.77,
+   "matched": 1757
+  }
+ },
  "sofa": {},
  "debug": {
-  "inplay_events": 8
+  "inplay_events": 19,
+  "AC Milan v Parma": {
+   "closest": [
+    "AC Milan v Parma",
+    1.0
+   ],
+   "priced": true
+  },
+  "Girona v Valladolid": {
+   "closest": [
+    "Girona v Valladolid",
+    1.0
+   ],
+   "priced": true
+  },
+  "Pontevedra v Unionistas": {
+   "closest": [
+    "Pontevedra CF v Union de Salamanca",
+    0.76
+   ],
+   "priced": true
+  }
  }
 }
