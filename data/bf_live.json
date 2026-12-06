@@ -1,51 +1,19 @@
 {
- "ts": "2026-12-06T21:14:04+00:00",
+ "ts": "2026-12-06T21:15:04+00:00",
  "prices": {
-  "2m2P5NgC": {
-   "match": "AC Milan v Parma",
-   "fav": "AC Milan",
-   "fav_back": 2.12,
-   "home": 2.12,
-   "away": 12.5,
-   "draw": 2.18,
-   "matched": 1453271
-  },
-  "z5Y9uHRj": {
-   "match": "FUS Rabat v IR Tanger",
-   "fav": "FUS Rabat",
-   "fav_back": 2.78,
-   "home": 2.78,
-   "away": 6.2,
-   "draw": 2.04,
-   "matched": 13349
-  },
   "GfM0GD84": {
    "match": "Famalicao v Academico Viseu",
    "fav": "Famalicao",
-   "fav_back": 2.5,
-   "home": 2.5,
-   "away": 4.9,
-   "draw": 2.48,
-   "matched": 51010
+   "fav_back": 2.44,
+   "home": 2.44,
+   "away": 5.1,
+   "draw": 2.5,
+   "matched": 51872
   }
  },
  "sofa": {},
  "debug": {
   "inplay_events": 18,
-  "AC Milan v Parma": {
-   "closest": [
-    "AC Milan v Parma",
-    1.0
-   ],
-   "priced": true
-  },
-  "FUS Rabat v IR Tanger": {
-   "closest": [
-    "FUS Rabat v IRT Tanger",
-    0.97
-   ],
-   "priced": true
-  },
   "Famalicao v Academico Viseu": {
    "closest": [
     "Famalicao v Academico de Viseu",
