@@ -2445,6 +2445,14 @@
    "sc": "0-0",
    "m": "Plymouth Parkway v Barnet",
    "void": 1
+  },
+  "rLbspSzQ@0-0:B": {
+   "ok": false,
+   "tier": "B",
+   "ts": 1796583025.5368936,
+   "main": 1,
+   "sc": "0-0",
+   "m": "Sestao v Ourense CF"
   }
  },
  "digest_day": "2026-12-06"
