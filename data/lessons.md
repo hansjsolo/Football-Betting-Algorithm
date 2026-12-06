@@ -1,7 +1,7 @@
 ## Summary
 Tier | Picks win rate (all; priceable = to-win ≥1.35) | Price reached ≥1.70 → P/L | Your on-rule bets
 A | 27/39 (69%); priceable 7/12 (58%) | 3 reached, 1–2, -1.2u | 6–1, £+1,846
-B | 66/111 (59%); priceable 30/56 (54%) | 13 reached, 4–9, -5.2u | 11–11, £+807
+B | 67/112 (60%); priceable 31/57 (54%) | 13 reached, 4–9, -5.2u | 11–11, £+807
 C | 56/105 (53%); priceable 44/85 (52%) | 31 reached, 14–17, -4.6u | 1–0, £+262
 D | 4/18 (22%); priceable 4/18 (22%) | 17 reached, 3–14, -6.7u | 1–0, £+400
 Off-rule bets: 6–12, £-4,426
@@ -24,42 +24,42 @@ Off-rule bets: 6–12, £-4,426
 
 # Scanner lessons (auto-generated)
 
-Settled level/behind picks: **240** · battering picks: **33**.
+Settled level/behind picks: **241** · battering picks: **33**.
 Break-even uses each pick's live price (1 / odds). Patterns need at least 8 picks before they count; treat them as hypotheses to approve, not rules.
 
 ## Overall
 
-131/240 = **55%** · break-even 66% · ROI at logged price -17%
+132/241 = **55%** · break-even 66% · ROI at logged price -17%
 
 ## By factor
 
 | Factor | Group | Picks | Hit | Break-even | ROI |
 |---|---|---|---|---|---|
 | Entry window | 1H | 129 | 54% | 67% | -20% |
-| Entry window | 55-65 | 107 | 57% | 65% | -11% |
+| Entry window | 55-65 | 108 | 57% | 65% | -11% |
 | Entry window | HT/46-54 | 4 | 0% | 69% | -100% |
 | Flashscore data | full (xG) | 105 | 60% | 70% | -14% |
-| Flashscore data | thin (no xG) | 135 | 50% | 63% | -20% |
+| Flashscore data | thin (no xG) | 136 | 51% | 63% | -19% |
 | Live price | 1.50-1.69 | 50 | 56% | 63% | -12% |
 | Live price | 1.70-1.99 | 44 | 41% | 55% | -26% |
 | Live price | 2.00+ | 32 | 38% | 43% | -9% |
-| Live price | <1.50 | 114 | 64% | 78% | -19% |
+| Live price | <1.50 | 115 | 64% | 78% | -18% |
 | On Betfair | no | 8 | 38% | 77% | -51% |
-| On Betfair | yes | 232 | 55% | 66% | -16% |
-| Pre-match price | 1.41-1.70 | 82 | 51% | 65% | -21% |
+| On Betfair | yes | 233 | 55% | 66% | -16% |
+| Pre-match price | 1.41-1.70 | 83 | 52% | 65% | -20% |
 | Pre-match price | 1.71-2.00 | 78 | 44% | 52% | -15% |
 | Pre-match price | ≤1.40 | 80 | 69% | 81% | -16% |
 | Shadow tier (no pre-match points) | A | 34 | 56% | 67% | -17% |
-| Shadow tier (no pre-match points) | B | 120 | 54% | 65% | -15% |
+| Shadow tier (no pre-match points) | B | 121 | 55% | 65% | -14% |
 | Shadow tier (no pre-match points) | C | 60 | 47% | 64% | -29% |
 | SoT lead at pick | 0-1 | 106 | 49% | 68% | -29% |
-| SoT lead at pick | 2-3 | 108 | 58% | 65% | -8% |
+| SoT lead at pick | 2-3 | 109 | 59% | 65% | -8% |
 | SoT lead at pick | 4+ | 26 | 62% | 64% | -9% |
 | SoT lead ≥2 at pick | no | 92 | 48% | 67% | -29% |
-| SoT lead ≥2 at pick | yes | 122 | 56% | 64% | -12% |
-| State | level/behind | 240 | 55% | 66% | -17% |
+| SoT lead ≥2 at pick | yes | 123 | 56% | 64% | -11% |
+| State | level/behind | 241 | 55% | 66% | -17% |
 | Tier | A | 27 | 59% | 76% | -20% |
-| Tier | B | 96 | 59% | 72% | -17% |
+| Tier | B | 97 | 60% | 72% | -16% |
 | Tier | C | 99 | 55% | 63% | -14% |
 | Tier | D | 18 | 22% | 41% | -34% |
 | xG lead at pick | 0.5-0.99 | 37 | 54% | 71% | -24% |
@@ -68,32 +68,31 @@ Break-even uses each pick's live price (1 / odds). Patterns need at least 8 pick
 
 ## 1.70 floor check
 
-Below 1.70 (skipped by the floor): 101/164 = 62% vs break-even 74% · ROI -17%
+Below 1.70 (skipped by the floor): 102/165 = 62% vs break-even 74% · ROI -16%
 1.70 and above (bettable): 30/76 = 39% vs break-even 50% · ROI -19%
 ➡ Enough data to decide: no clear difference yet.
 
 ## Emerging lessons
 
 ❌ **Entry window = 1H** is losing (70/129 = 54% vs 67% needed). Hypothesis: tighten or exclude.
-❌ **Entry window = 55-65** is losing (61/107 = 57% vs 65% needed). Hypothesis: tighten or exclude.
+❌ **Entry window = 55-65** is losing (62/108 = 57% vs 65% needed). Hypothesis: tighten or exclude.
 ❌ **Flashscore data = full (xG)** is losing (63/105 = 60% vs 70% needed). Hypothesis: tighten or exclude.
-❌ **Flashscore data = thin (no xG)** is losing (68/135 = 50% vs 63% needed). Hypothesis: tighten or exclude.
+❌ **Flashscore data = thin (no xG)** is losing (69/136 = 51% vs 63% needed). Hypothesis: tighten or exclude.
 ❌ **Live price = 1.70-1.99** is losing (18/44 = 41% vs 55% needed). Hypothesis: tighten or exclude.
-❌ **Live price = <1.50** is losing (73/114 = 64% vs 78% needed). Hypothesis: tighten or exclude.
+❌ **Live price = <1.50** is losing (74/115 = 64% vs 78% needed). Hypothesis: tighten or exclude.
 ❌ **On Betfair = no** is losing (3/8 = 38% vs 77% needed). Hypothesis: tighten or exclude.
-❌ **On Betfair = yes** is losing (128/232 = 55% vs 66% needed). Hypothesis: tighten or exclude.
-❌ **Pre-match price = 1.41-1.70** is losing (42/82 = 51% vs 65% needed). Hypothesis: tighten or exclude.
+❌ **On Betfair = yes** is losing (129/233 = 55% vs 66% needed). Hypothesis: tighten or exclude.
+❌ **Pre-match price = 1.41-1.70** is losing (43/83 = 52% vs 65% needed). Hypothesis: tighten or exclude.
 ❌ **Pre-match price = 1.71-2.00** is losing (34/78 = 44% vs 52% needed). Hypothesis: tighten or exclude.
 ❌ **Pre-match price = ≤1.40** is losing (55/80 = 69% vs 81% needed). Hypothesis: tighten or exclude.
 ❌ **Shadow tier (no pre-match points) = A** is losing (19/34 = 56% vs 67% needed). Hypothesis: tighten or exclude.
-❌ **Shadow tier (no pre-match points) = B** is losing (65/120 = 54% vs 65% needed). Hypothesis: tighten or exclude.
+❌ **Shadow tier (no pre-match points) = B** is losing (66/121 = 55% vs 65% needed). Hypothesis: tighten or exclude.
 ❌ **Shadow tier (no pre-match points) = C** is losing (28/60 = 47% vs 64% needed). Hypothesis: tighten or exclude.
 ❌ **SoT lead at pick = 0-1** is losing (52/106 = 49% vs 68% needed). Hypothesis: tighten or exclude.
 ❌ **SoT lead ≥2 at pick = no** is losing (44/92 = 48% vs 67% needed). Hypothesis: tighten or exclude.
-❌ **SoT lead ≥2 at pick = yes** is losing (68/122 = 56% vs 64% needed). Hypothesis: tighten or exclude.
-❌ **State = level/behind** is losing (131/240 = 55% vs 66% needed). Hypothesis: tighten or exclude.
+❌ **State = level/behind** is losing (132/241 = 55% vs 66% needed). Hypothesis: tighten or exclude.
 ❌ **Tier = A** is losing (16/27 = 59% vs 76% needed). Hypothesis: tighten or exclude.
-❌ **Tier = B** is losing (57/96 = 59% vs 72% needed). Hypothesis: tighten or exclude.
+❌ **Tier = B** is losing (58/97 = 60% vs 72% needed). Hypothesis: tighten or exclude.
 ❌ **Tier = C** is losing (54/99 = 55% vs 63% needed). Hypothesis: tighten or exclude.
 ❌ **Tier = D** is losing (4/18 = 22% vs 41% needed). Hypothesis: tighten or exclude.
 ❌ **xG lead at pick = 0.5-0.99** is losing (20/37 = 54% vs 71% needed). Hypothesis: tighten or exclude.
@@ -107,7 +106,7 @@ Next goal / 2H over 0.5: 26/33 · rest-of-match −0.5: 22/33
 
 | Result | Reason | Count |
 |---|---|---|
-| WIN | dominance_converted | 82 |
+| WIN | dominance_converted | 83 |
 | LOSS | dominance_faded | 46 |
 | WIN | won_against_run | 38 |
 | LOSS | blunt | 33 |
