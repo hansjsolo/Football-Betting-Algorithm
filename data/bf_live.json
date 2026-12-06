@@ -1,23 +1,23 @@
 {
- "ts": "2026-12-06T21:07:04+00:00",
+ "ts": "2026-12-06T21:08:03+00:00",
  "prices": {
   "2m2P5NgC": {
    "match": "AC Milan v Parma",
    "fav": "AC Milan",
-   "fav_back": 1.73,
-   "home": 1.73,
+   "fav_back": 1.85,
+   "home": 1.85,
    "away": 15.0,
-   "draw": 2.76,
-   "matched": 1318862
+   "draw": 2.52,
+   "matched": 1359696
   },
   "Y9oYc8H6": {
    "match": "Girona v Valladolid",
    "fav": "Girona",
-   "fav_back": 2.22,
-   "home": 2.22,
+   "fav_back": 2.26,
+   "home": 2.26,
    "away": 5.3,
-   "draw": 2.74,
-   "matched": 24126
+   "draw": 2.66,
+   "matched": 25419
   }
  },
  "sofa": {},
