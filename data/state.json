@@ -1,9 +1,5 @@
 {
  "alerts": {
-  "Ai2mQuV8hu55′": {
-   "hu": 1,
-   "ts": 1796295968.784166
-  },
   "Ai2mQuV8@0-1": {
    "ok": null,
    "ts": 1796296328.8659403
@@ -1723,6 +1719,12 @@
    "main": 1,
    "sc": "0-0",
    "m": "Machida v Okayama"
+  },
+  "zwp9QTMPhu25′": {
+   "hu": 1,
+   "ts": 1796555187.636604,
+   "sc": "0-0",
+   "m": "Arda v Dunav Ruse"
   }
  },
  "digest_day": "2026-12-06"
