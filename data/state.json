@@ -1779,7 +1779,8 @@
    "hu": 1,
    "ts": 1796559166.5747187,
    "sc": "0-0",
-   "m": "Kaohsiung v Taichung"
+   "m": "Kaohsiung v Taichung",
+   "void": 1
   },
   "O853ylEahu55′": {
    "hu": 1,
@@ -1799,7 +1800,8 @@
    "ts": 1796559407.1771522,
    "main": 1,
    "sc": "0-0",
-   "m": "Kaohsiung v Taichung"
+   "m": "Kaohsiung v Taichung",
+   "void": 1
   },
   "O853ylEa@0-1": {
    "ok": null,
