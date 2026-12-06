@@ -1,9 +1,5 @@
 {
  "alerts": {
-  "KKEN4TR6@0-1": {
-   "ok": null,
-   "ts": 1796307161.4760544
-  },
   "8EndC4smhu25′": {
    "hu": 1,
    "ts": 1796310281.4288545
@@ -2031,14 +2027,16 @@
    "hu": 1,
    "ts": 1796565288.8179708,
    "sc": "0-0",
-   "m": "Ajax v Utrecht"
+   "m": "Ajax v Utrecht",
+   "void": 1
   },
   "rs06ekng@0-0": {
    "ok": false,
    "ts": 1796565411.4728768,
    "main": 1,
    "sc": "0-0",
-   "m": "Ajax v Utrecht"
+   "m": "Ajax v Utrecht",
+   "void": 1
   },
   "pCVvL7pm@0-0:B": {
    "ok": false,
@@ -2058,6 +2056,20 @@
    "ts": 1796566130.123968,
    "sc": "1-0",
    "m": "Mornar Bar v Decic"
+  },
+  "ATNAkYuo@1-0": {
+   "ok": null,
+   "ts": 1796566370.4447677,
+   "main": 1,
+   "sc": "1-0",
+   "m": "Mornar Bar v Decic"
+  },
+  "GbMY3y6N@0-0": {
+   "ok": true,
+   "ts": 1796566373.7333698,
+   "main": 1,
+   "sc": "0-0",
+   "m": "Musanze v Mukura Victory Sports"
   }
  },
  "digest_day": "2026-12-06"
