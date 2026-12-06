@@ -2464,7 +2464,8 @@
    "ts": 1796579539.7445707,
    "main": 1,
    "sc": "3-0",
-   "m": "Din. Zagreb v Osijek"
+   "m": "Din. Zagreb v Osijek",
+   "void": 1
   },
   "SCK0ECme@1-1": {
    "ok": false,
@@ -2472,7 +2473,8 @@
    "ts": 1796579540.5950003,
    "main": 1,
    "sc": "1-1",
-   "m": "Horsens v FC Copenhagen"
+   "m": "Horsens v FC Copenhagen",
+   "void": 1
   }
  },
  "digest_day": "2026-12-06"
