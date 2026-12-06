@@ -45,7 +45,7 @@ FIELDS = ["key", "id", "logged_utc", "tier", "score", "state", "entry", "league"
           "score_at_log", "fav_side", "fav", "lead", "prematch", "live_price", "shots", "sot", "xg",
           "poss", "not_on_betfair", "shadow_score", "shadow_tier", "sot_gate", "n_teams", "fav_rank", "opp_rank", "fav_ppg", "opp_ppg", "fav_gd_pg",
           "opp_gd_pg", "fav_form5", "opp_form5", "fav_form_pts", "opp_form_pts", "final", "rest_margin", "fav_scored_again", "result", "settled_utc",
-          "xg_after", "shots_after", "fav_goal_mins", "opp_goal_mins", "why_tag", "why", "stats_src", "bf_back", "bf_lay"]
+          "xg_after", "shots_after", "fav_goal_mins", "opp_goal_mins", "why_tag", "why", "stats_src", "bf_back", "bf_lay", "ah_rest05", "ah_rest1"]
 
 _ODDS_DEBUG = False
 S = requests.Session()
@@ -281,7 +281,7 @@ def evaluate(m, mn, od, S_):
                if tier == "D" else
                "📊 Tracking only (control group, no bet)" if tier == "E" else
                f"📊 Tier B: tracking only — {fav} −0.5 is a bet only if it becomes tier C (B+)" if tier == "B" else
-               f"{fav} −0.5 / to win (≥{FLOOR:.2f}) · £100 flat stake" + (" · tier C = B+ (55′+, ≥10 shots, SoT lead ≥2)" if tier == "C" else ""))
+               f"{fav} −0.5 (≥{FLOOR:.2f})" + (" or −1 (≥1.90)" if tier == "A" else "") + " · £100 flat stake" + (" · tier C = B+ (55′+, ≥10 shots, SoT lead ≥2)" if tier == "C" else ""))
         if n > 65:
             tag = "window passed"
         elif n >= 55:
@@ -577,7 +577,14 @@ def main():
             continue
         seen += 1
         e["bf"] = e["bf_lay"] = None
-        bo = BF.get(m["id"]) if e["tier"] in "ABCD" and e["state"] != "BATTERING" else None
+        e["ah05"] = e["ah1"] = None
+        bo = BF.get(m["id"]) if e["tier"] in "ABCD" else None
+        if bo:  # Betfair Asian handicap for the rest-of-match -0.5 / -1 (full-match line -(lead+0.5) / -(lead+1))
+            ahl = bo.get("fav_ah") or {}
+            e["ah05"] = ahl.get(f"{-(e['lead'] + 0.5) + 0.0:+.2f}")
+            e["ah1"] = ahl.get(f"{-(e['lead'] + 1) + 0.0:+.2f}")
+        if bo and e["state"] == "BATTERING":
+            bo = None  # match-odds price isn't the bet for a battering; the AH line above is
         if bo:  # Betfair prices published by the feeder on Hans's PC (data/bf_live.json), when it's running
             e["bf"] = bo.get("away" if e["fi"] else "home")
             e["bf_lay"] = bo.get("away_lay" if e["fi"] else "home_lay")
@@ -645,20 +652,23 @@ def main():
                             fav=e["fav"], lead=e["lead"], prematch=e["pre"], live_price=e["live"],
                             shots=e["sh"], sot=e["sot"], xg=e["xg"], poss=e["poss"],
                             not_on_betfair=int(e["nobf"]), shadow_score=e["shadow"], shadow_tier=e["shadow_tier"],
-                            sot_gate=e["sot_gate"], bf_back=e["bf"] or "", bf_lay=e["bf_lay"] or "", **ctx))
+                            sot_gate=e["sot_gate"], bf_back=e["bf"] or "", bf_lay=e["bf_lay"] or "", ah_rest05=e["ah05"] or "",
+                            ah_rest1=e["ah1"] or "", **ctx))
         if not (e["tier"] in ("A", "C") or (e["tier"] == "B" and e["state"] == "BATTERING")):  # Telegram: A, C (B+), B HT batterings
             continue
         a = st["alerts"].get(key)
         bar = FLOOR
-        ok = (e["px"] or 0) >= bar if e["level00"] else None
-        status = (f"🚫 No realistic price — to-win {e['px']}, skip" if (e["state"] != "BATTERING" and e["px"] and e["px"] < 1.35) else
+        ok = (((e["px"] or 0) >= bar or (e["tier"] == "A" and (e["ah1"] or 0) >= 1.90))  # tier A: -1 at 1.90+ also OK (6 Dec)
+              if e["level00"] else ((e["ah05"] or 0) >= bar if e["state"] == "BATTERING" and e["ah05"] else None))
+        status = (f"🚫 No realistic price — to-win {e['px']}, skip" if (e["state"] != "BATTERING" and e["px"] and e["px"] < 1.35 and not ok) else
                   (f"✅ ≥{bar:.2f} — BET NOW" if ok else f"👀 WATCH — {'Betfair' if e['bf'] else 'bet365'} {e['px']}, wait for {bar:.2f}") if e["level00"]
-                  else "🔎 CHECK PRICE on Betfair")
-        head = f"{'🟢' if e['tier'] == 'A' else '🟡' if e['tier'] == 'B' else '🔵' if e['tier'] == 'D' else '⚪'} TIER {e['tier']} · {mins} · {m['home']} {m['hg']}–{m['ag']} {m['away']}"
+                  else ("✅ AH line ≥1.70 — BET NOW" if ok else "🔎 CHECK PRICE on Betfair"))
+        head = f"{'🟢' if e['tier'] == 'A' else '🟡' if e['tier'] in ('B', 'C') else '🔵' if e['tier'] == 'D' else '⚪'} TIER {e['tier']} · {mins} · {m['home']} {m['hg']}–{m['ag']} {m['away']}"
         test = f"Test: shadow tier {e['shadow_tier']} · SoT lead ≥2: {'yes' if e['sot_gate'] else 'NO'}\n"
         body = (f"{head}\n▶ {e['bet']}\n{status}\n{test}"
                 f"Price: {'Betfair ' + str(e['bf']) if e['bf'] else 'bet365 ' + str(e['live']) + ' (no Betfair price)'}\n"
-                f"{e['state']} · score {e['sc']} · pre {e['pre']} · shots {e['sh']} · SoT {e['sot']}"
+                + (f"Betfair AH: −0.5 rest {e['ah05'] or '–'} · −1 rest {e['ah1'] or '–'}\n" if (e["ah05"] or e["ah1"]) else "")
+                + f"{e['state']} · score {e['sc']} · pre {e['pre']} · shots {e['sh']} · SoT {e['sot']}"
                 f"{' · xG ' + e['xg'] if e['xg'] else ''}{' · ' + e['poss'] + '% poss' if e['poss'] else ''}\n"
                 + (f"Table: {e['fav']} {ctx['fav_rank']}/{ctx['n_teams']} ({ctx['fav_ppg']} ppg, form {ctx['fav_form5'] or '-'}) v "
                    f"{ctx['opp_rank']}/{ctx['n_teams']} ({ctx['opp_ppg']} ppg, form {ctx['opp_form5'] or '-'})\n" if ctx else "")

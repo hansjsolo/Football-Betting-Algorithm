@@ -114,6 +114,19 @@ def match_odds(home, away):
             lay = (r.get("ex", {}).get("availableToLay") or [{}])[0].get("price")
             side = {1: "home", 2: "away", 3: "draw"}.get(sel.get(r["selectionId"]), "x")
             out[side], out[side + "_lay"] = back, lay
+        try:  # Asian handicap lines (6 Dec): {"-1.00": back, ...} per team, full-match handicap
+            ah = _call("listMarketCatalogue", {"filter": {"eventIds": [eid], "marketTypeCodes": ["ASIAN_HANDICAP"]},
+                                               "marketProjection": ["RUNNER_DESCRIPTION"], "maxResults": 1})
+            if ah:
+                ab = _call("listMarketBook", {"marketIds": [ah[0]["marketId"]], "priceProjection": {"priceData": ["EX_BEST_OFFERS"]}})
+                for r in (ab or [{}])[0].get("runners", []):
+                    side = {1: "home", 2: "away"}.get(sel.get(r["selectionId"]))
+                    back = (r.get("ex", {}).get("availableToBack") or [{}])[0].get("price")
+                    if side and r.get("handicap") is not None and back:
+                        out.setdefault("ah_" + side, {})[f"{float(r['handicap']) + 0.0:+.2f}"] = back
+            _S["ah_market"] = bool(ah)
+        except Exception as ex:  # noqa: BLE001
+            print("betfair AH error:", ex)
         return out
     except Exception as ex:  # noqa: BLE001 - prices are optional, never break a scan
         print("betfair error:", ex)

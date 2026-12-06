@@ -37,16 +37,17 @@ def once():
             if st:
                 sofa_stats[g["id"]] = st
             debug["sofa:" + g["match"]] = dbg
-        if g.get("tier") not in ("A", "B", "C", "D") or g.get("state") == "BATTERING":
+        if g.get("tier") not in ("A", "B", "C", "D"):
             continue
         home, _, away = g["match"].partition(" v ")
         bo = betfair.match_odds(home, away)
-        debug[g["match"]] = {"closest": betfair._S.get("last_find"), "priced": bool(bo)}
+        debug[g["match"]] = {"closest": betfair._S.get("last_find"), "priced": bool(bo), "ah_market": betfair._S.get("ah_market")}
         if bo:
             fav_home = g.get("fav", "") == home
             prices[g["id"]] = dict(match=g["match"], fav=g.get("fav"), fav_back=bo.get("home" if fav_home else "away"),
                                    home=bo.get("home"), away=bo.get("away"), draw=bo.get("draw"), matched=bo.get("matched"),
-                                   home_lay=bo.get("home_lay"), away_lay=bo.get("away_lay"))
+                                   home_lay=bo.get("home_lay"), away_lay=bo.get("away_lay"),
+                                   fav_ah=bo.get("ah_home" if fav_home else "ah_away") or {})
     OUT.write_text(json.dumps(dict(ts=datetime.now(timezone.utc).isoformat(timespec="seconds"), prices=prices, sofa=sofa_stats, debug=debug), indent=1))
     return len(board), prices
 
