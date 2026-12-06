@@ -2460,6 +2460,14 @@
    "sc": "1-1",
    "m": "Vojvodina v Novi Pazar",
    "void": 1
+  },
+  "zTUmEb9b@1-1:A": {
+   "ok": false,
+   "tier": "A",
+   "ts": 1796575952.2742088,
+   "main": 1,
+   "sc": "1-1",
+   "m": "Vojvodina v Novi Pazar"
   }
  },
  "digest_day": "2026-12-06"
