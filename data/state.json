@@ -1,9 +1,5 @@
 {
  "alerts": {
-  "rsIaeklo@1-1": {
-   "ok": true,
-   "ts": 1796302840.4695632
-  },
   "UsjohMFthuHT": {
    "hu": 1,
    "ts": 1796303561.8422024
@@ -1860,6 +1856,13 @@
    "main": 1,
    "sc": "0-0",
    "m": "St. George v Halaba Ketema"
+  },
+  "pMMmmZEG@0-0": {
+   "ok": false,
+   "ts": 1796562028.8072622,
+   "main": 1,
+   "sc": "0-0",
+   "m": "Union Rochefortoise v KV Mechelen"
   }
  },
  "digest_day": "2026-12-06"
