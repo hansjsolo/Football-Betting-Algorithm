@@ -1,9 +1,5 @@
 {
  "alerts": {
-  "UsjohMFthuHT": {
-   "hu": 1,
-   "ts": 1796303561.8422024
-  },
   "UsjohMFt@0-2": {
    "ok": null,
    "ts": 1796304161.6268826
@@ -1880,6 +1876,12 @@
    "main": 1,
    "sc": "0-0",
    "m": "St. George v Halaba Ketema"
+  },
+  "K2yOO9UjhuHT": {
+   "hu": 1,
+   "ts": 1796562746.802823,
+   "sc": "2-0",
+   "m": "Pogradeci v Kukesi"
   }
  },
  "digest_day": "2026-12-06"
