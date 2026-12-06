@@ -1,9 +1,5 @@
 {
  "alerts": {
-  "SpIV27dJ@1-0": {
-   "ok": null,
-   "ts": 1796315446.9220402
-  },
   "dAeWMXIr@0-0": {
    "ok": false,
    "ts": 1796316161.6373367
@@ -2250,7 +2246,8 @@
    "hu": 1,
    "ts": 1796573643.8977616,
    "sc": "0-0",
-   "m": "GD Alcochetense v Real SC"
+   "m": "GD Alcochetense v Real SC",
+   "void": 1
   },
   "4Y99cOGg@1-1:B": {
    "ok": false,
@@ -2265,7 +2262,8 @@
    "ts": 1796573884.1254632,
    "main": 1,
    "sc": "0-0",
-   "m": "GD Alcochetense v Real SC"
+   "m": "GD Alcochetense v Real SC",
+   "void": 1
   },
   "CUBCy17Chu25′": {
    "hu": 1,
