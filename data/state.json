@@ -1827,14 +1827,16 @@
    "hu": 1,
    "ts": 1796561547.2116072,
    "sc": "0-0",
-   "m": "Pogradeci v Kukesi"
+   "m": "Pogradeci v Kukesi",
+   "void": 1
   },
   "K2yOO9Uj@0-0": {
    "ok": false,
    "ts": 1796561787.320224,
    "main": 1,
    "sc": "0-0",
-   "m": "Pogradeci v Kukesi"
+   "m": "Pogradeci v Kukesi",
+   "void": 1
   },
   "YHPq4YGF@1-1:B": {
    "ok": false,
@@ -1860,6 +1862,13 @@
   "pMMmmZEG@0-0": {
    "ok": false,
    "ts": 1796562028.8072622,
+   "main": 1,
+   "sc": "0-0",
+   "m": "Union Rochefortoise v KV Mechelen"
+  },
+  "pMMmmZEG@0-0:B": {
+   "ok": false,
+   "ts": 1796562148.279721,
    "main": 1,
    "sc": "0-0",
    "m": "Union Rochefortoise v KV Mechelen"
