@@ -1798,6 +1798,20 @@
    "ts": 1796559272.1188715,
    "sc": "0-1",
    "m": "Os Belenenses v Louletano"
+  },
+  "OtZNlCNr@0-1": {
+   "ok": null,
+   "ts": 1796559391.8749688,
+   "main": 1,
+   "sc": "0-1",
+   "m": "Polonia Warszawa v Podbeskidzie"
+  },
+  "OOBHn1Tp@0-0": {
+   "ok": true,
+   "ts": 1796559407.1771522,
+   "main": 1,
+   "sc": "0-0",
+   "m": "Kaohsiung v Taichung"
   }
  },
  "digest_day": "2026-12-06"
