@@ -674,7 +674,7 @@ def main():
             pending.append((key, m["id"], m["hg"], m["ag"], f"✅ {bar:.2f} REACHED\n" + body, None, True))
     cur = {m["id"]: f"{m['hg']}-{m['ag']}" for m in live}
     for k, a in list(st["alerts"].items()):  # a goal after a heads-up: say so, so it isn't acted on (3 Dec, Al Taawon)
-        if isinstance(a, dict) and a.get("tier") not in ("A", "B"):  # goal messages only for A/B+ alerts (6 Dec)
+        if isinstance(a, dict):  # no goal messages at all (6 Dec, Hans): Telegram = tier A / B+ alerts only
             a["void"] = 1
             continue
         if isinstance(a, dict) and a.get("hu") and a.get("sc") and not a.get("void"):
