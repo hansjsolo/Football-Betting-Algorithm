@@ -1703,6 +1703,13 @@
    "sc": "1-0",
    "m": "Vegalta Sendai v Shonan Bellmare",
    "void": 1
+  },
+  "MonolWdm@0-0": {
+   "ok": false,
+   "ts": 1796537641.232065,
+   "main": 1,
+   "sc": "0-0",
+   "m": "Gainare Tottori v Kagoshima Utd"
   }
  },
  "digest_day": "2026-12-05"
