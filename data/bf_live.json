@@ -1,32 +1,32 @@
 {
- "ts": "2026-12-06T21:13:04+00:00",
+ "ts": "2026-12-06T21:14:04+00:00",
  "prices": {
   "2m2P5NgC": {
    "match": "AC Milan v Parma",
    "fav": "AC Milan",
-   "fav_back": 1.85,
-   "home": 1.85,
-   "away": 17.5,
-   "draw": 2.44,
-   "matched": 1395681
+   "fav_back": 2.12,
+   "home": 2.12,
+   "away": 12.5,
+   "draw": 2.18,
+   "matched": 1453271
   },
   "z5Y9uHRj": {
    "match": "FUS Rabat v IR Tanger",
    "fav": "FUS Rabat",
-   "fav_back": 2.72,
-   "home": 2.72,
-   "away": 6.0,
-   "draw": 2.0,
-   "matched": 13446
+   "fav_back": 2.78,
+   "home": 2.78,
+   "away": 6.2,
+   "draw": 2.04,
+   "matched": 13349
   },
   "GfM0GD84": {
    "match": "Famalicao v Academico Viseu",
    "fav": "Famalicao",
-   "fav_back": 2.44,
-   "home": 2.44,
-   "away": 5.1,
+   "fav_back": 2.5,
+   "home": 2.5,
+   "away": 4.9,
    "draw": 2.48,
-   "matched": 51872
+   "matched": 51010
   }
  },
  "sofa": {},
