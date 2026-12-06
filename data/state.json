@@ -1987,7 +1987,8 @@
    "hu": 1,
    "ts": 1796564909.4493942,
    "sc": "0-0",
-   "m": "Lok. Plovdiv v Levski Sofia"
+   "m": "Lok. Plovdiv v Levski Sofia",
+   "void": 1
   },
   "KnHhGYIr@0-0:A": {
    "ok": false,
@@ -2110,7 +2111,8 @@
    "hu": 1,
    "ts": 1796567670.3291783,
    "sc": "0-0",
-   "m": "Lok. Plovdiv v Levski Sofia"
+   "m": "Lok. Plovdiv v Levski Sofia",
+   "void": 1
   },
   "E1fq5diM@0-0": {
    "ok": true,
@@ -2125,6 +2127,12 @@
    "main": 1,
    "sc": "2-0",
    "m": "Ajax v Utrecht"
+  },
+  "KnunWQighu55′": {
+   "hu": 1,
+   "ts": 1796568059.763866,
+   "sc": "1-1",
+   "m": "Bukovyna v Ch. Odesa"
   }
  },
  "digest_day": "2026-12-06"
