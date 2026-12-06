@@ -173,7 +173,7 @@ def virtual_report(path):
             w = sum(r["result"] == "WIN" for r in g)
             out.append(f"| {lab} | {len(g)} | {w} ({w/len(g):.0%}) | {sum(float(r['pl_units']) for r in g):+.2f} |")
     line("All", rows)
-    for t in "ABCD":
+    for t in "ABCDE":
         line(f"Tier {t}", [r for r in rows if r["tier"] == t])
     for t in "ABC":
         line(f"Shadow tier {t}", [r for r in rows if r.get("shadow_tier") == t])
@@ -278,9 +278,9 @@ def tier_summary(log, vpath, mpath):
     mine = [r for r in rd(mpath) if r.get("on_rule") == "1"]
     off = [r for r in rd(mpath) if r.get("on_rule") == "0"]
     out = ["Tier | Picks win rate (all; priceable = to-win ≥1.35) | Price reached ≥1.70 → P/L | Your on-rule bets"]
-    for t in "ABCD":
+    for t in "ABCDE":
         p = [r for r in log if r.get("tier") == t and outcome(r) in "WL" and outcome(r)]
-        if not p and t == "D":
+        if not p and t in "DE":
             continue
         w = sum(outcome(r) == "W" for r in p)
         pb = [r for r in p if r.get("state") != "BATTERING" and float(r.get("live_price") or 0) >= 1.35]
@@ -294,15 +294,22 @@ def tier_summary(log, vpath, mpath):
                    f"{sum(float(r['pl_units']) for r in vt):+.1f}u | {mw}–{ml}, £{sum(float(r['pl']) for r in mt):+,.0f}")
     # New definitions from 6 Dec 16:30 UTC: B = B+ (back), D = LAY TEST (paper). Units at Betfair price, else bet365.
     cut = "2026-12-06T16:30"
-    nb = [r for r in log if r.get("tier") == "B" and r.get("logged_utc", "") >= cut and r.get("state") != "BATTERING"
-          and outcome(r) in "WL" and outcome(r)]
-    nd = [r for r in log if r.get("tier") == "D" and r.get("logged_utc", "") >= cut and outcome(r) in "WL" and outcome(r)]
+    # From 6 Dec 18:40: tier C = B+. Lay test = tier D plus level B picks with the favourite under 10 shots.
+    def _fs(r):
+        try:
+            return float(r.get("shots", "").split("-")[0])
+        except ValueError:
+            return 99
+    nb = [r for r in log if r.get("tier") == "C" and r.get("logged_utc", "") >= "2026-12-06T18:40"
+          and r.get("state") != "BATTERING" and outcome(r) in "WL" and outcome(r)]
+    nd = [r for r in log if r.get("logged_utc", "") >= cut and outcome(r) in "WL" and outcome(r) and r.get("state") != "BATTERING"
+          and (r.get("tier") == "D" or (r.get("tier") == "B" and str(r.get("lead")) == "0" and _fs(r) < 10))]
     if nb or nd:
         def px(r, k):
             return float(r.get(k) or 0) or float(r.get("live_price") or 0)
         ub = sum((px(r, "bf_back") - 1) * 0.98 if outcome(r) == "W" else -1 for r in nb)
         ud = sum(0.98 if outcome(r) == "L" else -(px(r, "bf_lay") - 1) for r in nd)
-        out.append(f"Since 6 Dec: B+ back {sum(outcome(r) == 'W' for r in nb)}/{len(nb)} → {ub:+.1f}u · "
+        out.append(f"Since 6 Dec: C (B+) back {sum(outcome(r) == 'W' for r in nb)}/{len(nb)} → {ub:+.1f}u · "
                    f"D lay test: fav failed {sum(outcome(r) == 'L' for r in nd)}/{len(nd)} → lay {ud:+.1f}u (paper)")
     if off:
         out.append(f"Off-rule bets: {sum(float(r['pl']) > 0 for r in off)}–{sum(float(r['pl']) < 0 for r in off)}, "

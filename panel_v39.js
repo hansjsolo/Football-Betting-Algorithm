@@ -14,12 +14,12 @@ const outc=r=>{let x=r.result||'';if(x.includes('rest'))x=x.split('·').pop();re
 const COL={A:'#22c55e',B:'#eab308',C:'#9ca3af',D:'#3b82f6'};
 const badge=t=>`<span style="display:inline-block;min-width:16px;text-align:center;border-radius:4px;padding:0 4px;font-weight:700;color:#111;background:${COL[t]||'#666'}">${esc(t)}</span>`;
 function status(g){
- const n=g.minute==='HT'?45:+g.minute, ht=g.minute==='HT'||(n>=46&&n<=54), bar=g.tier==='C'?1.75:1.70, live=+g.live||0;
+ const n=g.minute==='HT'?45:+g.minute, ht=g.minute==='HT'||(n>=46&&n<=54), bar=1.70, live=+g.live||0;
  if(g.state==='BATTERING')return ht&&n<=50?['#22c55e','🔨 Battering: next goal / 2H o0.5, else Betfair AH −(lead+0.5) ≥1.70']:['#6b7280','Battering — HT window only'];
  if(n>65)return['#6b7280','Window passed (no bets after 65′)'];
- if(g.tier==='C')return['#9ca3af','📊 Tracking only — control group, no bet'];
+ if(g.tier==='B'&&g.state!=='BATTERING')return['#9ca3af','📊 Tier B: tracking only — bet only if it becomes tier C (B+)'];
  if(g.tier==='D')return['#60a5fa','📉 LAY TEST — paper only, no bet (fav <10 shots)'];
- if(g.tier==='E')return['#9ca3af','📊 Retired test — tracking only'];
+ if(g.tier==='E')return['#9ca3af','📊 Tracking only — control group, no bet'];
  if(g.state!=='BATTERING'&&+g.live&&+g.live<1.35)return['#6b7280',`🚫 No realistic price — to-win ${g.live}, skip`];
  const win=(n>=25&&n<=35)||(n>=55&&n<=65)||(ht&&(g.tier==='A'||(g.tier==='B'&&live>=bar)));
  if(win&&live>=bar)return['#22c55e',`✅ BET NOW — live ${live} ≥ ${bar.toFixed(2)}${g.tier==='D'?' · tier D: watching only':' · £100 flat'}`];
@@ -27,7 +27,7 @@ function status(g){
  return['#9ca3af',`⏳ Next window ${n<25?'25′':n<55?(g.tier==='A'?'HT':'55′'):'—'} · live ${live||'?'}`];
 }
 function summary(log,vb,mb){
- const rows=[];for(const t of 'ABCD'){const p=log.filter(r=>r.tier===t&&'WL'.includes(outc(r))&&outc(r));
+ const rows=[];for(const t of 'ABCDE'){const p=log.filter(r=>r.tier===t&&'WL'.includes(outc(r))&&outc(r));
   const v=vb.filter(r=>r.tier===t&&r.result),m=mb.filter(r=>r.tier===t&&r.on_rule==='1');
   if(!p.length&&!v.length&&!m.length&&t==='D'){rows.push(`<tr><td>${badge('D')}</td><td colspan=3 style="color:#9ca3af">test running — no picks yet</td></tr>`);continue}
   const pb=p.filter(r=>r.state!=='BATTERING'&&+r.live_price>=1.35),wb=pb.filter(r=>outc(r)==='W').length;
@@ -62,7 +62,7 @@ function render(){
  const today=new Date().toISOString().slice(0,10), tl=log.filter(r=>(r.logged_utc||'').startsWith(today)).reverse();
  const tod=tl.length?tl.map(r=>{const o=outc(r);return `<div style="padding:2px 0">${badge(r.tier)} ${esc(r.minute)}′ ${esc(r.match)} ${esc(r.score_at_log)} @${esc(r.live_price)} → ${o?`${esc(r.final)} <b style="color:${o==='W'?'#22c55e':o==='L'?'#ef4444':'#9ca3af'}">${o==='W'?'WON':o==='L'?'LOST':'VOID'}</b>`:'<span style="color:#eab308">open</span>'}</div>`}).join(''):'<div style="color:#9ca3af">None yet today.</div>';
  box.innerHTML=head+(err?`<div style="padding:6px 10px;color:#ef4444">${esc(err)}</div>`:'')+sec('Live now',live+rj)+sec('Tier record',summary(log,vb,mb))+sec(`Today's picks (${tl.length})`,tod)
-  +sec('Tests running','<div style="color:#9ca3af">−1 only if ≥1.70 at 25–35′/HT · B = B+ only (55–65′, fav ≥10 shots, SoT lead ≥2) · D = lay test, paper · Stake £100 flat on A/B −0.5 and HT batterings (AH only, ≥1.70) until 100 bets · 🚫 = to-win <1.35, skip · C tracked only (control group) · one entry per game per score</div>');
+  +sec('Tests running','<div style="color:#9ca3af">−1 only if ≥1.70 at 25–35′/HT · A = back · B = tracked (HT batterings bet) · C = B+ (55–65′, fav ≥10 shots, SoT lead ≥2) back · D = lay test, paper · E = tracked · Stake £100 flat on A/B −0.5 and HT batterings (AH only, ≥1.70) until 100 bets · 🚫 = to-win <1.35, skip · C tracked only (control group) · one entry per game per score</div>');
  bind();
 }
 function bind(){box.querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>{const a=b.dataset.a;

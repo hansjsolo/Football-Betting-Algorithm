@@ -263,13 +263,14 @@ def evaluate(m, mn, od, S_):
     sc += 1 if fs >= 3 * max(os_, 1) else 0
     sc += 1 if (m["hr"] if fi else m["ar"]) > 0 else 0
     sc += 1 if state == "level/behind" else 0
-    # 6 Dec rework (Hans): B = "B+" only — 55'+ with the favourite on >=10 shots and a SoT lead >=2 (the only filter
-    # near break-even in 209 priced picks). D = LAY TEST (paper): level games where the favourite has <10 shots — those
-    # favourites won 39% at ~1.79. E = the old D (in-play dominance without a clear favourite), retired, tracked only.
+    # Tiers (6 Dec 18:40, Hans): A = score >=7 · B = score 5-6 (unchanged) · C = "B+": score 5-6 at 55'+ with the
+    # favourite on >=10 shots and a SoT lead >=2 · D = LAY TEST (paper): score <=4, level, favourite <10 shots
+    # (the lay result is also measured on level, <10-shot B picks in learn.py) · E = everything else, tracked only
+    # (score <=4, and the retired "in-play dominance without a clear favourite" test).
     bplus = state == "level/behind" and n >= 55 and fs >= 10 and ft - ot >= 2
     lay = state == "level/behind" and lead == 0 and fs < 10
-    tier = ("E" if dmode else "A" if sc >= 7 else "B" if sc >= 5 and (bplus or state == "BATTERING")
-            else "D" if lay else "C")
+    tier = ("E" if dmode else "A" if sc >= 7 else ("C" if bplus else "B") if sc >= 5
+            else "D" if lay else "E")
     fav = m["away"] if fi else m["home"]
     ht = mn == "HT"
     if state == "BATTERING":
@@ -278,9 +279,9 @@ def evaluate(m, mn, od, S_):
     else:
         bet = (f"📉 LAY TEST (paper, no bet) — lay {fav} to win · only {fs:g} shots, the market overrates this"
                if tier == "D" else
-               "📊 Retired test (in-play dominance, no clear favourite) — tracking only" if tier == "E" else
-               f"📊 TRACKING ONLY (control group, no bet) — {fav} −0.5 would need ≥1.75" if tier == "C" else
-               f"{fav} −0.5 / to win (≥{FLOOR:.2f}) · £100 flat stake" + (" · B+ (≥10 shots, SoT lead ≥2)" if tier == "B" else ""))
+               "📊 Tracking only (control group, no bet)" if tier == "E" else
+               f"📊 Tier B: tracking only — {fav} −0.5 is a bet only if it becomes tier C (B+)" if tier == "B" else
+               f"{fav} −0.5 / to win (≥{FLOOR:.2f}) · £100 flat stake" + (" · tier C = B+ (55′+, ≥10 shots, SoT lead ≥2)" if tier == "C" else ""))
         if n > 65:
             tag = "window passed"
         elif n >= 55:
@@ -624,7 +625,7 @@ def main():
         ctx = table_ctx(m, e["fi"])
         # one entry/alert per match per score; a goal = a new situation. A tier UPGRADE at the same score
         # (e.g. C at 25' -> B at 60') is also new (3 Dec, Omonia v Pafos was hidden by the dedupe).
-        rank = {"A": 0, "B": 1, "D": 2, "C": 3, "E": 4}
+        rank = {"A": 0, "C": 1, "B": 2, "D": 3, "E": 4}
         same = [r for r in log if r["id"] == m["id"] and r.get("score_at_log") == f"{m['hg']}-{m['ag']}"]
         best = min((rank.get(r.get("tier"), 9) for r in same), default=9)
         upgrade = rank.get(e["tier"], 9) < best
@@ -645,13 +646,12 @@ def main():
                             shots=e["sh"], sot=e["sot"], xg=e["xg"], poss=e["poss"],
                             not_on_betfair=int(e["nobf"]), shadow_score=e["shadow"], shadow_tier=e["shadow_tier"],
                             sot_gate=e["sot_gate"], bf_back=e["bf"] or "", bf_lay=e["bf_lay"] or "", **ctx))
-        if e["tier"] not in ("A", "B"):  # Telegram = A and B+ only; C, D (lay test), E tracked silently (6 Dec, Hans)
+        if not (e["tier"] in ("A", "C") or (e["tier"] == "B" and e["state"] == "BATTERING")):  # Telegram: A, C (B+), B HT batterings
             continue
         a = st["alerts"].get(key)
-        bar = 1.75 if e["tier"] == "C" else FLOOR
+        bar = FLOOR
         ok = (e["px"] or 0) >= bar if e["level00"] else None
-        status = ("⚠ Tier C on Flashscore (no xG) — check bet365 stats: if it scores tier B there, it's a bet (£100)" if e["tier"] == "C" else
-                  f"🚫 No realistic price — to-win {e['px']}, skip" if (e["state"] != "BATTERING" and e["px"] and e["px"] < 1.35) else
+        status = (f"🚫 No realistic price — to-win {e['px']}, skip" if (e["state"] != "BATTERING" and e["px"] and e["px"] < 1.35) else
                   (f"✅ ≥{bar:.2f} — BET NOW" if ok else f"👀 WATCH — {'Betfair' if e['bf'] else 'bet365'} {e['px']}, wait for {bar:.2f}") if e["level00"]
                   else "🔎 CHECK PRICE on Betfair")
         head = f"{'🟢' if e['tier'] == 'A' else '🟡' if e['tier'] == 'B' else '🔵' if e['tier'] == 'D' else '⚪'} TIER {e['tier']} · {mins} · {m['home']} {m['hg']}–{m['ag']} {m['away']}"
