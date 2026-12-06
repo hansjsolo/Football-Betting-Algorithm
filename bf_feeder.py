@@ -45,7 +45,8 @@ def once():
         if bo:
             fav_home = g.get("fav", "") == home
             prices[g["id"]] = dict(match=g["match"], fav=g.get("fav"), fav_back=bo.get("home" if fav_home else "away"),
-                                   home=bo.get("home"), away=bo.get("away"), draw=bo.get("draw"), matched=bo.get("matched"))
+                                   home=bo.get("home"), away=bo.get("away"), draw=bo.get("draw"), matched=bo.get("matched"),
+                                   home_lay=bo.get("home_lay"), away_lay=bo.get("away_lay"))
     OUT.write_text(json.dumps(dict(ts=datetime.now(timezone.utc).isoformat(timespec="seconds"), prices=prices, sofa=sofa_stats, debug=debug), indent=1))
     return len(board), prices
 

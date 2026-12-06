@@ -111,7 +111,9 @@ def match_odds(home, away):
         out = {"matched": round(book[0].get("totalMatched") or 0)}
         for r in book[0]["runners"]:
             back = (r.get("ex", {}).get("availableToBack") or [{}])[0].get("price")
-            out[{1: "home", 2: "away", 3: "draw"}.get(sel.get(r["selectionId"]), "x")] = back
+            lay = (r.get("ex", {}).get("availableToLay") or [{}])[0].get("price")
+            side = {1: "home", 2: "away", 3: "draw"}.get(sel.get(r["selectionId"]), "x")
+            out[side], out[side + "_lay"] = back, lay
         return out
     except Exception as ex:  # noqa: BLE001 - prices are optional, never break a scan
         print("betfair error:", ex)

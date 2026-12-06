@@ -292,6 +292,18 @@ def tier_summary(log, vpath, mpath):
         ml = sum(float(r["pl"]) < 0 for r in mt)
         out.append(f"{t} | {w}/{len(p)} ({w / max(len(p), 1):.0%}); priceable {wb}/{len(pb)} ({wb / max(len(pb), 1):.0%}) | {len(vt)} reached, {vw}–{len(vt) - vw}, "
                    f"{sum(float(r['pl_units']) for r in vt):+.1f}u | {mw}–{ml}, £{sum(float(r['pl']) for r in mt):+,.0f}")
+    # New definitions from 6 Dec 16:30 UTC: B = B+ (back), D = LAY TEST (paper). Units at Betfair price, else bet365.
+    cut = "2026-12-06T16:30"
+    nb = [r for r in log if r.get("tier") == "B" and r.get("logged_utc", "") >= cut and r.get("state") != "BATTERING"
+          and outcome(r) in "WL" and outcome(r)]
+    nd = [r for r in log if r.get("tier") == "D" and r.get("logged_utc", "") >= cut and outcome(r) in "WL" and outcome(r)]
+    if nb or nd:
+        def px(r, k):
+            return float(r.get(k) or 0) or float(r.get("live_price") or 0)
+        ub = sum((px(r, "bf_back") - 1) * 0.98 if outcome(r) == "W" else -1 for r in nb)
+        ud = sum(0.98 if outcome(r) == "L" else -(px(r, "bf_lay") - 1) for r in nd)
+        out.append(f"Since 6 Dec: B+ back {sum(outcome(r) == 'W' for r in nb)}/{len(nb)} → {ub:+.1f}u · "
+                   f"D lay test: fav failed {sum(outcome(r) == 'L' for r in nd)}/{len(nd)} → lay {ud:+.1f}u (paper)")
     if off:
         out.append(f"Off-rule bets: {sum(float(r['pl']) > 0 for r in off)}–{sum(float(r['pl']) < 0 for r in off)}, "
                    f"£{sum(float(r['pl']) for r in off):+,.0f}")

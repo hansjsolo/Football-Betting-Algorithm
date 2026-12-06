@@ -18,6 +18,8 @@ function status(g){
  if(g.state==='BATTERING')return ht&&n<=50?['#22c55e','🔨 Battering: next goal / 2H o0.5, else Betfair AH −(lead+0.5) ≥1.70']:['#6b7280','Battering — HT window only'];
  if(n>65)return['#6b7280','Window passed (no bets after 65′)'];
  if(g.tier==='C')return['#9ca3af','📊 Tracking only — control group, no bet'];
+ if(g.tier==='D')return['#60a5fa','📉 LAY TEST — paper only, no bet (fav <10 shots)'];
+ if(g.tier==='E')return['#9ca3af','📊 Retired test — tracking only'];
  if(g.state!=='BATTERING'&&+g.live&&+g.live<1.35)return['#6b7280',`🚫 No realistic price — to-win ${g.live}, skip`];
  const win=(n>=25&&n<=35)||(n>=55&&n<=65)||(ht&&(g.tier==='A'||(g.tier==='B'&&live>=bar)));
  if(win&&live>=bar)return['#22c55e',`✅ BET NOW — live ${live} ≥ ${bar.toFixed(2)}${g.tier==='D'?' · tier D: watching only':' · £100 flat'}`];
@@ -60,7 +62,7 @@ function render(){
  const today=new Date().toISOString().slice(0,10), tl=log.filter(r=>(r.logged_utc||'').startsWith(today)).reverse();
  const tod=tl.length?tl.map(r=>{const o=outc(r);return `<div style="padding:2px 0">${badge(r.tier)} ${esc(r.minute)}′ ${esc(r.match)} ${esc(r.score_at_log)} @${esc(r.live_price)} → ${o?`${esc(r.final)} <b style="color:${o==='W'?'#22c55e':o==='L'?'#ef4444':'#9ca3af'}">${o==='W'?'WON':o==='L'?'LOST':'VOID'}</b>`:'<span style="color:#eab308">open</span>'}</div>`}).join(''):'<div style="color:#9ca3af">None yet today.</div>';
  box.innerHTML=head+(err?`<div style="padding:6px 10px;color:#ef4444">${esc(err)}</div>`:'')+sec('Live now',live+rj)+sec('Tier record',summary(log,vb,mb))+sec(`Today's picks (${tl.length})`,tod)
-  +sec('Tests running','<div style="color:#9ca3af">−1 only if ≥1.70 at 25–35′/HT · Stake £100 flat on A/B −0.5 and HT batterings (AH only, ≥1.70) until 100 bets · 🚫 = to-win <1.35, skip · D watching only (incl. underdogs dominating) · C tracked only (control group) · one entry per game per score</div>');
+  +sec('Tests running','<div style="color:#9ca3af">−1 only if ≥1.70 at 25–35′/HT · B = B+ only (55–65′, fav ≥10 shots, SoT lead ≥2) · D = lay test, paper · Stake £100 flat on A/B −0.5 and HT batterings (AH only, ≥1.70) until 100 bets · 🚫 = to-win <1.35, skip · C tracked only (control group) · one entry per game per score</div>');
  bind();
 }
 function bind(){box.querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>{const a=b.dataset.a;

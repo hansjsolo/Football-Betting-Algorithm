@@ -45,7 +45,7 @@ FIELDS = ["key", "id", "logged_utc", "tier", "score", "state", "entry", "league"
           "score_at_log", "fav_side", "fav", "lead", "prematch", "live_price", "shots", "sot", "xg",
           "poss", "not_on_betfair", "shadow_score", "shadow_tier", "sot_gate", "n_teams", "fav_rank", "opp_rank", "fav_ppg", "opp_ppg", "fav_gd_pg",
           "opp_gd_pg", "fav_form5", "opp_form5", "fav_form_pts", "opp_form_pts", "final", "rest_margin", "fav_scored_again", "result", "settled_utc",
-          "xg_after", "shots_after", "fav_goal_mins", "opp_goal_mins", "why_tag", "why", "stats_src"]
+          "xg_after", "shots_after", "fav_goal_mins", "opp_goal_mins", "why_tag", "why", "stats_src", "bf_back", "bf_lay"]
 
 _ODDS_DEBUG = False
 S = requests.Session()
@@ -263,17 +263,24 @@ def evaluate(m, mn, od, S_):
     sc += 1 if fs >= 3 * max(os_, 1) else 0
     sc += 1 if (m["hr"] if fi else m["ar"]) > 0 else 0
     sc += 1 if state == "level/behind" else 0
-    tier = "D" if dmode else "A" if sc >= 7 else "B" if sc >= 5 else "C"
+    # 6 Dec rework (Hans): B = "B+" only — 55'+ with the favourite on >=10 shots and a SoT lead >=2 (the only filter
+    # near break-even in 209 priced picks). D = LAY TEST (paper): level games where the favourite has <10 shots — those
+    # favourites won 39% at ~1.79. E = the old D (in-play dominance without a clear favourite), retired, tracked only.
+    bplus = state == "level/behind" and n >= 55 and fs >= 10 and ft - ot >= 2
+    lay = state == "level/behind" and lead == 0 and fs < 10
+    tier = ("E" if dmode else "A" if sc >= 7 else "B" if sc >= 5 and (bplus or state == "BATTERING")
+            else "D" if lay else "C")
     fav = m["away"] if fi else m["home"]
     ht = mn == "HT"
     if state == "BATTERING":
         bet = f"{fav} Betfair AH −{lead + 0.5} at ≥{FLOOR:.2f} · £100 flat · AH only: no line, no bet"
         tag = "PRICE NOW" if ht or 46 <= n <= 50 else ("price at HT" if n <= 45 else "HT window passed")
     else:
-        bet = (f"{fav} −0.5 / to win (≥{FLOOR:.2f}) · TEST: in-play dominance, not pre-match favourite ({pre}) — watching only, no bet yet"
+        bet = (f"📉 LAY TEST (paper, no bet) — lay {fav} to win · only {fs:g} shots, the market overrates this"
                if tier == "D" else
+               "📊 Retired test (in-play dominance, no clear favourite) — tracking only" if tier == "E" else
                f"📊 TRACKING ONLY (control group, no bet) — {fav} −0.5 would need ≥1.75" if tier == "C" else
-               f"{fav} −0.5 / to win (≥{FLOOR:.2f}) · £100 flat stake")
+               f"{fav} −0.5 / to win (≥{FLOOR:.2f}) · £100 flat stake" + (" · B+ (≥10 shots, SoT lead ≥2)" if tier == "B" else ""))
         if n > 65:
             tag = "window passed"
         elif n >= 55:
@@ -568,10 +575,11 @@ def main():
             print(f"   · {mn} {m['home']} {m['hg']}-{m['ag']} {m['away']}: {e['reject'] if e else 'no stats'}")
             continue
         seen += 1
-        e["bf"] = None
-        bo = BF.get(m["id"]) if e["tier"] in "ABD" and e["state"] != "BATTERING" else None
+        e["bf"] = e["bf_lay"] = None
+        bo = BF.get(m["id"]) if e["tier"] in "ABCD" and e["state"] != "BATTERING" else None
         if bo:  # Betfair prices published by the feeder on Hans's PC (data/bf_live.json), when it's running
             e["bf"] = bo.get("away" if e["fi"] else "home")
+            e["bf_lay"] = bo.get("away_lay" if e["fi"] else "home_lay")
             if e["bf"]:
                 with open(DATA / "bf_prices.csv", "a", newline="") as f:
                     w = csv.writer(f)
@@ -599,7 +607,7 @@ def main():
                                 score=f"{m['hg']}-{m['ag']}", fav_side="away" if e["fi"] else "home",
                                 price=e["px"], not_on_betfair=int(e["nobf"])))
         hu = {"window 25′": (20, 24, "25′"), "window 55′": (50, 54, "55′"), "price at HT": (40, 44, "HT")}.get(e["tag"])
-        if hu and mn != "HT" and hu[0] <= n <= hu[1] and (e["tier"] != "C" or not e["xg"]):  # no Telegram for tier C (4 Dec)
+        if hu and mn != "HT" and hu[0] <= n <= hu[1] and (e["tier"] == "A" or (e["tier"] == "C" and not e["xg"])):  # heads-ups: A, and C without xG (6 Dec)
             hk = f"{m['id']}hu{hu[2]}"
             if hk not in st["alerts"]:
                 pending.append((hk, m["id"], m["hg"], m["ag"],
@@ -616,7 +624,7 @@ def main():
         ctx = table_ctx(m, e["fi"])
         # one entry/alert per match per score; a goal = a new situation. A tier UPGRADE at the same score
         # (e.g. C at 25' -> B at 60') is also new (3 Dec, Omonia v Pafos was hidden by the dedupe).
-        rank = {"A": 0, "B": 1, "D": 2, "C": 3}
+        rank = {"A": 0, "B": 1, "D": 2, "C": 3, "E": 4}
         same = [r for r in log if r["id"] == m["id"] and r.get("score_at_log") == f"{m['hg']}-{m['ag']}"]
         best = min((rank.get(r.get("tier"), 9) for r in same), default=9)
         upgrade = rank.get(e["tier"], 9) < best
@@ -636,8 +644,8 @@ def main():
                             fav=e["fav"], lead=e["lead"], prematch=e["pre"], live_price=e["live"],
                             shots=e["sh"], sot=e["sot"], xg=e["xg"], poss=e["poss"],
                             not_on_betfair=int(e["nobf"]), shadow_score=e["shadow"], shadow_tier=e["shadow_tier"],
-                            sot_gate=e["sot_gate"], **ctx))
-        if e["tier"] == "C" and e["xg"]:  # tier C with xG: tracked only, no Telegram (Hans, 4 Dec). No-xG C may be B on bet365
+                            sot_gate=e["sot_gate"], bf_back=e["bf"] or "", bf_lay=e["bf_lay"] or "", **ctx))
+        if e["tier"] in ("D", "E") or (e["tier"] == "C" and e["xg"]):  # D lay test (paper) / E / C with xG: no Telegram
             continue
         a = st["alerts"].get(key)
         bar = 1.75 if e["tier"] == "C" else FLOOR
