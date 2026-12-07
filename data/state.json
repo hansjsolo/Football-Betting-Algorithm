@@ -1,12 +1,5 @@
 {
  "alerts": {
-  "hY2AUMx9hu25′": {
-   "hu": 1,
-   "ts": 1796413925.3976126,
-   "sc": "0-0",
-   "m": "Wimborne v Bradford City",
-   "void": 1
-  },
   "hY2AUMx9@0-0": {
    "ok": false,
    "ts": 1796414165.7536652,
@@ -2210,6 +2203,14 @@
    "sc": "1-1",
    "m": "Jong Utrecht v Almere City",
    "void": 1
+  },
+  "INlXWIZP@1-0:A": {
+   "ok": null,
+   "tier": "A",
+   "ts": 1796673094.3130763,
+   "main": 1,
+   "sc": "1-0",
+   "m": "Jong PSV v De Graafschap"
   }
  },
  "digest_day": "2026-12-07"
