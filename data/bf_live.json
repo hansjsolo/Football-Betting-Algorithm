@@ -1,16 +1,16 @@
 {
- "ts": "2026-12-07T20:01:48+00:00",
+ "ts": "2026-12-07T20:02:47+00:00",
  "prices": {
   "INlXWIZP": {
    "match": "Jong PSV v De Graafschap",
    "fav": "De Graafschap",
    "fav_back": 3.15,
-   "home": 2.5,
+   "home": 2.46,
    "away": 3.15,
    "draw": 3.5,
-   "matched": 86507,
-   "home_lay": 2.52,
-   "away_lay": 3.2,
+   "matched": 86714,
+   "home_lay": 2.5,
+   "away_lay": 3.25,
    "fav_ah": {
     "+2.75": 1.02,
     "+2.50": 1.04,
@@ -49,8 +49,8 @@
    "home": 4.6,
    "away": 2.0,
    "draw": 3.3,
-   "matched": 36003,
-   "home_lay": 4.9,
+   "matched": 36017,
+   "home_lay": 5.0,
    "away_lay": 2.08,
    "fav_ah": {
     "+2.50": 1.01,
@@ -81,39 +81,6 @@
     "-3.75": 32.0,
     "-4.00": 32.0
    }
-  },
-  "dthnfWzp": {
-   "match": "Zaragoza v Aguilas FC",
-   "fav": "Zaragoza",
-   "fav_back": 1.26,
-   "home": 1.26,
-   "away": 18.5,
-   "draw": 6.0,
-   "matched": 10471,
-   "home_lay": 1.27,
-   "away_lay": 21.0,
-   "fav_ah": {
-    "-4.00": 13.36,
-    "-3.75": 13.36,
-    "-3.50": 11.0,
-    "-3.25": 10.19,
-    "-3.00": 9.39,
-    "-2.75": 5.66,
-    "-2.50": 4.22,
-    "-2.25": 3.71,
-    "-2.00": 3.21,
-    "-1.75": 2.39,
-    "-1.50": 2.02,
-    "-1.25": 1.72,
-    "-1.00": 1.42,
-    "-0.75": 1.32,
-    "-0.50": 1.26,
-    "-0.25": 1.16,
-    "+0.00": 1.06,
-    "+0.25": 1.05,
-    "+0.50": 1.05,
-    "+0.75": 1.02
-   }
   }
  },
  "sofa": {},
@@ -131,14 +98,6 @@
    "closest": [
     "Jong FC Utrecht v Almere City",
     0.96
-   ],
-   "priced": true,
-   "ah_market": true
-  },
-  "Zaragoza v Aguilas FC": {
-   "closest": [
-    "Zaragoza v Aguilas",
-    1.0
    ],
    "priced": true,
    "ah_market": true
