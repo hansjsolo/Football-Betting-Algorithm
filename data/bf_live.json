@@ -1,13 +1,8 @@
 {
- "ts": "2026-12-07T21:36:47+00:00",
+ "ts": "2026-12-07T21:37:47+00:00",
  "prices": {},
  "sofa": {},
  "debug": {
-  "inplay_events": 9,
-  "sofa:Wembley Rangers v P17 FC": {
-   "sofa_status": 200,
-   "event": 17688129,
-   "match_score": 1.0
-  }
+  "inplay_events": 9
  }
 }
