@@ -2169,6 +2169,21 @@
    "sc": "0-0",
    "m": "Rijeka v Lok. Zagreb",
    "void": 1
+  },
+  "CpCoIyN0@0-0:A": {
+   "ok": true,
+   "tier": "A",
+   "ts": 1796671174.4262211,
+   "main": 1,
+   "sc": "0-0",
+   "m": "Sakhnin v Hapoel Tel Aviv"
+  },
+  "ptcqp88jhu25′": {
+   "hu": 1,
+   "tier": "A",
+   "ts": 1796671175.2688632,
+   "sc": "0-0",
+   "m": "Jong Utrecht v Almere City"
   }
  },
  "digest_day": "2026-12-07"
