@@ -2305,6 +2305,14 @@
    "sc": "2-0",
    "m": "CSKA Sofia II v Pirin Blagoevgrad",
    "void": 1
+  },
+  "0bfx4tgJ@0-0": {
+   "ok": false,
+   "tier": "A",
+   "ts": 1796655073.5363863,
+   "main": 1,
+   "sc": "0-0",
+   "m": "Igdir FK v Sivasspor"
   }
  },
  "digest_day": "2026-12-07"
