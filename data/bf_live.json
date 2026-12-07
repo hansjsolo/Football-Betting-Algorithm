@@ -1,6 +1,19 @@
 {
- "ts": "2026-12-07T20:21:02+00:00",
- "prices": {},
+ "ts": "2026-12-07T20:22:02+00:00",
+ "prices": {
+  "INlXWIZP": {
+   "match": "Jong PSV v De Graafschap",
+   "fav": "De Graafschap",
+   "fav_back": 4.1,
+   "home": 2.16,
+   "away": 4.1,
+   "draw": 3.25,
+   "matched": 109993,
+   "home_lay": 2.2,
+   "away_lay": 4.4,
+   "fav_ah": {}
+  }
+ },
  "sofa": {},
  "debug": {
   "inplay_events": 19,
@@ -13,7 +26,7 @@
     "Jong PSV Eindhoven v De Graafschap",
     0.81
    ],
-   "priced": false,
+   "priced": true,
    "ah_market": true
   }
  }
