@@ -1,9 +1,9 @@
 {
- "ts": "2026-12-07T20:56:47+00:00",
+ "ts": "2026-12-07T20:57:47+00:00",
  "prices": {},
  "sofa": {},
  "debug": {
-  "inplay_events": 16,
+  "inplay_events": 12,
   "sofa:Redditch v Banbury": {
    "sofa_status": 200,
    "match_score": 0.68
