@@ -1,17 +1,5 @@
 {
  "alerts": {
-  "AwLJ2kiDhu25′": {
-   "hu": 1,
-   "ts": 1796401360.6208003,
-   "sc": "1-1",
-   "m": "Slovenia U19 W v Norway U19 W",
-   "void": 1
-  },
-  "xdeu721n@1-2": {
-   "ok": null,
-   "ts": 1796401362.4335773,
-   "void": 1
-  },
   "AwLJ2kiD@1-1": {
    "ok": false,
    "ts": 1796401480.8426542,
