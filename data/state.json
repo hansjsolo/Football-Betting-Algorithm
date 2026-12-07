@@ -1,12 +1,5 @@
 {
  "alerts": {
-  "EZBqyTFihu55′": {
-   "hu": 1,
-   "ts": 1796385400.636825,
-   "sc": "1-1",
-   "m": "M. Ironi Ashdod v Tzeirei Tira",
-   "void": 1
-  },
   "EZBqyTFi@1-1": {
    "ok": true,
    "ts": 1796385759.8645632,
