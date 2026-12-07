@@ -1,10 +1,5 @@
 {
  "alerts": {
-  "dUDXpyeJ@0-0": {
-   "ok": false,
-   "ts": 1796412368.5758235,
-   "void": 1
-  },
   "nmnhKujK@0-0": {
    "ok": false,
    "ts": 1796412373.827883,
@@ -2186,6 +2181,14 @@
    "sc": "0-0",
    "m": "Jong Utrecht v Almere City",
    "void": 1
+  },
+  "ptcqp88j@0-0": {
+   "ok": true,
+   "tier": "A",
+   "ts": 1796671537.8399808,
+   "main": 1,
+   "sc": "0-0",
+   "m": "Jong Utrecht v Almere City"
   }
  },
  "digest_day": "2026-12-07"
