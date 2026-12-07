@@ -1,10 +1,5 @@
 {
  "alerts": {
-  "EZBqyTFi@1-1": {
-   "ok": true,
-   "ts": 1796385759.8645632,
-   "void": 1
-  },
   "f15nXCXohu55′": {
    "hu": 1,
    "ts": 1796386239.4039338,
@@ -2355,7 +2350,8 @@
    "ts": 1796644871.541449,
    "main": 1,
    "sc": "1-0",
-   "m": "FK Zorya Luhansk v Kudrivka"
+   "m": "FK Zorya Luhansk v Kudrivka",
+   "void": 1
   }
  },
  "digest_day": "2026-12-07"
