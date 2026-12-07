@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-07T19:08:47+00:00",
+ "ts": "2026-12-07T19:09:47+00:00",
  "prices": {
   "4M7xnFoB": {
    "match": "Al Hilal (Sau) v Al Ain (Uae)",
@@ -7,8 +7,8 @@
    "fav_back": 1.55,
    "home": 1.55,
    "away": 11.0,
-   "draw": 3.65,
-   "matched": 110543,
+   "draw": 3.7,
+   "matched": 110945,
    "home_lay": 1.56,
    "away_lay": 12.0,
    "fav_ah": {
