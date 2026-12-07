@@ -1,12 +1,5 @@
 {
  "alerts": {
-  "hY2AUMx9huHT": {
-   "hu": 1,
-   "ts": 1796415005.5334928,
-   "sc": "0-0",
-   "m": "Wimborne v Bradford City",
-   "void": 1
-  },
   "hY2AUMx9@0-1": {
    "ok": null,
    "ts": 1796415605.3041153,
