@@ -1,10 +1,5 @@
 {
  "alerts": {
-  "nmnhKujK@0-0": {
-   "ok": false,
-   "ts": 1796412373.827883,
-   "void": 1
-  },
   "hY2AUMx9hu25′": {
    "hu": 1,
    "ts": 1796413925.3976126,
@@ -2188,7 +2183,8 @@
    "ts": 1796671537.8399808,
    "main": 1,
    "sc": "0-0",
-   "m": "Jong Utrecht v Almere City"
+   "m": "Jong Utrecht v Almere City",
+   "void": 1
   }
  },
  "digest_day": "2026-12-07"
