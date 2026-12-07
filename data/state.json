@@ -1,12 +1,5 @@
 {
  "alerts": {
-  "2omwwBPihu25′": {
-   "hu": 1,
-   "ts": 1796397759.9286287,
-   "sc": "0-0",
-   "m": "BKMA v FC Gandzasar",
-   "void": 1
-  },
   "2omwwBPi@0-0": {
    "ok": false,
    "ts": 1796397999.5543764,
