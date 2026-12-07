@@ -274,7 +274,8 @@ def evaluate(m, mn, od, S_):
     fav = m["away"] if fi else m["home"]
     ht = mn == "HT"
     if state == "BATTERING":
-        bet = f"{fav} Betfair AH −{lead + 0.5} at ≥{FLOOR:.2f} · £100 flat · AH only: no line, no bet"
+        bet = (f"{fav} Betfair AH −{lead + 0.5} (or quarter −{lead + 0.5} & −{lead + 1.0}) at ≥{FLOOR:.2f} · £100 flat · "
+               "AH only: no line, no bet")
         tag = "PRICE NOW" if ht or 46 <= n <= 50 else ("price at HT" if n <= 45 else "HT window passed")
     else:
         bet = (f"📉 LAY TEST (paper, no bet) — lay {fav} to win · only {fs:g} shots, the market overrates this"
