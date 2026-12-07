@@ -1,14 +1,14 @@
 {
- "ts": "2026-12-07T14:54:20+00:00",
+ "ts": "2026-12-07T14:55:20+00:00",
  "prices": {
   "0bfx4tgJ": {
    "match": "Igdir FK v Sivasspor",
    "fav": "Igdir FK",
-   "fav_back": 1.86,
-   "home": 1.86,
+   "fav_back": 1.85,
+   "home": 1.85,
    "away": 7.2,
    "draw": 3.0,
-   "matched": 34983,
+   "matched": 35081,
    "home_lay": 1.87,
    "away_lay": 7.6,
    "fav_ah": {
