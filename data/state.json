@@ -2345,6 +2345,14 @@
    "sc": "1-0",
    "m": "FK Zorya Luhansk v Kudrivka",
    "void": 1
+  },
+  "8xsZ4kdn@2-0": {
+   "ok": null,
+   "tier": "B",
+   "ts": 1796647629.8343558,
+   "main": 1,
+   "sc": "2-0",
+   "m": "CSKA Sofia II v Pirin Blagoevgrad"
   }
  },
  "digest_day": "2026-12-07"
