@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "nTJcDPNp@0-0:B": {
-   "ok": true,
-   "ts": 1796498368.7494485,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Kfar Saba 1928 v M. Ironi Kiryat Malachi",
-   "void": 1
-  },
   "WdJS2TMrhu25′": {
    "hu": 1,
    "ts": 1796500169.338511,
@@ -1134,6 +1126,13 @@
    "sc": "2-0",
    "m": "Manchester Utd U19 v RB Leipzig U19",
    "void": 1
+  },
+  "4Eav24vIhu25′": {
+   "hu": 1,
+   "tier": "A",
+   "ts": 1796757551.6975443,
+   "sc": "0-0",
+   "m": "Oxford Utd v Brentford U21"
   }
  },
  "digest_day": "2026-12-08"
