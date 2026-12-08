@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "GhwR6olR@0-1": {
-   "ok": null,
-   "ts": 1796480920.9749947,
-   "main": 1,
-   "sc": "0-1",
-   "m": "Sp. Subotica v Jedinstvo U.",
-   "void": 1
-  },
   "CSzQku2M@0-0": {
    "ok": true,
    "ts": 1796481055.7351837,
