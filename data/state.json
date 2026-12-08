@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "pdGAFdtH@0-0": {
-   "ok": false,
-   "ts": 1796468101.1112595,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Dinamo Tbilisi v Samgurali",
-   "void": 1
-  },
   "jerrclQk@0-0": {
    "ok": true,
    "ts": 1796468221.057056,
