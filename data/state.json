@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "QPusO49t@0-1": {
-   "ok": null,
-   "ts": 1796501852.0963922,
-   "main": 1,
-   "sc": "0-1",
-   "m": "Napoli v Lecce",
-   "void": 1
-  },
   "WdJS2TMr@0-0:A": {
    "ok": true,
    "ts": 1796501968.6592858,
@@ -1120,6 +1112,14 @@
    "sc": "0-0",
    "m": "Cambridge Utd v Exeter",
    "void": 1
+  },
+  "feMOsthA@0-0:A": {
+   "ok": false,
+   "tier": "A",
+   "ts": 1796761108.825126,
+   "main": 1,
+   "sc": "0-0",
+   "m": "Cambridge Utd v Exeter"
   }
  },
  "digest_day": "2026-12-08"
