@@ -1,12 +1,5 @@
 {
  "alerts": {
-  "IVYXSRYFhu55′": {
-   "hu": 1,
-   "ts": 1796495852.0009863,
-   "sc": "0-0",
-   "m": "Villarreal v Real Sociedad",
-   "void": 1
-  },
   "IVYXSRYF@0-0:B": {
    "ok": true,
    "ts": 1796496091.9340885,
