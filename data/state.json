@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "jerrclQk@0-0": {
-   "ok": true,
-   "ts": 1796468221.057056,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Iberia 1999 v Rustavi",
-   "void": 1
-  },
   "pdGAFdtH@0-0:B": {
    "ok": false,
    "ts": 1796468460.7076128,
