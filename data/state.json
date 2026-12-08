@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "hnrCOtv8@1-1": {
-   "ok": false,
-   "ts": 1796502572.9328413,
-   "main": 1,
-   "sc": "1-1",
-   "m": "USA W v Mexico W",
-   "void": 1
-  },
   "YNxoIAKc@0-0": {
    "ok": false,
    "ts": 1796502933.0187984,
