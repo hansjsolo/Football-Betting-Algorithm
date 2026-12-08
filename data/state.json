@@ -1,20 +1,5 @@
 {
  "alerts": {
-  "WI4KAO1E@0-1": {
-   "ok": null,
-   "ts": 1796504728.4635472,
-   "main": 1,
-   "sc": "0-1",
-   "m": "Lens v Le Havre",
-   "void": 1
-  },
-  "hnrCOtv8hu55′": {
-   "hu": 1,
-   "ts": 1796504970.8015823,
-   "sc": "1-1",
-   "m": "USA W v Mexico W",
-   "void": 1
-  },
   "YaDIsGeT@0-0": {
    "ok": false,
    "ts": 1796506526.1922839,
