@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "A7J6heRj@1-1:A": {
-   "ok": false,
-   "ts": 1796487894.5958333,
-   "main": 1,
-   "sc": "1-1",
-   "m": "Aalesund v Bodo/Glimt",
-   "void": 1
-  },
   "824d3gmF@1-1": {
    "ok": false,
    "ts": 1796488038.9313564,
