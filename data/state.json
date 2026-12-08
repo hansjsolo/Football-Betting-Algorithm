@@ -1,12 +1,5 @@
 {
  "alerts": {
-  "rmPJGNc5hu25′": {
-   "hu": 1,
-   "ts": 1796479573.9186115,
-   "sc": "0-0",
-   "m": "Valenciennes v Villefranche",
-   "void": 1
-  },
   "rmPJGNc5@0-0": {
    "ok": false,
    "ts": 1796479816.2513008,
