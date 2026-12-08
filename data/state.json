@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "0EOa4uLM@1-1": {
-   "ok": false,
-   "ts": 1796477410.7860055,
-   "main": 1,
-   "sc": "1-1",
-   "m": "RC Kouba v Mostaganem",
-   "void": 1
-  },
   "hlLi61jA@0-1": {
    "ok": null,
    "ts": 1796477529.028706,
