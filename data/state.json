@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "S4EvLSTI@2-0": {
-   "ok": null,
-   "ts": 1796485933.5938747,
-   "main": 1,
-   "sc": "2-0",
-   "m": "Lusitano GC v Caldas",
-   "void": 1
-  },
   "KIk13zEc@0-0": {
    "ok": true,
    "ts": 1796486196.9321141,
