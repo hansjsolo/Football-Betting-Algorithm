@@ -1,28 +1,5 @@
 {
  "alerts": {
-  "pOHq8NLc@0-1": {
-   "ok": null,
-   "ts": 1796480529.826348,
-   "main": 1,
-   "sc": "0-1",
-   "m": "JSM Tiaret v El Bayadh",
-   "void": 1
-  },
-  "hxZnJoFa@1-2": {
-   "ok": null,
-   "ts": 1796480531.5004008,
-   "main": 1,
-   "sc": "1-2",
-   "m": "CSKA 1948 Sofia v Lok. Sofia",
-   "void": 1
-  },
-  "jaqnylCmhu25′": {
-   "hu": 1,
-   "ts": 1796480547.5234056,
-   "sc": "0-0",
-   "m": "Modena v Arezzo",
-   "void": 1
-  },
   "rmPJGNc5huHT": {
    "hu": 1,
    "ts": 1796480776.8736777,
