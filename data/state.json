@@ -1,28 +1,5 @@
 {
  "alerts": {
-  "rqPxG3pS@0-0": {
-   "ok": true,
-   "ts": 1796487280.6234415,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Norwich v Wrexham",
-   "void": 1
-  },
-  "Ghqm5vWh@0-1": {
-   "ok": null,
-   "ts": 1796487290.6678796,
-   "main": 1,
-   "sc": "0-1",
-   "m": "Macclesfield v Chorley",
-   "void": 1
-  },
-  "dlppADAOhu55′": {
-   "hu": 1,
-   "ts": 1796487294.2657251,
-   "sc": "1-1",
-   "m": "Farnborough v Truro",
-   "void": 1
-  },
   "AyARfjdS@0-0": {
    "ok": false,
    "ts": 1796487351.6576197,
