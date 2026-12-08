@@ -1,19 +1,5 @@
 {
  "alerts": {
-  "8YIQ5cyBhu55′": {
-   "hu": 1,
-   "ts": 1796492494.2213025,
-   "sc": "0-0",
-   "m": "Rayon Sport v Etincelles",
-   "void": 1
-  },
-  "6k8EzN3nhuHT": {
-   "hu": 1,
-   "ts": 1796492501.0869684,
-   "sc": "0-2",
-   "m": "Papua New Guinea W v Ghana W",
-   "void": 1
-  },
   "Yc5xV3sm@0-0": {
    "ok": false,
    "ts": 1796492619.9775686,
