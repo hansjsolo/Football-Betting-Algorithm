@@ -1,20 +1,5 @@
 {
  "alerts": {
-  "dlppADAO@1-1": {
-   "ok": false,
-   "ts": 1796487600.559787,
-   "main": 1,
-   "sc": "1-1",
-   "m": "Farnborough v Truro",
-   "void": 1
-  },
-  "zi378ACshu25′": {
-   "hu": 1,
-   "ts": 1796487662.2081406,
-   "sc": "0-0",
-   "m": "Basaksehir v Fenerbahce",
-   "void": 1
-  },
   "fTu3QFz3@0-3": {
    "ok": null,
    "ts": 1796487714.7120986,
