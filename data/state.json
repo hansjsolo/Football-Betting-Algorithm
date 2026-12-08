@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "QPusO49t@0-1:A": {
-   "ok": null,
-   "ts": 1796503891.0153844,
-   "main": 1,
-   "sc": "0-1",
-   "m": "Napoli v Lecce",
-   "void": 1
-  },
   "WI4KAO1E@0-1": {
    "ok": null,
    "ts": 1796504728.4635472,
