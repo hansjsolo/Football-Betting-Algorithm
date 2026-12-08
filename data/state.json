@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "4IFstROP@0-0": {
-   "ok": true,
-   "ts": 1796477067.9466598,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Stuttgart II v Grossaspach",
-   "void": 1
-  },
   "dWUaZeWs@0-0": {
    "ok": true,
    "ts": 1796477080.6967578,
