@@ -1,20 +1,5 @@
 {
  "alerts": {
-  "rmPJGNc5huHT": {
-   "hu": 1,
-   "ts": 1796480776.8736777,
-   "sc": "1-0",
-   "m": "Valenciennes v Villefranche",
-   "void": 1
-  },
-  "nHkb8TH8@1-0": {
-   "ok": null,
-   "ts": 1796480799.8071198,
-   "main": 1,
-   "sc": "1-0",
-   "m": "Spakenburg v Hardenberg",
-   "void": 1
-  },
   "GhwR6olR@0-1": {
    "ok": null,
    "ts": 1796480920.9749947,
