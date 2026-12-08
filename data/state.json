@@ -1,29 +1,5 @@
 {
  "alerts": {
-  "rmPJGNc5@1-0": {
-   "ok": null,
-   "ts": 1796481253.208519,
-   "main": 1,
-   "sc": "1-0",
-   "m": "Valenciennes v Villefranche",
-   "void": 1
-  },
-  "lG2XlSu2@0-0": {
-   "ok": false,
-   "ts": 1796481256.234662,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Inter Kashi v Mohun Bagan",
-   "void": 1
-  },
-  "K08iwDBc@0-0": {
-   "ok": false,
-   "ts": 1796481269.0862086,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Faetano v Tre Penne",
-   "void": 1
-  },
   "Cx8V5qY9@0-0:A": {
    "ok": false,
    "ts": 1796482245.4273653,
