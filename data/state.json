@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "nF4mfNi2@0-0:B": {
-   "ok": false,
-   "ts": 1796495490.0646136,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Santa Clara v FC Porto",
-   "void": 1
-  },
   "IVYXSRYFhu55′": {
    "hu": 1,
    "ts": 1796495852.0009863,
