@@ -1,12 +1,5 @@
 {
  "alerts": {
-  "4CWFnCFOhuHT": {
-   "hu": 1,
-   "ts": 1796502331.0835233,
-   "sc": "0-0",
-   "m": "Paris FC v Le Mans",
-   "void": 1
-  },
   "hnrCOtv8@1-1": {
    "ok": false,
    "ts": 1796502572.9328413,
