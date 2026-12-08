@@ -1,12 +1,5 @@
 {
  "alerts": {
-  "S0WspDPqhu25′": {
-   "hu": 1,
-   "ts": 1796473221.1788833,
-   "sc": "0-0",
-   "m": "Bangkok Utd v Pattani",
-   "void": 1
-  },
   "S0WspDPq@0-0": {
    "ok": false,
    "ts": 1796473583.6277897,
