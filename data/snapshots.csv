@@ -4920,15 +4920,15 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-08T18:27+00:00,Uodc7htJ,Nea Salamis v Karmiotissa,CYPRUS: Cyprus League,D,4,level/behind,66,0-0,home,1.55,1.55,8-4,1-0,,63,1-0,1,1
 2026-12-08T18:29+00:00,Uodc7htJ,Nea Salamis v Karmiotissa,CYPRUS: Cyprus League,D,4,level/behind,68,0-0,home,1.55,1.55,9-4,1-0,,64,1-0,1,1
 2026-12-08T18:31+00:00,Uodc7htJ,Nea Salamis v Karmiotissa,CYPRUS: Cyprus League,D,4,level/behind,70,0-0,home,1.55,1.55,9-4,1-0,,63,1-0,1,1
-2026-12-08T19:19+00:00,tpQIJEvB,Al Ittihad v Enppi,EGYPT: Premier League,E,6,level/behind,57,1-1,away,3.5,2.8,11-1,4-1,1.54-0.03,50,,,
+2026-12-08T19:19+00:00,tpQIJEvB,Al Ittihad v Enppi,EGYPT: Premier League,E,6,level/behind,57,1-1,away,3.5,2.8,11-1,4-1,1.54-0.03,50,2-2,0,0
 2026-12-08T19:19+00:00,4Eav24vI,Oxford Utd v Brentford U21,ENGLAND: EFL Trophy - Play Offs,A,7,level/behind,20,0-0,home,1.33,2.0,5-0,4-0,0.28-0,57,,,
-2026-12-08T19:21+00:00,tpQIJEvB,Al Ittihad v Enppi,EGYPT: Premier League,E,6,level/behind,59,1-1,away,3.5,2.8,12-1,4-1,1.75-0.03,52,,,
+2026-12-08T19:21+00:00,tpQIJEvB,Al Ittihad v Enppi,EGYPT: Premier League,E,6,level/behind,59,1-1,away,3.5,2.8,12-1,4-1,1.75-0.03,52,2-2,0,0
 2026-12-08T19:21+00:00,4Eav24vI,Oxford Utd v Brentford U21,ENGLAND: EFL Trophy - Play Offs,A,7,level/behind,22,0-0,home,1.33,2.0,5-0,4-0,0.35-0,56,,,
-2026-12-08T19:23+00:00,tpQIJEvB,Al Ittihad v Enppi,EGYPT: Premier League,E,6,level/behind,61,1-1,away,3.5,2.8,12-1,4-1,1.75-0.03,52,,,
+2026-12-08T19:23+00:00,tpQIJEvB,Al Ittihad v Enppi,EGYPT: Premier League,E,6,level/behind,61,1-1,away,3.5,2.8,12-1,4-1,1.75-0.03,52,2-2,0,0
 2026-12-08T19:23+00:00,4Eav24vI,Oxford Utd v Brentford U21,ENGLAND: EFL Trophy - Play Offs,B,6,level/behind,24,0-0,home,1.33,2.0,6-1,4-1,0.35-0.27,57,,,
-2026-12-08T19:25+00:00,tpQIJEvB,Al Ittihad v Enppi,EGYPT: Premier League,E,6,level/behind,63,1-1,away,3.5,2.8,12-1,4-1,1.75-0.03,52,,,
+2026-12-08T19:25+00:00,tpQIJEvB,Al Ittihad v Enppi,EGYPT: Premier League,E,6,level/behind,63,1-1,away,3.5,2.8,12-1,4-1,1.75-0.03,52,2-2,0,0
 2026-12-08T19:25+00:00,feMOsthA,Cambridge Utd v Exeter,ENGLAND: EFL Trophy - Play Offs,B,6,level/behind,26,0-0,home,1.7,1.33,7-0,4-0,0.21-0,67,,,
-2026-12-08T19:27+00:00,tpQIJEvB,Al Ittihad v Enppi,EGYPT: Premier League,E,6,level/behind,65,1-1,away,3.5,2.8,12-1,4-1,1.75-0.03,52,,,
+2026-12-08T19:27+00:00,tpQIJEvB,Al Ittihad v Enppi,EGYPT: Premier League,E,6,level/behind,65,1-1,away,3.5,2.8,12-1,4-1,1.75-0.03,52,2-2,0,0
 2026-12-08T19:27+00:00,feMOsthA,Cambridge Utd v Exeter,ENGLAND: EFL Trophy - Play Offs,B,6,level/behind,28,0-0,home,1.7,1.33,7-0,4-0,0.45-0,66,,,
 2026-12-08T19:29+00:00,feMOsthA,Cambridge Utd v Exeter,ENGLAND: EFL Trophy - Play Offs,B,6,level/behind,30,0-0,home,1.7,1.33,8-0,4-0,0.41-0,66,,,
 2026-12-08T19:31+00:00,feMOsthA,Cambridge Utd v Exeter,ENGLAND: EFL Trophy - Play Offs,B,6,level/behind,32,0-0,home,1.7,1.33,8-0,4-0,0.41-0,68,,,
@@ -4958,3 +4958,5 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-08T19:59+00:00,CrJGilGa,Fleetwood U21 v Wolves U21,ENGLAND: Premier League Cup,D,4,level/behind,HT,1-1,away,1.62,1.55,6-1,2-1,,46,,,
 2026-12-08T20:01+00:00,feMOsthA,Cambridge Utd v Exeter,ENGLAND: EFL Trophy - Play Offs,B,6,level/behind,HT,0-0,home,1.7,1.33,9-2,4-0,0.49-0.07,68,,,
 2026-12-08T20:01+00:00,CrJGilGa,Fleetwood U21 v Wolves U21,ENGLAND: Premier League Cup,D,4,level/behind,HT,1-1,away,1.62,1.55,6-1,2-1,,46,,,
+2026-12-08T20:03+00:00,feMOsthA,Cambridge Utd v Exeter,ENGLAND: EFL Trophy - Play Offs,B,6,level/behind,HT,0-0,home,1.7,1.33,9-2,4-0,0.49-0.07,68,,,
+2026-12-08T20:03+00:00,CrJGilGa,Fleetwood U21 v Wolves U21,ENGLAND: Premier League Cup,D,4,level/behind,HT,1-1,away,1.62,1.55,6-1,2-1,,47,,,
