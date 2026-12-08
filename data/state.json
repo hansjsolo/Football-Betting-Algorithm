@@ -1,21 +1,5 @@
 {
  "alerts": {
-  "WdJS2TMr@0-0:A": {
-   "ok": true,
-   "ts": 1796501968.6592858,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Universitario de Vinto v Oriente Petrolero",
-   "void": 1
-  },
-  "4CWFnCFO@0-0": {
-   "ok": true,
-   "ts": 1796501970.8074963,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Paris FC v Le Mans",
-   "void": 1
-  },
   "4CWFnCFOhuHT": {
    "hu": 1,
    "ts": 1796502331.0835233,
@@ -1119,7 +1103,8 @@
    "ts": 1796761108.825126,
    "main": 1,
    "sc": "0-0",
-   "m": "Cambridge Utd v Exeter"
+   "m": "Cambridge Utd v Exeter",
+   "void": 1
   }
  },
  "digest_day": "2026-12-08"
