@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "nyYrTukT@1-2": {
-   "ok": null,
-   "ts": 1796500527.7810113,
-   "main": 1,
-   "sc": "1-2",
-   "m": "Royal Union SG 2 v Flenu",
-   "void": 1
-  },
   "WdJS2TMr@0-0": {
    "ok": true,
    "ts": 1796500769.109029,
