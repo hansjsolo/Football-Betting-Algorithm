@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "nTJcDPNp@0-0": {
-   "ok": true,
-   "ts": 1796498128.7297616,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Kfar Saba 1928 v M. Ironi Kiryat Malachi",
-   "void": 1
-  },
   "nTJcDPNp@0-0:B": {
    "ok": true,
    "ts": 1796498368.7494485,
