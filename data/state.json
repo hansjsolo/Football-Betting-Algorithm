@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "8YIQ5cyB@0-0": {
-   "ok": false,
-   "ts": 1796489827.0322356,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Rayon Sport v Etincelles",
-   "void": 1
-  },
   "G8RihGom@0-1:B": {
    "ok": null,
    "ts": 1796492249.245205,
