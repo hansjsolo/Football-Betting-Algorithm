@@ -1,12 +1,5 @@
 {
  "alerts": {
-  "Qg1JI3Hdhu25′": {
-   "hu": 1,
-   "ts": 1796484133.755553,
-   "sc": "0-0",
-   "m": "Bournemouth v Hull",
-   "void": 1
-  },
   "Qg1JI3Hd@0-0": {
    "ok": false,
    "ts": 1796484263.4624932,
