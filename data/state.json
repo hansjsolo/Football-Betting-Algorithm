@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "Yoa14pVN@1-0": {
-   "ok": null,
-   "ts": 1796489210.0337124,
-   "main": 1,
-   "sc": "1-0",
-   "m": "Willem II v Feyenoord",
-   "void": 1
-  },
   "KOvtCqQ7@5-0": {
    "ok": null,
    "ts": 1796489445.152448,
