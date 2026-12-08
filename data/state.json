@@ -1,20 +1,5 @@
 {
  "alerts": {
-  "Qg1JI3Hd@0-0": {
-   "ok": false,
-   "ts": 1796484263.4624932,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Bournemouth v Hull",
-   "void": 1
-  },
-  "KQN1SfQhhu25′": {
-   "hu": 1,
-   "ts": 1796484279.1358454,
-   "sc": "0-0",
-   "m": "Horsham FC v Weston-super-Mare",
-   "void": 1
-  },
   "0xTZUJgt@0-0": {
    "ok": false,
    "ts": 1796484331.8577597,
