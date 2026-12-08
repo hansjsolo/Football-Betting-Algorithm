@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "O6hCtF8C@0-0": {
-   "ok": false,
-   "ts": 1796469864.0822976,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Naxara v Calamocha",
-   "void": 1
-  },
   "dbm8v5Il@0-0:B": {
    "ok": true,
    "ts": 1796470213.4190643,
