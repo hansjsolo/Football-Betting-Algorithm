@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "tCIH0bln@0-0": {
-   "ok": true,
-   "ts": 1796477313.2129436,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Petrovac v Buducnost",
-   "void": 1
-  },
   "0EOa4uLM@1-1": {
    "ok": false,
    "ts": 1796477410.7860055,
