@@ -1,21 +1,5 @@
 {
  "alerts": {
-  "hlLi61jA@0-1": {
-   "ok": null,
-   "ts": 1796477529.028706,
-   "main": 1,
-   "sc": "0-1",
-   "m": "ASM Oran v Arba",
-   "void": 1
-  },
-  "hxZnJoFa@0-0": {
-   "ok": false,
-   "ts": 1796477531.5543807,
-   "main": 1,
-   "sc": "0-0",
-   "m": "CSKA 1948 Sofia v Lok. Sofia",
-   "void": 1
-  },
   "KAZ0EEVphuHT": {
    "hu": 1,
    "ts": 1796478139.2104056,
