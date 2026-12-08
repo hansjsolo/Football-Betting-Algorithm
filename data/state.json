@@ -1,12 +1,5 @@
 {
  "alerts": {
-  "hnrCOtv8huHT": {
-   "hu": 1,
-   "ts": 1796503410.811149,
-   "sc": "1-1",
-   "m": "USA W v Mexico W",
-   "void": 1
-  },
   "QPusO49t@0-1:A": {
    "ok": null,
    "ts": 1796503891.0153844,
@@ -1081,7 +1074,8 @@
    "tier": "A",
    "ts": 1796762550.3739176,
    "sc": "1-2",
-   "m": "Bayern Munich v Slavia Prague"
+   "m": "Bayern Munich v Slavia Prague",
+   "void": 1
   }
  },
  "digest_day": "2026-12-08"
