@@ -1,29 +1,5 @@
 {
  "alerts": {
-  "fTu3QFz3@0-3": {
-   "ok": null,
-   "ts": 1796487714.7120986,
-   "main": 1,
-   "sc": "0-3",
-   "m": "Aston Villa v Crystal Palace",
-   "void": 1
-  },
-  "ruou701t@0-0": {
-   "ok": false,
-   "ts": 1796487723.2044687,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Hereford v Hebburn Town",
-   "void": 1
-  },
-  "vT75yt6j@0-0:B": {
-   "ok": true,
-   "ts": 1796487770.1766565,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Elgin City v Annan",
-   "void": 1
-  },
   "A7J6heRj@1-1:A": {
    "ok": false,
    "ts": 1796487894.5958333,
