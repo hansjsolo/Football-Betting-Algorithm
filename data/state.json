@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "tjus3TQb@1-1": {
-   "ok": true,
-   "ts": 1796471289.016084,
-   "main": 1,
-   "sc": "1-1",
-   "m": "Vihren v Hebar",
-   "void": 1
-  },
   "S0WspDPqhu25′": {
    "hu": 1,
    "ts": 1796473221.1788833,
@@ -1967,6 +1959,14 @@
    "sc": "1-0",
    "m": "Jong PSV v De Graafschap",
    "void": 1
+  },
+  "WEO7bjUi@1-0": {
+   "ok": null,
+   "tier": "B",
+   "ts": 1796730511.7369096,
+   "main": 1,
+   "sc": "1-0",
+   "m": "Villarreal U19 v Sabah FC U19"
   }
  },
  "digest_day": "2026-12-08"
