@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "zwSFbTIU@1-1": {
-   "ok": true,
-   "ts": 1796478495.6903458,
-   "main": 1,
-   "sc": "1-1",
-   "m": "Watford v Millwall",
-   "void": 1
-  },
   "hS9C7LMc@6-0": {
    "ok": null,
    "ts": 1796478765.350454,
