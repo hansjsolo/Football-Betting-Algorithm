@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "KQN1SfQh@1-1": {
-   "ok": true,
-   "ts": 1796487445.7722485,
-   "main": 1,
-   "sc": "1-1",
-   "m": "Horsham FC v Weston-super-Mare",
-   "void": 1
-  },
   "dlppADAO@1-1": {
    "ok": false,
    "ts": 1796487600.559787,
