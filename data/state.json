@@ -1,44 +1,5 @@
 {
  "alerts": {
-  "Qg1JI3Hd@0-1": {
-   "ok": null,
-   "ts": 1796487104.6270616,
-   "main": 1,
-   "sc": "0-1",
-   "m": "Bournemouth v Hull",
-   "void": 1
-  },
-  "Yo9FjuHa@0-0": {
-   "ok": true,
-   "ts": 1796487111.6372857,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Chester v Oxford City",
-   "void": 1
-  },
-  "KQN1SfQhhu55′": {
-   "hu": 1,
-   "ts": 1796487117.1731708,
-   "sc": "1-1",
-   "m": "Horsham FC v Weston-super-Mare",
-   "void": 1
-  },
-  "xOBJdCRF@1-1": {
-   "ok": true,
-   "ts": 1796487142.3084106,
-   "main": 1,
-   "sc": "1-1",
-   "m": "Carrick Rangers v Ballymena",
-   "void": 1
-  },
-  "vT75yt6j@0-0": {
-   "ok": false,
-   "ts": 1796487157.2130783,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Elgin City v Annan",
-   "void": 1
-  },
   "rqPxG3pS@0-0": {
    "ok": true,
    "ts": 1796487280.6234415,
