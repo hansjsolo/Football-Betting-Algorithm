@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "GGcu6SOa@0-0": {
-   "ok": false,
-   "ts": 1796448545.13721,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Anyang v Gwangju FC",
-   "void": 1
-  },
   "AkXRryL7@0-0": {
    "ok": false,
    "ts": 1796448663.3425007,
