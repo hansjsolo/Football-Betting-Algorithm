@@ -1,19 +1,5 @@
 {
  "alerts": {
-  "pdGAFdtHhu25′": {
-   "hu": 1,
-   "ts": 1796467861.1796448,
-   "sc": "0-0",
-   "m": "Dinamo Tbilisi v Samgurali",
-   "void": 1
-  },
-  "jerrclQkhu25′": {
-   "hu": 1,
-   "ts": 1796467861.5527978,
-   "sc": "0-0",
-   "m": "Iberia 1999 v Rustavi",
-   "void": 1
-  },
   "pdGAFdtH@0-0": {
    "ok": false,
    "ts": 1796468101.1112595,
