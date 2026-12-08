@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "Cx8V5qY9@0-0:A": {
-   "ok": false,
-   "ts": 1796482245.4273653,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Sambenedettese v Ravenna",
-   "void": 1
-  },
   "tAsatl45hu25′": {
    "hu": 1,
    "ts": 1796482449.7774148,
@@ -1680,7 +1672,8 @@
    "ts": 1796741348.821292,
    "main": 1,
    "sc": "2-0",
-   "m": "Manchester Utd U19 v RB Leipzig U19"
+   "m": "Manchester Utd U19 v RB Leipzig U19",
+   "void": 1
   }
  },
  "digest_day": "2026-12-08"
