@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "EoO1g2TO@0-1": {
-   "ok": null,
-   "ts": 1796469735.8481083,
-   "main": 1,
-   "sc": "0-1",
-   "m": "Gia Lai v Truong Tuoi Dong Nai",
-   "void": 1
-  },
   "O6hCtF8C@0-0": {
    "ok": false,
    "ts": 1796469864.0822976,
