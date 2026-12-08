@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "Y5HhwMO6@1-0": {
-   "ok": null,
-   "ts": 1796495008.3760345,
-   "main": 1,
-   "sc": "1-0",
-   "m": "England W v Ukraine W",
-   "void": 1
-  },
   "0ScX09Li@0-0": {
    "ok": true,
    "ts": 1796495245.941856,
