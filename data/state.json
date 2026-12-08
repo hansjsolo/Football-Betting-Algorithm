@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "lG2XlSu2@1-1": {
-   "ok": false,
-   "ts": 1796483922.5907109,
-   "main": 1,
-   "sc": "1-1",
-   "m": "Inter Kashi v Mohun Bagan",
-   "void": 1
-  },
   "0xTZUJgthu25′": {
    "hu": 1,
    "ts": 1796484050.834246,
