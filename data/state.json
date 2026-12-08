@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "K08iwDBc@1-0": {
-   "ok": null,
-   "ts": 1796483665.2057893,
-   "main": 1,
-   "sc": "1-0",
-   "m": "Faetano v Tre Penne",
-   "void": 1
-  },
   "EJ5UI6dJ@2-2": {
    "ok": true,
    "ts": 1796483794.2497344,
