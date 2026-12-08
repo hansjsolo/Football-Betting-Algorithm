@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "tAsatl45@0-0": {
-   "ok": true,
-   "ts": 1796482572.4525554,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Wacker Innsbruck v Hertha Wels",
-   "void": 1
-  },
   "K08iwDBchu55′": {
    "hu": 1,
    "ts": 1796483304.2475984,
