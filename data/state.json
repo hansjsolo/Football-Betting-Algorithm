@@ -1,21 +1,5 @@
 {
  "alerts": {
-  "824d3gmF@1-1": {
-   "ok": false,
-   "ts": 1796488038.9313564,
-   "main": 1,
-   "sc": "1-1",
-   "m": "Aduana v Dreams",
-   "void": 1
-  },
-  "zi378ACs@0-0": {
-   "ok": false,
-   "ts": 1796488072.624639,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Basaksehir v Fenerbahce",
-   "void": 1
-  },
   "KIk13zEchu55′": {
    "hu": 1,
    "ts": 1796488614.5272176,
