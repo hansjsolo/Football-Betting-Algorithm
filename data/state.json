@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "AkXRryL7@0-0": {
-   "ok": false,
-   "ts": 1796448663.3425007,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Gifu v Reilac Shiga",
-   "void": 1
-  },
   "W64e2pOO@0-0": {
    "ok": false,
    "ts": 1796448905.5897346,
