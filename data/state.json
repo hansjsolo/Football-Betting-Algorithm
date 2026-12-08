@@ -1,20 +1,5 @@
 {
  "alerts": {
-  "rmPJGNc5@0-0": {
-   "ok": false,
-   "ts": 1796479816.2513008,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Valenciennes v Villefranche",
-   "void": 1
-  },
-  "IccJd6aEhu55′": {
-   "hu": 1,
-   "ts": 1796479833.826704,
-   "sc": "1-2",
-   "m": "Selangor v DPMM",
-   "void": 1
-  },
   "QySQzNNthu55′": {
    "hu": 1,
    "ts": 1796479842.1454558,
