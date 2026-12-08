@@ -1,20 +1,5 @@
 {
  "alerts": {
-  "S4EvLSTIhuHT": {
-   "hu": 1,
-   "ts": 1796485329.321517,
-   "sc": "2-0",
-   "m": "Lusitano GC v Caldas",
-   "void": 1
-  },
-  "zsIi1gDd@1-1": {
-   "ok": false,
-   "ts": 1796485345.7239447,
-   "main": 1,
-   "sc": "1-1",
-   "m": "Michalovce v Slovan Bratislava",
-   "void": 1
-  },
   "S4EvLSTI@2-0": {
    "ok": null,
    "ts": 1796485933.5938747,
