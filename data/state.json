@@ -1,28 +1,5 @@
 {
  "alerts": {
-  "8jUTUVWi@0-0": {
-   "ok": true,
-   "ts": 1796484598.4570544,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Grimsby v Oldham",
-   "void": 1
-  },
-  "boC5L9kfhu55′": {
-   "hu": 1,
-   "ts": 1796484606.940083,
-   "sc": "0-0",
-   "m": "Al Shabab v Al Kuwait",
-   "void": 1
-  },
-  "fsg667nL@0-0": {
-   "ok": true,
-   "ts": 1796484609.1422296,
-   "main": 1,
-   "sc": "0-0",
-   "m": "AFC v Quick Boys",
-   "void": 1
-  },
   "Y9mJJfpQ@0-0": {
    "ok": true,
    "ts": 1796484787.4447105,
