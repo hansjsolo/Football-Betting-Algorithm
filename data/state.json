@@ -1,21 +1,5 @@
 {
  "alerts": {
-  "fNpJ4lF5@0-1": {
-   "ok": null,
-   "ts": 1796480290.5492582,
-   "main": 1,
-   "sc": "0-1",
-   "m": "CR Beni Thour v Paradou",
-   "void": 1
-  },
-  "0EOa4uLM@1-1:B": {
-   "ok": false,
-   "ts": 1796480291.2089872,
-   "main": 1,
-   "sc": "1-1",
-   "m": "RC Kouba v Mostaganem",
-   "void": 1
-  },
   "pOHq8NLchu55′": {
    "hu": 1,
    "ts": 1796480409.8897145,
