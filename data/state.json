@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "0ScX09Li@0-0": {
-   "ok": true,
-   "ts": 1796495245.941856,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Serrano FC v Niteroiense",
-   "void": 1
-  },
   "0ScX09Li@0-0:B": {
    "ok": true,
    "ts": 1796495366.35442,
