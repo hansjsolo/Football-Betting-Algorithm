@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "6k8EzN3n@0-3": {
-   "ok": null,
-   "ts": 1796493343.8357632,
-   "main": 1,
-   "sc": "0-3",
-   "m": "Papua New Guinea W v Ghana W",
-   "void": 1
-  },
   "Y5HhwMO6huHT": {
    "hu": 1,
    "ts": 1796494287.9638207,
