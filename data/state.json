@@ -1,12 +1,5 @@
 {
  "alerts": {
-  "2ggT2vfphu55′": {
-   "hu": 1,
-   "ts": 1796474418.6316533,
-   "sc": "0-0",
-   "m": "Mahasarakham v Police Tero",
-   "void": 1
-  },
   "2ggT2vfp@0-0": {
    "ok": false,
    "ts": 1796474659.6548836,
