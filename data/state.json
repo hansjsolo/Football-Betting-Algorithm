@@ -1,21 +1,5 @@
 {
  "alerts": {
-  "0xTZUJgt@0-0": {
-   "ok": false,
-   "ts": 1796484331.8577597,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Celtic v St Johnstone",
-   "void": 1
-  },
-  "KQN1SfQh@0-0": {
-   "ok": true,
-   "ts": 1796484418.9804702,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Horsham FC v Weston-super-Mare",
-   "void": 1
-  },
   "8jUTUVWi@0-0": {
    "ok": true,
    "ts": 1796484598.4570544,
