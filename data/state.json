@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "CSzQku2M@0-0": {
-   "ok": true,
-   "ts": 1796481055.7351837,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Hibernians v Hamrun",
-   "void": 1
-  },
   "rmPJGNc5@1-0": {
    "ok": null,
    "ts": 1796481253.208519,
