@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "WdJS2TMr@0-0": {
-   "ok": true,
-   "ts": 1796500769.109029,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Universitario de Vinto v Oriente Petrolero",
-   "void": 1
-  },
   "QPusO49t@0-1": {
    "ok": null,
    "ts": 1796501852.0963922,
