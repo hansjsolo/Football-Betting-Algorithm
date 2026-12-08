@@ -1,20 +1,5 @@
 {
  "alerts": {
-  "AyARfjdS@0-0": {
-   "ok": false,
-   "ts": 1796487351.6576197,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Cliftonville v Bangor FC",
-   "void": 1
-  },
-  "A7J6heRjhu55′": {
-   "hu": 1,
-   "ts": 1796487355.1506617,
-   "sc": "1-1",
-   "m": "Aalesund v Bodo/Glimt",
-   "void": 1
-  },
   "KQN1SfQh@1-1": {
    "ok": true,
    "ts": 1796487445.7722485,
