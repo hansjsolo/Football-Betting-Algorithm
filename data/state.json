@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "KIk13zEc@0-0": {
-   "ok": true,
-   "ts": 1796486196.9321141,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Teruel v Torremolinos",
-   "void": 1
-  },
   "vFEJCGl2@0-0": {
    "ok": false,
    "ts": 1796486298.77346,
