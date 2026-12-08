@@ -1,21 +1,5 @@
 {
  "alerts": {
-  "KOvtCqQ7@5-0": {
-   "ok": null,
-   "ts": 1796489445.152448,
-   "main": 1,
-   "sc": "5-0",
-   "m": "Norway W v Wales W",
-   "void": 1
-  },
-  "2BS1bdfd@2-0": {
-   "ok": null,
-   "ts": 1796489457.1891158,
-   "main": 1,
-   "sc": "2-0",
-   "m": "Mamelodi Sundowns v Polokwane",
-   "void": 1
-  },
   "8YIQ5cyB@0-0": {
    "ok": false,
    "ts": 1796489827.0322356,
