@@ -1,36 +1,5 @@
 {
  "alerts": {
-  "6wQPrVLM@0-0:B": {
-   "ok": false,
-   "ts": 1796564546.6598036,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Oriku v Besa Kavaje",
-   "void": 1
-  },
-  "pMMmmZEG@1-0": {
-   "ok": null,
-   "ts": 1796564547.968613,
-   "main": 1,
-   "sc": "1-0",
-   "m": "Union Rochefortoise v KV Mechelen",
-   "void": 1
-  },
-  "llEGgTJG@1-0": {
-   "ok": null,
-   "ts": 1796564549.7353978,
-   "main": 1,
-   "sc": "1-0",
-   "m": "St. George v Halaba Ketema",
-   "void": 1
-  },
-  "UsK6uh8shuHT": {
-   "hu": 1,
-   "ts": 1796564553.8225799,
-   "sc": "2-0",
-   "m": "Panserraikos v PAOK B",
-   "void": 1
-  },
   "pMMmmZEG@1-0:B": {
    "ok": null,
    "ts": 1796564909.1090894,
