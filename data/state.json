@@ -1,12 +1,5 @@
 {
  "alerts": {
-  "x22xOi6khuHT": {
-   "hu": 1,
-   "ts": 1796564429.2301257,
-   "sc": "0-0",
-   "m": "Vejle v Hobro",
-   "void": 1
-  },
   "6wQPrVLM@0-0:B": {
    "ok": false,
    "ts": 1796564546.6598036,
