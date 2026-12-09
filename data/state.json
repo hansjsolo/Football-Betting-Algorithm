@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "SYZFUHq2@0-0": {
-   "ok": true,
-   "ts": 1796573884.1254632,
-   "main": 1,
-   "sc": "0-0",
-   "m": "GD Alcochetense v Real SC",
-   "void": 1
-  },
   "CUBCy17Chu25′": {
    "hu": 1,
    "ts": 1796574012.0693982,
