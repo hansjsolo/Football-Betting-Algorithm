@@ -1,27 +1,5 @@
 {
  "alerts": {
-  "fJQVwT5D@0-1": {
-   "ok": null,
-   "ts": 1796573629.215589,
-   "main": 1,
-   "sc": "0-1",
-   "m": "KF Tirana v Partizani",
-   "void": 1
-  },
-  "d861apnshu55′": {
-   "hu": 1,
-   "ts": 1796573632.2098682,
-   "sc": "0-0",
-   "m": "Heart of Lions v Vision",
-   "void": 1
-  },
-  "2DL1l25mhu55′": {
-   "hu": 1,
-   "ts": 1796573637.8945947,
-   "sc": "0-0",
-   "m": "Bendel v Enyimba",
-   "void": 1
-  },
   "SYZFUHq2hu55′": {
    "hu": 1,
    "ts": 1796573643.8977616,
