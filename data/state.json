@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "CUBCy17C@0-0": {
-   "ok": false,
-   "ts": 1796574250.596762,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Kara (Tog) v Al Ahly (Egy)",
-   "void": 1
-  },
   "CUBCy17ChuHT": {
    "hu": 1,
    "tier": "A",
