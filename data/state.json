@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "KCvizD8k@0-0:B": {
-   "ok": false,
-   "ts": 1796570321.1087623,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Ruch Chorzow v Puszcza",
-   "void": 1
-  },
   "4Y99cOGg@0-1": {
    "ok": null,
    "ts": 1796570675.498346,
