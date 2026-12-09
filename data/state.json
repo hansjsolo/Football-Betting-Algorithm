@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "O853ylEa@0-0": {
-   "ok": false,
-   "ts": 1796556511.7067895,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Os Belenenses v Louletano",
-   "void": 1
-  },
   "GzjwLwGS@0-0": {
    "ok": true,
    "ts": 1796556765.8343103,
