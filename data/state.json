@@ -1,12 +1,5 @@
 {
  "alerts": {
-  "rs06eknghu25′": {
-   "hu": 1,
-   "ts": 1796565288.8179708,
-   "sc": "0-0",
-   "m": "Ajax v Utrecht",
-   "void": 1
-  },
   "rs06ekng@0-0": {
    "ok": false,
    "ts": 1796565411.4728768,
