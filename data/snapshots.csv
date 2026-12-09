@@ -5248,18 +5248,18 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-09T16:51+00:00,trFniLH0,Shab Hadramaut (Yem) v Neom SC (Sau),ASIA: Gulf Club Champions League,B,5,level/behind,66,0-0,away,1.06,1.1,5-0,2-0,,60,0-1,1,1
 2026-12-09T16:53+00:00,trFniLH0,Shab Hadramaut (Yem) v Neom SC (Sau),ASIA: Gulf Club Champions League,B,5,level/behind,68,0-0,away,1.06,1.1,5-0,2-0,,60,0-1,1,1
 2026-12-09T16:55+00:00,trFniLH0,Shab Hadramaut (Yem) v Neom SC (Sau),ASIA: Gulf Club Champions League,B,5,level/behind,70,0-0,away,1.06,1.1,5-0,2-0,,61,0-1,1,1
-2026-12-09T19:01+00:00,WApS0Kyh,Koge W v FC Copenhagen W,DENMARK: A-Liga Women,B,5,BATTERING,HT,1-0,home,1.06,1.05,10-0,5-0,,59,,,
-2026-12-09T19:03+00:00,WApS0Kyh,Koge W v FC Copenhagen W,DENMARK: A-Liga Women,B,5,BATTERING,HT,1-0,home,1.06,1.05,10-0,5-0,,59,,,
-2026-12-09T19:05+00:00,WApS0Kyh,Koge W v FC Copenhagen W,DENMARK: A-Liga Women,B,5,BATTERING,48,1-0,home,1.06,1.05,10-0,5-0,,59,,,
-2026-12-09T19:07+00:00,WApS0Kyh,Koge W v FC Copenhagen W,DENMARK: A-Liga Women,B,5,BATTERING,50,1-0,home,1.06,1.05,10-0,5-0,,58,,,
-2026-12-09T19:09+00:00,WApS0Kyh,Koge W v FC Copenhagen W,DENMARK: A-Liga Women,B,5,BATTERING,52,1-0,home,1.06,1.05,10-0,5-0,,57,,,
-2026-12-09T19:11+00:00,WApS0Kyh,Koge W v FC Copenhagen W,DENMARK: A-Liga Women,B,5,BATTERING,54,1-0,home,1.06,1.05,11-1,6-0,,57,,,
-2026-12-09T19:13+00:00,WApS0Kyh,Koge W v FC Copenhagen W,DENMARK: A-Liga Women,B,5,BATTERING,56,1-0,home,1.06,1.05,12-1,7-0,,56,,,
-2026-12-09T19:15+00:00,WApS0Kyh,Koge W v FC Copenhagen W,DENMARK: A-Liga Women,B,5,BATTERING,58,1-0,home,1.06,1.05,12-1,7-0,,55,,,
-2026-12-09T19:17+00:00,WApS0Kyh,Koge W v FC Copenhagen W,DENMARK: A-Liga Women,B,5,BATTERING,60,1-0,home,1.06,1.05,12-1,7-0,,53,,,
-2026-12-09T19:19+00:00,WApS0Kyh,Koge W v FC Copenhagen W,DENMARK: A-Liga Women,B,5,BATTERING,62,1-0,home,1.06,1.05,12-2,7-0,,53,,,
-2026-12-09T19:21+00:00,WApS0Kyh,Koge W v FC Copenhagen W,DENMARK: A-Liga Women,B,5,BATTERING,64,1-0,home,1.06,1.05,13-2,8-0,,52,,,
-2026-12-09T19:23+00:00,WApS0Kyh,Koge W v FC Copenhagen W,DENMARK: A-Liga Women,B,5,BATTERING,66,1-0,home,1.06,1.05,13-2,8-0,,52,,,
-2026-12-09T19:25+00:00,WApS0Kyh,Koge W v FC Copenhagen W,DENMARK: A-Liga Women,B,5,BATTERING,68,1-0,home,1.06,1.05,13-2,8-0,,52,,,
-2026-12-09T19:27+00:00,WApS0Kyh,Koge W v FC Copenhagen W,DENMARK: A-Liga Women,B,5,BATTERING,70,1-0,home,1.06,1.05,14-2,8-0,,53,,,
+2026-12-09T19:01+00:00,WApS0Kyh,Koge W v FC Copenhagen W,DENMARK: A-Liga Women,B,5,BATTERING,HT,1-0,home,1.06,1.05,10-0,5-0,,59,2-0,1,1
+2026-12-09T19:03+00:00,WApS0Kyh,Koge W v FC Copenhagen W,DENMARK: A-Liga Women,B,5,BATTERING,HT,1-0,home,1.06,1.05,10-0,5-0,,59,2-0,1,1
+2026-12-09T19:05+00:00,WApS0Kyh,Koge W v FC Copenhagen W,DENMARK: A-Liga Women,B,5,BATTERING,48,1-0,home,1.06,1.05,10-0,5-0,,59,2-0,1,1
+2026-12-09T19:07+00:00,WApS0Kyh,Koge W v FC Copenhagen W,DENMARK: A-Liga Women,B,5,BATTERING,50,1-0,home,1.06,1.05,10-0,5-0,,58,2-0,1,1
+2026-12-09T19:09+00:00,WApS0Kyh,Koge W v FC Copenhagen W,DENMARK: A-Liga Women,B,5,BATTERING,52,1-0,home,1.06,1.05,10-0,5-0,,57,2-0,1,1
+2026-12-09T19:11+00:00,WApS0Kyh,Koge W v FC Copenhagen W,DENMARK: A-Liga Women,B,5,BATTERING,54,1-0,home,1.06,1.05,11-1,6-0,,57,2-0,1,1
+2026-12-09T19:13+00:00,WApS0Kyh,Koge W v FC Copenhagen W,DENMARK: A-Liga Women,B,5,BATTERING,56,1-0,home,1.06,1.05,12-1,7-0,,56,2-0,1,1
+2026-12-09T19:15+00:00,WApS0Kyh,Koge W v FC Copenhagen W,DENMARK: A-Liga Women,B,5,BATTERING,58,1-0,home,1.06,1.05,12-1,7-0,,55,2-0,1,1
+2026-12-09T19:17+00:00,WApS0Kyh,Koge W v FC Copenhagen W,DENMARK: A-Liga Women,B,5,BATTERING,60,1-0,home,1.06,1.05,12-1,7-0,,53,2-0,1,1
+2026-12-09T19:19+00:00,WApS0Kyh,Koge W v FC Copenhagen W,DENMARK: A-Liga Women,B,5,BATTERING,62,1-0,home,1.06,1.05,12-2,7-0,,53,2-0,1,1
+2026-12-09T19:21+00:00,WApS0Kyh,Koge W v FC Copenhagen W,DENMARK: A-Liga Women,B,5,BATTERING,64,1-0,home,1.06,1.05,13-2,8-0,,52,2-0,1,1
+2026-12-09T19:23+00:00,WApS0Kyh,Koge W v FC Copenhagen W,DENMARK: A-Liga Women,B,5,BATTERING,66,1-0,home,1.06,1.05,13-2,8-0,,52,2-0,1,1
+2026-12-09T19:25+00:00,WApS0Kyh,Koge W v FC Copenhagen W,DENMARK: A-Liga Women,B,5,BATTERING,68,1-0,home,1.06,1.05,13-2,8-0,,52,2-0,1,1
+2026-12-09T19:27+00:00,WApS0Kyh,Koge W v FC Copenhagen W,DENMARK: A-Liga Women,B,5,BATTERING,70,1-0,home,1.06,1.05,14-2,8-0,,53,2-0,1,1
 2026-12-09T19:39+00:00,Op39VqtP,Palermo v Cremonese,ITALY: Serie B,D,3,level/behind,39,1-1,home,1.75,1.66,9-5,3-3,0.51-0.24,56,,,
