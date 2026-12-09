@@ -1,28 +1,5 @@
 {
  "alerts": {
-  "pCVvL7pmhu55′": {
-   "hu": 1,
-   "ts": 1796567670.3291783,
-   "sc": "0-0",
-   "m": "Lok. Plovdiv v Levski Sofia",
-   "void": 1
-  },
-  "E1fq5diM@0-0": {
-   "ok": true,
-   "ts": 1796567670.9144933,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Varazdin v Gorica",
-   "void": 1
-  },
-  "rs06ekng@2-0": {
-   "ok": null,
-   "ts": 1796567694.4090474,
-   "main": 1,
-   "sc": "2-0",
-   "m": "Ajax v Utrecht",
-   "void": 1
-  },
   "KnunWQighu55′": {
    "hu": 1,
    "ts": 1796568059.763866,
