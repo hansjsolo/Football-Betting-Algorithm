@@ -1,21 +1,5 @@
 {
  "alerts": {
-  "OtZNlCNr@0-1": {
-   "ok": null,
-   "ts": 1796559391.8749688,
-   "main": 1,
-   "sc": "0-1",
-   "m": "Polonia Warszawa v Podbeskidzie",
-   "void": 1
-  },
-  "OOBHn1Tp@0-0": {
-   "ok": true,
-   "ts": 1796559407.1771522,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Kaohsiung v Taichung",
-   "void": 1
-  },
   "O853ylEa@0-1": {
    "ok": null,
    "ts": 1796559637.9752567,
@@ -891,7 +875,8 @@
    "ts": 1796818537.9657364,
    "main": 1,
    "sc": "1-0",
-   "m": "Siarka Tarnobrzeg v S. Rzeszow"
+   "m": "Siarka Tarnobrzeg v S. Rzeszow",
+   "void": 1
   }
  },
  "digest_day": "2026-12-09"
