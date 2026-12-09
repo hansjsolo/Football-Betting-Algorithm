@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "lxrgMN8m@1-1": {
-   "ok": false,
-   "tier": "A",
-   "ts": 1796576437.726489,
-   "main": 1,
-   "sc": "1-1",
-   "m": "Bursaspor v Boluspor",
-   "void": 1
-  },
   "SCK0ECmehuHT": {
    "hu": 1,
    "tier": "A",
