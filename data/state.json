@@ -1,12 +1,5 @@
 {
  "alerts": {
-  "44680XY7hu25′": {
-   "hu": 1,
-   "ts": 1796541961.2146008,
-   "sc": "0-0",
-   "m": "Kashiwa Reysol v Avispa Fukuoka",
-   "void": 1
-  },
   "44680XY7@0-0": {
    "ok": false,
    "ts": 1796542081.0767522,
