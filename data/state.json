@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "ABrt0ajt@0-1": {
-   "ok": null,
-   "ts": 1796557475.7251165,
-   "main": 1,
-   "sc": "0-1",
-   "m": "UCAM Murcia v Poblense",
-   "void": 1
-  },
   "lxbgA8U7@3-0": {
    "ok": null,
    "ts": 1796557840.0778894,
