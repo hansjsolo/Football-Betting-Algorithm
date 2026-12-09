@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "OSTYk06k@0-0": {
-   "ok": false,
-   "ts": 1796520223.7007713,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Eastern Suburbs v Auckland FC 2",
-   "void": 1
-  },
   "tnHxAX5b@1-1": {
    "ok": true,
    "ts": 1796531624.090885,
