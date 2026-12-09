@@ -1,21 +1,5 @@
 {
  "alerts": {
-  "ATNAkYuo@1-0": {
-   "ok": null,
-   "ts": 1796566370.4447677,
-   "main": 1,
-   "sc": "1-0",
-   "m": "Mornar Bar v Decic",
-   "void": 1
-  },
-  "GbMY3y6N@0-0": {
-   "ok": true,
-   "ts": 1796566373.7333698,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Musanze v Mukura Victory Sports",
-   "void": 1
-  },
   "CYenLmdm@1-1": {
    "ok": false,
    "ts": 1796566619.0094314,
