@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "4Y99cOGg@1-1:B": {
-   "ok": false,
-   "ts": 1796573872.3739057,
-   "main": 1,
-   "sc": "1-1",
-   "m": "Medeama v Karela",
-   "void": 1
-  },
   "SYZFUHq2@0-0": {
    "ok": true,
    "ts": 1796573884.1254632,
