@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "vwk55675@0-0": {
-   "ok": false,
-   "ts": 1796560836.4417005,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Johor DT v Kuala Lumpur City",
-   "void": 1
-  },
   "vwk55675@0-0:B": {
    "ok": false,
    "ts": 1796561315.2949848,
