@@ -1,12 +1,5 @@
 {
  "alerts": {
-  "S6PlpiXhhu25′": {
-   "hu": 1,
-   "ts": 1796566988.8032684,
-   "sc": "0-0",
-   "m": "Vizela v SC Farense",
-   "void": 1
-  },
   "S6PlpiXh@0-0": {
    "ok": true,
    "ts": 1796567104.72418,
