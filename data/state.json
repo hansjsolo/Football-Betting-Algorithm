@@ -1,12 +1,5 @@
 {
  "alerts": {
-  "nFCVxBOOhu55′": {
-   "hu": 1,
-   "ts": 1796560599.5043979,
-   "sc": "2-2",
-   "m": "Geylang II v Tampines II",
-   "void": 1
-  },
   "vwk55675@0-0": {
    "ok": false,
    "ts": 1796560836.4417005,
