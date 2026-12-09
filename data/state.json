@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "UPhsBr3U@2-0": {
-   "ok": null,
-   "ts": 1796563849.6705492,
-   "main": 1,
-   "sc": "2-0",
-   "m": "Al Bataeh v Dubai City",
-   "void": 1
-  },
   "x22xOi6k@0-0:A": {
    "ok": false,
    "ts": 1796563950.1699972,
