@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "zTUmEb9bhuHT": {
-   "hu": 1,
-   "tier": "A",
-   "ts": 1796575469.098221,
-   "sc": "1-1",
-   "m": "Vojvodina v Novi Pazar",
-   "void": 1
-  },
   "zTUmEb9b@1-1:A": {
    "ok": false,
    "tier": "A",
