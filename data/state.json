@@ -1,21 +1,5 @@
 {
  "alerts": {
-  "UsK6uh8s@2-0": {
-   "ok": null,
-   "ts": 1796565155.2683384,
-   "main": 1,
-   "sc": "2-0",
-   "m": "Panserraikos v PAOK B",
-   "void": 1
-  },
-  "CYenLmdm@1-0": {
-   "ok": null,
-   "ts": 1796565175.9478397,
-   "main": 1,
-   "sc": "1-0",
-   "m": "Besiktas v Samsunspor",
-   "void": 1
-  },
   "rs06eknghu25′": {
    "hu": 1,
    "ts": 1796565288.8179708,
