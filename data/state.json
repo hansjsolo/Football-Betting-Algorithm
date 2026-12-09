@@ -1,20 +1,5 @@
 {
  "alerts": {
-  "x22xOi6k@0-0": {
-   "ok": false,
-   "ts": 1796563591.5209374,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Vejle v Hobro",
-   "void": 1
-  },
-  "lWfwWssmhu25′": {
-   "hu": 1,
-   "ts": 1796563602.661501,
-   "sc": "0-0",
-   "m": "Santa Lucia v Sirens",
-   "void": 1
-  },
   "lWfwWssm@0-0": {
    "ok": true,
    "ts": 1796563721.3093758,
