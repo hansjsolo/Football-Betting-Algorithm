@@ -964,6 +964,14 @@
    "sc": "0-1",
    "m": "America De Cali v Bucaramanga",
    "void": 1
+  },
+  "AedcyexI@1-1:C": {
+   "ok": false,
+   "tier": "C",
+   "ts": 1796814939.4452827,
+   "main": 1,
+   "sc": "1-1",
+   "m": "Yokohama FC v FC Tokyo"
   }
  },
  "digest_day": "2026-12-09"
