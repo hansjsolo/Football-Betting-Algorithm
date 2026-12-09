@@ -1,21 +1,5 @@
 {
  "alerts": {
-  "lWfwWssm@0-0": {
-   "ok": true,
-   "ts": 1796563721.3093758,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Santa Lucia v Sirens",
-   "void": 1
-  },
-  "ATNAkYuo@0-0": {
-   "ok": true,
-   "ts": 1796563722.211293,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Mornar Bar v Decic",
-   "void": 1
-  },
   "UPhsBr3U@2-0": {
    "ok": null,
    "ts": 1796563849.6705492,
