@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "tnHxAX5b@1-1": {
-   "ok": true,
-   "ts": 1796531624.090885,
-   "main": 1,
-   "sc": "1-1",
-   "m": "Omiya Ardija W v Inac Kobe Leonesa W",
-   "void": 1
-  },
   "EDMs7jnmhuHT": {
    "hu": 1,
    "ts": 1796536081.2944148,
