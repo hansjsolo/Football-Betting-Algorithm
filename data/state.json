@@ -1,36 +1,5 @@
 {
  "alerts": {
-  "pMMmmZEG@1-0:B": {
-   "ok": null,
-   "ts": 1796564909.1090894,
-   "main": 1,
-   "sc": "1-0",
-   "m": "Union Rochefortoise v KV Mechelen",
-   "void": 1
-  },
-  "pCVvL7pmhu25′": {
-   "hu": 1,
-   "ts": 1796564909.4493942,
-   "sc": "0-0",
-   "m": "Lok. Plovdiv v Levski Sofia",
-   "void": 1
-  },
-  "KnHhGYIr@0-0:A": {
-   "ok": false,
-   "ts": 1796564910.17723,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Nordsjaelland v Lyngby",
-   "void": 1
-  },
-  "llEGgTJG@1-1": {
-   "ok": true,
-   "ts": 1796564910.859859,
-   "main": 1,
-   "sc": "1-1",
-   "m": "St. George v Halaba Ketema",
-   "void": 1
-  },
   "pCVvL7pm@0-0": {
    "ok": false,
    "ts": 1796565030.014252,
