@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "MmigNXgn@3-0": {
-   "ok": null,
-   "ts": 1796569830.8405821,
-   "main": 1,
-   "sc": "3-0",
-   "m": "Plzen v Teplice",
-   "void": 1
-  },
   "KCvizD8k@0-0": {
    "ok": false,
    "ts": 1796569959.804682,
