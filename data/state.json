@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "pMMmmZEG@0-0": {
-   "ok": false,
-   "ts": 1796562028.8072622,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Union Rochefortoise v KV Mechelen",
-   "void": 1
-  },
   "pMMmmZEG@0-0:B": {
    "ok": false,
    "ts": 1796562148.279721,
