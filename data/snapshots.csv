@@ -5187,21 +5187,21 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-09T13:23+00:00,tQTdUvMG,Crvena zvezda U19 v Salzburg U19,EUROPE: UEFA Youth League - Winners Play Offs,E,4,level/behind,63,1-0,away,1.57,1.48,7-3,4-1,,56,1-2,2,1
 2026-12-09T13:25+00:00,vuSFdUb4,Arsenal U19 v Real Madrid U19,EUROPE: UEFA Youth League - League phase,D,4,level/behind,25,0-0,away,1.5,1.5,5-2,1-0,,58,2-2,0,0
 2026-12-09T13:27+00:00,vuSFdUb4,Arsenal U19 v Real Madrid U19,EUROPE: UEFA Youth League - League phase,D,4,level/behind,27,0-0,away,1.5,1.5,5-2,1-0,,57,2-2,0,0
-2026-12-09T13:51+00:00,hU2TRTa5,Esperance Tunis v Hamam-Sousse,TUNISIA: Ligue Professionnelle 1,D,4,level/behind,45,0-0,home,1.1,1.13,6-1,1-1,,71,,,
-2026-12-09T13:53+00:00,hU2TRTa5,Esperance Tunis v Hamam-Sousse,TUNISIA: Ligue Professionnelle 1,D,4,level/behind,HT,0-0,home,1.1,1.13,6-1,1-1,,71,,,
-2026-12-09T13:55+00:00,hU2TRTa5,Esperance Tunis v Hamam-Sousse,TUNISIA: Ligue Professionnelle 1,D,4,level/behind,HT,0-0,home,1.1,1.13,6-1,1-1,,71,,,
-2026-12-09T13:57+00:00,hU2TRTa5,Esperance Tunis v Hamam-Sousse,TUNISIA: Ligue Professionnelle 1,D,4,level/behind,HT,0-0,home,1.1,1.13,6-1,1-1,,71,,,
-2026-12-09T13:59+00:00,hU2TRTa5,Esperance Tunis v Hamam-Sousse,TUNISIA: Ligue Professionnelle 1,D,4,level/behind,HT,0-0,home,1.1,1.13,6-1,1-1,,71,,,
-2026-12-09T14:01+00:00,hU2TRTa5,Esperance Tunis v Hamam-Sousse,TUNISIA: Ligue Professionnelle 1,D,4,level/behind,HT,0-0,home,1.1,1.13,6-1,1-1,,71,,,
-2026-12-09T14:03+00:00,hU2TRTa5,Esperance Tunis v Hamam-Sousse,TUNISIA: Ligue Professionnelle 1,D,4,level/behind,HT,0-0,home,1.1,1.13,6-1,1-1,,71,,,
-2026-12-09T14:05+00:00,hU2TRTa5,Esperance Tunis v Hamam-Sousse,TUNISIA: Ligue Professionnelle 1,D,4,level/behind,HT,0-0,home,1.1,1.13,6-1,1-1,,71,,,
-2026-12-09T14:07+00:00,hU2TRTa5,Esperance Tunis v Hamam-Sousse,TUNISIA: Ligue Professionnelle 1,D,4,level/behind,HT,0-0,home,1.1,1.13,6-2,1-1,,71,,,
-2026-12-09T14:09+00:00,hU2TRTa5,Esperance Tunis v Hamam-Sousse,TUNISIA: Ligue Professionnelle 1,D,4,level/behind,HT,0-0,home,1.1,1.13,6-2,1-1,,71,,,
-2026-12-09T14:11+00:00,hU2TRTa5,Esperance Tunis v Hamam-Sousse,TUNISIA: Ligue Professionnelle 1,D,4,level/behind,HT,0-0,home,1.1,1.13,6-2,1-1,,71,,,
+2026-12-09T13:51+00:00,hU2TRTa5,Esperance Tunis v Hamam-Sousse,TUNISIA: Ligue Professionnelle 1,D,4,level/behind,45,0-0,home,1.1,1.13,6-1,1-1,,71,1-0,1,1
+2026-12-09T13:53+00:00,hU2TRTa5,Esperance Tunis v Hamam-Sousse,TUNISIA: Ligue Professionnelle 1,D,4,level/behind,HT,0-0,home,1.1,1.13,6-1,1-1,,71,1-0,1,1
+2026-12-09T13:55+00:00,hU2TRTa5,Esperance Tunis v Hamam-Sousse,TUNISIA: Ligue Professionnelle 1,D,4,level/behind,HT,0-0,home,1.1,1.13,6-1,1-1,,71,1-0,1,1
+2026-12-09T13:57+00:00,hU2TRTa5,Esperance Tunis v Hamam-Sousse,TUNISIA: Ligue Professionnelle 1,D,4,level/behind,HT,0-0,home,1.1,1.13,6-1,1-1,,71,1-0,1,1
+2026-12-09T13:59+00:00,hU2TRTa5,Esperance Tunis v Hamam-Sousse,TUNISIA: Ligue Professionnelle 1,D,4,level/behind,HT,0-0,home,1.1,1.13,6-1,1-1,,71,1-0,1,1
+2026-12-09T14:01+00:00,hU2TRTa5,Esperance Tunis v Hamam-Sousse,TUNISIA: Ligue Professionnelle 1,D,4,level/behind,HT,0-0,home,1.1,1.13,6-1,1-1,,71,1-0,1,1
+2026-12-09T14:03+00:00,hU2TRTa5,Esperance Tunis v Hamam-Sousse,TUNISIA: Ligue Professionnelle 1,D,4,level/behind,HT,0-0,home,1.1,1.13,6-1,1-1,,71,1-0,1,1
+2026-12-09T14:05+00:00,hU2TRTa5,Esperance Tunis v Hamam-Sousse,TUNISIA: Ligue Professionnelle 1,D,4,level/behind,HT,0-0,home,1.1,1.13,6-1,1-1,,71,1-0,1,1
+2026-12-09T14:07+00:00,hU2TRTa5,Esperance Tunis v Hamam-Sousse,TUNISIA: Ligue Professionnelle 1,D,4,level/behind,HT,0-0,home,1.1,1.13,6-2,1-1,,71,1-0,1,1
+2026-12-09T14:09+00:00,hU2TRTa5,Esperance Tunis v Hamam-Sousse,TUNISIA: Ligue Professionnelle 1,D,4,level/behind,HT,0-0,home,1.1,1.13,6-2,1-1,,71,1-0,1,1
+2026-12-09T14:11+00:00,hU2TRTa5,Esperance Tunis v Hamam-Sousse,TUNISIA: Ligue Professionnelle 1,D,4,level/behind,HT,0-0,home,1.1,1.13,6-2,1-1,,71,1-0,1,1
 2026-12-09T14:13+00:00,ChQNf8TG,Lens U19 v Bodo/Glimt U19,EUROPE: UEFA Youth League - League phase,B,5,BATTERING,59,2-0,home,1.03,1.03,15-1,5-0,,70,4-0,2,1
-2026-12-09T14:13+00:00,hU2TRTa5,Esperance Tunis v Hamam-Sousse,TUNISIA: Ligue Professionnelle 1,D,4,level/behind,HT,0-0,home,1.1,1.13,6-2,1-1,,80,,,
+2026-12-09T14:13+00:00,hU2TRTa5,Esperance Tunis v Hamam-Sousse,TUNISIA: Ligue Professionnelle 1,D,4,level/behind,HT,0-0,home,1.1,1.13,6-2,1-1,,80,1-0,1,1
 2026-12-09T14:15+00:00,ChQNf8TG,Lens U19 v Bodo/Glimt U19,EUROPE: UEFA Youth League - League phase,B,5,BATTERING,61,2-0,home,1.03,1.03,15-2,5-0,,71,4-0,2,1
-2026-12-09T14:15+00:00,hU2TRTa5,Esperance Tunis v Hamam-Sousse,TUNISIA: Ligue Professionnelle 1,D,4,level/behind,50,0-0,home,1.1,1.13,7-2,1-1,,80,,,
+2026-12-09T14:15+00:00,hU2TRTa5,Esperance Tunis v Hamam-Sousse,TUNISIA: Ligue Professionnelle 1,D,4,level/behind,50,0-0,home,1.1,1.13,7-2,1-1,,80,1-0,1,1
 2026-12-09T14:17+00:00,ChQNf8TG,Lens U19 v Bodo/Glimt U19,EUROPE: UEFA Youth League - League phase,B,5,BATTERING,63,2-0,home,1.03,1.03,16-2,6-0,,71,4-0,2,1
 2026-12-09T14:17+00:00,2gq2i6as,Mbarara City v Express,UGANDA: Premier League,E,4,level/behind,60,0-0,home,2.2,2.25,6-2,3-0,,45,0-0,0,0
 2026-12-09T14:19+00:00,ChQNf8TG,Lens U19 v Bodo/Glimt U19,EUROPE: UEFA Youth League - League phase,B,5,BATTERING,65,2-0,home,1.03,1.03,16-2,6-0,,72,4-0,2,1
