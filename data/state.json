@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "pCVvL7pm@0-0:B": {
-   "ok": false,
-   "ts": 1796565629.514213,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Lok. Plovdiv v Levski Sofia",
-   "void": 1
-  },
   "GbMY3y6Nhu55′": {
    "hu": 1,
    "ts": 1796566014.3230405,
