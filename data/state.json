@@ -1,49 +1,5 @@
 {
  "alerts": {
-  "SCK0ECmehuHT": {
-   "hu": 1,
-   "tier": "A",
-   "ts": 1796579060.596559,
-   "sc": "1-1",
-   "m": "Horsens v FC Copenhagen",
-   "void": 1
-  },
-  "ppoFazFq@3-0": {
-   "ok": null,
-   "tier": "A",
-   "ts": 1796579539.7445707,
-   "main": 1,
-   "sc": "3-0",
-   "m": "Din. Zagreb v Osijek",
-   "void": 1
-  },
-  "SCK0ECme@1-1": {
-   "ok": false,
-   "tier": "A",
-   "ts": 1796579540.5950003,
-   "main": 1,
-   "sc": "1-1",
-   "m": "Horsens v FC Copenhagen",
-   "void": 1
-  },
-  "6kAK3cSF@0-0": {
-   "ok": false,
-   "tier": "A",
-   "ts": 1796582299.79109,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Plymouth Parkway v Barnet",
-   "void": 1
-  },
-  "rLbspSzQ@0-0:B": {
-   "ok": false,
-   "tier": "B",
-   "ts": 1796583025.5368936,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Sestao v Ourense CF",
-   "void": 1
-  },
   "2m2P5NgC@0-0:B": {
    "ok": true,
    "tier": "B",
@@ -262,6 +218,14 @@
    "sc": "1-0",
    "m": "Siarka Tarnobrzeg v S. Rzeszow",
    "void": 1
+  },
+  "WApS0Kyh@1-0": {
+   "ok": null,
+   "tier": "B",
+   "ts": 1796842918.5300355,
+   "main": 1,
+   "sc": "1-0",
+   "m": "Koge W v FC Copenhagen W"
   }
  },
  "digest_day": "2026-12-09"
