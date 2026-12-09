@@ -1,12 +1,5 @@
 {
  "alerts": {
-  "zwp9QTMPhu25′": {
-   "hu": 1,
-   "ts": 1796555187.636604,
-   "sc": "0-0",
-   "m": "Arda v Dunav Ruse",
-   "void": 1
-  },
   "zwp9QTMP@0-0": {
    "ok": false,
    "ts": 1796555547.949319,
