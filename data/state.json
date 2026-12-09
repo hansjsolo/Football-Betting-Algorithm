@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "llEGgTJG@0-0:B": {
-   "ok": true,
-   "ts": 1796562270.5860896,
-   "main": 1,
-   "sc": "0-0",
-   "m": "St. George v Halaba Ketema",
-   "void": 1
-  },
   "K2yOO9UjhuHT": {
    "hu": 1,
    "ts": 1796562746.802823,
