@@ -1,19 +1,5 @@
 {
  "alerts": {
-  "ABrt0ajthu55′": {
-   "hu": 1,
-   "ts": 1796557236.0368707,
-   "sc": "0-1",
-   "m": "UCAM Murcia v Poblense",
-   "void": 1
-  },
-  "lxbgA8U7huHT": {
-   "hu": 1,
-   "ts": 1796557238.6457188,
-   "sc": "3-0",
-   "m": "Navalcarnero v Puertollano C.F.",
-   "void": 1
-  },
   "ABrt0ajt@0-1": {
    "ok": null,
    "ts": 1796557475.7251165,
