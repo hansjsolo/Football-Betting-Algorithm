@@ -1,20 +1,5 @@
 {
  "alerts": {
-  "Qul9CSlU@0-0": {
-   "ok": true,
-   "ts": 1796559150.6055872,
-   "main": 1,
-   "sc": "0-0",
-   "m": "3K FC v Mathare Utd.",
-   "void": 1
-  },
-  "OOBHn1Tphu55′": {
-   "hu": 1,
-   "ts": 1796559166.5747187,
-   "sc": "0-0",
-   "m": "Kaohsiung v Taichung",
-   "void": 1
-  },
   "O853ylEahu55′": {
    "hu": 1,
    "ts": 1796559272.1188715,
