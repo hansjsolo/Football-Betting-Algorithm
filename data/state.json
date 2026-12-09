@@ -1,12 +1,5 @@
 {
  "alerts": {
-  "EDMs7jnmhuHT": {
-   "hu": 1,
-   "ts": 1796536081.2944148,
-   "sc": "1-0",
-   "m": "Vegalta Sendai v Shonan Bellmare",
-   "void": 1
-  },
   "MonolWdm@0-0": {
    "ok": false,
    "ts": 1796537641.232065,
