@@ -1,21 +1,5 @@
 {
  "alerts": {
-  "4Y99cOGg@1-2": {
-   "ok": null,
-   "ts": 1796574137.233777,
-   "main": 1,
-   "sc": "1-2",
-   "m": "Medeama v Karela",
-   "void": 1
-  },
-  "Aq6KyTfl@1-0": {
-   "ok": null,
-   "ts": 1796574137.8496516,
-   "main": 1,
-   "sc": "1-0",
-   "m": "Panathinaikos v Aris",
-   "void": 1
-  },
   "CUBCy17C@0-0": {
    "ok": false,
    "ts": 1796574250.596762,
