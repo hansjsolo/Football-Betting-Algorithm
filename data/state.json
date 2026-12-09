@@ -1,12 +1,5 @@
 {
  "alerts": {
-  "ATNAkYuohu55′": {
-   "hu": 1,
-   "ts": 1796566130.123968,
-   "sc": "1-0",
-   "m": "Mornar Bar v Decic",
-   "void": 1
-  },
   "ATNAkYuo@1-0": {
    "ok": null,
    "ts": 1796566370.4447677,
