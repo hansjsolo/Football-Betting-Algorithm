@@ -1,12 +1,5 @@
 {
  "alerts": {
-  "O853ylEahu55′": {
-   "hu": 1,
-   "ts": 1796559272.1188715,
-   "sc": "0-1",
-   "m": "Os Belenenses v Louletano",
-   "void": 1
-  },
   "OtZNlCNr@0-1": {
    "ok": null,
    "ts": 1796559391.8749688,
@@ -891,6 +884,14 @@
    "sc": "1-1",
    "m": "Yokohama FC v FC Tokyo",
    "void": 1
+  },
+  "hxk3HXg3@1-0": {
+   "ok": null,
+   "tier": "C",
+   "ts": 1796818537.9657364,
+   "main": 1,
+   "sc": "1-0",
+   "m": "Siarka Tarnobrzeg v S. Rzeszow"
   }
  },
  "digest_day": "2026-12-09"
