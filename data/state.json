@@ -1,21 +1,5 @@
 {
  "alerts": {
-  "K2yOO9Uj@3-0": {
-   "ok": null,
-   "ts": 1796563227.1261733,
-   "main": 1,
-   "sc": "3-0",
-   "m": "Pogradeci v Kukesi",
-   "void": 1
-  },
-  "IkPEHSuh@1-1": {
-   "ok": false,
-   "ts": 1796563229.470357,
-   "main": 1,
-   "sc": "1-1",
-   "m": "Marek v Spartak Pleven",
-   "void": 1
-  },
   "x22xOi6k@0-0": {
    "ok": false,
    "ts": 1796563591.5209374,
