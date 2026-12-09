@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "MonolWdm@0-0": {
-   "ok": false,
-   "ts": 1796537641.232065,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Gainare Tottori v Kagoshima Utd",
-   "void": 1
-  },
   "44680XY7hu25′": {
    "hu": 1,
    "ts": 1796541961.2146008,
