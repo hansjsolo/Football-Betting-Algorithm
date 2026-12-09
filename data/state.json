@@ -1,21 +1,5 @@
 {
  "alerts": {
-  "6wQPrVLM@0-0": {
-   "ok": false,
-   "ts": 1796561906.8954842,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Oriku v Besa Kavaje",
-   "void": 1
-  },
-  "llEGgTJG@0-0": {
-   "ok": false,
-   "ts": 1796561911.2744722,
-   "main": 1,
-   "sc": "0-0",
-   "m": "St. George v Halaba Ketema",
-   "void": 1
-  },
   "pMMmmZEG@0-0": {
    "ok": false,
    "ts": 1796562028.8072622,
