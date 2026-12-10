@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "raFZSgxo@1-1:A": {
-   "ok": true,
-   "tier": "A",
-   "ts": 1796644272.5246944,
-   "main": 1,
-   "sc": "1-1",
-   "m": "Atl. Madrid B v Rayo Majadahonda",
-   "void": 1
-  },
   "McdUDqxP@1-0": {
    "ok": null,
    "tier": "B",
