@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "INlXWIZPhuHT": {
-   "hu": 1,
-   "tier": "A",
-   "ts": 1796672614.8882341,
-   "sc": "1-0",
-   "m": "Jong PSV v De Graafschap",
-   "void": 1
-  },
   "ptcqp88j@1-1": {
    "ok": true,
    "tier": "A",
