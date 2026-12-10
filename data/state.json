@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "IcqNcEqd@0-0:A": {
-   "ok": false,
-   "tier": "A",
-   "ts": 1796667331.2511644,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Rijeka v Lok. Zagreb",
-   "void": 1
-  },
   "CpCoIyN0@0-0:A": {
    "ok": true,
    "tier": "A",
@@ -260,7 +251,16 @@
    "ts": 1796926406.173595,
    "main": 1,
    "sc": "0-0",
-   "m": "Trabzonspor v Jablonec"
+   "m": "Trabzonspor v Jablonec",
+   "void": 1
+  },
+  "Sf3Ot1lI@0-1": {
+   "ok": null,
+   "tier": "A",
+   "ts": 1796926524.0178714,
+   "main": 1,
+   "sc": "0-1",
+   "m": "Getafe v Inter Escaldes"
   }
  },
  "digest_day": "2026-12-10"
