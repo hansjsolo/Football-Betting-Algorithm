@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "McdUDqxP@1-0": {
-   "ok": null,
-   "tier": "B",
-   "ts": 1796644871.541449,
-   "main": 1,
-   "sc": "1-0",
-   "m": "FK Zorya Luhansk v Kudrivka",
-   "void": 1
-  },
   "8xsZ4kdn@2-0": {
    "ok": null,
    "tier": "B",
