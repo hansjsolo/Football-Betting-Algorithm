@@ -313,6 +313,22 @@
    "sc": "1-1",
    "m": "Celje v Olympiacos Piraeus",
    "void": 1
+  },
+  "ddzWDq8k@1-1:A": {
+   "ok": false,
+   "tier": "A",
+   "ts": 1796929160.3851023,
+   "main": 1,
+   "sc": "1-1",
+   "m": "Ghazl El Mahallah v Al Ahly"
+  },
+  "Y15CxWue@0-0:C": {
+   "ok": false,
+   "tier": "C",
+   "ts": 1796929161.5791087,
+   "main": 1,
+   "sc": "0-0",
+   "m": "AZ Alkmaar v Sturm Graz"
   }
  },
  "digest_day": "2026-12-10"
