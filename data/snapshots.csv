@@ -5444,59 +5444,59 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-10T12:26+00:00,WUxH7g8m,Johor DT v Shan Utd,ASIA: ASEAN Club Championship,B,6,level/behind,26,0-0,home,1.17,1.1,5-0,1-0,0.18-0,77,5-0,5,1
 2026-12-10T12:28+00:00,WUxH7g8m,Johor DT v Shan Utd,ASIA: ASEAN Club Championship,B,6,level/behind,28,0-0,home,1.17,1.1,5-0,1-0,0.18-0,76,5-0,5,1
 2026-12-10T12:30+00:00,WUxH7g8m,Johor DT v Shan Utd,ASIA: ASEAN Club Championship,B,6,level/behind,30,0-0,home,1.17,1.1,6-0,2-0,0.18-0,76,5-0,5,1
-2026-12-10T13:12+00:00,prQBcpqH,Cong An Ha Noi v Svay Rieng,ASIA: ASEAN Club Championship,B,6,level/behind,43,0-1,home,1.7,1.73,8-4,3-1,0.86-0.12,59,,,
-2026-12-10T13:14+00:00,prQBcpqH,Cong An Ha Noi v Svay Rieng,ASIA: ASEAN Club Championship,A,7,level/behind,45,0-1,home,1.7,1.73,10-4,5-1,0.92-0.12,60,,,
-2026-12-10T13:16+00:00,prQBcpqH,Cong An Ha Noi v Svay Rieng,ASIA: ASEAN Club Championship,A,8,level/behind,45,0-1,home,1.7,1.73,12-4,5-1,1.05-0.12,61,,,
-2026-12-10T13:18+00:00,prQBcpqH,Cong An Ha Noi v Svay Rieng,ASIA: ASEAN Club Championship,A,8,level/behind,45,0-1,home,1.7,1.73,13-4,5-1,1.23-0.12,62,,,
+2026-12-10T13:12+00:00,prQBcpqH,Cong An Ha Noi v Svay Rieng,ASIA: ASEAN Club Championship,B,6,level/behind,43,0-1,home,1.7,1.73,8-4,3-1,0.86-0.12,59,1-1,1,1
+2026-12-10T13:14+00:00,prQBcpqH,Cong An Ha Noi v Svay Rieng,ASIA: ASEAN Club Championship,A,7,level/behind,45,0-1,home,1.7,1.73,10-4,5-1,0.92-0.12,60,1-1,1,1
+2026-12-10T13:16+00:00,prQBcpqH,Cong An Ha Noi v Svay Rieng,ASIA: ASEAN Club Championship,A,8,level/behind,45,0-1,home,1.7,1.73,12-4,5-1,1.05-0.12,61,1-1,1,1
+2026-12-10T13:18+00:00,prQBcpqH,Cong An Ha Noi v Svay Rieng,ASIA: ASEAN Club Championship,A,8,level/behind,45,0-1,home,1.7,1.73,13-4,5-1,1.23-0.12,62,1-1,1,1
 2026-12-10T13:20+00:00,WUxH7g8m,Johor DT v Shan Utd,ASIA: ASEAN Club Championship,B,6,BATTERING,62,2-0,home,1.17,1.1,14-1,3-1,1.42-0.03,77,5-0,3,1
-2026-12-10T13:20+00:00,prQBcpqH,Cong An Ha Noi v Svay Rieng,ASIA: ASEAN Club Championship,A,8,level/behind,HT,0-1,home,1.7,1.73,14-4,6-1,1.25-0.12,62,,,
+2026-12-10T13:20+00:00,prQBcpqH,Cong An Ha Noi v Svay Rieng,ASIA: ASEAN Club Championship,A,8,level/behind,HT,0-1,home,1.7,1.73,14-4,6-1,1.25-0.12,62,1-1,1,1
 2026-12-10T13:21+00:00,2evF9dw0,Persijap Jepara v Persita,INDONESIA: Super League,E,4,BATTERING,64,0-3,away,1.67,1.53,9-1,5-0,,53,0-3,0,0
 2026-12-10T13:22+00:00,WUxH7g8m,Johor DT v Shan Utd,ASIA: ASEAN Club Championship,B,6,BATTERING,64,2-0,home,1.17,1.1,14-1,3-1,1.42-0.03,77,5-0,3,1
-2026-12-10T13:22+00:00,prQBcpqH,Cong An Ha Noi v Svay Rieng,ASIA: ASEAN Club Championship,A,8,level/behind,HT,0-1,home,1.7,1.73,14-4,6-1,1.25-0.12,63,,,
+2026-12-10T13:22+00:00,prQBcpqH,Cong An Ha Noi v Svay Rieng,ASIA: ASEAN Club Championship,A,8,level/behind,HT,0-1,home,1.7,1.73,14-4,6-1,1.25-0.12,63,1-1,1,1
 2026-12-10T13:23+00:00,2evF9dw0,Persijap Jepara v Persita,INDONESIA: Super League,E,4,BATTERING,66,0-3,away,1.67,1.53,9-1,5-0,,52,0-3,0,0
 2026-12-10T13:24+00:00,WUxH7g8m,Johor DT v Shan Utd,ASIA: ASEAN Club Championship,A,7,BATTERING,66,2-0,home,1.17,1.1,15-1,4-1,1.42-0.03,77,5-0,3,1
-2026-12-10T13:24+00:00,prQBcpqH,Cong An Ha Noi v Svay Rieng,ASIA: ASEAN Club Championship,A,8,level/behind,HT,0-1,home,1.7,1.73,14-4,6-1,1.25-0.12,63,,,
+2026-12-10T13:24+00:00,prQBcpqH,Cong An Ha Noi v Svay Rieng,ASIA: ASEAN Club Championship,A,8,level/behind,HT,0-1,home,1.7,1.73,14-4,6-1,1.25-0.12,63,1-1,1,1
 2026-12-10T13:25+00:00,2evF9dw0,Persijap Jepara v Persita,INDONESIA: Super League,E,4,BATTERING,68,0-3,away,1.67,1.53,9-1,5-0,,51,0-3,0,0
 2026-12-10T13:26+00:00,WUxH7g8m,Johor DT v Shan Utd,ASIA: ASEAN Club Championship,A,7,BATTERING,68,3-0,home,1.17,1.1,15-1,4-1,1.67-0.03,76,5-0,2,1
-2026-12-10T13:26+00:00,prQBcpqH,Cong An Ha Noi v Svay Rieng,ASIA: ASEAN Club Championship,A,8,level/behind,HT,0-1,home,1.7,1.73,14-4,6-1,1.25-0.12,63,,,
+2026-12-10T13:26+00:00,prQBcpqH,Cong An Ha Noi v Svay Rieng,ASIA: ASEAN Club Championship,A,8,level/behind,HT,0-1,home,1.7,1.73,14-4,6-1,1.25-0.12,63,1-1,1,1
 2026-12-10T13:26+00:00,2LcKK5Hd,Al Nasr v Maleyeit Kafr El Zayiat,EGYPT: Division 2 A,E,4,level/behind,45,0-0,home,2.5,2.45,8-0,3-0,,62,,,
 2026-12-10T13:27+00:00,2evF9dw0,Persijap Jepara v Persita,INDONESIA: Super League,E,4,BATTERING,70,0-3,away,1.67,1.53,9-1,5-0,,50,0-3,0,0
 2026-12-10T13:28+00:00,WUxH7g8m,Johor DT v Shan Utd,ASIA: ASEAN Club Championship,A,7,BATTERING,70,3-0,home,1.17,1.1,16-1,4-1,1.96-0.03,76,5-0,2,1
-2026-12-10T13:28+00:00,prQBcpqH,Cong An Ha Noi v Svay Rieng,ASIA: ASEAN Club Championship,A,8,level/behind,HT,0-1,home,1.7,1.73,14-4,6-1,1.25-0.12,63,,,
+2026-12-10T13:28+00:00,prQBcpqH,Cong An Ha Noi v Svay Rieng,ASIA: ASEAN Club Championship,A,8,level/behind,HT,0-1,home,1.7,1.73,14-4,6-1,1.25-0.12,63,1-1,1,1
 2026-12-10T13:28+00:00,2LcKK5Hd,Al Nasr v Maleyeit Kafr El Zayiat,EGYPT: Division 2 A,E,4,level/behind,45,0-0,home,2.5,2.45,8-0,3-0,,62,,,
-2026-12-10T13:30+00:00,prQBcpqH,Cong An Ha Noi v Svay Rieng,ASIA: ASEAN Club Championship,A,8,level/behind,HT,0-1,home,1.7,1.73,14-4,6-1,1.25-0.12,63,,,
+2026-12-10T13:30+00:00,prQBcpqH,Cong An Ha Noi v Svay Rieng,ASIA: ASEAN Club Championship,A,8,level/behind,HT,0-1,home,1.7,1.73,14-4,6-1,1.25-0.12,63,1-1,1,1
 2026-12-10T13:30+00:00,2LcKK5Hd,Al Nasr v Maleyeit Kafr El Zayiat,EGYPT: Division 2 A,E,4,level/behind,HT,0-0,home,2.5,2.45,8-0,3-0,,62,,,
-2026-12-10T13:32+00:00,prQBcpqH,Cong An Ha Noi v Svay Rieng,ASIA: ASEAN Club Championship,A,8,level/behind,HT,0-1,home,1.7,1.73,14-4,6-1,1.25-0.12,63,,,
+2026-12-10T13:32+00:00,prQBcpqH,Cong An Ha Noi v Svay Rieng,ASIA: ASEAN Club Championship,A,8,level/behind,HT,0-1,home,1.7,1.73,14-4,6-1,1.25-0.12,63,1-1,1,1
 2026-12-10T13:32+00:00,2LcKK5Hd,Al Nasr v Maleyeit Kafr El Zayiat,EGYPT: Division 2 A,E,4,level/behind,HT,0-0,home,2.5,2.45,8-0,3-0,,62,,,
-2026-12-10T13:34+00:00,prQBcpqH,Cong An Ha Noi v Svay Rieng,ASIA: ASEAN Club Championship,A,8,level/behind,HT,0-1,home,1.7,1.73,14-4,6-1,1.25-0.12,63,,,
+2026-12-10T13:34+00:00,prQBcpqH,Cong An Ha Noi v Svay Rieng,ASIA: ASEAN Club Championship,A,8,level/behind,HT,0-1,home,1.7,1.73,14-4,6-1,1.25-0.12,63,1-1,1,1
 2026-12-10T13:34+00:00,2LcKK5Hd,Al Nasr v Maleyeit Kafr El Zayiat,EGYPT: Division 2 A,E,4,level/behind,HT,0-0,home,2.5,2.45,8-0,3-0,,62,,,
-2026-12-10T13:36+00:00,prQBcpqH,Cong An Ha Noi v Svay Rieng,ASIA: ASEAN Club Championship,A,8,level/behind,47,0-1,home,1.7,1.73,14-4,6-1,1.08-0.15,64,,,
+2026-12-10T13:36+00:00,prQBcpqH,Cong An Ha Noi v Svay Rieng,ASIA: ASEAN Club Championship,A,8,level/behind,47,0-1,home,1.7,1.73,14-4,6-1,1.08-0.15,64,1-1,1,1
 2026-12-10T13:36+00:00,2LcKK5Hd,Al Nasr v Maleyeit Kafr El Zayiat,EGYPT: Division 2 A,E,4,level/behind,HT,0-0,home,2.5,2.45,8-0,3-0,,62,,,
-2026-12-10T13:38+00:00,prQBcpqH,Cong An Ha Noi v Svay Rieng,ASIA: ASEAN Club Championship,A,8,level/behind,49,0-1,home,1.7,1.73,15-4,6-1,1.17-0.15,64,,,
+2026-12-10T13:38+00:00,prQBcpqH,Cong An Ha Noi v Svay Rieng,ASIA: ASEAN Club Championship,A,8,level/behind,49,0-1,home,1.7,1.73,15-4,6-1,1.17-0.15,64,1-1,1,1
 2026-12-10T13:38+00:00,2LcKK5Hd,Al Nasr v Maleyeit Kafr El Zayiat,EGYPT: Division 2 A,E,4,level/behind,HT,0-0,home,2.5,2.45,8-0,3-0,,62,,,
-2026-12-10T13:40+00:00,prQBcpqH,Cong An Ha Noi v Svay Rieng,ASIA: ASEAN Club Championship,A,8,level/behind,51,0-1,home,1.7,1.73,16-4,6-1,1.17-0.15,64,,,
+2026-12-10T13:40+00:00,prQBcpqH,Cong An Ha Noi v Svay Rieng,ASIA: ASEAN Club Championship,A,8,level/behind,51,0-1,home,1.7,1.73,16-4,6-1,1.17-0.15,64,1-1,1,1
 2026-12-10T13:40+00:00,2LcKK5Hd,Al Nasr v Maleyeit Kafr El Zayiat,EGYPT: Division 2 A,E,4,level/behind,HT,0-0,home,2.5,2.45,8-0,3-0,,62,,,
-2026-12-10T13:42+00:00,prQBcpqH,Cong An Ha Noi v Svay Rieng,ASIA: ASEAN Club Championship,A,8,level/behind,53,0-1,home,1.7,1.73,16-4,6-1,1.22-0.15,64,,,
+2026-12-10T13:42+00:00,prQBcpqH,Cong An Ha Noi v Svay Rieng,ASIA: ASEAN Club Championship,A,8,level/behind,53,0-1,home,1.7,1.73,16-4,6-1,1.22-0.15,64,1-1,1,1
 2026-12-10T13:42+00:00,2LcKK5Hd,Al Nasr v Maleyeit Kafr El Zayiat,EGYPT: Division 2 A,E,4,level/behind,HT,0-0,home,2.5,2.45,8-0,3-0,,62,,,
-2026-12-10T13:43+00:00,prQBcpqH,Cong An Ha Noi v Svay Rieng,ASIA: ASEAN Club Championship,A,8,level/behind,54,0-1,home,1.7,1.73,16-4,6-1,1.22-0.15,65,,,
+2026-12-10T13:43+00:00,prQBcpqH,Cong An Ha Noi v Svay Rieng,ASIA: ASEAN Club Championship,A,8,level/behind,54,0-1,home,1.7,1.73,16-4,6-1,1.22-0.15,65,1-1,1,1
 2026-12-10T13:43+00:00,2LcKK5Hd,Al Nasr v Maleyeit Kafr El Zayiat,EGYPT: Division 2 A,E,4,level/behind,HT,0-0,home,2.5,2.45,8-0,3-0,,62,,,
-2026-12-10T13:45+00:00,prQBcpqH,Cong An Ha Noi v Svay Rieng,ASIA: ASEAN Club Championship,A,8,level/behind,56,0-1,home,1.7,1.73,16-4,6-1,1.22-0.15,64,,,
+2026-12-10T13:45+00:00,prQBcpqH,Cong An Ha Noi v Svay Rieng,ASIA: ASEAN Club Championship,A,8,level/behind,56,0-1,home,1.7,1.73,16-4,6-1,1.22-0.15,64,1-1,1,1
 2026-12-10T13:45+00:00,2LcKK5Hd,Al Nasr v Maleyeit Kafr El Zayiat,EGYPT: Division 2 A,E,4,level/behind,HT,0-0,home,2.5,2.45,8-0,3-0,,62,,,
-2026-12-10T13:47+00:00,prQBcpqH,Cong An Ha Noi v Svay Rieng,ASIA: ASEAN Club Championship,A,8,level/behind,58,0-1,home,1.7,1.73,17-5,6-1,1.27-0.16,65,,,
+2026-12-10T13:47+00:00,prQBcpqH,Cong An Ha Noi v Svay Rieng,ASIA: ASEAN Club Championship,A,8,level/behind,58,0-1,home,1.7,1.73,17-5,6-1,1.27-0.16,65,1-1,1,1
 2026-12-10T13:47+00:00,2LcKK5Hd,Al Nasr v Maleyeit Kafr El Zayiat,EGYPT: Division 2 A,E,4,level/behind,HT,0-0,home,2.5,2.45,8-0,3-0,,62,,,
-2026-12-10T13:49+00:00,prQBcpqH,Cong An Ha Noi v Svay Rieng,ASIA: ASEAN Club Championship,A,8,level/behind,60,0-1,home,1.7,1.73,18-5,7-1,1.27-0.16,66,,,
+2026-12-10T13:49+00:00,prQBcpqH,Cong An Ha Noi v Svay Rieng,ASIA: ASEAN Club Championship,A,8,level/behind,60,0-1,home,1.7,1.73,18-5,7-1,1.27-0.16,66,1-1,1,1
 2026-12-10T13:49+00:00,2LcKK5Hd,Al Nasr v Maleyeit Kafr El Zayiat,EGYPT: Division 2 A,E,4,level/behind,HT,0-0,home,2.5,2.45,9-0,3-0,,62,,,
-2026-12-10T13:51+00:00,prQBcpqH,Cong An Ha Noi v Svay Rieng,ASIA: ASEAN Club Championship,A,8,level/behind,62,0-1,home,1.7,1.73,18-5,7-1,1.46-0.16,67,,,
+2026-12-10T13:51+00:00,prQBcpqH,Cong An Ha Noi v Svay Rieng,ASIA: ASEAN Club Championship,A,8,level/behind,62,0-1,home,1.7,1.73,18-5,7-1,1.46-0.16,67,1-1,1,1
 2026-12-10T13:51+00:00,2LcKK5Hd,Al Nasr v Maleyeit Kafr El Zayiat,EGYPT: Division 2 A,E,4,level/behind,49,0-0,home,2.5,2.45,10-0,3-0,,61,,,
-2026-12-10T13:53+00:00,prQBcpqH,Cong An Ha Noi v Svay Rieng,ASIA: ASEAN Club Championship,A,8,level/behind,64,0-1,home,1.7,1.73,20-5,7-1,1.48-0.16,66,,,
+2026-12-10T13:53+00:00,prQBcpqH,Cong An Ha Noi v Svay Rieng,ASIA: ASEAN Club Championship,A,8,level/behind,64,0-1,home,1.7,1.73,20-5,7-1,1.48-0.16,66,1-1,1,1
 2026-12-10T13:53+00:00,2LcKK5Hd,Al Nasr v Maleyeit Kafr El Zayiat,EGYPT: Division 2 A,E,4,level/behind,51,0-0,home,2.5,2.45,10-0,3-0,,61,,,
 2026-12-10T13:53+00:00,Ympt9nMF,East Bengal W v HOPS W,INDIA: IWL Women,D,4,level/behind,23,0-0,home,1.03,1.01,8-4,3-1,,70,,,
-2026-12-10T13:55+00:00,prQBcpqH,Cong An Ha Noi v Svay Rieng,ASIA: ASEAN Club Championship,A,8,level/behind,66,0-1,home,1.7,1.73,21-5,7-1,1.51-0.16,67,,,
+2026-12-10T13:55+00:00,prQBcpqH,Cong An Ha Noi v Svay Rieng,ASIA: ASEAN Club Championship,A,8,level/behind,66,0-1,home,1.7,1.73,21-5,7-1,1.51-0.16,67,1-1,1,1
 2026-12-10T13:55+00:00,2LcKK5Hd,Al Nasr v Maleyeit Kafr El Zayiat,EGYPT: Division 2 A,E,4,level/behind,53,0-0,home,2.5,2.45,10-0,3-0,,62,,,
 2026-12-10T13:55+00:00,Ympt9nMF,East Bengal W v HOPS W,INDIA: IWL Women,D,4,level/behind,25,0-0,home,1.03,1.01,8-4,3-1,,67,,,
-2026-12-10T13:57+00:00,prQBcpqH,Cong An Ha Noi v Svay Rieng,ASIA: ASEAN Club Championship,A,8,level/behind,68,0-1,home,1.7,1.73,21-5,7-1,1.54-0.16,68,,,
+2026-12-10T13:57+00:00,prQBcpqH,Cong An Ha Noi v Svay Rieng,ASIA: ASEAN Club Championship,A,8,level/behind,68,0-1,home,1.7,1.73,21-5,7-1,1.54-0.16,68,1-1,1,1
 2026-12-10T13:57+00:00,2LcKK5Hd,Al Nasr v Maleyeit Kafr El Zayiat,EGYPT: Division 2 A,E,4,level/behind,55,0-0,home,2.5,2.45,11-0,3-0,,62,,,
-2026-12-10T13:59+00:00,prQBcpqH,Cong An Ha Noi v Svay Rieng,ASIA: ASEAN Club Championship,A,8,level/behind,70,0-1,home,1.7,1.73,22-5,8-1,1.58-0.16,68,,,
+2026-12-10T13:59+00:00,prQBcpqH,Cong An Ha Noi v Svay Rieng,ASIA: ASEAN Club Championship,A,8,level/behind,70,0-1,home,1.7,1.73,22-5,8-1,1.58-0.16,68,1-1,1,1
 2026-12-10T13:59+00:00,2LcKK5Hd,Al Nasr v Maleyeit Kafr El Zayiat,EGYPT: Division 2 A,E,4,level/behind,57,0-0,home,2.5,2.45,11-0,3-0,,62,,,
 2026-12-10T13:59+00:00,Ympt9nMF,East Bengal W v HOPS W,INDIA: IWL Women,B,5,level/behind,29,0-0,home,1.03,1.01,9-5,4-1,,61,,,
 2026-12-10T14:01+00:00,2LcKK5Hd,Al Nasr v Maleyeit Kafr El Zayiat,EGYPT: Division 2 A,E,4,level/behind,59,0-0,home,2.5,2.45,11-0,3-0,,62,,,
@@ -5521,3 +5521,4 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-10T14:25+00:00,Ympt9nMF,East Bengal W v HOPS W,INDIA: IWL Women,B,5,level/behind,HT,0-0,home,1.03,1.01,13-5,7-1,,59,,,
 2026-12-10T14:27+00:00,Ympt9nMF,East Bengal W v HOPS W,INDIA: IWL Women,B,5,level/behind,HT,0-0,home,1.03,1.01,13-5,7-1,,59,,,
 2026-12-10T14:29+00:00,Ympt9nMF,East Bengal W v HOPS W,INDIA: IWL Women,B,5,level/behind,HT,0-0,home,1.03,1.01,13-5,7-1,,59,,,
+2026-12-10T14:31+00:00,Ympt9nMF,East Bengal W v HOPS W,INDIA: IWL Women,B,5,level/behind,HT,0-0,home,1.03,1.01,13-5,7-1,,59,,,
