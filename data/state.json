@@ -236,6 +236,14 @@
    "sc": "0-0",
    "m": "East Bengal W v HOPS W",
    "void": 1
+  },
+  "OIUMLwV1@2-0": {
+   "ok": null,
+   "tier": "B",
+   "ts": 1796921361.3583229,
+   "main": 1,
+   "sc": "2-0",
+   "m": "Nof Hagalil v Araba"
   }
  },
  "digest_day": "2026-12-10"
