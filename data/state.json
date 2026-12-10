@@ -1,22 +1,5 @@
 {
  "alerts": {
-  "CpCoIyN0@0-0:A": {
-   "ok": true,
-   "tier": "A",
-   "ts": 1796671174.4262211,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Sakhnin v Hapoel Tel Aviv",
-   "void": 1
-  },
-  "ptcqp88jhu25′": {
-   "hu": 1,
-   "tier": "A",
-   "ts": 1796671175.2688632,
-   "sc": "0-0",
-   "m": "Jong Utrecht v Almere City",
-   "void": 1
-  },
   "ptcqp88j@0-0": {
    "ok": true,
    "tier": "A",
