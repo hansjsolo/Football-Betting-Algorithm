@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "8xsZ4kdn@2-0": {
-   "ok": null,
-   "tier": "B",
-   "ts": 1796647629.8343558,
-   "main": 1,
-   "sc": "2-0",
-   "m": "CSKA Sofia II v Pirin Blagoevgrad",
-   "void": 1
-  },
   "0bfx4tgJ@0-0": {
    "ok": true,
    "tier": "A",
