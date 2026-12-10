@@ -320,7 +320,8 @@
    "ts": 1796929160.3851023,
    "main": 1,
    "sc": "1-1",
-   "m": "Ghazl El Mahallah v Al Ahly"
+   "m": "Ghazl El Mahallah v Al Ahly",
+   "void": 1
   },
   "Y15CxWue@0-0:C": {
    "ok": false,
@@ -328,7 +329,16 @@
    "ts": 1796929161.5791087,
    "main": 1,
    "sc": "0-0",
-   "m": "AZ Alkmaar v Sturm Graz"
+   "m": "AZ Alkmaar v Sturm Graz",
+   "void": 1
+  },
+  "Sf3Ot1lI@1-1": {
+   "ok": false,
+   "tier": "A",
+   "ts": 1796929285.1082032,
+   "main": 1,
+   "sc": "1-1",
+   "m": "Getafe v Inter Escaldes"
   }
  },
  "digest_day": "2026-12-10"
