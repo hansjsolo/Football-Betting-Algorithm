@@ -5384,14 +5384,14 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-09T23:40+00:00,O0msqHY0,Peru v Panama,WORLD: Friendly International,B,6,level/behind,37,0-0,home,1.67,1.4,6-1,2-0,0.66-0.11,56,4-0,4,1
 2026-12-09T23:42+00:00,O0msqHY0,Peru v Panama,WORLD: Friendly International,B,6,level/behind,39,0-0,home,1.67,1.4,6-2,2-0,0.66-0.13,53,4-0,4,1
 2026-12-09T23:44+00:00,O0msqHY0,Peru v Panama,WORLD: Friendly International,B,6,level/behind,41,0-0,home,1.67,1.4,6-2,2-0,0.66-0.13,54,4-0,4,1
-2026-12-10T00:14+00:00,hnYRqeNp,Antofagasta v San Luis,CHILE: Liga de Ascenso - Promotion - Play Offs,D,4,level/behind,53,1-1,home,1.91,1.91,8-4,4-1,,65,,,
-2026-12-10T00:16+00:00,hnYRqeNp,Antofagasta v San Luis,CHILE: Liga de Ascenso - Promotion - Play Offs,D,4,level/behind,55,1-1,home,1.91,1.91,8-4,4-1,,66,,,
-2026-12-10T00:18+00:00,hnYRqeNp,Antofagasta v San Luis,CHILE: Liga de Ascenso - Promotion - Play Offs,D,4,level/behind,57,1-1,home,1.91,1.91,9-4,5-1,,64,,,
-2026-12-10T00:20+00:00,hnYRqeNp,Antofagasta v San Luis,CHILE: Liga de Ascenso - Promotion - Play Offs,D,4,level/behind,59,1-1,home,1.91,1.91,9-4,5-1,,65,,,
-2026-12-10T00:22+00:00,hnYRqeNp,Antofagasta v San Luis,CHILE: Liga de Ascenso - Promotion - Play Offs,D,4,level/behind,61,1-1,home,1.91,1.91,9-5,5-1,,64,,,
-2026-12-10T00:24+00:00,hnYRqeNp,Antofagasta v San Luis,CHILE: Liga de Ascenso - Promotion - Play Offs,D,4,level/behind,63,1-1,home,1.91,1.91,9-5,5-1,,62,,,
-2026-12-10T00:26+00:00,hnYRqeNp,Antofagasta v San Luis,CHILE: Liga de Ascenso - Promotion - Play Offs,D,4,level/behind,65,1-1,home,1.91,1.91,9-5,5-1,,63,,,
-2026-12-10T00:28+00:00,hnYRqeNp,Antofagasta v San Luis,CHILE: Liga de Ascenso - Promotion - Play Offs,E,4,level/behind,67,1-1,home,1.91,1.91,11-5,5-1,,63,,,
-2026-12-10T00:30+00:00,hnYRqeNp,Antofagasta v San Luis,CHILE: Liga de Ascenso - Promotion - Play Offs,E,4,level/behind,69,1-1,home,1.91,1.91,11-5,5-1,,63,,,
+2026-12-10T00:14+00:00,hnYRqeNp,Antofagasta v San Luis,CHILE: Liga de Ascenso - Promotion - Play Offs,D,4,level/behind,53,1-1,home,1.91,1.91,8-4,4-1,,65,1-2,-1,0
+2026-12-10T00:16+00:00,hnYRqeNp,Antofagasta v San Luis,CHILE: Liga de Ascenso - Promotion - Play Offs,D,4,level/behind,55,1-1,home,1.91,1.91,8-4,4-1,,66,1-2,-1,0
+2026-12-10T00:18+00:00,hnYRqeNp,Antofagasta v San Luis,CHILE: Liga de Ascenso - Promotion - Play Offs,D,4,level/behind,57,1-1,home,1.91,1.91,9-4,5-1,,64,1-2,-1,0
+2026-12-10T00:20+00:00,hnYRqeNp,Antofagasta v San Luis,CHILE: Liga de Ascenso - Promotion - Play Offs,D,4,level/behind,59,1-1,home,1.91,1.91,9-4,5-1,,65,1-2,-1,0
+2026-12-10T00:22+00:00,hnYRqeNp,Antofagasta v San Luis,CHILE: Liga de Ascenso - Promotion - Play Offs,D,4,level/behind,61,1-1,home,1.91,1.91,9-5,5-1,,64,1-2,-1,0
+2026-12-10T00:24+00:00,hnYRqeNp,Antofagasta v San Luis,CHILE: Liga de Ascenso - Promotion - Play Offs,D,4,level/behind,63,1-1,home,1.91,1.91,9-5,5-1,,62,1-2,-1,0
+2026-12-10T00:26+00:00,hnYRqeNp,Antofagasta v San Luis,CHILE: Liga de Ascenso - Promotion - Play Offs,D,4,level/behind,65,1-1,home,1.91,1.91,9-5,5-1,,63,1-2,-1,0
+2026-12-10T00:28+00:00,hnYRqeNp,Antofagasta v San Luis,CHILE: Liga de Ascenso - Promotion - Play Offs,E,4,level/behind,67,1-1,home,1.91,1.91,11-5,5-1,,63,1-2,-1,0
+2026-12-10T00:30+00:00,hnYRqeNp,Antofagasta v San Luis,CHILE: Liga de Ascenso - Promotion - Play Offs,E,4,level/behind,69,1-1,home,1.91,1.91,11-5,5-1,,63,1-2,-1,0
 2026-12-10T00:56+00:00,8bYqVbEM,Santa Fe v Ind. Medellin,COLOMBIA: Primera A - Clausura - Quadrangular,D,3,level/behind,24,0-0,home,2.0,1.8,5-2,1-1,0.29-0.08,59,,,
 2026-12-10T00:58+00:00,8bYqVbEM,Santa Fe v Ind. Medellin,COLOMBIA: Primera A - Clausura - Quadrangular,D,3,level/behind,26,0-0,home,2.0,1.8,5-2,1-1,0.44-0.08,56,,,
