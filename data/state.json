@@ -260,7 +260,16 @@
    "ts": 1796926524.0178714,
    "main": 1,
    "sc": "0-1",
-   "m": "Getafe v Inter Escaldes"
+   "m": "Getafe v Inter Escaldes",
+   "void": 1
+  },
+  "IPwOaLg4@0-0:A": {
+   "ok": false,
+   "tier": "A",
+   "ts": 1796926644.7877843,
+   "main": 1,
+   "sc": "0-0",
+   "m": "Iberia 1999 v Crvena zvezda"
   }
  },
  "digest_day": "2026-12-10"
