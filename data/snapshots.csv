@@ -5420,23 +5420,23 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-10T01:58+00:00,4UJFPxxp,Atl. Nacional v Once Caldas,COLOMBIA: Primera A - Clausura - Quadrangular,A,7,level/behind,66,1-1,home,1.57,1.65,23-5,7-2,1.49-0.35,54,2-2,0,0
 2026-12-10T02:00+00:00,4UJFPxxp,Atl. Nacional v Once Caldas,COLOMBIA: Primera A - Clausura - Quadrangular,A,7,level/behind,68,1-1,home,1.57,1.65,23-5,7-2,1.57-0.35,53,2-2,0,0
 2026-12-10T02:02+00:00,4UJFPxxp,Atl. Nacional v Once Caldas,COLOMBIA: Primera A - Clausura - Quadrangular,A,7,level/behind,70,1-1,home,1.57,1.65,24-5,7-2,1.57-0.35,52,2-2,0,0
-2026-12-10T08:28+00:00,jV7JPV8O,Udon Banjan v Rayong FC,THAILAND: League Cup,E,3,level/behind,29,3-0,away,1.25,1.48,6-3,3-3,,58,,,
-2026-12-10T08:30+00:00,jV7JPV8O,Udon Banjan v Rayong FC,THAILAND: League Cup,E,3,level/behind,31,3-0,away,1.25,1.48,6-3,3-3,,57,,,
-2026-12-10T08:32+00:00,jV7JPV8O,Udon Banjan v Rayong FC,THAILAND: League Cup,E,3,level/behind,33,3-0,away,1.25,1.48,6-3,3-3,,57,,,
-2026-12-10T08:34+00:00,jV7JPV8O,Udon Banjan v Rayong FC,THAILAND: League Cup,E,3,level/behind,35,3-0,away,1.25,1.48,6-3,3-3,,57,,,
-2026-12-10T08:36+00:00,jV7JPV8O,Udon Banjan v Rayong FC,THAILAND: League Cup,E,3,level/behind,37,3-0,away,1.25,1.48,7-3,3-3,,61,,,
-2026-12-10T08:38+00:00,jV7JPV8O,Udon Banjan v Rayong FC,THAILAND: League Cup,E,3,level/behind,39,3-0,away,1.25,1.48,7-3,3-3,,60,,,
-2026-12-10T08:40+00:00,jV7JPV8O,Udon Banjan v Rayong FC,THAILAND: League Cup,E,3,level/behind,41,3-0,away,1.25,1.48,7-3,3-3,,62,,,
-2026-12-10T08:42+00:00,jV7JPV8O,Udon Banjan v Rayong FC,THAILAND: League Cup,E,3,level/behind,43,3-0,away,1.25,1.48,7-3,3-3,,61,,,
-2026-12-10T08:44+00:00,jV7JPV8O,Udon Banjan v Rayong FC,THAILAND: League Cup,E,4,level/behind,45,3-0,away,1.25,1.48,8-4,4-3,,62,,,
-2026-12-10T08:46+00:00,jV7JPV8O,Udon Banjan v Rayong FC,THAILAND: League Cup,E,4,level/behind,45,3-0,away,1.25,1.48,8-4,4-3,,60,,,
-2026-12-10T08:48+00:00,jV7JPV8O,Udon Banjan v Rayong FC,THAILAND: League Cup,E,4,level/behind,45,3-0,away,1.25,1.48,8-4,4-3,,60,,,
-2026-12-10T08:50+00:00,jV7JPV8O,Udon Banjan v Rayong FC,THAILAND: League Cup,E,4,level/behind,HT,3-0,away,1.25,1.48,8-4,4-3,,59,,,
-2026-12-10T08:52+00:00,jV7JPV8O,Udon Banjan v Rayong FC,THAILAND: League Cup,E,4,level/behind,HT,3-0,away,1.25,1.48,8-4,4-3,,59,,,
-2026-12-10T08:54+00:00,jV7JPV8O,Udon Banjan v Rayong FC,THAILAND: League Cup,E,4,level/behind,HT,3-0,away,1.25,1.48,8-4,4-3,,59,,,
-2026-12-10T08:56+00:00,jV7JPV8O,Udon Banjan v Rayong FC,THAILAND: League Cup,E,4,level/behind,HT,3-0,away,1.25,1.48,8-4,4-3,,59,,,
-2026-12-10T08:58+00:00,jV7JPV8O,Udon Banjan v Rayong FC,THAILAND: League Cup,E,4,level/behind,HT,3-0,away,1.25,1.48,8-4,4-3,,59,,,
-2026-12-10T09:00+00:00,jV7JPV8O,Udon Banjan v Rayong FC,THAILAND: League Cup,E,4,level/behind,HT,3-0,away,1.25,1.48,8-4,4-3,,59,,,
-2026-12-10T09:02+00:00,jV7JPV8O,Udon Banjan v Rayong FC,THAILAND: League Cup,E,4,level/behind,HT,3-0,away,1.25,1.48,8-4,4-3,,59,,,
-2026-12-10T09:04+00:00,jV7JPV8O,Udon Banjan v Rayong FC,THAILAND: League Cup,E,4,level/behind,48,3-0,away,1.25,1.48,9-4,5-3,,60,,,
-2026-12-10T09:06+00:00,jV7JPV8O,Udon Banjan v Rayong FC,THAILAND: League Cup,E,4,level/behind,50,3-0,away,1.25,1.48,10-5,5-3,,61,,,
+2026-12-10T08:28+00:00,jV7JPV8O,Udon Banjan v Rayong FC,THAILAND: League Cup,E,3,level/behind,29,3-0,away,1.25,1.48,6-3,3-3,,58,3-1,1,1
+2026-12-10T08:30+00:00,jV7JPV8O,Udon Banjan v Rayong FC,THAILAND: League Cup,E,3,level/behind,31,3-0,away,1.25,1.48,6-3,3-3,,57,3-1,1,1
+2026-12-10T08:32+00:00,jV7JPV8O,Udon Banjan v Rayong FC,THAILAND: League Cup,E,3,level/behind,33,3-0,away,1.25,1.48,6-3,3-3,,57,3-1,1,1
+2026-12-10T08:34+00:00,jV7JPV8O,Udon Banjan v Rayong FC,THAILAND: League Cup,E,3,level/behind,35,3-0,away,1.25,1.48,6-3,3-3,,57,3-1,1,1
+2026-12-10T08:36+00:00,jV7JPV8O,Udon Banjan v Rayong FC,THAILAND: League Cup,E,3,level/behind,37,3-0,away,1.25,1.48,7-3,3-3,,61,3-1,1,1
+2026-12-10T08:38+00:00,jV7JPV8O,Udon Banjan v Rayong FC,THAILAND: League Cup,E,3,level/behind,39,3-0,away,1.25,1.48,7-3,3-3,,60,3-1,1,1
+2026-12-10T08:40+00:00,jV7JPV8O,Udon Banjan v Rayong FC,THAILAND: League Cup,E,3,level/behind,41,3-0,away,1.25,1.48,7-3,3-3,,62,3-1,1,1
+2026-12-10T08:42+00:00,jV7JPV8O,Udon Banjan v Rayong FC,THAILAND: League Cup,E,3,level/behind,43,3-0,away,1.25,1.48,7-3,3-3,,61,3-1,1,1
+2026-12-10T08:44+00:00,jV7JPV8O,Udon Banjan v Rayong FC,THAILAND: League Cup,E,4,level/behind,45,3-0,away,1.25,1.48,8-4,4-3,,62,3-1,1,1
+2026-12-10T08:46+00:00,jV7JPV8O,Udon Banjan v Rayong FC,THAILAND: League Cup,E,4,level/behind,45,3-0,away,1.25,1.48,8-4,4-3,,60,3-1,1,1
+2026-12-10T08:48+00:00,jV7JPV8O,Udon Banjan v Rayong FC,THAILAND: League Cup,E,4,level/behind,45,3-0,away,1.25,1.48,8-4,4-3,,60,3-1,1,1
+2026-12-10T08:50+00:00,jV7JPV8O,Udon Banjan v Rayong FC,THAILAND: League Cup,E,4,level/behind,HT,3-0,away,1.25,1.48,8-4,4-3,,59,3-1,1,1
+2026-12-10T08:52+00:00,jV7JPV8O,Udon Banjan v Rayong FC,THAILAND: League Cup,E,4,level/behind,HT,3-0,away,1.25,1.48,8-4,4-3,,59,3-1,1,1
+2026-12-10T08:54+00:00,jV7JPV8O,Udon Banjan v Rayong FC,THAILAND: League Cup,E,4,level/behind,HT,3-0,away,1.25,1.48,8-4,4-3,,59,3-1,1,1
+2026-12-10T08:56+00:00,jV7JPV8O,Udon Banjan v Rayong FC,THAILAND: League Cup,E,4,level/behind,HT,3-0,away,1.25,1.48,8-4,4-3,,59,3-1,1,1
+2026-12-10T08:58+00:00,jV7JPV8O,Udon Banjan v Rayong FC,THAILAND: League Cup,E,4,level/behind,HT,3-0,away,1.25,1.48,8-4,4-3,,59,3-1,1,1
+2026-12-10T09:00+00:00,jV7JPV8O,Udon Banjan v Rayong FC,THAILAND: League Cup,E,4,level/behind,HT,3-0,away,1.25,1.48,8-4,4-3,,59,3-1,1,1
+2026-12-10T09:02+00:00,jV7JPV8O,Udon Banjan v Rayong FC,THAILAND: League Cup,E,4,level/behind,HT,3-0,away,1.25,1.48,8-4,4-3,,59,3-1,1,1
+2026-12-10T09:04+00:00,jV7JPV8O,Udon Banjan v Rayong FC,THAILAND: League Cup,E,4,level/behind,48,3-0,away,1.25,1.48,9-4,5-3,,60,3-1,1,1
+2026-12-10T09:06+00:00,jV7JPV8O,Udon Banjan v Rayong FC,THAILAND: League Cup,E,4,level/behind,50,3-0,away,1.25,1.48,10-5,5-3,,61,3-1,1,1
