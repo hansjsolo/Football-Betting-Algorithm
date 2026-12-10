@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "ptcqp88j@1-1": {
-   "ok": true,
-   "tier": "A",
-   "ts": 1796672854.0881808,
-   "main": 1,
-   "sc": "1-1",
-   "m": "Jong Utrecht v Almere City",
-   "void": 1
-  },
   "INlXWIZP@1-0:A": {
    "ok": null,
    "tier": "A",
