@@ -5564,9 +5564,9 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-10T17:21+00:00,OIUMLwV1,Nof Hagalil v Araba,ISRAEL: Liga Alef North,B,5,BATTERING,66,3-0,home,1.05,1.02,19-0,9-0,,70,4-0,1,1
 2026-12-10T17:23+00:00,OIUMLwV1,Nof Hagalil v Araba,ISRAEL: Liga Alef North,B,5,BATTERING,68,3-0,home,1.05,1.02,20-0,10-0,,71,4-0,1,1
 2026-12-10T17:25+00:00,OIUMLwV1,Nof Hagalil v Araba,ISRAEL: Liga Alef North,B,5,BATTERING,70,4-0,home,1.05,1.02,20-0,10-0,,70,4-0,0,0
-2026-12-10T18:05+00:00,Y15CxWue,AZ Alkmaar v Sturm Graz,EUROPE: Europa League - League phase,B,6,level/behind,21,0-0,home,1.44,1.5,5-0,1-0,0.21-0,64,,,
+2026-12-10T18:05+00:00,Y15CxWue,AZ Alkmaar v Sturm Graz,EUROPE: Europa League - League phase,B,6,level/behind,21,0-0,home,1.44,1.5,5-0,1-0,0.21-0,64,1-0,1,1
 2026-12-10T18:05+00:00,hvYh2TXh,Trabzonspor v Jablonec,EUROPE: Conference League - League phase,A,7,level/behind,20,0-0,home,1.48,1.38,8-2,4-1,0.34-0.16,72,,,
-2026-12-10T18:07+00:00,Y15CxWue,AZ Alkmaar v Sturm Graz,EUROPE: Europa League - League phase,B,6,level/behind,23,0-0,home,1.44,1.5,5-1,1-0,0.21-0.08,63,,,
+2026-12-10T18:07+00:00,Y15CxWue,AZ Alkmaar v Sturm Graz,EUROPE: Europa League - League phase,B,6,level/behind,23,0-0,home,1.44,1.5,5-1,1-0,0.21-0.08,63,1-0,1,1
 2026-12-10T18:07+00:00,hQboYtFL,H. Beer Sheva v Juventus,EUROPE: Europa League - League phase,A,7,BATTERING,21,0-2,away,1.29,1.25,8-0,4-0,1.3-0,34,,,
 2026-12-10T18:07+00:00,hvYh2TXh,Trabzonspor v Jablonec,EUROPE: Conference League - League phase,A,7,level/behind,22,0-0,home,1.48,1.38,8-2,4-1,0.65-0.16,72,,,
 2026-12-10T18:09+00:00,hQboYtFL,H. Beer Sheva v Juventus,EUROPE: Europa League - League phase,A,7,BATTERING,23,0-2,away,1.29,1.25,9-1,4-0,1.35-0.07,36,,,
@@ -5584,126 +5584,126 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-10T18:17+00:00,IPwOaLg4,Iberia 1999 v Crvena zvezda,EUROPE: Conference League - League phase,A,7,level/behind,32,0-0,away,1.55,1.27,10-0,3-0,0.7-0,73,,,
 2026-12-10T18:17+00:00,hvYh2TXh,Trabzonspor v Jablonec,EUROPE: Conference League - League phase,A,8,level/behind,32,0-0,home,1.48,1.38,12-3,5-1,0.86-0.18,70,,,
 2026-12-10T18:19+00:00,n3lP8fMj,Ararat-Armenia v Nijmegen,EUROPE: Europa League - League phase,D,4,level/behind,34,1-1,away,1.33,1.5,6-3,3-2,0.38-0.41,59,,,
-2026-12-10T18:19+00:00,Y15CxWue,AZ Alkmaar v Sturm Graz,EUROPE: Europa League - League phase,D,3,level/behind,35,0-0,home,1.44,1.5,7-3,2-2,0.41-0.39,62,,,
+2026-12-10T18:19+00:00,Y15CxWue,AZ Alkmaar v Sturm Graz,EUROPE: Europa League - League phase,D,3,level/behind,35,0-0,home,1.44,1.5,7-3,2-2,0.41-0.39,62,1-0,1,1
 2026-12-10T18:19+00:00,hQboYtFL,H. Beer Sheva v Juventus,EUROPE: Europa League - League phase,A,7,BATTERING,33,0-2,away,1.29,1.25,10-2,4-0,1.43-0.12,47,,,
 2026-12-10T18:19+00:00,Sf3Ot1lI,Getafe v Inter Escaldes,EUROPE: Conference League - League phase,A,8,level/behind,34,0-1,home,1.15,1.11,14-3,4-1,1.01-0.26,59,,,
 2026-12-10T18:19+00:00,IPwOaLg4,Iberia 1999 v Crvena zvezda,EUROPE: Conference League - League phase,A,7,level/behind,34,0-0,away,1.55,1.27,10-0,3-0,0.94-0,73,,,
 2026-12-10T18:19+00:00,hvYh2TXh,Trabzonspor v Jablonec,EUROPE: Conference League - League phase,A,8,level/behind,34,0-0,home,1.48,1.38,12-3,5-1,0.86-0.18,70,,,
-2026-12-10T18:21+00:00,Y15CxWue,AZ Alkmaar v Sturm Graz,EUROPE: Europa League - League phase,D,3,level/behind,37,0-0,home,1.44,1.5,7-3,2-2,0.41-0.39,63,,,
+2026-12-10T18:21+00:00,Y15CxWue,AZ Alkmaar v Sturm Graz,EUROPE: Europa League - League phase,D,3,level/behind,37,0-0,home,1.44,1.5,7-3,2-2,0.41-0.39,63,1-0,1,1
 2026-12-10T18:21+00:00,hQboYtFL,H. Beer Sheva v Juventus,EUROPE: Europa League - League phase,A,7,BATTERING,35,0-3,away,1.29,1.25,11-2,5-0,1.63-0.12,48,,,
 2026-12-10T18:21+00:00,Sf3Ot1lI,Getafe v Inter Escaldes,EUROPE: Conference League - League phase,A,8,level/behind,36,0-1,home,1.15,1.11,16-3,5-1,1.08-0.26,59,,,
 2026-12-10T18:21+00:00,IPwOaLg4,Iberia 1999 v Crvena zvezda,EUROPE: Conference League - League phase,A,7,level/behind,36,0-0,away,1.55,1.27,10-0,3-0,0.94-0,73,,,
-2026-12-10T18:23+00:00,Y15CxWue,AZ Alkmaar v Sturm Graz,EUROPE: Europa League - League phase,B,5,level/behind,39,0-0,home,1.44,1.5,9-3,3-2,0.46-0.39,65,,,
+2026-12-10T18:23+00:00,Y15CxWue,AZ Alkmaar v Sturm Graz,EUROPE: Europa League - League phase,B,5,level/behind,39,0-0,home,1.44,1.5,9-3,3-2,0.46-0.39,65,1-0,1,1
 2026-12-10T18:23+00:00,hQboYtFL,H. Beer Sheva v Juventus,EUROPE: Europa League - League phase,A,7,BATTERING,37,0-3,away,1.29,1.25,11-2,5-0,1.63-0.12,49,,,
 2026-12-10T18:23+00:00,Sf3Ot1lI,Getafe v Inter Escaldes,EUROPE: Conference League - League phase,A,8,level/behind,38,0-1,home,1.15,1.11,16-3,5-1,1.37-0.26,59,,,
 2026-12-10T18:23+00:00,IPwOaLg4,Iberia 1999 v Crvena zvezda,EUROPE: Conference League - League phase,A,7,level/behind,38,0-0,away,1.55,1.27,11-0,3-0,0.98-0,74,,,
-2026-12-10T18:25+00:00,Y15CxWue,AZ Alkmaar v Sturm Graz,EUROPE: Europa League - League phase,B,5,level/behind,41,0-0,home,1.44,1.5,9-3,3-2,0.46-0.39,65,,,
+2026-12-10T18:25+00:00,Y15CxWue,AZ Alkmaar v Sturm Graz,EUROPE: Europa League - League phase,B,5,level/behind,41,0-0,home,1.44,1.5,9-3,3-2,0.46-0.39,65,1-0,1,1
 2026-12-10T18:25+00:00,hQboYtFL,H. Beer Sheva v Juventus,EUROPE: Europa League - League phase,A,7,BATTERING,39,0-3,away,1.29,1.25,11-2,5-0,1.63-0.12,49,,,
 2026-12-10T18:25+00:00,Sf3Ot1lI,Getafe v Inter Escaldes,EUROPE: Conference League - League phase,A,8,level/behind,40,0-1,home,1.15,1.11,16-5,5-2,1.37-0.26,60,,,
 2026-12-10T18:25+00:00,IPwOaLg4,Iberia 1999 v Crvena zvezda,EUROPE: Conference League - League phase,A,7,level/behind,40,0-0,away,1.55,1.27,11-1,3-0,0.98-0.03,73,,,
-2026-12-10T18:27+00:00,Y15CxWue,AZ Alkmaar v Sturm Graz,EUROPE: Europa League - League phase,D,4,level/behind,43,0-0,home,1.44,1.5,9-3,2-2,0.54-0.39,66,,,
+2026-12-10T18:27+00:00,Y15CxWue,AZ Alkmaar v Sturm Graz,EUROPE: Europa League - League phase,D,4,level/behind,43,0-0,home,1.44,1.5,9-3,2-2,0.54-0.39,66,1-0,1,1
 2026-12-10T18:27+00:00,Sf3Ot1lI,Getafe v Inter Escaldes,EUROPE: Conference League - League phase,A,8,level/behind,42,0-1,home,1.15,1.11,19-5,5-2,1.37-0.29,61,,,
 2026-12-10T18:27+00:00,IPwOaLg4,Iberia 1999 v Crvena zvezda,EUROPE: Conference League - League phase,A,7,level/behind,42,0-0,away,1.55,1.27,12-1,4-0,1.09-0.04,73,,,
-2026-12-10T18:29+00:00,Y15CxWue,AZ Alkmaar v Sturm Graz,EUROPE: Europa League - League phase,E,3,level/behind,45,0-0,home,1.44,1.5,10-4,2-2,0.53-0.39,66,,,
+2026-12-10T18:29+00:00,Y15CxWue,AZ Alkmaar v Sturm Graz,EUROPE: Europa League - League phase,E,3,level/behind,45,0-0,home,1.44,1.5,10-4,2-2,0.53-0.39,66,1-0,1,1
 2026-12-10T18:29+00:00,Sf3Ot1lI,Getafe v Inter Escaldes,EUROPE: Conference League - League phase,A,8,level/behind,44,0-1,home,1.15,1.11,19-5,5-2,1.74-0.29,61,,,
 2026-12-10T18:29+00:00,IPwOaLg4,Iberia 1999 v Crvena zvezda,EUROPE: Conference League - League phase,A,7,level/behind,44,0-0,away,1.55,1.27,12-1,4-0,1.09-0.04,72,,,
 2026-12-10T18:29+00:00,YHsyk4un,Lincoln Red Imps v Midtjylland,EUROPE: Conference League - League phase,A,7,BATTERING,44,0-1,away,1.28,1.27,8-0,4-0,1.04-0,56,,,
 2026-12-10T18:31+00:00,ddzWDq8k,Ghazl El Mahallah v Al Ahly,EGYPT: Premier League,B,5,level/behind,31,1-1,away,1.49,1.44,5-1,3-1,0.11-0.19,56,,,
 2026-12-10T18:31+00:00,n3lP8fMj,Ararat-Armenia v Nijmegen,EUROPE: Europa League - League phase,E,3,level/behind,45,2-1,away,1.33,1.5,8-4,3-3,0.42-0.51,63,,,
-2026-12-10T18:31+00:00,Y15CxWue,AZ Alkmaar v Sturm Graz,EUROPE: Europa League - League phase,E,3,level/behind,45,0-0,home,1.44,1.5,11-4,2-2,0.53-0.41,67,,,
+2026-12-10T18:31+00:00,Y15CxWue,AZ Alkmaar v Sturm Graz,EUROPE: Europa League - League phase,E,3,level/behind,45,0-0,home,1.44,1.5,11-4,2-2,0.53-0.41,67,1-0,1,1
 2026-12-10T18:31+00:00,Sf3Ot1lI,Getafe v Inter Escaldes,EUROPE: Conference League - League phase,A,8,level/behind,45,0-1,home,1.15,1.11,19-5,5-2,1.74-0.29,60,,,
 2026-12-10T18:31+00:00,IPwOaLg4,Iberia 1999 v Crvena zvezda,EUROPE: Conference League - League phase,A,7,level/behind,45,0-0,away,1.55,1.27,14-1,4-0,1.16-0.04,73,,,
 2026-12-10T18:33+00:00,ddzWDq8k,Ghazl El Mahallah v Al Ahly,EGYPT: Premier League,B,5,level/behind,33,1-1,away,1.49,1.44,5-1,3-1,0.11-0.19,56,,,
 2026-12-10T18:33+00:00,n3lP8fMj,Ararat-Armenia v Nijmegen,EUROPE: Europa League - League phase,E,3,level/behind,HT,2-1,away,1.33,1.5,8-4,3-3,0.48-0.51,63,,,
-2026-12-10T18:33+00:00,Y15CxWue,AZ Alkmaar v Sturm Graz,EUROPE: Europa League - League phase,E,3,level/behind,HT,0-0,home,1.44,1.5,11-4,2-2,0.64-0.41,66,,,
+2026-12-10T18:33+00:00,Y15CxWue,AZ Alkmaar v Sturm Graz,EUROPE: Europa League - League phase,E,3,level/behind,HT,0-0,home,1.44,1.5,11-4,2-2,0.64-0.41,66,1-0,1,1
 2026-12-10T18:33+00:00,Sf3Ot1lI,Getafe v Inter Escaldes,EUROPE: Conference League - League phase,A,8,level/behind,45,0-1,home,1.15,1.11,20-5,5-2,1.74-0.29,61,,,
 2026-12-10T18:33+00:00,IPwOaLg4,Iberia 1999 v Crvena zvezda,EUROPE: Conference League - League phase,A,7,level/behind,HT,0-0,away,1.55,1.27,15-1,4-0,1.2-0.04,74,,,
 2026-12-10T18:33+00:00,YHsyk4un,Lincoln Red Imps v Midtjylland,EUROPE: Conference League - League phase,A,7,BATTERING,45,0-1,away,1.28,1.27,9-1,4-0,1.12-0.03,55,,,
 2026-12-10T18:35+00:00,ddzWDq8k,Ghazl El Mahallah v Al Ahly,EGYPT: Premier League,B,5,level/behind,35,1-1,away,1.49,1.44,6-1,3-1,0.11-0.19,58,,,
 2026-12-10T18:35+00:00,n3lP8fMj,Ararat-Armenia v Nijmegen,EUROPE: Europa League - League phase,E,3,level/behind,HT,2-1,away,1.33,1.5,8-4,3-3,0.48-0.51,63,,,
-2026-12-10T18:35+00:00,Y15CxWue,AZ Alkmaar v Sturm Graz,EUROPE: Europa League - League phase,E,3,level/behind,HT,0-0,home,1.44,1.5,11-4,2-2,0.64-0.41,66,,,
+2026-12-10T18:35+00:00,Y15CxWue,AZ Alkmaar v Sturm Graz,EUROPE: Europa League - League phase,E,3,level/behind,HT,0-0,home,1.44,1.5,11-4,2-2,0.64-0.41,66,1-0,1,1
 2026-12-10T18:35+00:00,Sf3Ot1lI,Getafe v Inter Escaldes,EUROPE: Conference League - League phase,A,8,level/behind,45,0-1,home,1.15,1.11,20-5,5-2,1.78-0.29,61,,,
 2026-12-10T18:35+00:00,IPwOaLg4,Iberia 1999 v Crvena zvezda,EUROPE: Conference League - League phase,A,7,level/behind,HT,0-0,away,1.55,1.27,15-1,4-0,1.21-0.04,74,,,
 2026-12-10T18:35+00:00,YHsyk4un,Lincoln Red Imps v Midtjylland,EUROPE: Conference League - League phase,A,7,BATTERING,45,0-1,away,1.28,1.27,10-1,5-0,1.17-0.03,55,,,
 2026-12-10T18:37+00:00,ddzWDq8k,Ghazl El Mahallah v Al Ahly,EGYPT: Premier League,B,5,level/behind,37,1-1,away,1.49,1.44,8-1,3-1,0.21-0.19,58,,,
 2026-12-10T18:37+00:00,n3lP8fMj,Ararat-Armenia v Nijmegen,EUROPE: Europa League - League phase,E,3,level/behind,HT,2-1,away,1.33,1.5,8-4,3-3,0.48-0.51,63,,,
-2026-12-10T18:37+00:00,Y15CxWue,AZ Alkmaar v Sturm Graz,EUROPE: Europa League - League phase,E,3,level/behind,HT,0-0,home,1.44,1.5,11-4,2-2,0.64-0.41,66,,,
+2026-12-10T18:37+00:00,Y15CxWue,AZ Alkmaar v Sturm Graz,EUROPE: Europa League - League phase,E,3,level/behind,HT,0-0,home,1.44,1.5,11-4,2-2,0.64-0.41,66,1-0,1,1
 2026-12-10T18:37+00:00,Sf3Ot1lI,Getafe v Inter Escaldes,EUROPE: Conference League - League phase,A,8,level/behind,HT,0-1,home,1.15,1.11,20-5,5-2,1.78-0.29,61,,,
 2026-12-10T18:37+00:00,IPwOaLg4,Iberia 1999 v Crvena zvezda,EUROPE: Conference League - League phase,A,7,level/behind,HT,0-0,away,1.55,1.27,15-1,4-0,1.21-0.04,74,,,
 2026-12-10T18:37+00:00,YHsyk4un,Lincoln Red Imps v Midtjylland,EUROPE: Conference League - League phase,A,7,BATTERING,HT,0-1,away,1.28,1.27,10-1,5-0,1.17-0.03,55,,,
 2026-12-10T18:39+00:00,ddzWDq8k,Ghazl El Mahallah v Al Ahly,EGYPT: Premier League,B,5,level/behind,39,1-1,away,1.49,1.44,8-1,3-1,0.24-0.19,58,,,
 2026-12-10T18:39+00:00,n3lP8fMj,Ararat-Armenia v Nijmegen,EUROPE: Europa League - League phase,E,3,level/behind,HT,2-1,away,1.33,1.5,8-4,3-3,0.48-0.51,63,,,
-2026-12-10T18:39+00:00,Y15CxWue,AZ Alkmaar v Sturm Graz,EUROPE: Europa League - League phase,E,3,level/behind,HT,0-0,home,1.44,1.5,11-4,2-2,0.64-0.41,66,,,
+2026-12-10T18:39+00:00,Y15CxWue,AZ Alkmaar v Sturm Graz,EUROPE: Europa League - League phase,E,3,level/behind,HT,0-0,home,1.44,1.5,11-4,2-2,0.64-0.41,66,1-0,1,1
 2026-12-10T18:39+00:00,Sf3Ot1lI,Getafe v Inter Escaldes,EUROPE: Conference League - League phase,A,8,level/behind,HT,0-1,home,1.15,1.11,20-5,5-2,1.78-0.29,61,,,
 2026-12-10T18:39+00:00,IPwOaLg4,Iberia 1999 v Crvena zvezda,EUROPE: Conference League - League phase,A,7,level/behind,HT,0-0,away,1.55,1.27,15-1,4-0,1.21-0.04,74,,,
 2026-12-10T18:39+00:00,YHsyk4un,Lincoln Red Imps v Midtjylland,EUROPE: Conference League - League phase,A,7,BATTERING,HT,0-1,away,1.28,1.27,10-1,5-0,1.17-0.03,55,,,
 2026-12-10T18:41+00:00,ddzWDq8k,Ghazl El Mahallah v Al Ahly,EGYPT: Premier League,B,5,level/behind,41,1-1,away,1.49,1.44,8-1,3-1,0.24-0.19,59,,,
 2026-12-10T18:41+00:00,n3lP8fMj,Ararat-Armenia v Nijmegen,EUROPE: Europa League - League phase,E,3,level/behind,HT,2-1,away,1.33,1.5,8-4,3-3,0.48-0.51,63,,,
-2026-12-10T18:41+00:00,Y15CxWue,AZ Alkmaar v Sturm Graz,EUROPE: Europa League - League phase,E,3,level/behind,HT,0-0,home,1.44,1.5,11-4,2-2,0.64-0.41,66,,,
+2026-12-10T18:41+00:00,Y15CxWue,AZ Alkmaar v Sturm Graz,EUROPE: Europa League - League phase,E,3,level/behind,HT,0-0,home,1.44,1.5,11-4,2-2,0.64-0.41,66,1-0,1,1
 2026-12-10T18:41+00:00,Sf3Ot1lI,Getafe v Inter Escaldes,EUROPE: Conference League - League phase,A,8,level/behind,HT,0-1,home,1.15,1.11,20-5,5-2,1.78-0.29,61,,,
 2026-12-10T18:41+00:00,IPwOaLg4,Iberia 1999 v Crvena zvezda,EUROPE: Conference League - League phase,A,7,level/behind,HT,0-0,away,1.55,1.27,15-1,4-0,1.21-0.04,74,,,
 2026-12-10T18:41+00:00,YHsyk4un,Lincoln Red Imps v Midtjylland,EUROPE: Conference League - League phase,A,7,BATTERING,HT,0-1,away,1.28,1.27,10-1,5-0,1.17-0.03,55,,,
 2026-12-10T18:43+00:00,ddzWDq8k,Ghazl El Mahallah v Al Ahly,EGYPT: Premier League,B,5,level/behind,43,1-1,away,1.49,1.44,8-1,3-1,0.24-0.19,59,,,
 2026-12-10T18:43+00:00,n3lP8fMj,Ararat-Armenia v Nijmegen,EUROPE: Europa League - League phase,E,3,level/behind,HT,2-1,away,1.33,1.5,8-4,3-3,0.48-0.51,63,,,
-2026-12-10T18:43+00:00,Y15CxWue,AZ Alkmaar v Sturm Graz,EUROPE: Europa League - League phase,E,3,level/behind,HT,0-0,home,1.44,1.5,11-4,2-2,0.64-0.41,66,,,
+2026-12-10T18:43+00:00,Y15CxWue,AZ Alkmaar v Sturm Graz,EUROPE: Europa League - League phase,E,3,level/behind,HT,0-0,home,1.44,1.5,11-4,2-2,0.64-0.41,66,1-0,1,1
 2026-12-10T18:43+00:00,Sf3Ot1lI,Getafe v Inter Escaldes,EUROPE: Conference League - League phase,A,8,level/behind,HT,0-1,home,1.15,1.11,20-5,5-2,1.78-0.29,61,,,
 2026-12-10T18:43+00:00,IPwOaLg4,Iberia 1999 v Crvena zvezda,EUROPE: Conference League - League phase,A,7,level/behind,HT,0-0,away,1.55,1.27,15-1,4-0,1.21-0.04,74,,,
 2026-12-10T18:43+00:00,YHsyk4un,Lincoln Red Imps v Midtjylland,EUROPE: Conference League - League phase,A,7,BATTERING,HT,0-1,away,1.28,1.27,10-1,5-0,1.17-0.03,55,,,
 2026-12-10T18:45+00:00,ddzWDq8k,Ghazl El Mahallah v Al Ahly,EGYPT: Premier League,B,5,level/behind,45,1-1,away,1.49,1.44,8-1,3-1,0.24-0.19,59,,,
 2026-12-10T18:45+00:00,n3lP8fMj,Ararat-Armenia v Nijmegen,EUROPE: Europa League - League phase,E,3,level/behind,HT,2-1,away,1.33,1.5,8-4,3-3,0.48-0.51,63,,,
-2026-12-10T18:45+00:00,Y15CxWue,AZ Alkmaar v Sturm Graz,EUROPE: Europa League - League phase,E,3,level/behind,HT,0-0,home,1.44,1.5,11-4,2-2,0.64-0.41,66,,,
+2026-12-10T18:45+00:00,Y15CxWue,AZ Alkmaar v Sturm Graz,EUROPE: Europa League - League phase,E,3,level/behind,HT,0-0,home,1.44,1.5,11-4,2-2,0.64-0.41,66,1-0,1,1
 2026-12-10T18:45+00:00,Sf3Ot1lI,Getafe v Inter Escaldes,EUROPE: Conference League - League phase,A,8,level/behind,HT,0-1,home,1.15,1.11,20-5,5-2,1.78-0.29,61,,,
 2026-12-10T18:45+00:00,IPwOaLg4,Iberia 1999 v Crvena zvezda,EUROPE: Conference League - League phase,A,7,level/behind,HT,0-0,away,1.55,1.27,15-1,4-0,1.21-0.04,74,,,
 2026-12-10T18:45+00:00,YHsyk4un,Lincoln Red Imps v Midtjylland,EUROPE: Conference League - League phase,A,7,BATTERING,HT,0-1,away,1.28,1.27,10-1,5-0,1.17-0.03,55,,,
 2026-12-10T18:47+00:00,ddzWDq8k,Ghazl El Mahallah v Al Ahly,EGYPT: Premier League,B,6,level/behind,45,1-1,away,1.49,1.44,9-1,4-1,0.27-0.19,61,,,
 2026-12-10T18:47+00:00,n3lP8fMj,Ararat-Armenia v Nijmegen,EUROPE: Europa League - League phase,E,3,level/behind,HT,2-1,away,1.33,1.5,8-4,3-3,0.48-0.51,63,,,
-2026-12-10T18:47+00:00,Y15CxWue,AZ Alkmaar v Sturm Graz,EUROPE: Europa League - League phase,E,3,level/behind,HT,0-0,home,1.44,1.5,11-4,2-2,0.64-0.41,66,,,
+2026-12-10T18:47+00:00,Y15CxWue,AZ Alkmaar v Sturm Graz,EUROPE: Europa League - League phase,E,3,level/behind,HT,0-0,home,1.44,1.5,11-4,2-2,0.64-0.41,66,1-0,1,1
 2026-12-10T18:47+00:00,Sf3Ot1lI,Getafe v Inter Escaldes,EUROPE: Conference League - League phase,A,8,level/behind,HT,0-1,home,1.15,1.11,20-5,5-2,1.78-0.29,61,,,
 2026-12-10T18:47+00:00,IPwOaLg4,Iberia 1999 v Crvena zvezda,EUROPE: Conference League - League phase,A,7,level/behind,HT,0-0,away,1.55,1.27,15-1,4-0,1.21-0.04,74,,,
 2026-12-10T18:47+00:00,YHsyk4un,Lincoln Red Imps v Midtjylland,EUROPE: Conference League - League phase,A,7,BATTERING,HT,0-1,away,1.28,1.27,10-1,5-0,1.17-0.03,55,,,
 2026-12-10T18:49+00:00,ddzWDq8k,Ghazl El Mahallah v Al Ahly,EGYPT: Premier League,B,6,level/behind,45,1-1,away,1.49,1.44,9-1,4-1,0.27-0.19,61,,,
 2026-12-10T18:49+00:00,n3lP8fMj,Ararat-Armenia v Nijmegen,EUROPE: Europa League - League phase,E,3,level/behind,HT,2-1,away,1.33,1.5,8-4,3-3,0.48-0.51,63,,,
-2026-12-10T18:49+00:00,Y15CxWue,AZ Alkmaar v Sturm Graz,EUROPE: Europa League - League phase,E,3,level/behind,47,0-0,home,1.44,1.5,11-4,2-2,0.64-0.41,64,,,
+2026-12-10T18:49+00:00,Y15CxWue,AZ Alkmaar v Sturm Graz,EUROPE: Europa League - League phase,E,3,level/behind,47,0-0,home,1.44,1.5,11-4,2-2,0.64-0.41,64,1-0,1,1
 2026-12-10T18:49+00:00,Sf3Ot1lI,Getafe v Inter Escaldes,EUROPE: Conference League - League phase,A,8,level/behind,HT,0-1,home,1.15,1.11,20-5,5-2,1.74-0.29,62,,,
 2026-12-10T18:49+00:00,IPwOaLg4,Iberia 1999 v Crvena zvezda,EUROPE: Conference League - League phase,A,7,level/behind,HT,0-0,away,1.55,1.27,15-1,4-0,1.19-0.04,73,,,
 2026-12-10T18:49+00:00,YHsyk4un,Lincoln Red Imps v Midtjylland,EUROPE: Conference League - League phase,A,7,BATTERING,HT,0-1,away,1.28,1.27,10-1,5-0,1.17-0.03,55,,,
 2026-12-10T18:51+00:00,ddzWDq8k,Ghazl El Mahallah v Al Ahly,EGYPT: Premier League,B,6,level/behind,45,1-1,away,1.49,1.44,10-1,5-1,0.37-0.19,60,,,
 2026-12-10T18:51+00:00,n3lP8fMj,Ararat-Armenia v Nijmegen,EUROPE: Europa League - League phase,E,3,level/behind,HT,2-1,away,1.33,1.5,8-4,3-3,0.48-0.51,63,,,
-2026-12-10T18:51+00:00,Y15CxWue,AZ Alkmaar v Sturm Graz,EUROPE: Europa League - League phase,B,5,level/behind,49,0-0,home,1.44,1.5,12-4,3-2,0.64-0.41,65,,,
-2026-12-10T18:51+00:00,ddQ4GoOa,Celje v Olympiacos Piraeus,EUROPE: Europa League - League phase,A,7,level/behind,50,1-0,away,1.67,1.44,15-3,6-1,1.03-0.32,49,,,
+2026-12-10T18:51+00:00,Y15CxWue,AZ Alkmaar v Sturm Graz,EUROPE: Europa League - League phase,B,5,level/behind,49,0-0,home,1.44,1.5,12-4,3-2,0.64-0.41,65,1-0,1,1
+2026-12-10T18:51+00:00,ddQ4GoOa,Celje v Olympiacos Piraeus,EUROPE: Europa League - League phase,A,7,level/behind,50,1-0,away,1.67,1.44,15-3,6-1,1.03-0.32,49,1-1,1,1
 2026-12-10T18:51+00:00,Sf3Ot1lI,Getafe v Inter Escaldes,EUROPE: Conference League - League phase,A,8,level/behind,HT,0-1,home,1.15,1.11,19-5,5-2,1.45-0.29,62,,,
 2026-12-10T18:51+00:00,IPwOaLg4,Iberia 1999 v Crvena zvezda,EUROPE: Conference League - League phase,A,7,level/behind,HT,0-0,away,1.55,1.27,15-2,4-0,1.19-0.04,72,,,
 2026-12-10T18:51+00:00,YHsyk4un,Lincoln Red Imps v Midtjylland,EUROPE: Conference League - League phase,A,7,BATTERING,HT,0-1,away,1.28,1.27,10-1,5-0,1.17-0.02,54,,,
 2026-12-10T18:53+00:00,ddzWDq8k,Ghazl El Mahallah v Al Ahly,EGYPT: Premier League,B,6,level/behind,45,1-1,away,1.49,1.44,10-1,5-1,0.37-0.19,59,,,
 2026-12-10T18:53+00:00,n3lP8fMj,Ararat-Armenia v Nijmegen,EUROPE: Europa League - League phase,E,3,level/behind,50,2-1,away,1.33,1.5,8-4,3-3,0.48-0.51,62,,,
-2026-12-10T18:53+00:00,Y15CxWue,AZ Alkmaar v Sturm Graz,EUROPE: Europa League - League phase,B,5,level/behind,51,0-0,home,1.44,1.5,12-4,3-2,0.68-0.41,64,,,
-2026-12-10T18:53+00:00,ddQ4GoOa,Celje v Olympiacos Piraeus,EUROPE: Europa League - League phase,A,7,level/behind,52,1-1,away,1.67,1.44,15-3,6-1,1.07-0.32,50,,,
+2026-12-10T18:53+00:00,Y15CxWue,AZ Alkmaar v Sturm Graz,EUROPE: Europa League - League phase,B,5,level/behind,51,0-0,home,1.44,1.5,12-4,3-2,0.68-0.41,64,1-0,1,1
+2026-12-10T18:53+00:00,ddQ4GoOa,Celje v Olympiacos Piraeus,EUROPE: Europa League - League phase,A,7,level/behind,52,1-1,away,1.67,1.44,15-3,6-1,1.07-0.32,50,1-1,0,0
 2026-12-10T18:53+00:00,Sf3Ot1lI,Getafe v Inter Escaldes,EUROPE: Conference League - League phase,A,8,level/behind,50,0-1,home,1.15,1.11,19-5,5-2,1.45-0.29,61,,,
 2026-12-10T18:53+00:00,IPwOaLg4,Iberia 1999 v Crvena zvezda,EUROPE: Conference League - League phase,A,7,level/behind,51,0-0,away,1.55,1.27,15-2,4-0,1.19-0.12,73,,,
 2026-12-10T18:53+00:00,YHsyk4un,Lincoln Red Imps v Midtjylland,EUROPE: Conference League - League phase,A,7,BATTERING,48,0-1,away,1.28,1.27,11-2,5-0,1.17-0.02,54,,,
 2026-12-10T18:55+00:00,ddzWDq8k,Ghazl El Mahallah v Al Ahly,EGYPT: Premier League,B,6,level/behind,45,1-1,away,1.49,1.44,10-1,5-1,0.37-0.19,60,,,
-2026-12-10T18:55+00:00,Y15CxWue,AZ Alkmaar v Sturm Graz,EUROPE: Europa League - League phase,B,5,level/behind,53,0-0,home,1.44,1.5,12-4,3-2,0.68-0.41,62,,,
+2026-12-10T18:55+00:00,Y15CxWue,AZ Alkmaar v Sturm Graz,EUROPE: Europa League - League phase,B,5,level/behind,53,0-0,home,1.44,1.5,12-4,3-2,0.68-0.41,62,1-0,1,1
 2026-12-10T18:55+00:00,Sf3Ot1lI,Getafe v Inter Escaldes,EUROPE: Conference League - League phase,A,8,level/behind,52,0-1,home,1.15,1.11,20-6,6-2,1.47-0.32,62,,,
 2026-12-10T18:55+00:00,IPwOaLg4,Iberia 1999 v Crvena zvezda,EUROPE: Conference League - League phase,A,7,level/behind,53,0-0,away,1.55,1.27,16-2,4-0,1.19-0.12,73,,,
 2026-12-10T18:55+00:00,YHsyk4un,Lincoln Red Imps v Midtjylland,EUROPE: Conference League - League phase,A,7,BATTERING,50,0-1,away,1.28,1.27,11-2,5-0,1.22-0.04,54,,,
 2026-12-10T18:57+00:00,ddzWDq8k,Ghazl El Mahallah v Al Ahly,EGYPT: Premier League,A,7,level/behind,45,1-1,away,1.49,1.44,12-1,6-1,0.46-0.19,60,,,
-2026-12-10T18:57+00:00,Y15CxWue,AZ Alkmaar v Sturm Graz,EUROPE: Europa League - League phase,B,5,level/behind,55,0-0,home,1.44,1.5,12-4,3-2,0.68-0.41,61,,,
+2026-12-10T18:57+00:00,Y15CxWue,AZ Alkmaar v Sturm Graz,EUROPE: Europa League - League phase,B,5,level/behind,55,0-0,home,1.44,1.5,12-4,3-2,0.68-0.41,61,1-0,1,1
 2026-12-10T18:57+00:00,Sf3Ot1lI,Getafe v Inter Escaldes,EUROPE: Conference League - League phase,A,8,level/behind,54,0-1,home,1.15,1.11,20-6,6-2,1.47-0.32,63,,,
 2026-12-10T18:57+00:00,IPwOaLg4,Iberia 1999 v Crvena zvezda,EUROPE: Conference League - League phase,A,7,level/behind,55,0-0,away,1.55,1.27,17-2,4-0,1.32-0.12,73,,,
 2026-12-10T18:59+00:00,ddzWDq8k,Ghazl El Mahallah v Al Ahly,EGYPT: Premier League,A,7,level/behind,HT,1-1,away,1.49,1.44,13-1,6-1,0.55-0.19,60,,,
-2026-12-10T18:59+00:00,Y15CxWue,AZ Alkmaar v Sturm Graz,EUROPE: Europa League - League phase,C,5,level/behind,57,0-0,home,1.44,1.5,13-4,4-2,0.68-0.41,59,,,
+2026-12-10T18:59+00:00,Y15CxWue,AZ Alkmaar v Sturm Graz,EUROPE: Europa League - League phase,C,5,level/behind,57,0-0,home,1.44,1.5,13-4,4-2,0.68-0.41,59,1-0,1,1
 2026-12-10T18:59+00:00,Sf3Ot1lI,Getafe v Inter Escaldes,EUROPE: Conference League - League phase,A,8,level/behind,56,0-1,home,1.15,1.11,21-6,7-2,1.49-0.32,64,,,
 2026-12-10T18:59+00:00,IPwOaLg4,Iberia 1999 v Crvena zvezda,EUROPE: Conference League - League phase,A,7,level/behind,57,0-0,away,1.55,1.27,17-2,4-0,1.32-0.12,72,,,
 2026-12-10T19:01+00:00,ddzWDq8k,Ghazl El Mahallah v Al Ahly,EGYPT: Premier League,A,7,level/behind,HT,1-1,away,1.49,1.44,13-1,6-1,0.55-0.19,61,,,
-2026-12-10T19:01+00:00,Y15CxWue,AZ Alkmaar v Sturm Graz,EUROPE: Europa League - League phase,C,5,level/behind,59,0-0,home,1.44,1.5,14-4,4-2,0.71-0.41,59,,,
+2026-12-10T19:01+00:00,Y15CxWue,AZ Alkmaar v Sturm Graz,EUROPE: Europa League - League phase,C,5,level/behind,59,0-0,home,1.44,1.5,14-4,4-2,0.71-0.41,59,1-0,1,1
 2026-12-10T19:01+00:00,Sf3Ot1lI,Getafe v Inter Escaldes,EUROPE: Conference League - League phase,A,8,level/behind,58,1-1,home,1.15,1.11,23-6,7-2,1.51-0.32,64,,,
 2026-12-10T19:01+00:00,IPwOaLg4,Iberia 1999 v Crvena zvezda,EUROPE: Conference League - League phase,A,7,level/behind,59,0-0,away,1.55,1.27,17-2,4-0,1.32-0.12,74,,,
 2026-12-10T19:03+00:00,ddzWDq8k,Ghazl El Mahallah v Al Ahly,EGYPT: Premier League,A,7,level/behind,HT,1-1,away,1.49,1.44,13-2,6-1,0.55-0.19,61,,,
-2026-12-10T19:03+00:00,Y15CxWue,AZ Alkmaar v Sturm Graz,EUROPE: Europa League - League phase,C,5,level/behind,61,0-0,home,1.44,1.5,14-4,4-2,0.71-0.41,56,,,
+2026-12-10T19:03+00:00,Y15CxWue,AZ Alkmaar v Sturm Graz,EUROPE: Europa League - League phase,C,5,level/behind,61,0-0,home,1.44,1.5,14-4,4-2,0.71-0.41,56,1-0,1,1
 2026-12-10T19:03+00:00,Sf3Ot1lI,Getafe v Inter Escaldes,EUROPE: Conference League - League phase,A,8,level/behind,60,1-1,home,1.15,1.11,23-6,7-2,1.64-0.32,64,,,
 2026-12-10T19:03+00:00,IPwOaLg4,Iberia 1999 v Crvena zvezda,EUROPE: Conference League - League phase,A,7,level/behind,61,0-0,away,1.55,1.27,18-2,5-0,1.32-0.12,74,,,
 2026-12-10T19:05+00:00,ddzWDq8k,Ghazl El Mahallah v Al Ahly,EGYPT: Premier League,A,7,level/behind,HT,1-1,away,1.49,1.44,13-2,6-1,0.55-0.21,60,,,
-2026-12-10T19:05+00:00,Y15CxWue,AZ Alkmaar v Sturm Graz,EUROPE: Europa League - League phase,E,4,level/behind,63,0-0,home,1.44,1.5,14-5,4-2,0.71-0.44,57,,,
+2026-12-10T19:05+00:00,Y15CxWue,AZ Alkmaar v Sturm Graz,EUROPE: Europa League - League phase,E,4,level/behind,63,0-0,home,1.44,1.5,14-5,4-2,0.71-0.44,57,1-0,1,1
 2026-12-10T19:05+00:00,Sf3Ot1lI,Getafe v Inter Escaldes,EUROPE: Conference League - League phase,A,8,level/behind,62,1-1,home,1.15,1.11,24-6,8-2,2.09-0.32,64,,,
 2026-12-10T19:05+00:00,IPwOaLg4,Iberia 1999 v Crvena zvezda,EUROPE: Conference League - League phase,A,7,level/behind,63,0-0,away,1.55,1.27,18-2,5-0,1.37-0.12,74,,,
 2026-12-10T19:07+00:00,ddzWDq8k,Ghazl El Mahallah v Al Ahly,EGYPT: Premier League,A,7,level/behind,HT,1-1,away,1.49,1.44,13-2,5-1,0.55-0.21,60,,,
@@ -5727,3 +5727,4 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-10T19:31+00:00,ddzWDq8k,Ghazl El Mahallah v Al Ahly,EGYPT: Premier League,A,7,level/behind,64,1-1,away,1.49,1.44,15-2,6-1,0.65-0.21,62,,,
 2026-12-10T19:33+00:00,ddzWDq8k,Ghazl El Mahallah v Al Ahly,EGYPT: Premier League,A,7,level/behind,66,1-1,away,1.49,1.44,15-2,6-1,0.65-0.21,62,,,
 2026-12-10T19:35+00:00,ddzWDq8k,Ghazl El Mahallah v Al Ahly,EGYPT: Premier League,A,7,level/behind,68,1-1,away,1.49,1.44,16-2,6-1,0.65-0.21,63,,,
+2026-12-10T19:37+00:00,ddzWDq8k,Ghazl El Mahallah v Al Ahly,EGYPT: Premier League,A,8,level/behind,70,1-1,away,1.49,1.44,16-3,6-2,0.73-0.21,63,,,
