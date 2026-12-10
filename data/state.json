@@ -271,6 +271,20 @@
    "sc": "0-0",
    "m": "Iberia 1999 v Crvena zvezda",
    "void": 1
+  },
+  "Sf3Ot1lIhuHT": {
+   "hu": 1,
+   "tier": "A",
+   "ts": 1796927124.745389,
+   "sc": "0-1",
+   "m": "Getafe v Inter Escaldes"
+  },
+  "IPwOaLg4huHT": {
+   "hu": 1,
+   "tier": "A",
+   "ts": 1796927125.0719447,
+   "sc": "0-0",
+   "m": "Iberia 1999 v Crvena zvezda"
   }
  },
  "digest_day": "2026-12-10"
