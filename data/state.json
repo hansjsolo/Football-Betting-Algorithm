@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "S2sAscUp@1-1": {
-   "ok": true,
-   "tier": "C",
-   "ts": 1796604400.1942303,
-   "main": 1,
-   "sc": "1-1",
-   "m": "San Luis v Recoleta",
-   "void": 1
-  },
   "raFZSgxohuHT": {
    "hu": 1,
    "tier": "A",
