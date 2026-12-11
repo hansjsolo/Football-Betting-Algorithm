@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "zFs4TzdJhuHT": {
-   "hu": 1,
-   "tier": "A",
-   "ts": 1796762550.3739176,
-   "sc": "1-2",
-   "m": "Bayern Munich v Slavia Prague",
-   "void": 1
-  },
   "h8RTYtFc@0-1": {
    "ok": null,
    "tier": "A",
