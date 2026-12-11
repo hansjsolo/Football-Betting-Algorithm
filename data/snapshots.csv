@@ -5816,15 +5816,16 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-10T21:25+00:00,xUnLrry3,Aarhus v Twente,EUROPE: Conference League - League phase,E,4,level/behind,68,0-0,away,1.7,2.1,13-6,5-1,0.77-0.58,57,1-0,-1,0
 2026-12-10T21:27+00:00,0YKY1IYP,Benfica v OFI Crete,EUROPE: Europa League - League phase,A,7,BATTERING,69,5-1,home,1.13,1.06,18-3,10-2,4.72-0.18,67,6-1,1,1
 2026-12-10T21:27+00:00,xUnLrry3,Aarhus v Twente,EUROPE: Conference League - League phase,E,4,level/behind,70,0-0,away,1.7,2.1,15-6,5-1,0.77-0.58,58,1-0,-1,0
-2026-12-11T08:50+00:00,8S1gziqd,Bangladesh Police v Brothers U.,BANGLADESH: BFL,B,5,level/behind,20,0-0,home,1.4,1.4,5-0,1-0,,69,,,
-2026-12-11T08:52+00:00,8S1gziqd,Bangladesh Police v Brothers U.,BANGLADESH: BFL,B,5,level/behind,22,0-0,home,1.4,1.4,5-0,1-0,,67,,,
-2026-12-11T08:54+00:00,8S1gziqd,Bangladesh Police v Brothers U.,BANGLADESH: BFL,B,5,level/behind,24,0-0,home,1.4,1.4,5-0,1-0,,65,,,
-2026-12-11T08:56+00:00,8S1gziqd,Bangladesh Police v Brothers U.,BANGLADESH: BFL,B,5,level/behind,26,0-0,home,1.4,1.4,6-0,1-0,,65,,,
-2026-12-11T08:58+00:00,8S1gziqd,Bangladesh Police v Brothers U.,BANGLADESH: BFL,B,5,level/behind,28,0-0,home,1.4,1.4,6-0,1-0,,65,,,
-2026-12-11T09:00+00:00,8S1gziqd,Bangladesh Police v Brothers U.,BANGLADESH: BFL,B,5,level/behind,30,0-0,home,1.4,1.4,6-0,1-0,,65,,,
-2026-12-11T09:58+00:00,8S1gziqd,Bangladesh Police v Brothers U.,BANGLADESH: BFL,B,5,BATTERING,67,2-0,home,1.4,1.4,11-1,5-0,,59,,,
-2026-12-11T10:00+00:00,8S1gziqd,Bangladesh Police v Brothers U.,BANGLADESH: BFL,B,5,BATTERING,69,2-0,home,1.4,1.4,11-1,5-0,,58,,,
+2026-12-11T08:50+00:00,8S1gziqd,Bangladesh Police v Brothers U.,BANGLADESH: BFL,B,5,level/behind,20,0-0,home,1.4,1.4,5-0,1-0,,69,2-0,2,1
+2026-12-11T08:52+00:00,8S1gziqd,Bangladesh Police v Brothers U.,BANGLADESH: BFL,B,5,level/behind,22,0-0,home,1.4,1.4,5-0,1-0,,67,2-0,2,1
+2026-12-11T08:54+00:00,8S1gziqd,Bangladesh Police v Brothers U.,BANGLADESH: BFL,B,5,level/behind,24,0-0,home,1.4,1.4,5-0,1-0,,65,2-0,2,1
+2026-12-11T08:56+00:00,8S1gziqd,Bangladesh Police v Brothers U.,BANGLADESH: BFL,B,5,level/behind,26,0-0,home,1.4,1.4,6-0,1-0,,65,2-0,2,1
+2026-12-11T08:58+00:00,8S1gziqd,Bangladesh Police v Brothers U.,BANGLADESH: BFL,B,5,level/behind,28,0-0,home,1.4,1.4,6-0,1-0,,65,2-0,2,1
+2026-12-11T09:00+00:00,8S1gziqd,Bangladesh Police v Brothers U.,BANGLADESH: BFL,B,5,level/behind,30,0-0,home,1.4,1.4,6-0,1-0,,65,2-0,2,1
+2026-12-11T09:58+00:00,8S1gziqd,Bangladesh Police v Brothers U.,BANGLADESH: BFL,B,5,BATTERING,67,2-0,home,1.4,1.4,11-1,5-0,,59,2-0,0,0
+2026-12-11T10:00+00:00,8S1gziqd,Bangladesh Police v Brothers U.,BANGLADESH: BFL,B,5,BATTERING,69,2-0,home,1.4,1.4,11-1,5-0,,58,2-0,0,0
 2026-12-11T10:22+00:00,MVcfR2Cj,Van Hien v Thep Can Tho,VIETNAM: V.League 2,E,4,level/behind,24,1-1,home,2.15,2.0,6-1,4-1,,68,,,
 2026-12-11T10:24+00:00,MVcfR2Cj,Van Hien v Thep Can Tho,VIETNAM: V.League 2,E,4,level/behind,26,1-1,home,2.15,2.0,6-1,4-1,,68,,,
 2026-12-11T10:26+00:00,MVcfR2Cj,Van Hien v Thep Can Tho,VIETNAM: V.League 2,E,4,level/behind,28,1-1,home,2.15,2.0,6-1,4-1,,67,,,
 2026-12-11T10:28+00:00,MVcfR2Cj,Van Hien v Thep Can Tho,VIETNAM: V.League 2,E,4,level/behind,30,1-1,home,2.15,2.0,6-1,4-1,,65,,,
+2026-12-11T10:30+00:00,MVcfR2Cj,Van Hien v Thep Can Tho,VIETNAM: V.League 2,E,4,level/behind,32,1-1,home,2.15,2.0,6-1,4-1,,64,,,
