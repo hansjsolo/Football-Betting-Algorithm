@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "feMOsthA@0-0:A": {
-   "ok": false,
-   "tier": "A",
-   "ts": 1796761108.825126,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Cambridge Utd v Exeter",
-   "void": 1
-  },
   "zFs4TzdJhuHT": {
    "hu": 1,
    "tier": "A",
