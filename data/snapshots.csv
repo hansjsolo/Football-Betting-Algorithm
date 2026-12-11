@@ -5923,7 +5923,7 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-11T13:22+00:00,rJwRzd56,Al Anwar v Al Okhdood,SAUDI ARABIA: Division 1,E,3,level/behind,49,0-1,home,1.95,1.91,10-3,1-1,0.61-0.39,66,2-1,2,1
 2026-12-11T13:24+00:00,K0CrlQc2,Besa Kavaje v Beselidhja Lezha,ALBANIA: Kategoria e Parë,E,4,level/behind,HT,0-0,home,1.64,1.7,10-1,2-1,,61,1-0,1,1
 2026-12-11T13:24+00:00,vFMMIZGl,Kiryat Yam v Maccabi Jaffa,ISRAEL: Leumit League,B,5,BATTERING,25,1-0,home,1.5,1.57,8-0,5-0,,45,4-3,0,0
-2026-12-11T13:24+00:00,ImjL1O6U,Terengganu v Kelantan Red Warrior,MALAYSIA: Super League,B,5,level/behind,25,0-0,home,1.17,1.13,5-0,1-0,,66,,,
+2026-12-11T13:24+00:00,ImjL1O6U,Terengganu v Kelantan Red Warrior,MALAYSIA: Super League,B,5,level/behind,25,0-0,home,1.17,1.13,5-0,1-0,,66,4-2,2,1
 2026-12-11T13:24+00:00,rJwRzd56,Al Anwar v Al Okhdood,SAUDI ARABIA: Division 1,E,4,level/behind,51,1-1,home,1.95,1.91,11-3,2-1,0.61-0.39,66,2-1,1,1
 2026-12-11T13:26+00:00,K0CrlQc2,Besa Kavaje v Beselidhja Lezha,ALBANIA: Kategoria e Parë,E,4,level/behind,HT,0-0,home,1.64,1.7,10-1,2-1,,61,1-0,1,1
 2026-12-11T13:26+00:00,vFMMIZGl,Kiryat Yam v Maccabi Jaffa,ISRAEL: Leumit League,B,5,BATTERING,27,2-0,home,1.5,1.57,10-0,7-0,,45,4-3,-1,0
@@ -6092,3 +6092,5 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-11T15:02+00:00,SAiaxkBc,Arda v Hebar,BULGARIA: Bulgarian Cup,B,5,level/behind,HT,0-0,home,1.25,1.25,8-3,4-1,,63,,,
 2026-12-11T15:04+00:00,vuOS6wM8,USM Blida v RC Kouba,ALGERIA: Ligue 2,E,4,level/behind,HT,0-0,home,2.15,1.95,10-2,7-0,,65,,,
 2026-12-11T15:04+00:00,SAiaxkBc,Arda v Hebar,BULGARIA: Bulgarian Cup,B,5,level/behind,50,0-0,home,1.25,1.25,8-3,4-1,,62,,,
+2026-12-11T15:06+00:00,vuOS6wM8,USM Blida v RC Kouba,ALGERIA: Ligue 2,E,4,level/behind,HT,0-0,home,2.15,1.95,10-2,7-0,,65,,,
+2026-12-11T15:06+00:00,SAiaxkBc,Arda v Hebar,BULGARIA: Bulgarian Cup,B,5,level/behind,52,0-0,home,1.25,1.25,8-3,4-1,,62,,,
