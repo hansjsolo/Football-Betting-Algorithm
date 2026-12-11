@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "SO6teHNa@0-0": {
-   "ok": false,
-   "tier": "C",
-   "ts": 1796731951.587901,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Viking U19 v Feyenoord U19",
-   "void": 1
-  },
   "YL9lgehC@2-0": {
    "ok": null,
    "tier": "B",
