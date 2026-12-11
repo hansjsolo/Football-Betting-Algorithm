@@ -358,6 +358,14 @@
    "sc": "0-0",
    "m": "Amstetten v Kapfenberg",
    "void": 1
+  },
+  "phyjf0kU@0-0:A": {
+   "ok": false,
+   "tier": "A",
+   "ts": 1797020462.9630094,
+   "main": 1,
+   "sc": "0-0",
+   "m": "Nancy v Clermont"
   }
  },
  "digest_day": "2026-12-11"
