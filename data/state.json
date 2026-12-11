@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "4Eav24vIhu25′": {
-   "hu": 1,
-   "tier": "A",
-   "ts": 1796757551.6975443,
-   "sc": "0-0",
-   "m": "Oxford Utd v Brentford U21",
-   "void": 1
-  },
   "feMOsthA@0-0:C": {
    "ok": false,
    "tier": "C",
