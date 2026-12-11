@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "WEO7bjUi@1-0": {
-   "ok": null,
-   "tier": "B",
-   "ts": 1796730511.7369096,
-   "main": 1,
-   "sc": "1-0",
-   "m": "Villarreal U19 v Sabah FC U19",
-   "void": 1
-  },
   "SO6teHNa@0-0": {
    "ok": false,
    "tier": "C",
