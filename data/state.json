@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "hxk3HXg3@1-0": {
-   "ok": null,
-   "tier": "C",
-   "ts": 1796818537.9657364,
-   "main": 1,
-   "sc": "1-0",
-   "m": "Siarka Tarnobrzeg v S. Rzeszow",
-   "void": 1
-  },
   "WApS0Kyh@1-0": {
    "ok": null,
    "tier": "B",
