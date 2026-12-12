@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "AedcyexI@1-1:C": {
-   "ok": false,
-   "tier": "C",
-   "ts": 1796814939.4452827,
-   "main": 1,
-   "sc": "1-1",
-   "m": "Yokohama FC v FC Tokyo",
-   "void": 1
-  },
   "hxk3HXg3@1-0": {
    "ok": null,
    "tier": "C",
