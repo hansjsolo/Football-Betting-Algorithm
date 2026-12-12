@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "h8RTYtFc@0-1": {
-   "ok": null,
-   "tier": "A",
-   "ts": 1796782383.7105136,
-   "main": 1,
-   "sc": "0-1",
-   "m": "America De Cali v Bucaramanga",
-   "void": 1
-  },
   "AedcyexI@1-1:C": {
    "ok": false,
    "tier": "C",
