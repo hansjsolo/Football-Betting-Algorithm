@@ -429,6 +429,30 @@
    "sc": "0-1",
    "m": "Luton v Wigan",
    "void": 1
+  },
+  "Mg0AhVg3@2-0": {
+   "ok": null,
+   "tier": "A",
+   "ts": 1797090733.979245,
+   "main": 1,
+   "sc": "2-0",
+   "m": "Brondby v Nykobing"
+  },
+  "jT2CuoMb@0-5": {
+   "ok": null,
+   "tier": "B",
+   "ts": 1797090805.6772296,
+   "main": 1,
+   "sc": "0-5",
+   "m": "CF Benfica W v Torreense W"
+  },
+  "r3u5Aj7C@4-0": {
+   "ok": null,
+   "tier": "B",
+   "ts": 1797090812.3142679,
+   "main": 1,
+   "sc": "4-0",
+   "m": "Dunfermline v Stenhousemuir"
   }
  },
  "digest_day": "2026-12-12"
