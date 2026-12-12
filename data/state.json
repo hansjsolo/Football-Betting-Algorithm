@@ -436,7 +436,8 @@
    "ts": 1797090733.979245,
    "main": 1,
    "sc": "2-0",
-   "m": "Brondby v Nykobing"
+   "m": "Brondby v Nykobing",
+   "void": 1
   },
   "jT2CuoMb@0-5": {
    "ok": null,
@@ -444,7 +445,8 @@
    "ts": 1797090805.6772296,
    "main": 1,
    "sc": "0-5",
-   "m": "CF Benfica W v Torreense W"
+   "m": "CF Benfica W v Torreense W",
+   "void": 1
   },
   "r3u5Aj7C@4-0": {
    "ok": null,
@@ -452,7 +454,8 @@
    "ts": 1797090812.3142679,
    "main": 1,
    "sc": "4-0",
-   "m": "Dunfermline v Stenhousemuir"
+   "m": "Dunfermline v Stenhousemuir",
+   "void": 1
   }
  },
  "digest_day": "2026-12-12"
