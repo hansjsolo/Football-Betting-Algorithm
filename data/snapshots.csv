@@ -6449,12 +6449,13 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-12T05:39+00:00,A19VMgr2,Oita Trinita v Tegevajaro Miyazaki,JAPAN: J2 League,E,4,level/behind,37,1-1,home,4.2,4.5,9-2,5-1,,50,,,
 2026-12-12T05:41+00:00,A19VMgr2,Oita Trinita v Tegevajaro Miyazaki,JAPAN: J2 League,E,4,level/behind,39,1-1,home,4.2,4.5,9-3,5-1,,51,,,
 2026-12-12T05:43+00:00,A19VMgr2,Oita Trinita v Tegevajaro Miyazaki,JAPAN: J2 League,E,4,level/behind,41,1-1,home,4.2,4.5,9-3,5-1,,52,,,
-2026-12-12T06:01+00:00,SfafYSpn,Hokkaido Consadole Sapporo v Toyama,JAPAN: J2 League,E,4,level/behind,55,0-0,away,2.3,2.33,12-4,5-1,,64,,,
-2026-12-12T06:03+00:00,SfafYSpn,Hokkaido Consadole Sapporo v Toyama,JAPAN: J2 League,E,4,level/behind,57,0-0,away,2.3,2.33,12-4,5-1,,64,,,
-2026-12-12T06:05+00:00,SfafYSpn,Hokkaido Consadole Sapporo v Toyama,JAPAN: J2 League,E,4,level/behind,59,0-0,away,2.3,2.33,14-4,5-1,,64,,,
-2026-12-12T06:09+00:00,SfafYSpn,Hokkaido Consadole Sapporo v Toyama,JAPAN: J2 League,E,4,level/behind,63,0-0,away,2.3,2.33,15-5,6-2,,61,,,
-2026-12-12T06:11+00:00,SfafYSpn,Hokkaido Consadole Sapporo v Toyama,JAPAN: J2 League,E,4,level/behind,65,0-0,away,2.3,2.33,15-5,6-2,,61,,,
-2026-12-12T06:13+00:00,SfafYSpn,Hokkaido Consadole Sapporo v Toyama,JAPAN: J2 League,E,4,level/behind,67,0-0,away,2.3,2.33,15-5,6-2,,62,,,
-2026-12-12T06:15+00:00,SfafYSpn,Hokkaido Consadole Sapporo v Toyama,JAPAN: J2 League,E,4,level/behind,69,0-0,away,2.3,2.33,16-5,6-2,,62,,,
+2026-12-12T06:01+00:00,SfafYSpn,Hokkaido Consadole Sapporo v Toyama,JAPAN: J2 League,E,4,level/behind,55,0-0,away,2.3,2.33,12-4,5-1,,64,1-0,-1,0
+2026-12-12T06:03+00:00,SfafYSpn,Hokkaido Consadole Sapporo v Toyama,JAPAN: J2 League,E,4,level/behind,57,0-0,away,2.3,2.33,12-4,5-1,,64,1-0,-1,0
+2026-12-12T06:05+00:00,SfafYSpn,Hokkaido Consadole Sapporo v Toyama,JAPAN: J2 League,E,4,level/behind,59,0-0,away,2.3,2.33,14-4,5-1,,64,1-0,-1,0
+2026-12-12T06:09+00:00,SfafYSpn,Hokkaido Consadole Sapporo v Toyama,JAPAN: J2 League,E,4,level/behind,63,0-0,away,2.3,2.33,15-5,6-2,,61,1-0,-1,0
+2026-12-12T06:11+00:00,SfafYSpn,Hokkaido Consadole Sapporo v Toyama,JAPAN: J2 League,E,4,level/behind,65,0-0,away,2.3,2.33,15-5,6-2,,61,1-0,-1,0
+2026-12-12T06:13+00:00,SfafYSpn,Hokkaido Consadole Sapporo v Toyama,JAPAN: J2 League,E,4,level/behind,67,0-0,away,2.3,2.33,15-5,6-2,,62,1-0,-1,0
+2026-12-12T06:15+00:00,SfafYSpn,Hokkaido Consadole Sapporo v Toyama,JAPAN: J2 League,E,4,level/behind,69,0-0,away,2.3,2.33,16-5,6-2,,62,1-0,-1,0
 2026-12-12T06:25+00:00,WUjhDVZA,Cerezo Osaka v Machida,JAPAN: J1 League,C,5,level/behind,65,1-1,away,1.95,1.71,12-7,5-1,1.98-0.8,69,,,
 2026-12-12T06:43+00:00,tI5AUppB,Iwaki v Tokushima,JAPAN: J2 League,D,4,level/behind,41,0-0,home,1.81,1.9,9-3,3-1,,55,,,
+2026-12-12T06:45+00:00,tI5AUppB,Iwaki v Tokushima,JAPAN: J2 League,D,4,level/behind,43,0-0,home,1.81,1.9,9-3,3-1,,56,,,
