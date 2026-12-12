@@ -7450,12 +7450,12 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-12T19:55+00:00,MNqYAfW0,Carroi v Inter Escaldes,ANDORRA: Primera Divisió,B,5,level/behind,HT,0-0,away,1.04,1.04,5-2,3-0,,80,,,
 2026-12-12T19:57+00:00,MNqYAfW0,Carroi v Inter Escaldes,ANDORRA: Primera Divisió,B,5,level/behind,HT,0-0,away,1.04,1.04,5-2,3-0,,80,,,
 2026-12-12T19:59+00:00,MNqYAfW0,Carroi v Inter Escaldes,ANDORRA: Primera Divisió,B,5,level/behind,HT,0-0,away,1.04,1.04,5-2,3-0,,80,,,
-2026-12-12T19:59+00:00,SKKIb3R8,Sampdoria v L.R. Vicenza,ITALY: Serie B,A,7,level/behind,66,1-1,home,1.83,1.56,9-3,3-1,2.21-0.66,75,,,
+2026-12-12T19:59+00:00,SKKIb3R8,Sampdoria v L.R. Vicenza,ITALY: Serie B,A,7,level/behind,66,1-1,home,1.83,1.56,9-3,3-1,2.21-0.66,75,2-1,1,1
 2026-12-12T20:01+00:00,MNqYAfW0,Carroi v Inter Escaldes,ANDORRA: Primera Divisió,B,5,level/behind,HT,0-0,away,1.04,1.04,5-2,3-0,,80,,,
-2026-12-12T20:01+00:00,SKKIb3R8,Sampdoria v L.R. Vicenza,ITALY: Serie B,A,7,level/behind,68,1-1,home,1.83,1.56,9-3,3-1,2.21-0.66,75,,,
+2026-12-12T20:01+00:00,SKKIb3R8,Sampdoria v L.R. Vicenza,ITALY: Serie B,A,7,level/behind,68,1-1,home,1.83,1.56,9-3,3-1,2.21-0.66,75,2-1,1,1
 2026-12-12T20:01+00:00,4tUi2VMq,Alaves W v Real Madrid W,SPAIN: Liga F Women,E,3,level/behind,32,2-1,away,1.17,1.14,6-3,2-2,0.35-0.7,74,,,
 2026-12-12T20:03+00:00,MNqYAfW0,Carroi v Inter Escaldes,ANDORRA: Primera Divisió,B,5,level/behind,HT,0-0,away,1.04,1.04,5-2,3-0,,80,,,
-2026-12-12T20:03+00:00,SKKIb3R8,Sampdoria v L.R. Vicenza,ITALY: Serie B,A,7,level/behind,70,1-1,home,1.83,1.56,9-3,3-1,2.21-0.66,75,,,
+2026-12-12T20:03+00:00,SKKIb3R8,Sampdoria v L.R. Vicenza,ITALY: Serie B,A,7,level/behind,70,1-1,home,1.83,1.56,9-3,3-1,2.21-0.66,75,2-1,1,1
 2026-12-12T20:03+00:00,4tUi2VMq,Alaves W v Real Madrid W,SPAIN: Liga F Women,E,3,level/behind,34,2-1,away,1.17,1.14,6-3,2-2,0.39-0.7,72,,,
 2026-12-12T20:05+00:00,MNqYAfW0,Carroi v Inter Escaldes,ANDORRA: Primera Divisió,B,5,level/behind,HT,0-0,away,1.04,1.04,5-2,3-0,,80,,,
 2026-12-12T20:05+00:00,EPEeakaU,Angers v Strasbourg,FRANCE: Ligue 1,B,5,level/behind,21,0-0,away,1.9,1.83,6-0,1-0,0.22-0,73,,,
@@ -7498,3 +7498,5 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-12T20:29+00:00,IRffIxvR,Sporting Escaldes v Atletic Escaldes,ANDORRA: Primera Divisió,B,5,level/behind,HT,1-1,away,1.36,1.45,7-3,4-1,,56,,,
 2026-12-12T20:29+00:00,EPEeakaU,Angers v Strasbourg,FRANCE: Ligue 1,D,3,level/behind,45,0-0,away,1.9,1.83,7-1,1-1,0.27-0.34,67,,,
 2026-12-12T20:29+00:00,4tUi2VMq,Alaves W v Real Madrid W,SPAIN: Liga F Women,E,3,level/behind,HT,2-1,away,1.17,1.14,8-3,2-2,0.47-0.7,70,,,
+2026-12-12T20:31+00:00,IRffIxvR,Sporting Escaldes v Atletic Escaldes,ANDORRA: Primera Divisió,B,5,level/behind,HT,1-1,away,1.36,1.45,7-3,4-1,,56,,,
+2026-12-12T20:31+00:00,4tUi2VMq,Alaves W v Real Madrid W,SPAIN: Liga F Women,E,3,level/behind,HT,2-1,away,1.17,1.14,8-3,2-2,0.47-0.7,70,,,
