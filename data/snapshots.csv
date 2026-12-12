@@ -6628,3 +6628,7 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-12T13:04+00:00,QBY02XCd,ASA Aarhus W v Koge W,DENMARK: A-Liga Women,B,5,BATTERING,HT,0-3,away,1.07,1.1,12-1,5-0,,65,,,
 2026-12-12T13:04+00:00,GItFByjA,Odense Q W v Nordsjaelland W,DENMARK: A-Liga Women,B,6,level/behind,HT,1-1,away,1.1,1.1,8-2,7-1,,70,,,
 2026-12-12T13:04+00:00,C82RWhAj,Hertha Berlin v Darmstadt,GERMANY: 2. Bundesliga,A,8,level/behind,HT,1-1,home,1.44,1.33,10-3,4-1,1.31-0.16,78,,,
+2026-12-12T13:06+00:00,QBY02XCd,ASA Aarhus W v Koge W,DENMARK: A-Liga Women,B,5,BATTERING,49,0-3,away,1.07,1.1,13-1,5-0,,65,,,
+2026-12-12T13:06+00:00,GItFByjA,Odense Q W v Nordsjaelland W,DENMARK: A-Liga Women,B,5,level/behind,49,1-1,away,1.1,1.1,8-3,7-2,,70,,,
+2026-12-12T13:06+00:00,C82RWhAj,Hertha Berlin v Darmstadt,GERMANY: 2. Bundesliga,A,8,level/behind,HT,1-1,home,1.44,1.33,10-3,4-1,1.31-0.16,78,,,
+2026-12-12T13:06+00:00,C2eI5ohK,Port FC v Ratchaburi,THAILAND: Thai League 1,E,6,level/behind,50,1-0,away,3.4,3.4,12-2,4-1,0.92-0.04,49,,,
