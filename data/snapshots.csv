@@ -6431,15 +6431,15 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-11T21:09+00:00,0KsqQ5w2,Montrose W v Hibernian W,SCOTLAND: SWPL 1 Women,B,5,BATTERING,67,0-2,away,1.05,1.08,21-3,9-0,,52,0-4,2,1
 2026-12-11T21:11+00:00,GYhx273e,Bangor FC v Linfield,NORTHERN IRELAND: NIFL Premiership,E,4,level/behind,70,1-0,away,1.33,1.29,6-3,3-1,,61,1-1,1,1
 2026-12-11T21:11+00:00,0KsqQ5w2,Montrose W v Hibernian W,SCOTLAND: SWPL 1 Women,B,5,BATTERING,69,0-2,away,1.05,1.08,21-3,9-0,,52,0-4,2,1
-2026-12-11T23:06+00:00,MLCag9vm,The Strongest v Guabira,BOLIVIA: Division Profesional,B,5,level/behind,37,1-1,home,1.33,1.26,6-2,2-2,0.39-0.19,64,,,
-2026-12-11T23:08+00:00,MLCag9vm,The Strongest v Guabira,BOLIVIA: Division Profesional,B,6,level/behind,39,1-1,home,1.33,1.26,6-1,2-1,0.39-0.05,65,,,
-2026-12-11T23:26+00:00,MLCag9vm,The Strongest v Guabira,BOLIVIA: Division Profesional,E,3,level/behind,HT,1-1,home,1.33,1.26,10-4,3-3,0.46-0.84,66,,,
-2026-12-11T23:28+00:00,MLCag9vm,The Strongest v Guabira,BOLIVIA: Division Profesional,E,3,level/behind,HT,1-1,home,1.33,1.26,10-4,3-3,0.5-0.84,66,,,
-2026-12-11T23:30+00:00,MLCag9vm,The Strongest v Guabira,BOLIVIA: Division Profesional,E,3,level/behind,HT,1-1,home,1.33,1.26,10-5,3-3,0.5-0.91,66,,,
-2026-12-11T23:32+00:00,MLCag9vm,The Strongest v Guabira,BOLIVIA: Division Profesional,E,3,level/behind,HT,1-1,home,1.33,1.26,10-5,3-3,0.5-0.91,66,,,
-2026-12-11T23:34+00:00,MLCag9vm,The Strongest v Guabira,BOLIVIA: Division Profesional,E,3,level/behind,HT,1-1,home,1.33,1.26,10-5,3-3,0.5-0.91,66,,,
-2026-12-11T23:36+00:00,MLCag9vm,The Strongest v Guabira,BOLIVIA: Division Profesional,E,3,level/behind,HT,1-1,home,1.33,1.26,10-5,3-3,0.5-0.91,66,,,
-2026-12-11T23:38+00:00,MLCag9vm,The Strongest v Guabira,BOLIVIA: Division Profesional,E,3,level/behind,HT,1-1,home,1.33,1.26,10-5,3-3,0.48-0.93,65,,,
-2026-12-11T23:42+00:00,MLCag9vm,The Strongest v Guabira,BOLIVIA: Division Profesional,E,3,level/behind,51,1-1,home,1.33,1.26,11-6,3-3,0.48-0.95,65,,,
-2026-12-11T23:44+00:00,MLCag9vm,The Strongest v Guabira,BOLIVIA: Division Profesional,E,3,level/behind,53,1-1,home,1.33,1.26,11-6,3-3,0.5-0.95,66,,,
-2026-12-11T23:46+00:00,MLCag9vm,The Strongest v Guabira,BOLIVIA: Division Profesional,E,3,level/behind,55,1-1,home,1.33,1.26,11-6,3-3,0.5-0.95,66,,,
+2026-12-11T23:06+00:00,MLCag9vm,The Strongest v Guabira,BOLIVIA: Division Profesional,B,5,level/behind,37,1-1,home,1.33,1.26,6-2,2-2,0.39-0.19,64,1-2,-1,0
+2026-12-11T23:08+00:00,MLCag9vm,The Strongest v Guabira,BOLIVIA: Division Profesional,B,6,level/behind,39,1-1,home,1.33,1.26,6-1,2-1,0.39-0.05,65,1-2,-1,0
+2026-12-11T23:26+00:00,MLCag9vm,The Strongest v Guabira,BOLIVIA: Division Profesional,E,3,level/behind,HT,1-1,home,1.33,1.26,10-4,3-3,0.46-0.84,66,1-2,-1,0
+2026-12-11T23:28+00:00,MLCag9vm,The Strongest v Guabira,BOLIVIA: Division Profesional,E,3,level/behind,HT,1-1,home,1.33,1.26,10-4,3-3,0.5-0.84,66,1-2,-1,0
+2026-12-11T23:30+00:00,MLCag9vm,The Strongest v Guabira,BOLIVIA: Division Profesional,E,3,level/behind,HT,1-1,home,1.33,1.26,10-5,3-3,0.5-0.91,66,1-2,-1,0
+2026-12-11T23:32+00:00,MLCag9vm,The Strongest v Guabira,BOLIVIA: Division Profesional,E,3,level/behind,HT,1-1,home,1.33,1.26,10-5,3-3,0.5-0.91,66,1-2,-1,0
+2026-12-11T23:34+00:00,MLCag9vm,The Strongest v Guabira,BOLIVIA: Division Profesional,E,3,level/behind,HT,1-1,home,1.33,1.26,10-5,3-3,0.5-0.91,66,1-2,-1,0
+2026-12-11T23:36+00:00,MLCag9vm,The Strongest v Guabira,BOLIVIA: Division Profesional,E,3,level/behind,HT,1-1,home,1.33,1.26,10-5,3-3,0.5-0.91,66,1-2,-1,0
+2026-12-11T23:38+00:00,MLCag9vm,The Strongest v Guabira,BOLIVIA: Division Profesional,E,3,level/behind,HT,1-1,home,1.33,1.26,10-5,3-3,0.48-0.93,65,1-2,-1,0
+2026-12-11T23:42+00:00,MLCag9vm,The Strongest v Guabira,BOLIVIA: Division Profesional,E,3,level/behind,51,1-1,home,1.33,1.26,11-6,3-3,0.48-0.95,65,1-2,-1,0
+2026-12-11T23:44+00:00,MLCag9vm,The Strongest v Guabira,BOLIVIA: Division Profesional,E,3,level/behind,53,1-1,home,1.33,1.26,11-6,3-3,0.5-0.95,66,1-2,-1,0
+2026-12-11T23:46+00:00,MLCag9vm,The Strongest v Guabira,BOLIVIA: Division Profesional,E,3,level/behind,55,1-1,home,1.33,1.26,11-6,3-3,0.5-0.95,66,1-2,-1,0
