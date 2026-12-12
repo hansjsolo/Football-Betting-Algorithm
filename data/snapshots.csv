@@ -6443,12 +6443,12 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-11T23:42+00:00,MLCag9vm,The Strongest v Guabira,BOLIVIA: Division Profesional,E,3,level/behind,51,1-1,home,1.33,1.26,11-6,3-3,0.48-0.95,65,1-2,-1,0
 2026-12-11T23:44+00:00,MLCag9vm,The Strongest v Guabira,BOLIVIA: Division Profesional,E,3,level/behind,53,1-1,home,1.33,1.26,11-6,3-3,0.5-0.95,66,1-2,-1,0
 2026-12-11T23:46+00:00,MLCag9vm,The Strongest v Guabira,BOLIVIA: Division Profesional,E,3,level/behind,55,1-1,home,1.33,1.26,11-6,3-3,0.5-0.95,66,1-2,-1,0
-2026-12-12T05:33+00:00,A19VMgr2,Oita Trinita v Tegevajaro Miyazaki,JAPAN: J2 League,E,4,level/behind,31,1-1,home,4.2,4.5,8-1,4-1,,57,,,
-2026-12-12T05:35+00:00,A19VMgr2,Oita Trinita v Tegevajaro Miyazaki,JAPAN: J2 League,E,4,level/behind,33,1-1,home,4.2,4.5,8-1,4-1,,55,,,
-2026-12-12T05:37+00:00,A19VMgr2,Oita Trinita v Tegevajaro Miyazaki,JAPAN: J2 League,E,4,level/behind,35,1-1,home,4.2,4.5,9-1,5-1,,53,,,
-2026-12-12T05:39+00:00,A19VMgr2,Oita Trinita v Tegevajaro Miyazaki,JAPAN: J2 League,E,4,level/behind,37,1-1,home,4.2,4.5,9-2,5-1,,50,,,
-2026-12-12T05:41+00:00,A19VMgr2,Oita Trinita v Tegevajaro Miyazaki,JAPAN: J2 League,E,4,level/behind,39,1-1,home,4.2,4.5,9-3,5-1,,51,,,
-2026-12-12T05:43+00:00,A19VMgr2,Oita Trinita v Tegevajaro Miyazaki,JAPAN: J2 League,E,4,level/behind,41,1-1,home,4.2,4.5,9-3,5-1,,52,,,
+2026-12-12T05:33+00:00,A19VMgr2,Oita Trinita v Tegevajaro Miyazaki,JAPAN: J2 League,E,4,level/behind,31,1-1,home,4.2,4.5,8-1,4-1,,57,1-1,0,0
+2026-12-12T05:35+00:00,A19VMgr2,Oita Trinita v Tegevajaro Miyazaki,JAPAN: J2 League,E,4,level/behind,33,1-1,home,4.2,4.5,8-1,4-1,,55,1-1,0,0
+2026-12-12T05:37+00:00,A19VMgr2,Oita Trinita v Tegevajaro Miyazaki,JAPAN: J2 League,E,4,level/behind,35,1-1,home,4.2,4.5,9-1,5-1,,53,1-1,0,0
+2026-12-12T05:39+00:00,A19VMgr2,Oita Trinita v Tegevajaro Miyazaki,JAPAN: J2 League,E,4,level/behind,37,1-1,home,4.2,4.5,9-2,5-1,,50,1-1,0,0
+2026-12-12T05:41+00:00,A19VMgr2,Oita Trinita v Tegevajaro Miyazaki,JAPAN: J2 League,E,4,level/behind,39,1-1,home,4.2,4.5,9-3,5-1,,51,1-1,0,0
+2026-12-12T05:43+00:00,A19VMgr2,Oita Trinita v Tegevajaro Miyazaki,JAPAN: J2 League,E,4,level/behind,41,1-1,home,4.2,4.5,9-3,5-1,,52,1-1,0,0
 2026-12-12T06:01+00:00,SfafYSpn,Hokkaido Consadole Sapporo v Toyama,JAPAN: J2 League,E,4,level/behind,55,0-0,away,2.3,2.33,12-4,5-1,,64,1-0,-1,0
 2026-12-12T06:03+00:00,SfafYSpn,Hokkaido Consadole Sapporo v Toyama,JAPAN: J2 League,E,4,level/behind,57,0-0,away,2.3,2.33,12-4,5-1,,64,1-0,-1,0
 2026-12-12T06:05+00:00,SfafYSpn,Hokkaido Consadole Sapporo v Toyama,JAPAN: J2 League,E,4,level/behind,59,0-0,away,2.3,2.33,14-4,5-1,,64,1-0,-1,0
@@ -6467,3 +6467,4 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-12T06:57+00:00,tI5AUppB,Iwaki v Tokushima,JAPAN: J2 League,D,4,level/behind,HT,0-0,home,1.81,1.9,9-3,3-1,,58,,,
 2026-12-12T06:59+00:00,tI5AUppB,Iwaki v Tokushima,JAPAN: J2 League,D,4,level/behind,HT,0-0,home,1.81,1.9,9-3,3-1,,58,,,
 2026-12-12T07:01+00:00,tI5AUppB,Iwaki v Tokushima,JAPAN: J2 League,D,4,level/behind,HT,0-0,home,1.81,1.9,9-3,3-1,,58,,,
+2026-12-12T07:03+00:00,tI5AUppB,Iwaki v Tokushima,JAPAN: J2 League,D,4,level/behind,HT,0-0,home,1.81,1.9,9-3,3-1,,58,,,
