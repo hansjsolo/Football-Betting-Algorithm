@@ -375,7 +375,8 @@
    "ts": 1797076443.8452024,
    "main": 1,
    "sc": "2-0",
-   "m": "Vardar v FK Skopje"
+   "m": "Vardar v FK Skopje",
+   "void": 1
   }
  },
  "digest_day": "2026-12-12"
