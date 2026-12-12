@@ -427,7 +427,8 @@
    "tier": "A",
    "ts": 1797090129.537187,
    "sc": "0-1",
-   "m": "Luton v Wigan"
+   "m": "Luton v Wigan",
+   "void": 1
   }
  },
  "digest_day": "2026-12-12"
