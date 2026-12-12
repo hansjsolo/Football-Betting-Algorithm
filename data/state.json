@@ -456,6 +456,14 @@
    "sc": "4-0",
    "m": "Dunfermline v Stenhousemuir",
    "void": 1
+  },
+  "4ja1KTH8@0-0:C": {
+   "ok": false,
+   "tier": "C",
+   "ts": 1797091937.8037636,
+   "main": 1,
+   "sc": "0-0",
+   "m": "Barnet v Northampton"
   }
  },
  "digest_day": "2026-12-12"
