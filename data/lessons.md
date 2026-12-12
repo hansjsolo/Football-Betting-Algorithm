@@ -1,7 +1,7 @@
 ## Summary
 Tier | Picks win rate (all; priceable = to-win ≥1.35) | Price reached ≥1.70 → P/L | Your on-rule bets
-A | 58/88 (66%); priceable 20/36 (56%) | 6 reached, 3–3, -0.6u | 11–5, £+1,961
-B | 130/228 (57%); priceable 61/128 (48%) | 32 reached, 13–19, -8.0u | 17–15, £+1,518
+A | 59/89 (66%); priceable 20/36 (56%) | 6 reached, 3–3, -0.6u | 11–5, £+1,961
+B | 130/228 (57%); priceable 61/128 (48%) | 33 reached, 13–20, -9.0u | 17–15, £+1,518
 C | 78/155 (50%); priceable 56/120 (47%) | 37 reached, 16–21, -7.1u | 3–1, £+341
 D | 52/89 (58%); priceable 45/82 (55%) | 53 reached, 26–27, +1.6u | 1–0, £+400
 E | 35/83 (42%); priceable 28/74 (38%) | 51 reached, 16–35, -15.6u | 0–0, £+0
@@ -12,22 +12,22 @@ Off-rule bets: 10–22, £-5,977
 
 | Group | Bets | Won | P/L (units) |
 |---|---|---|---|
-| All | 179 | 74 (41%) | -29.80 |
+| All | 180 | 74 (41%) | -30.80 |
 | Tier A | 6 | 3 (50%) | -0.60 |
-| Tier B | 32 | 13 (41%) | -8.00 |
+| Tier B | 33 | 13 (39%) | -9.00 |
 | Tier C | 37 | 16 (43%) | -7.13 |
 | Tier D | 53 | 26 (49%) | +1.56 |
 | Tier E | 51 | 16 (31%) | -15.63 |
 | Shadow tier A | 38 | 17 (45%) | -1.42 |
-| Shadow tier B | 107 | 44 (41%) | -18.42 |
+| Shadow tier B | 108 | 44 (41%) | -19.42 |
 | Shadow tier C | 34 | 13 (38%) | -9.96 |
 | SoT lead ≥2 | 123 | 45 (37%) | -28.00 |
-| SoT lead <2 | 56 | 29 (52%) | -1.80 |
-| On Betfair | 176 | 73 (41%) | -28.95 |
+| SoT lead <2 | 57 | 29 (51%) | -2.80 |
+| On Betfair | 177 | 73 (41%) | -29.95 |
 
 # Scanner lessons (auto-generated)
 
-Settled level/behind picks: **582** · battering picks: **61**.
+Settled level/behind picks: **582** · battering picks: **62**.
 Break-even uses each pick's live price (1 / odds). Patterns need at least 8 picks before they count; treat them as hypotheses to approve, not rules.
 
 ## Overall
@@ -104,7 +104,7 @@ Below 1.70 (skipped by the floor): 227/368 = 62% vs break-even 73% · ROI -16%
 
 ## Battering at HT
 
-Next goal / 2H over 0.5: 48/61 · rest-of-match −0.5: 38/61
+Next goal / 2H over 0.5: 49/62 · rest-of-match −0.5: 39/62
 
 ## Why picks won or lost
 
@@ -112,8 +112,8 @@ Next goal / 2H over 0.5: 48/61 · rest-of-match −0.5: 38/61
 |---|---|---|
 | WIN | dominance_converted | 176 |
 | LOSS | dominance_faded | 100 |
+| WIN | late_winner | 87 |
 | WIN | won_against_run | 87 |
-| WIN | late_winner | 86 |
 | LOSS | blunt | 77 |
 | LOSS | conceded_equaliser | 48 |
 | LOSS | fav_red | 24 |
