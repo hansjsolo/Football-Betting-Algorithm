@@ -6578,9 +6578,9 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-12T12:24+00:00,naISy4K0,Bashundara Kings v Rahmatgonj MFS,BANGLADESH: BFL,D,4,level/behind,HT,0-0,home,1.22,1.17,5-2,2-0,,68,,,
 2026-12-12T12:26+00:00,naISy4K0,Bashundara Kings v Rahmatgonj MFS,BANGLADESH: BFL,D,4,level/behind,HT,0-0,home,1.22,1.17,5-2,2-0,,68,,,
 2026-12-12T12:28+00:00,naISy4K0,Bashundara Kings v Rahmatgonj MFS,BANGLADESH: BFL,D,4,level/behind,HT,0-0,home,1.22,1.17,5-2,2-0,,68,,,
-2026-12-12T12:28+00:00,ADubUPw3,LNZ Cherkasy v Bukovyna,UKRAINE: Premier League,E,4,BATTERING,68,1-0,home,1.73,1.67,6-1,5-0,,48,,,
+2026-12-12T12:28+00:00,ADubUPw3,LNZ Cherkasy v Bukovyna,UKRAINE: Premier League,E,4,BATTERING,68,1-0,home,1.73,1.67,6-1,5-0,,48,2-1,0,0
 2026-12-12T12:30+00:00,naISy4K0,Bashundara Kings v Rahmatgonj MFS,BANGLADESH: BFL,D,4,level/behind,HT,0-0,home,1.22,1.17,5-2,2-0,,68,,,
-2026-12-12T12:30+00:00,ADubUPw3,LNZ Cherkasy v Bukovyna,UKRAINE: Premier League,E,4,BATTERING,70,2-0,home,1.73,1.67,6-1,5-0,,47,,,
+2026-12-12T12:30+00:00,ADubUPw3,LNZ Cherkasy v Bukovyna,UKRAINE: Premier League,E,4,BATTERING,70,2-0,home,1.73,1.67,6-1,5-0,,47,2-1,-1,0
 2026-12-12T12:32+00:00,naISy4K0,Bashundara Kings v Rahmatgonj MFS,BANGLADESH: BFL,D,4,level/behind,HT,0-0,home,1.22,1.17,5-2,2-0,,68,,,
 2026-12-12T12:32+00:00,r5r7DcLc,Brondby W v KoldingQ W,DENMARK: A-Liga Women,B,5,BATTERING,32,3-0,home,1.07,1.13,6-0,6-0,,53,,,
 2026-12-12T12:34+00:00,naISy4K0,Bashundara Kings v Rahmatgonj MFS,BANGLADESH: BFL,D,4,level/behind,HT,0-0,home,1.22,1.17,5-2,2-0,,68,,,
@@ -6610,3 +6610,7 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-12T12:54+00:00,QBY02XCd,ASA Aarhus W v Koge W,DENMARK: A-Liga Women,B,5,BATTERING,HT,0-3,away,1.07,1.1,12-1,5-0,,66,,,
 2026-12-12T12:54+00:00,GItFByjA,Odense Q W v Nordsjaelland W,DENMARK: A-Liga Women,B,6,level/behind,HT,1-1,away,1.1,1.1,7-2,7-1,,70,,,
 2026-12-12T12:54+00:00,C82RWhAj,Hertha Berlin v Darmstadt,GERMANY: 2. Bundesliga,A,8,level/behind,HT,1-1,home,1.44,1.33,10-3,4-1,1.31-0.16,78,,,
+2026-12-12T12:56+00:00,WKZGJe6F,Slaven Belupo v Rudes,CROATIA: HNL,E,2,level/behind,66,1-2,home,1.7,1.73,17-7,4-4,2.13-1.57,60,,,
+2026-12-12T12:56+00:00,QBY02XCd,ASA Aarhus W v Koge W,DENMARK: A-Liga Women,B,5,BATTERING,HT,0-3,away,1.07,1.1,12-1,5-0,,66,,,
+2026-12-12T12:56+00:00,GItFByjA,Odense Q W v Nordsjaelland W,DENMARK: A-Liga Women,B,6,level/behind,HT,1-1,away,1.1,1.1,7-2,7-1,,70,,,
+2026-12-12T12:56+00:00,C82RWhAj,Hertha Berlin v Darmstadt,GERMANY: 2. Bundesliga,A,8,level/behind,HT,1-1,home,1.44,1.33,10-3,4-1,1.31-0.16,78,,,
