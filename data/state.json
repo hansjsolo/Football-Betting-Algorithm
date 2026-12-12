@@ -375,7 +375,16 @@
    "ts": 1797079681.5057688,
    "main": 1,
    "sc": "0-3",
-   "m": "ASA Aarhus W v Koge W"
+   "m": "ASA Aarhus W v Koge W",
+   "void": 1
+  },
+  "C82RWhAj@1-1": {
+   "ok": false,
+   "tier": "A",
+   "ts": 1797079807.2268333,
+   "main": 1,
+   "sc": "1-1",
+   "m": "Hertha Berlin v Darmstadt"
   }
  },
  "digest_day": "2026-12-12"
