@@ -474,6 +474,14 @@
    "sc": "1-1",
    "m": "Kilmarnock v Dundee FC",
    "void": 1
+  },
+  "fiOmxBt9@0-0:A": {
+   "ok": true,
+   "tier": "A",
+   "ts": 1797094741.307081,
+   "main": 1,
+   "sc": "0-0",
+   "m": "Renate v Pro Vercelli"
   }
  },
  "digest_day": "2026-12-12"
