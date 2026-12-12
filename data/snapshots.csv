@@ -6456,7 +6456,7 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-12T06:11+00:00,SfafYSpn,Hokkaido Consadole Sapporo v Toyama,JAPAN: J2 League,E,4,level/behind,65,0-0,away,2.3,2.33,15-5,6-2,,61,1-0,-1,0
 2026-12-12T06:13+00:00,SfafYSpn,Hokkaido Consadole Sapporo v Toyama,JAPAN: J2 League,E,4,level/behind,67,0-0,away,2.3,2.33,15-5,6-2,,62,1-0,-1,0
 2026-12-12T06:15+00:00,SfafYSpn,Hokkaido Consadole Sapporo v Toyama,JAPAN: J2 League,E,4,level/behind,69,0-0,away,2.3,2.33,16-5,6-2,,62,1-0,-1,0
-2026-12-12T06:25+00:00,WUjhDVZA,Cerezo Osaka v Machida,JAPAN: J1 League,C,5,level/behind,65,1-1,away,1.95,1.71,12-7,5-1,1.98-0.8,69,,,
+2026-12-12T06:25+00:00,WUjhDVZA,Cerezo Osaka v Machida,JAPAN: J1 League,C,5,level/behind,65,1-1,away,1.95,1.71,12-7,5-1,1.98-0.8,69,1-2,1,1
 2026-12-12T06:43+00:00,tI5AUppB,Iwaki v Tokushima,JAPAN: J2 League,D,4,level/behind,41,0-0,home,1.81,1.9,9-3,3-1,,55,,,
 2026-12-12T06:45+00:00,tI5AUppB,Iwaki v Tokushima,JAPAN: J2 League,D,4,level/behind,43,0-0,home,1.81,1.9,9-3,3-1,,56,,,
 2026-12-12T06:47+00:00,tI5AUppB,Iwaki v Tokushima,JAPAN: J2 League,D,4,level/behind,45,0-0,home,1.81,1.9,9-3,3-1,,57,,,
@@ -6464,3 +6464,4 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-12T06:51+00:00,tI5AUppB,Iwaki v Tokushima,JAPAN: J2 League,D,4,level/behind,HT,0-0,home,1.81,1.9,9-3,3-1,,58,,,
 2026-12-12T06:53+00:00,tI5AUppB,Iwaki v Tokushima,JAPAN: J2 League,D,4,level/behind,HT,0-0,home,1.81,1.9,9-3,3-1,,58,,,
 2026-12-12T06:55+00:00,tI5AUppB,Iwaki v Tokushima,JAPAN: J2 League,D,4,level/behind,HT,0-0,home,1.81,1.9,9-3,3-1,,58,,,
+2026-12-12T06:57+00:00,tI5AUppB,Iwaki v Tokushima,JAPAN: J2 League,D,4,level/behind,HT,0-0,home,1.81,1.9,9-3,3-1,,58,,,
