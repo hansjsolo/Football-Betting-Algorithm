@@ -368,6 +368,14 @@
    "sc": "2-0",
    "m": "Vardar v FK Skopje",
    "void": 1
+  },
+  "QBY02XCd@0-3": {
+   "ok": null,
+   "tier": "B",
+   "ts": 1797079681.5057688,
+   "main": 1,
+   "sc": "0-3",
+   "m": "ASA Aarhus W v Koge W"
   }
  },
  "digest_day": "2026-12-12"
