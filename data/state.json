@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "dpzlSWEc@0-0:C": {
-   "ok": false,
-   "tier": "C",
-   "ts": 1796850863.7493322,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Liverpool v FC Porto",
-   "void": 1
-  },
   "4UJFPxxp@0-0": {
    "ok": false,
    "tier": "A",
