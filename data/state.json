@@ -534,6 +534,14 @@
    "sc": "2-0",
    "m": "SK Rapid v Ried",
    "void": 1
+  },
+  "WzrivPz1@2-0": {
+   "ok": null,
+   "tier": "A",
+   "ts": 1797103067.7000303,
+   "main": 1,
+   "sc": "2-0",
+   "m": "SK Rapid v Ried"
   }
  },
  "digest_day": "2026-12-12"
