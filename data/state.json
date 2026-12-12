@@ -404,6 +404,14 @@
    "sc": "1-1",
    "m": "Dubai City v Al Urooba",
    "void": 1
+  },
+  "61OqzArn@0-0:C": {
+   "ok": true,
+   "tier": "C",
+   "ts": 1797084969.0897994,
+   "main": 1,
+   "sc": "0-0",
+   "m": "Sakhnin v Netanya"
   }
  },
  "digest_day": "2026-12-12"
