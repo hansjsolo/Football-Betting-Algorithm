@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "WApS0Kyh@1-0": {
-   "ok": null,
-   "tier": "B",
-   "ts": 1796842918.5300355,
-   "main": 1,
-   "sc": "1-0",
-   "m": "Koge W v FC Copenhagen W",
-   "void": 1
-  },
   "dpzlSWEchuHT": {
    "hu": 1,
    "tier": "A",
