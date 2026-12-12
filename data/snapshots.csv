@@ -6530,7 +6530,7 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-12T11:01+00:00,f5aRuOmp,Metalul Buzau v CSM Resita,ROMANIA: Liga 2,E,4,level/behind,HT,0-0,home,2.25,2.0,8-0,3-0,,76,5-0,5,1
 2026-12-12T11:03+00:00,f5aRuOmp,Metalul Buzau v CSM Resita,ROMANIA: Liga 2,E,4,level/behind,HT,0-0,home,2.25,2.0,8-0,3-0,,75,5-0,5,1
 2026-12-12T11:05+00:00,f5aRuOmp,Metalul Buzau v CSM Resita,ROMANIA: Liga 2,E,4,level/behind,48,0-0,home,2.25,2.0,8-0,3-0,,74,5-0,5,1
-2026-12-12T11:05+00:00,UBZymncS,Dyn. Kyiv v Livyi Bereg,UKRAINE: Premier League,B,5,level/behind,21,0-0,home,1.36,1.47,5-1,3-1,,60,,,
+2026-12-12T11:05+00:00,UBZymncS,Dyn. Kyiv v Livyi Bereg,UKRAINE: Premier League,B,5,level/behind,21,0-0,home,1.36,1.47,5-1,3-1,,60,1-0,1,1
 2026-12-12T11:07+00:00,f5aRuOmp,Metalul Buzau v CSM Resita,ROMANIA: Liga 2,E,4,level/behind,50,0-0,home,2.25,2.0,8-0,3-0,,73,5-0,5,1
 2026-12-12T11:09+00:00,f5aRuOmp,Metalul Buzau v CSM Resita,ROMANIA: Liga 2,E,4,level/behind,52,0-0,home,2.25,2.0,8-0,3-0,,72,5-0,5,1
 2026-12-12T11:11+00:00,f5aRuOmp,Metalul Buzau v CSM Resita,ROMANIA: Liga 2,E,4,level/behind,54,0-0,home,2.25,2.0,9-0,4-0,,73,5-0,5,1
@@ -6585,3 +6585,5 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-12T12:32+00:00,r5r7DcLc,Brondby W v KoldingQ W,DENMARK: A-Liga Women,B,5,BATTERING,32,3-0,home,1.07,1.13,6-0,6-0,,53,,,
 2026-12-12T12:34+00:00,naISy4K0,Bashundara Kings v Rahmatgonj MFS,BANGLADESH: BFL,D,4,level/behind,HT,0-0,home,1.22,1.17,5-2,2-0,,68,,,
 2026-12-12T12:34+00:00,QBY02XCd,ASA Aarhus W v Koge W,DENMARK: A-Liga Women,B,5,BATTERING,34,0-2,away,1.07,1.1,9-1,5-0,,67,,,
+2026-12-12T12:35+00:00,naISy4K0,Bashundara Kings v Rahmatgonj MFS,BANGLADESH: BFL,D,4,level/behind,48,0-0,home,1.22,1.17,5-2,2-0,,69,,,
+2026-12-12T12:36+00:00,QBY02XCd,ASA Aarhus W v Koge W,DENMARK: A-Liga Women,B,5,BATTERING,36,0-3,away,1.07,1.1,9-1,5-0,,65,,,
