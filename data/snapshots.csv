@@ -7858,7 +7858,7 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-13T12:40+00:00,IXmb6RH8,PSV v Telstar,NETHERLANDS: Eredivisie,A,7,BATTERING,66,2-0,home,1.09,1.14,18-2,8-0,2.16-0.09,76,4-1,1,1
 2026-12-13T12:42+00:00,OfSvSKzM,Qarabag v Zira,AZERBAIJAN: Premier League,B,5,level/behind,43,0-0,home,1.4,1.6,5-2,3-0,,61,2-0,2,1
 2026-12-13T12:42+00:00,K4vcU67T,Sigma Olomouc v Slovacko,CZECH REPUBLIC: Chance Liga,B,5,level/behind,43,1-2,home,1.57,1.73,12-3,3-2,1.04-0.35,59,1-2,0,0
-2026-12-13T12:42+00:00,vwXgMZM5,Borneo v Persebaya,INDONESIA: Super League,D,4,level/behind,43,0-0,home,1.95,1.67,6-0,1-0,,46,,,
+2026-12-13T12:42+00:00,vwXgMZM5,Borneo v Persebaya,INDONESIA: Super League,D,4,level/behind,43,0-0,home,1.95,1.67,6-0,1-0,,46,1-0,1,1
 2026-12-13T12:42+00:00,n3z2KDiI,Garudayaksa v Dewa United,INDONESIA: Super League,E,4,BATTERING,43,0-2,away,1.7,1.4,10-1,6-0,,68,0-6,4,1
 2026-12-13T12:42+00:00,IXmb6RH8,PSV v Telstar,NETHERLANDS: Eredivisie,A,7,BATTERING,68,2-0,home,1.09,1.14,18-2,8-0,2.16-0.09,76,4-1,1,1
 2026-12-13T12:44+00:00,pQrQmSwA,Pyunik Yerevan v Syunik,ARMENIA: Premier League,B,5,level/behind,42,1-1,home,1.22,1.25,5-1,2-1,,60,4-1,3,1
@@ -7871,65 +7871,65 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-13T12:46+00:00,n3z2KDiI,Garudayaksa v Dewa United,INDONESIA: Super League,E,4,BATTERING,45,0-3,away,1.7,1.4,11-1,7-0,,67,0-6,3,1
 2026-12-13T12:48+00:00,pQrQmSwA,Pyunik Yerevan v Syunik,ARMENIA: Premier League,D,4,level/behind,45,1-1,home,1.22,1.25,6-2,2-2,,59,4-1,3,1
 2026-12-13T12:48+00:00,K4vcU67T,Sigma Olomouc v Slovacko,CZECH REPUBLIC: Chance Liga,B,6,level/behind,HT,1-2,home,1.57,1.73,15-3,4-2,1.35-0.35,59,1-2,0,0
-2026-12-13T12:48+00:00,vwXgMZM5,Borneo v Persebaya,INDONESIA: Super League,D,4,level/behind,45,0-0,home,1.95,1.67,7-1,2-1,,49,,,
+2026-12-13T12:48+00:00,vwXgMZM5,Borneo v Persebaya,INDONESIA: Super League,D,4,level/behind,45,0-0,home,1.95,1.67,7-1,2-1,,49,1-0,1,1
 2026-12-13T12:48+00:00,n3z2KDiI,Garudayaksa v Dewa United,INDONESIA: Super League,E,4,BATTERING,45,0-3,away,1.7,1.4,11-1,7-0,,68,0-6,3,1
 2026-12-13T12:48+00:00,IXc5XmoS,Celtic W v Aberdeen W,SCOTLAND: SWPL 1 Women,B,5,BATTERING,HT,4-0,home,1.02,1.02,13-0,8-0,,70,9-0,5,1
 2026-12-13T12:50+00:00,pQrQmSwA,Pyunik Yerevan v Syunik,ARMENIA: Premier League,D,4,level/behind,45,1-1,home,1.22,1.25,7-2,2-2,,60,4-1,3,1
 2026-12-13T12:50+00:00,K4vcU67T,Sigma Olomouc v Slovacko,CZECH REPUBLIC: Chance Liga,B,6,level/behind,HT,1-2,home,1.57,1.73,15-3,4-2,1.35-0.35,60,1-2,0,0
-2026-12-13T12:50+00:00,vwXgMZM5,Borneo v Persebaya,INDONESIA: Super League,D,4,level/behind,45,0-0,home,1.95,1.67,7-1,2-1,,49,,,
+2026-12-13T12:50+00:00,vwXgMZM5,Borneo v Persebaya,INDONESIA: Super League,D,4,level/behind,45,0-0,home,1.95,1.67,7-1,2-1,,49,1-0,1,1
 2026-12-13T12:50+00:00,n3z2KDiI,Garudayaksa v Dewa United,INDONESIA: Super League,E,4,BATTERING,45,0-3,away,1.7,1.4,11-1,7-0,,68,0-6,3,1
 2026-12-13T12:50+00:00,IXc5XmoS,Celtic W v Aberdeen W,SCOTLAND: SWPL 1 Women,B,5,BATTERING,HT,4-0,home,1.02,1.02,13-0,8-0,,70,9-0,5,1
 2026-12-13T12:52+00:00,pQrQmSwA,Pyunik Yerevan v Syunik,ARMENIA: Premier League,D,4,level/behind,HT,1-1,home,1.22,1.25,7-2,2-2,,60,4-1,3,1
 2026-12-13T12:52+00:00,K4vcU67T,Sigma Olomouc v Slovacko,CZECH REPUBLIC: Chance Liga,B,6,level/behind,HT,1-2,home,1.57,1.73,15-3,4-2,1.35-0.35,59,1-2,0,0
-2026-12-13T12:52+00:00,vwXgMZM5,Borneo v Persebaya,INDONESIA: Super League,D,4,level/behind,45,0-0,home,1.95,1.67,7-1,2-1,,45,,,
+2026-12-13T12:52+00:00,vwXgMZM5,Borneo v Persebaya,INDONESIA: Super League,D,4,level/behind,45,0-0,home,1.95,1.67,7-1,2-1,,45,1-0,1,1
 2026-12-13T12:52+00:00,n3z2KDiI,Garudayaksa v Dewa United,INDONESIA: Super League,E,4,BATTERING,HT,0-3,away,1.7,1.4,14-1,7-0,,68,0-6,3,1
 2026-12-13T12:53+00:00,IXc5XmoS,Celtic W v Aberdeen W,SCOTLAND: SWPL 1 Women,B,5,BATTERING,HT,4-0,home,1.02,1.02,13-0,8-0,,70,9-0,5,1
 2026-12-13T12:54+00:00,pQrQmSwA,Pyunik Yerevan v Syunik,ARMENIA: Premier League,D,4,level/behind,HT,1-1,home,1.22,1.25,7-2,2-2,,60,4-1,3,1
 2026-12-13T12:54+00:00,K4vcU67T,Sigma Olomouc v Slovacko,CZECH REPUBLIC: Chance Liga,B,6,level/behind,HT,1-2,home,1.57,1.73,15-3,4-2,1.35-0.35,59,1-2,0,0
-2026-12-13T12:54+00:00,vwXgMZM5,Borneo v Persebaya,INDONESIA: Super League,D,4,level/behind,HT,0-0,home,1.95,1.67,7-1,2-1,,45,,,
+2026-12-13T12:54+00:00,vwXgMZM5,Borneo v Persebaya,INDONESIA: Super League,D,4,level/behind,HT,0-0,home,1.95,1.67,7-1,2-1,,45,1-0,1,1
 2026-12-13T12:54+00:00,n3z2KDiI,Garudayaksa v Dewa United,INDONESIA: Super League,E,4,BATTERING,HT,0-3,away,1.7,1.4,14-1,7-0,,68,0-6,3,1
 2026-12-13T12:55+00:00,IXc5XmoS,Celtic W v Aberdeen W,SCOTLAND: SWPL 1 Women,B,5,BATTERING,HT,4-0,home,1.02,1.02,13-0,8-0,,70,9-0,5,1
 2026-12-13T12:56+00:00,pQrQmSwA,Pyunik Yerevan v Syunik,ARMENIA: Premier League,D,4,level/behind,HT,1-1,home,1.22,1.25,7-2,2-2,,60,4-1,3,1
 2026-12-13T12:56+00:00,K4vcU67T,Sigma Olomouc v Slovacko,CZECH REPUBLIC: Chance Liga,B,6,level/behind,HT,1-2,home,1.57,1.73,15-3,4-2,1.35-0.35,60,1-2,0,0
 2026-12-13T12:56+00:00,WOZsjs8M,Zalaegerszegi v Honved,HUNGARY: NB I.,B,6,level/behind,41,0-0,home,1.98,1.9,6-2,3-0,0.82-0.3,48,,,
-2026-12-13T12:56+00:00,vwXgMZM5,Borneo v Persebaya,INDONESIA: Super League,D,4,level/behind,HT,0-0,home,1.95,1.67,7-1,2-1,,45,,,
+2026-12-13T12:56+00:00,vwXgMZM5,Borneo v Persebaya,INDONESIA: Super League,D,4,level/behind,HT,0-0,home,1.95,1.67,7-1,2-1,,45,1-0,1,1
 2026-12-13T12:56+00:00,n3z2KDiI,Garudayaksa v Dewa United,INDONESIA: Super League,E,4,BATTERING,HT,0-3,away,1.7,1.4,14-1,7-0,,68,0-6,3,1
 2026-12-13T12:56+00:00,IXc5XmoS,Celtic W v Aberdeen W,SCOTLAND: SWPL 1 Women,B,5,BATTERING,HT,4-0,home,1.02,1.02,13-0,8-0,,70,9-0,5,1
 2026-12-13T12:58+00:00,pQrQmSwA,Pyunik Yerevan v Syunik,ARMENIA: Premier League,D,4,level/behind,HT,1-1,home,1.22,1.25,7-2,2-2,,60,4-1,3,1
 2026-12-13T12:58+00:00,K4vcU67T,Sigma Olomouc v Slovacko,CZECH REPUBLIC: Chance Liga,B,6,level/behind,HT,1-2,home,1.57,1.73,15-3,4-2,1.35-0.35,60,1-2,0,0
-2026-12-13T12:58+00:00,vwXgMZM5,Borneo v Persebaya,INDONESIA: Super League,D,4,level/behind,HT,0-0,home,1.95,1.67,7-1,2-1,,45,,,
+2026-12-13T12:58+00:00,vwXgMZM5,Borneo v Persebaya,INDONESIA: Super League,D,4,level/behind,HT,0-0,home,1.95,1.67,7-1,2-1,,45,1-0,1,1
 2026-12-13T12:58+00:00,n3z2KDiI,Garudayaksa v Dewa United,INDONESIA: Super League,E,4,BATTERING,HT,0-3,away,1.7,1.4,14-1,7-0,,68,0-6,3,1
 2026-12-13T12:58+00:00,IXc5XmoS,Celtic W v Aberdeen W,SCOTLAND: SWPL 1 Women,B,5,BATTERING,HT,4-0,home,1.02,1.02,13-0,8-0,,70,9-0,5,1
 2026-12-13T13:00+00:00,pQrQmSwA,Pyunik Yerevan v Syunik,ARMENIA: Premier League,D,4,level/behind,HT,1-1,home,1.22,1.25,7-2,2-2,,60,4-1,3,1
 2026-12-13T13:00+00:00,K4vcU67T,Sigma Olomouc v Slovacko,CZECH REPUBLIC: Chance Liga,B,6,level/behind,HT,1-2,home,1.57,1.73,15-3,4-2,1.35-0.35,60,1-2,0,0
-2026-12-13T13:00+00:00,vwXgMZM5,Borneo v Persebaya,INDONESIA: Super League,D,4,level/behind,HT,0-0,home,1.95,1.67,7-1,2-1,,45,,,
+2026-12-13T13:00+00:00,vwXgMZM5,Borneo v Persebaya,INDONESIA: Super League,D,4,level/behind,HT,0-0,home,1.95,1.67,7-1,2-1,,45,1-0,1,1
 2026-12-13T13:00+00:00,n3z2KDiI,Garudayaksa v Dewa United,INDONESIA: Super League,E,4,BATTERING,HT,0-3,away,1.7,1.4,14-1,7-0,,68,0-6,3,1
 2026-12-13T13:00+00:00,IXc5XmoS,Celtic W v Aberdeen W,SCOTLAND: SWPL 1 Women,B,5,BATTERING,HT,4-0,home,1.02,1.02,13-0,8-0,,70,9-0,5,1
 2026-12-13T13:02+00:00,pQrQmSwA,Pyunik Yerevan v Syunik,ARMENIA: Premier League,D,4,level/behind,HT,1-1,home,1.22,1.25,7-2,2-2,,60,4-1,3,1
 2026-12-13T13:02+00:00,K4vcU67T,Sigma Olomouc v Slovacko,CZECH REPUBLIC: Chance Liga,B,6,level/behind,HT,1-2,home,1.57,1.73,15-3,4-2,1.32-0.35,60,1-2,0,0
-2026-12-13T13:02+00:00,vwXgMZM5,Borneo v Persebaya,INDONESIA: Super League,D,4,level/behind,HT,0-0,home,1.95,1.67,7-1,2-1,,45,,,
+2026-12-13T13:02+00:00,vwXgMZM5,Borneo v Persebaya,INDONESIA: Super League,D,4,level/behind,HT,0-0,home,1.95,1.67,7-1,2-1,,45,1-0,1,1
 2026-12-13T13:02+00:00,n3z2KDiI,Garudayaksa v Dewa United,INDONESIA: Super League,E,4,BATTERING,HT,0-3,away,1.7,1.4,14-1,7-0,,68,0-6,3,1
 2026-12-13T13:02+00:00,IXc5XmoS,Celtic W v Aberdeen W,SCOTLAND: SWPL 1 Women,B,5,BATTERING,HT,4-0,home,1.02,1.02,13-0,8-0,,70,9-0,5,1
 2026-12-13T13:04+00:00,pQrQmSwA,Pyunik Yerevan v Syunik,ARMENIA: Premier League,D,4,level/behind,HT,1-1,home,1.22,1.25,7-2,2-2,,60,4-1,3,1
 2026-12-13T13:04+00:00,K4vcU67T,Sigma Olomouc v Slovacko,CZECH REPUBLIC: Chance Liga,B,6,level/behind,48,1-2,home,1.57,1.73,15-3,4-2,1.32-0.35,59,1-2,0,0
-2026-12-13T13:04+00:00,vwXgMZM5,Borneo v Persebaya,INDONESIA: Super League,D,4,level/behind,HT,0-0,home,1.95,1.67,7-1,2-1,,45,,,
+2026-12-13T13:04+00:00,vwXgMZM5,Borneo v Persebaya,INDONESIA: Super League,D,4,level/behind,HT,0-0,home,1.95,1.67,7-1,2-1,,45,1-0,1,1
 2026-12-13T13:04+00:00,n3z2KDiI,Garudayaksa v Dewa United,INDONESIA: Super League,E,4,BATTERING,HT,0-3,away,1.7,1.4,14-1,7-0,,68,0-6,3,1
 2026-12-13T13:04+00:00,IXc5XmoS,Celtic W v Aberdeen W,SCOTLAND: SWPL 1 Women,B,5,BATTERING,48,4-0,home,1.02,1.02,13-0,8-0,,71,9-0,5,1
 2026-12-13T13:06+00:00,pQrQmSwA,Pyunik Yerevan v Syunik,ARMENIA: Premier League,D,4,level/behind,HT,1-1,home,1.22,1.25,7-2,2-2,,60,4-1,3,1
 2026-12-13T13:06+00:00,K4vcU67T,Sigma Olomouc v Slovacko,CZECH REPUBLIC: Chance Liga,B,6,level/behind,50,1-2,home,1.57,1.73,16-3,4-2,1.45-0.35,58,1-2,0,0
-2026-12-13T13:06+00:00,vwXgMZM5,Borneo v Persebaya,INDONESIA: Super League,D,4,level/behind,HT,0-0,home,1.95,1.67,7-1,2-1,,45,,,
+2026-12-13T13:06+00:00,vwXgMZM5,Borneo v Persebaya,INDONESIA: Super League,D,4,level/behind,HT,0-0,home,1.95,1.67,7-1,2-1,,45,1-0,1,1
 2026-12-13T13:06+00:00,n3z2KDiI,Garudayaksa v Dewa United,INDONESIA: Super League,E,4,BATTERING,HT,0-3,away,1.7,1.4,16-1,8-0,,68,0-6,3,1
 2026-12-13T13:06+00:00,IXc5XmoS,Celtic W v Aberdeen W,SCOTLAND: SWPL 1 Women,B,5,BATTERING,50,4-0,home,1.02,1.02,14-0,8-0,,70,9-0,5,1
 2026-12-13T13:08+00:00,pQrQmSwA,Pyunik Yerevan v Syunik,ARMENIA: Premier League,D,4,level/behind,HT,1-1,home,1.22,1.25,8-2,2-2,,59,4-1,3,1
 2026-12-13T13:08+00:00,K4vcU67T,Sigma Olomouc v Slovacko,CZECH REPUBLIC: Chance Liga,A,7,level/behind,52,1-2,home,1.57,1.73,17-3,5-2,1.45-0.35,60,1-2,0,0
 2026-12-13T13:08+00:00,A9g9KGgf,Arsenal U21 v Newcastle Utd U21,ENGLAND: Premier League 2,B,5,level/behind,52,0-1,home,1.68,1.65,6-2,5-1,,21,0-2,-1,0
-2026-12-13T13:08+00:00,vwXgMZM5,Borneo v Persebaya,INDONESIA: Super League,D,4,level/behind,HT,0-0,home,1.95,1.67,7-1,2-1,,43,,,
+2026-12-13T13:08+00:00,vwXgMZM5,Borneo v Persebaya,INDONESIA: Super League,D,4,level/behind,HT,0-0,home,1.95,1.67,7-1,2-1,,43,1-0,1,1
 2026-12-13T13:08+00:00,n3z2KDiI,Garudayaksa v Dewa United,INDONESIA: Super League,E,4,BATTERING,HT,0-3,away,1.7,1.4,16-1,8-0,,68,0-6,3,1
 2026-12-13T13:08+00:00,IXc5XmoS,Celtic W v Aberdeen W,SCOTLAND: SWPL 1 Women,B,5,BATTERING,52,4-0,home,1.02,1.02,16-0,10-0,,69,9-0,5,1
 2026-12-13T13:10+00:00,pQrQmSwA,Pyunik Yerevan v Syunik,ARMENIA: Premier League,D,4,level/behind,49,1-1,home,1.22,1.25,9-2,2-2,,61,4-1,3,1
 2026-12-13T13:10+00:00,K4vcU67T,Sigma Olomouc v Slovacko,CZECH REPUBLIC: Chance Liga,A,7,level/behind,54,1-2,home,1.57,1.73,17-3,5-2,1.49-0.35,59,1-2,0,0
 2026-12-13T13:10+00:00,A9g9KGgf,Arsenal U21 v Newcastle Utd U21,ENGLAND: Premier League 2,B,5,level/behind,54,0-1,home,1.68,1.65,6-2,5-1,,21,0-2,-1,0
-2026-12-13T13:10+00:00,vwXgMZM5,Borneo v Persebaya,INDONESIA: Super League,D,4,level/behind,49,0-0,home,1.95,1.67,7-1,2-1,,46,,,
+2026-12-13T13:10+00:00,vwXgMZM5,Borneo v Persebaya,INDONESIA: Super League,D,4,level/behind,49,0-0,home,1.95,1.67,7-1,2-1,,46,1-0,1,1
 2026-12-13T13:10+00:00,n3z2KDiI,Garudayaksa v Dewa United,INDONESIA: Super League,E,4,BATTERING,50,0-3,away,1.7,1.4,16-1,8-0,,66,0-6,3,1
 2026-12-13T13:10+00:00,IXc5XmoS,Celtic W v Aberdeen W,SCOTLAND: SWPL 1 Women,B,5,BATTERING,54,6-0,home,1.02,1.02,16-0,10-0,,70,9-0,3,1
 2026-12-13T13:11+00:00,2TTwt324,Al Thaid v Palm City,UNITED ARAB EMIRATES: Division 1,B,5,level/behind,31,0-0,away,2.0,2.1,5-0,3-0,,61,,,
@@ -7937,14 +7937,14 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-13T13:12+00:00,K4vcU67T,Sigma Olomouc v Slovacko,CZECH REPUBLIC: Chance Liga,A,7,level/behind,56,1-2,home,1.57,1.73,17-3,5-2,1.49-0.35,58,1-2,0,0
 2026-12-13T13:12+00:00,A9g9KGgf,Arsenal U21 v Newcastle Utd U21,ENGLAND: Premier League 2,B,5,level/behind,56,0-1,home,1.68,1.65,6-2,5-1,,20,0-2,-1,0
 2026-12-13T13:12+00:00,nwiewNrB,Panionios v Ellas Syrou,GREECE: Super League 2,D,3,level/behind,26,0-0,home,1.67,1.57,5-1,1-1,,56,,,
-2026-12-13T13:12+00:00,vwXgMZM5,Borneo v Persebaya,INDONESIA: Super League,D,4,level/behind,51,0-0,home,1.95,1.67,7-1,2-1,,47,,,
+2026-12-13T13:12+00:00,vwXgMZM5,Borneo v Persebaya,INDONESIA: Super League,D,4,level/behind,51,0-0,home,1.95,1.67,7-1,2-1,,47,1-0,1,1
 2026-12-13T13:12+00:00,n3z2KDiI,Garudayaksa v Dewa United,INDONESIA: Super League,E,4,BATTERING,52,0-4,away,1.7,1.4,17-2,9-0,,67,0-6,2,1
 2026-12-13T13:12+00:00,IXc5XmoS,Celtic W v Aberdeen W,SCOTLAND: SWPL 1 Women,B,5,BATTERING,56,6-0,home,1.02,1.02,16-0,10-0,,70,9-0,3,1
 2026-12-13T13:13+00:00,2TTwt324,Al Thaid v Palm City,UNITED ARAB EMIRATES: Division 1,B,5,level/behind,33,0-0,away,2.0,2.1,5-0,3-0,,62,,,
 2026-12-13T13:14+00:00,pQrQmSwA,Pyunik Yerevan v Syunik,ARMENIA: Premier League,B,5,level/behind,53,1-1,home,1.22,1.25,10-2,3-2,,62,4-1,3,1
 2026-12-13T13:14+00:00,K4vcU67T,Sigma Olomouc v Slovacko,CZECH REPUBLIC: Chance Liga,A,7,level/behind,58,1-2,home,1.57,1.73,18-3,6-2,1.52-0.35,58,1-2,0,0
 2026-12-13T13:14+00:00,A9g9KGgf,Arsenal U21 v Newcastle Utd U21,ENGLAND: Premier League 2,B,5,level/behind,58,0-1,home,1.68,1.65,6-2,5-1,,20,0-2,-1,0
-2026-12-13T13:14+00:00,vwXgMZM5,Borneo v Persebaya,INDONESIA: Super League,D,4,level/behind,53,0-0,home,1.95,1.67,7-1,2-1,,48,,,
+2026-12-13T13:14+00:00,vwXgMZM5,Borneo v Persebaya,INDONESIA: Super League,D,4,level/behind,53,0-0,home,1.95,1.67,7-1,2-1,,48,1-0,1,1
 2026-12-13T13:14+00:00,n3z2KDiI,Garudayaksa v Dewa United,INDONESIA: Super League,E,4,BATTERING,54,0-4,away,1.7,1.4,17-2,9-0,,65,0-6,2,1
 2026-12-13T13:14+00:00,IXc5XmoS,Celtic W v Aberdeen W,SCOTLAND: SWPL 1 Women,B,5,BATTERING,58,6-0,home,1.02,1.02,17-0,11-0,,70,9-0,3,1
 2026-12-13T13:15+00:00,2TTwt324,Al Thaid v Palm City,UNITED ARAB EMIRATES: Division 1,B,5,level/behind,35,0-0,away,2.0,2.1,6-0,3-0,,62,,,
@@ -7952,7 +7952,7 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-13T13:16+00:00,K4vcU67T,Sigma Olomouc v Slovacko,CZECH REPUBLIC: Chance Liga,A,7,level/behind,60,1-2,home,1.57,1.73,18-3,6-2,1.52-0.35,59,1-2,0,0
 2026-12-13T13:16+00:00,A9g9KGgf,Arsenal U21 v Newcastle Utd U21,ENGLAND: Premier League 2,B,5,level/behind,60,0-1,home,1.68,1.65,6-2,5-1,,20,0-2,-1,0
 2026-12-13T13:16+00:00,nwiewNrB,Panionios v Ellas Syrou,GREECE: Super League 2,D,4,level/behind,30,0-0,home,1.67,1.57,7-2,3-2,,54,,,
-2026-12-13T13:16+00:00,vwXgMZM5,Borneo v Persebaya,INDONESIA: Super League,D,4,level/behind,55,0-0,home,1.95,1.67,7-1,2-1,,50,,,
+2026-12-13T13:16+00:00,vwXgMZM5,Borneo v Persebaya,INDONESIA: Super League,D,4,level/behind,55,0-0,home,1.95,1.67,7-1,2-1,,50,1-0,1,1
 2026-12-13T13:16+00:00,n3z2KDiI,Garudayaksa v Dewa United,INDONESIA: Super League,E,4,BATTERING,56,0-4,away,1.7,1.4,17-2,9-0,,66,0-6,2,1
 2026-12-13T13:16+00:00,IXc5XmoS,Celtic W v Aberdeen W,SCOTLAND: SWPL 1 Women,B,5,BATTERING,60,7-0,home,1.02,1.02,17-0,11-0,,69,9-0,2,1
 2026-12-13T13:17+00:00,2TTwt324,Al Thaid v Palm City,UNITED ARAB EMIRATES: Division 1,B,5,level/behind,37,0-0,away,2.0,2.1,6-0,3-0,,63,,,
@@ -7960,7 +7960,7 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-13T13:18+00:00,A9g9KGgf,Arsenal U21 v Newcastle Utd U21,ENGLAND: Premier League 2,B,5,level/behind,62,0-1,home,1.68,1.65,6-2,5-1,,21,0-2,-1,0
 2026-12-13T13:18+00:00,EoKnGJAE,Crystal Palace W v Manchester City W,ENGLAND: WSL,E,4,level/behind,63,1-1,away,1.09,1.11,17-11,4-2,1.15-1.08,77,2-2,0,0
 2026-12-13T13:18+00:00,nwiewNrB,Panionios v Ellas Syrou,GREECE: Super League 2,D,4,level/behind,32,0-0,home,1.67,1.57,9-2,3-2,,55,,,
-2026-12-13T13:18+00:00,vwXgMZM5,Borneo v Persebaya,INDONESIA: Super League,D,4,level/behind,57,0-0,home,1.95,1.67,9-1,2-1,,49,,,
+2026-12-13T13:18+00:00,vwXgMZM5,Borneo v Persebaya,INDONESIA: Super League,D,4,level/behind,57,0-0,home,1.95,1.67,9-1,2-1,,49,1-0,1,1
 2026-12-13T13:18+00:00,n3z2KDiI,Garudayaksa v Dewa United,INDONESIA: Super League,E,4,BATTERING,58,0-4,away,1.7,1.4,17-2,9-0,,66,0-6,2,1
 2026-12-13T13:18+00:00,8WRl60n3,Hibernians v Sliema,MALTA: Premier League - First stage - Top 6,D,4,level/behind,34,0-0,away,2.0,1.7,6-2,3-1,,55,,,
 2026-12-13T13:18+00:00,IXc5XmoS,Celtic W v Aberdeen W,SCOTLAND: SWPL 1 Women,B,5,BATTERING,62,7-0,home,1.02,1.02,19-0,13-0,,70,9-0,2,1
@@ -7970,7 +7970,7 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-13T13:20+00:00,EoKnGJAE,Crystal Palace W v Manchester City W,ENGLAND: WSL,E,4,level/behind,65,1-1,away,1.09,1.11,17-11,4-2,1.22-1.08,77,2-2,0,0
 2026-12-13T13:20+00:00,4GxqlvcT,Zakynthos v Panthrakikos,GREECE: Super League 2,E,5,level/behind,62,0-0,home,3.7,3.7,9-3,4-0,,54,0-0,0,0
 2026-12-13T13:20+00:00,nwiewNrB,Panionios v Ellas Syrou,GREECE: Super League 2,D,4,level/behind,34,0-0,home,1.67,1.57,9-2,3-2,,54,,,
-2026-12-13T13:20+00:00,vwXgMZM5,Borneo v Persebaya,INDONESIA: Super League,D,4,level/behind,59,0-0,home,1.95,1.67,9-1,2-1,,51,,,
+2026-12-13T13:20+00:00,vwXgMZM5,Borneo v Persebaya,INDONESIA: Super League,D,4,level/behind,59,0-0,home,1.95,1.67,9-1,2-1,,51,1-0,1,1
 2026-12-13T13:20+00:00,n3z2KDiI,Garudayaksa v Dewa United,INDONESIA: Super League,E,4,BATTERING,60,0-4,away,1.7,1.4,17-2,9-0,,65,0-6,2,1
 2026-12-13T13:21+00:00,8WRl60n3,Hibernians v Sliema,MALTA: Premier League - First stage - Top 6,D,4,level/behind,36,0-0,away,2.0,1.7,6-2,3-1,,53,,,
 2026-12-13T13:21+00:00,IXc5XmoS,Celtic W v Aberdeen W,SCOTLAND: SWPL 1 Women,B,5,BATTERING,64,7-0,home,1.02,1.02,20-0,14-0,,71,9-0,2,1
@@ -7978,29 +7978,29 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-13T13:22+00:00,K4vcU67T,Sigma Olomouc v Slovacko,CZECH REPUBLIC: Chance Liga,A,7,level/behind,66,1-2,home,1.57,1.73,18-3,6-2,1.52-0.35,58,1-2,0,0
 2026-12-13T13:22+00:00,A9g9KGgf,Arsenal U21 v Newcastle Utd U21,ENGLAND: Premier League 2,B,5,level/behind,66,0-1,home,1.68,1.65,7-2,5-1,,19,0-2,-1,0
 2026-12-13T13:22+00:00,nwiewNrB,Panionios v Ellas Syrou,GREECE: Super League 2,D,4,level/behind,36,0-0,home,1.67,1.57,9-2,3-2,,53,,,
-2026-12-13T13:22+00:00,vwXgMZM5,Borneo v Persebaya,INDONESIA: Super League,D,4,level/behind,61,0-0,home,1.95,1.67,9-1,2-1,,51,,,
+2026-12-13T13:22+00:00,vwXgMZM5,Borneo v Persebaya,INDONESIA: Super League,D,4,level/behind,61,0-0,home,1.95,1.67,9-1,2-1,,51,1-0,1,1
 2026-12-13T13:22+00:00,n3z2KDiI,Garudayaksa v Dewa United,INDONESIA: Super League,E,4,BATTERING,62,0-4,away,1.7,1.4,17-3,9-0,,64,0-6,2,1
 2026-12-13T13:23+00:00,IXc5XmoS,Celtic W v Aberdeen W,SCOTLAND: SWPL 1 Women,B,5,BATTERING,66,7-0,home,1.02,1.02,21-0,14-0,,72,9-0,2,1
 2026-12-13T13:23+00:00,2TTwt324,Al Thaid v Palm City,UNITED ARAB EMIRATES: Division 1,D,4,level/behind,43,0-0,away,2.0,2.1,7-2,3-2,,64,,,
 2026-12-13T13:24+00:00,K4vcU67T,Sigma Olomouc v Slovacko,CZECH REPUBLIC: Chance Liga,A,7,level/behind,68,1-2,home,1.57,1.73,18-3,6-2,1.52-0.35,58,1-2,0,0
 2026-12-13T13:24+00:00,A9g9KGgf,Arsenal U21 v Newcastle Utd U21,ENGLAND: Premier League 2,B,5,level/behind,68,0-1,home,1.68,1.65,7-2,5-1,,19,0-2,-1,0
 2026-12-13T13:24+00:00,nwiewNrB,Panionios v Ellas Syrou,GREECE: Super League 2,D,4,level/behind,38,0-0,home,1.67,1.57,9-2,3-2,,53,,,
-2026-12-13T13:24+00:00,vwXgMZM5,Borneo v Persebaya,INDONESIA: Super League,E,4,level/behind,63,0-0,home,1.95,1.67,10-1,2-1,,51,,,
+2026-12-13T13:24+00:00,vwXgMZM5,Borneo v Persebaya,INDONESIA: Super League,E,4,level/behind,63,0-0,home,1.95,1.67,10-1,2-1,,51,1-0,1,1
 2026-12-13T13:24+00:00,n3z2KDiI,Garudayaksa v Dewa United,INDONESIA: Super League,E,4,BATTERING,64,0-4,away,1.7,1.4,18-3,9-0,,64,0-6,2,1
 2026-12-13T13:25+00:00,IXc5XmoS,Celtic W v Aberdeen W,SCOTLAND: SWPL 1 Women,B,5,BATTERING,68,7-0,home,1.02,1.02,21-0,14-0,,71,9-0,2,1
 2026-12-13T13:26+00:00,K4vcU67T,Sigma Olomouc v Slovacko,CZECH REPUBLIC: Chance Liga,A,7,level/behind,70,1-2,home,1.57,1.73,20-3,6-2,1.6-0.35,58,1-2,0,0
 2026-12-13T13:26+00:00,A9g9KGgf,Arsenal U21 v Newcastle Utd U21,ENGLAND: Premier League 2,B,5,level/behind,70,0-1,home,1.68,1.65,7-2,5-1,,18,0-2,-1,0
 2026-12-13T13:26+00:00,nwiewNrB,Panionios v Ellas Syrou,GREECE: Super League 2,D,4,level/behind,40,0-0,home,1.67,1.57,9-3,3-2,,54,,,
-2026-12-13T13:26+00:00,vwXgMZM5,Borneo v Persebaya,INDONESIA: Super League,E,4,level/behind,65,0-0,home,1.95,1.67,10-2,2-1,,50,,,
+2026-12-13T13:26+00:00,vwXgMZM5,Borneo v Persebaya,INDONESIA: Super League,E,4,level/behind,65,0-0,home,1.95,1.67,10-2,2-1,,50,1-0,1,1
 2026-12-13T13:27+00:00,IXc5XmoS,Celtic W v Aberdeen W,SCOTLAND: SWPL 1 Women,B,5,BATTERING,70,7-0,home,1.02,1.02,23-0,16-0,,72,9-0,2,1
 2026-12-13T13:27+00:00,Ial3bHvp,Ittihad Kalba v Al Wahda,UNITED ARAB EMIRATES: UAE League,B,6,level/behind,42,1-0,away,1.8,1.88,6-2,3-1,0.68-0.06,53,,,
 2026-12-13T13:28+00:00,nwiewNrB,Panionios v Ellas Syrou,GREECE: Super League 2,D,4,level/behind,42,0-0,home,1.67,1.57,9-3,3-2,,54,,,
-2026-12-13T13:28+00:00,vwXgMZM5,Borneo v Persebaya,INDONESIA: Super League,E,4,level/behind,67,0-0,home,1.95,1.67,11-2,3-1,,53,,,
+2026-12-13T13:28+00:00,vwXgMZM5,Borneo v Persebaya,INDONESIA: Super League,E,4,level/behind,67,0-0,home,1.95,1.67,11-2,3-1,,53,1-0,1,1
 2026-12-13T13:29+00:00,SGIwodx3,Al Nahda v Al Samail,OMAN: Professional League,B,5,BATTERING,45,1-0,home,1.22,1.22,6-0,5-0,,64,,,
 2026-12-13T13:29+00:00,MFwbIOyQ,Rasisalai Utd v Sisaket United,THAILAND: Thai League 1,E,3,level/behind,68,0-0,away,1.85,1.75,15-10,5-3,0.6-0.34,54,0-1,1,1
 2026-12-13T13:29+00:00,Ial3bHvp,Ittihad Kalba v Al Wahda,UNITED ARAB EMIRATES: UAE League,B,6,level/behind,44,1-0,away,1.8,1.88,6-2,3-1,0.87-0.06,54,,,
 2026-12-13T13:31+00:00,nwiewNrB,Panionios v Ellas Syrou,GREECE: Super League 2,D,3,level/behind,44,0-0,home,1.67,1.57,9-4,3-2,,56,,,
-2026-12-13T13:31+00:00,vwXgMZM5,Borneo v Persebaya,INDONESIA: Super League,E,4,level/behind,69,0-0,home,1.95,1.67,11-2,3-1,,52,,,
+2026-12-13T13:31+00:00,vwXgMZM5,Borneo v Persebaya,INDONESIA: Super League,E,4,level/behind,69,0-0,home,1.95,1.67,11-2,3-1,,52,1-0,1,1
 2026-12-13T13:31+00:00,tYi6AuJq,Leopards v APS Bomet,KENYA: Premier League,E,4,level/behind,30,0-0,away,3.85,3.75,6-0,4-0,,60,,,
 2026-12-13T13:31+00:00,SGIwodx3,Al Nahda v Al Samail,OMAN: Professional League,B,5,BATTERING,45,2-0,home,1.22,1.22,7-0,5-0,,64,,,
 2026-12-13T13:31+00:00,MFwbIOyQ,Rasisalai Utd v Sisaket United,THAILAND: Thai League 1,E,3,level/behind,70,0-0,away,1.85,1.75,15-10,5-3,0.6-0.34,53,0-1,1,1
@@ -8051,3 +8051,5 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-13T13:58+00:00,IuYKgrTi,Athens Kallithea v PAOK B,GREECE: Super League 2,B,6,level/behind,HT,0-0,home,1.4,1.45,7-1,3-0,,63,,,
 2026-12-13T14:00+00:00,IuYKgrTi,Athens Kallithea v PAOK B,GREECE: Super League 2,B,6,level/behind,HT,0-0,home,1.4,1.45,7-1,3-0,,63,,,
 2026-12-13T14:01+00:00,Ial3bHvp,Ittihad Kalba v Al Wahda,UNITED ARAB EMIRATES: UAE League,E,3,level/behind,60,2-0,away,1.8,1.88,9-4,4-2,0.95-0.78,56,,,
+2026-12-13T14:02+00:00,IuYKgrTi,Athens Kallithea v PAOK B,GREECE: Super League 2,B,6,level/behind,HT,0-0,home,1.4,1.45,7-1,3-0,,63,,,
+2026-12-13T14:03+00:00,Ial3bHvp,Ittihad Kalba v Al Wahda,UNITED ARAB EMIRATES: UAE League,E,3,level/behind,62,2-0,away,1.8,1.88,10-5,4-3,1.08-0.8,56,,,
