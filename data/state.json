@@ -905,7 +905,8 @@
    "ts": 1797182767.9050975,
    "main": 1,
    "sc": "0-0",
-   "m": "AEK Athens v Volos"
+   "m": "AEK Athens v Volos",
+   "void": 1
   },
   "0zMqKZhK@4-0": {
    "ok": null,
@@ -913,7 +914,8 @@
    "ts": 1797182768.866179,
    "main": 1,
    "sc": "4-0",
-   "m": "Ravenna v Grosseto"
+   "m": "Ravenna v Grosseto",
+   "void": 1
   }
  },
  "digest_day": "2026-12-13"
