@@ -1,9 +1,9 @@
 {
- "ts": "2026-12-13T23:25:33+00:00",
+ "ts": "2026-12-13T23:26:33+00:00",
  "prices": {},
  "sofa": {},
  "debug": {
-  "inplay_events": 4,
+  "inplay_events": 3,
   "sofa:Central FC v Morvant Caledonia Utd": {
    "sofa_status": 200,
    "event": 17763447,
