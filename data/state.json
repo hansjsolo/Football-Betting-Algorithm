@@ -862,7 +862,23 @@
    "tier": "A",
    "ts": 1797181807.0064685,
    "sc": "0-1",
-   "m": "Spezia v Guidonia"
+   "m": "Spezia v Guidonia",
+   "void": 1
+  },
+  "WCgfBFIF@0-0:C": {
+   "ok": false,
+   "tier": "C",
+   "ts": 1797181923.703441,
+   "main": 1,
+   "sc": "0-0",
+   "m": "East Riffa v Al Khalidiyah"
+  },
+  "0zMqKZhKhuHT": {
+   "hu": 1,
+   "tier": "A",
+   "ts": 1797181925.939733,
+   "sc": "4-0",
+   "m": "Ravenna v Grosseto"
   }
  },
  "digest_day": "2026-12-13"
