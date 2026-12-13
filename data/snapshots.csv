@@ -8668,7 +8668,7 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-13T17:18+00:00,6FjG87Hl,Viking v HamKam,NORWAY: Eliteserien,C,6,level/behind,58,0-0,home,1.15,1.2,15-8,6-2,0.98-0.4,70,3-0,3,1
 2026-12-13T17:18+00:00,67ZhaKsI,LKS Lodz v Pogon Siedlce,POLAND: Division 1,C,5,level/behind,56,1-1,home,1.53,1.44,10-2,4-1,,58,1-1,0,0
 2026-12-13T17:20+00:00,WCgfBFIF,East Riffa v Al Khalidiyah,BAHRAIN: Premier League,C,6,level/behind,63,0-0,away,1.29,1.44,14-1,6-0,,67,0-0,0,0
-2026-12-13T17:20+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,9,level/behind,20,0-0,home,1.1,1.14,9-0,5-0,1.38-0,71,,,
+2026-12-13T17:20+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,9,level/behind,20,0-0,home,1.1,1.14,9-0,5-0,1.38-0,71,4-0,4,1
 2026-12-13T17:20+00:00,zRXWz0Z1,Avellino v Empoli,ITALY: Serie B,B,5,level/behind,HT,1-1,home,1.85,1.61,15-7,3-2,2.1-0.26,59,4-3,1,1
 2026-12-13T17:20+00:00,23ANCiof,Spezia v Guidonia,ITALY: Serie C - Group B,A,8,level/behind,45,0-1,home,1.44,1.45,17-1,9-1,1.15-0.14,68,3-2,2,1
 2026-12-13T17:20+00:00,216hGbJc,Bodo/Glimt v Sarpsborg 08,NORWAY: Eliteserien,A,7,level/behind,60,0-0,home,1.09,1.13,13-6,3-0,1.44-0.19,63,1-0,1,1
@@ -8676,127 +8676,130 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-13T17:20+00:00,67ZhaKsI,LKS Lodz v Pogon Siedlce,POLAND: Division 1,C,5,level/behind,58,1-1,home,1.53,1.44,10-2,4-1,,59,1-1,0,0
 2026-12-13T17:22+00:00,WCgfBFIF,East Riffa v Al Khalidiyah,BAHRAIN: Premier League,C,6,level/behind,65,0-0,away,1.29,1.44,14-2,6-1,,66,0-0,0,0
 2026-12-13T17:22+00:00,pvfrK7eT,Lok. Gorna v Botev Plovdiv,BULGARIA: Bulgarian Cup,B,5,level/behind,64,0-0,away,1.5,1.32,5-0,2-0,,63,0-2,2,1
-2026-12-13T17:22+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,9,level/behind,22,0-0,home,1.1,1.14,9-0,5-0,1.38-0,68,,,
+2026-12-13T17:22+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,9,level/behind,22,0-0,home,1.1,1.14,9-0,5-0,1.38-0,68,4-0,4,1
 2026-12-13T17:22+00:00,zRXWz0Z1,Avellino v Empoli,ITALY: Serie B,B,5,level/behind,HT,1-1,home,1.85,1.61,15-7,3-2,2.1-0.26,61,4-3,1,1
 2026-12-13T17:22+00:00,23ANCiof,Spezia v Guidonia,ITALY: Serie C - Group B,A,8,level/behind,45,0-1,home,1.44,1.45,17-2,9-1,1.3-0.22,68,3-2,2,1
 2026-12-13T17:22+00:00,216hGbJc,Bodo/Glimt v Sarpsborg 08,NORWAY: Eliteserien,A,7,level/behind,62,0-0,home,1.09,1.13,14-6,3-0,1.64-0.19,60,1-0,1,1
 2026-12-13T17:22+00:00,6FjG87Hl,Viking v HamKam,NORWAY: Eliteserien,A,7,level/behind,62,0-0,home,1.15,1.2,17-8,7-2,1.23-0.4,70,3-0,3,1
 2026-12-13T17:22+00:00,67ZhaKsI,LKS Lodz v Pogon Siedlce,POLAND: Division 1,C,5,level/behind,60,1-1,home,1.53,1.44,10-2,4-1,,58,1-1,0,0
-2026-12-13T17:22+00:00,bqPfE08r,Slovan Bratislava v Dun. Streda,SLOVAKIA: Nike liga,D,2,level/behind,21,0-0,home,1.95,2.0,5-2,1-1,0.29-0.32,58,,,
+2026-12-13T17:22+00:00,bqPfE08r,Slovan Bratislava v Dun. Streda,SLOVAKIA: Nike liga,D,2,level/behind,21,0-0,home,1.95,2.0,5-2,1-1,0.29-0.32,58,3-0,3,1
 2026-12-13T17:22+00:00,G2rwN6VA,CF Talavera v Navalcarnero,SPAIN: Segunda RFEF - Group 5,E,3,level/behind,60,2-2,home,1.85,2.0,11-7,4-3,,54,3-2,1,1
 2026-12-13T17:24+00:00,WCgfBFIF,East Riffa v Al Khalidiyah,BAHRAIN: Premier League,C,6,level/behind,67,0-0,away,1.29,1.44,15-2,6-1,,67,0-0,0,0
 2026-12-13T17:24+00:00,pvfrK7eT,Lok. Gorna v Botev Plovdiv,BULGARIA: Bulgarian Cup,B,5,level/behind,66,0-0,away,1.5,1.32,5-0,2-0,,64,0-2,2,1
-2026-12-13T17:24+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,9,level/behind,24,0-0,home,1.1,1.14,10-0,5-0,1.38-0,67,,,
+2026-12-13T17:24+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,9,level/behind,24,0-0,home,1.1,1.14,10-0,5-0,1.38-0,67,4-0,4,1
 2026-12-13T17:24+00:00,zRXWz0Z1,Avellino v Empoli,ITALY: Serie B,B,5,level/behind,49,1-1,home,1.85,1.61,16-7,3-2,2.1-0.26,60,4-3,1,1
 2026-12-13T17:24+00:00,23ANCiof,Spezia v Guidonia,ITALY: Serie C - Group B,A,8,level/behind,HT,0-1,home,1.44,1.45,17-2,8-1,1.3-0.22,68,3-2,2,1
 2026-12-13T17:24+00:00,216hGbJc,Bodo/Glimt v Sarpsborg 08,NORWAY: Eliteserien,A,7,level/behind,64,0-0,home,1.09,1.13,14-6,3-0,1.64-0.19,59,1-0,1,1
-2026-12-13T17:24+00:00,bqPfE08r,Slovan Bratislava v Dun. Streda,SLOVAKIA: Nike liga,D,2,level/behind,23,0-0,home,1.95,2.0,5-2,1-1,0.29-0.32,56,,,
+2026-12-13T17:24+00:00,bqPfE08r,Slovan Bratislava v Dun. Streda,SLOVAKIA: Nike liga,D,2,level/behind,23,0-0,home,1.95,2.0,5-2,1-1,0.29-0.32,56,3-0,3,1
 2026-12-13T17:26+00:00,WCgfBFIF,East Riffa v Al Khalidiyah,BAHRAIN: Premier League,C,6,level/behind,69,0-0,away,1.29,1.44,16-3,7-2,,67,0-0,0,0
-2026-12-13T17:26+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,9,level/behind,26,0-0,home,1.1,1.14,11-0,5-0,1.47-0,64,,,
+2026-12-13T17:26+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,9,level/behind,26,0-0,home,1.1,1.14,11-0,5-0,1.47-0,64,4-0,4,1
 2026-12-13T17:26+00:00,zRXWz0Z1,Avellino v Empoli,ITALY: Serie B,E,4,level/behind,51,1-2,home,1.85,1.61,16-8,3-3,2.12-0.26,60,4-3,2,1
 2026-12-13T17:26+00:00,0zMqKZhK,Ravenna v Grosseto,ITALY: Serie C - Group B,A,7,BATTERING,HT,4-0,home,1.3,1.3,10-2,4-0,3.62-0.04,57,5-0,1,1
 2026-12-13T17:26+00:00,23ANCiof,Spezia v Guidonia,ITALY: Serie C - Group B,A,8,level/behind,HT,0-1,home,1.44,1.45,17-3,8-1,1.3-0.22,67,3-2,2,1
 2026-12-13T17:26+00:00,216hGbJc,Bodo/Glimt v Sarpsborg 08,NORWAY: Eliteserien,A,7,level/behind,66,0-0,home,1.09,1.13,15-6,3-0,1.64-0.19,59,1-0,1,1
-2026-12-13T17:26+00:00,bqPfE08r,Slovan Bratislava v Dun. Streda,SLOVAKIA: Nike liga,D,2,level/behind,25,0-0,home,1.95,2.0,5-2,1-1,0.29-0.32,56,,,
-2026-12-13T17:28+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,9,level/behind,28,0-0,home,1.1,1.14,13-0,6-0,1.5-0,65,,,
+2026-12-13T17:26+00:00,bqPfE08r,Slovan Bratislava v Dun. Streda,SLOVAKIA: Nike liga,D,2,level/behind,25,0-0,home,1.95,2.0,5-2,1-1,0.29-0.32,56,3-0,3,1
+2026-12-13T17:28+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,9,level/behind,28,0-0,home,1.1,1.14,13-0,6-0,1.5-0,65,4-0,4,1
 2026-12-13T17:28+00:00,zRXWz0Z1,Avellino v Empoli,ITALY: Serie B,E,4,level/behind,53,1-2,home,1.85,1.61,16-8,3-3,2.12-0.29,60,4-3,2,1
 2026-12-13T17:28+00:00,0zMqKZhK,Ravenna v Grosseto,ITALY: Serie C - Group B,A,7,BATTERING,HT,4-0,home,1.3,1.3,10-2,4-0,3.65-0.04,57,5-0,1,1
 2026-12-13T17:28+00:00,23ANCiof,Spezia v Guidonia,ITALY: Serie C - Group B,A,7,level/behind,HT,0-1,home,1.44,1.45,17-3,8-1,1.3-0.59,67,3-2,2,1
 2026-12-13T17:28+00:00,216hGbJc,Bodo/Glimt v Sarpsborg 08,NORWAY: Eliteserien,A,7,level/behind,68,0-0,home,1.09,1.13,15-6,3-0,2.16-0.19,59,1-0,1,1
-2026-12-13T17:28+00:00,bqPfE08r,Slovan Bratislava v Dun. Streda,SLOVAKIA: Nike liga,D,2,level/behind,27,0-0,home,1.95,2.0,5-2,1-1,0.29-0.32,57,,,
-2026-12-13T17:30+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,8,BATTERING,30,1-0,home,1.1,1.14,13-0,6-0,1.57-0,62,,,
+2026-12-13T17:28+00:00,bqPfE08r,Slovan Bratislava v Dun. Streda,SLOVAKIA: Nike liga,D,2,level/behind,27,0-0,home,1.95,2.0,5-2,1-1,0.29-0.32,57,3-0,3,1
+2026-12-13T17:30+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,8,BATTERING,30,1-0,home,1.1,1.14,13-0,6-0,1.57-0,62,4-0,3,1
 2026-12-13T17:30+00:00,zRXWz0Z1,Avellino v Empoli,ITALY: Serie B,E,4,level/behind,55,1-2,home,1.85,1.61,16-8,3-3,2.12-0.29,60,4-3,2,1
 2026-12-13T17:30+00:00,0zMqKZhK,Ravenna v Grosseto,ITALY: Serie C - Group B,A,7,BATTERING,HT,4-0,home,1.3,1.3,10-2,4-0,3.65-0.04,57,5-0,1,1
 2026-12-13T17:30+00:00,23ANCiof,Spezia v Guidonia,ITALY: Serie C - Group B,A,7,level/behind,HT,0-1,home,1.44,1.45,17-3,8-1,1.3-0.59,67,3-2,2,1
 2026-12-13T17:30+00:00,216hGbJc,Bodo/Glimt v Sarpsborg 08,NORWAY: Eliteserien,A,7,level/behind,70,0-0,home,1.09,1.13,15-6,3-0,2.16-0.19,60,1-0,1,1
-2026-12-13T17:30+00:00,bqPfE08r,Slovan Bratislava v Dun. Streda,SLOVAKIA: Nike liga,B,6,level/behind,29,0-0,home,1.95,2.0,7-2,3-1,1.08-0.02,57,,,
-2026-12-13T17:32+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,8,BATTERING,32,1-0,home,1.1,1.14,14-0,6-0,1.57-0,63,,,
+2026-12-13T17:30+00:00,bqPfE08r,Slovan Bratislava v Dun. Streda,SLOVAKIA: Nike liga,B,6,level/behind,29,0-0,home,1.95,2.0,7-2,3-1,1.08-0.02,57,3-0,3,1
+2026-12-13T17:32+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,8,BATTERING,32,1-0,home,1.1,1.14,14-0,6-0,1.57-0,63,4-0,3,1
 2026-12-13T17:32+00:00,zRXWz0Z1,Avellino v Empoli,ITALY: Serie B,E,4,level/behind,57,1-2,home,1.85,1.61,16-8,3-3,2.12-0.29,59,4-3,2,1
 2026-12-13T17:32+00:00,0zMqKZhK,Ravenna v Grosseto,ITALY: Serie C - Group B,A,7,BATTERING,HT,4-0,home,1.3,1.3,10-2,4-0,3.65-0.04,57,5-0,1,1
 2026-12-13T17:32+00:00,23ANCiof,Spezia v Guidonia,ITALY: Serie C - Group B,A,7,level/behind,HT,0-1,home,1.44,1.45,18-4,9-1,1.3-0.59,67,3-2,2,1
 2026-12-13T17:32+00:00,67ZhaKsI,LKS Lodz v Pogon Siedlce,POLAND: Division 1,C,5,level/behind,70,1-1,home,1.53,1.44,10-3,4-1,,58,1-1,0,0
 2026-12-13T17:34+00:00,vef9OBJt,ADR Jicaral v AD Sarchi,COSTA RICA: Liga de Ascenso - Apertura - Play Offs,E,4,BATTERING,32,2-0,home,1.53,1.4,9-1,5-0,,46,,,
-2026-12-13T17:34+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,8,BATTERING,34,1-0,home,1.1,1.14,15-0,6-0,1.97-0,63,,,
+2026-12-13T17:34+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,8,BATTERING,34,1-0,home,1.1,1.14,15-0,6-0,1.97-0,63,4-0,3,1
 2026-12-13T17:34+00:00,zRXWz0Z1,Avellino v Empoli,ITALY: Serie B,E,4,level/behind,59,1-2,home,1.85,1.61,18-8,3-3,2.12-0.29,60,4-3,2,1
 2026-12-13T17:34+00:00,0zMqKZhK,Ravenna v Grosseto,ITALY: Serie C - Group B,A,7,BATTERING,HT,4-0,home,1.3,1.3,10-2,4-0,3.65-0.04,57,5-0,1,1
 2026-12-13T17:34+00:00,23ANCiof,Spezia v Guidonia,ITALY: Serie C - Group B,B,6,level/behind,HT,0-1,home,1.44,1.45,18-4,9-1,1.31-0.66,67,3-2,2,1
 2026-12-13T17:36+00:00,vef9OBJt,ADR Jicaral v AD Sarchi,COSTA RICA: Liga de Ascenso - Apertura - Play Offs,E,4,BATTERING,34,2-0,home,1.53,1.4,9-1,5-0,,46,,,
-2026-12-13T17:36+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,8,BATTERING,36,1-0,home,1.1,1.14,15-0,6-0,1.98-0,64,,,
+2026-12-13T17:36+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,8,BATTERING,36,1-0,home,1.1,1.14,15-0,6-0,1.98-0,64,4-0,3,1
 2026-12-13T17:36+00:00,zRXWz0Z1,Avellino v Empoli,ITALY: Serie B,E,4,level/behind,61,1-2,home,1.85,1.61,18-8,3-3,2.59-0.29,58,4-3,2,1
 2026-12-13T17:36+00:00,0zMqKZhK,Ravenna v Grosseto,ITALY: Serie C - Group B,A,7,BATTERING,HT,4-0,home,1.3,1.3,10-2,4-0,3.6-0.04,57,5-0,1,1
 2026-12-13T17:36+00:00,23ANCiof,Spezia v Guidonia,ITALY: Serie C - Group B,A,7,level/behind,HT,0-1,home,1.44,1.45,18-4,9-1,1.38-0.66,68,3-2,2,1
 2026-12-13T17:38+00:00,vef9OBJt,ADR Jicaral v AD Sarchi,COSTA RICA: Liga de Ascenso - Apertura - Play Offs,E,4,BATTERING,36,2-0,home,1.53,1.4,11-1,5-0,,47,,,
-2026-12-13T17:38+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,8,BATTERING,38,1-0,home,1.1,1.14,15-0,6-0,1.98-0,64,,,
+2026-12-13T17:38+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,8,BATTERING,38,1-0,home,1.1,1.14,15-0,6-0,1.98-0,64,4-0,3,1
 2026-12-13T17:38+00:00,zRXWz0Z1,Avellino v Empoli,ITALY: Serie B,E,4,level/behind,63,1-2,home,1.85,1.61,19-8,3-3,2.67-0.29,58,4-3,2,1
 2026-12-13T17:38+00:00,0zMqKZhK,Ravenna v Grosseto,ITALY: Serie C - Group B,A,7,BATTERING,48,4-0,home,1.3,1.3,10-2,4-0,3.6-0.04,60,5-0,1,1
 2026-12-13T17:38+00:00,23ANCiof,Spezia v Guidonia,ITALY: Serie C - Group B,A,7,level/behind,48,0-1,home,1.44,1.45,19-4,10-1,1.38-0.66,68,3-2,2,1
 2026-12-13T17:38+00:00,jcSa09id,Costa Adeje Tenerife W v Eibar W,SPAIN: Liga F Women,B,5,level/behind,51,0-0,home,1.67,1.67,5-2,3-0,0.29-0.09,74,0-0,0,0
-2026-12-13T17:40+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,8,BATTERING,40,1-0,home,1.1,1.14,15-0,6-0,1.98-0,64,,,
+2026-12-13T17:40+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,8,BATTERING,40,1-0,home,1.1,1.14,15-0,6-0,1.98-0,64,4-0,3,1
 2026-12-13T17:40+00:00,zRXWz0Z1,Avellino v Empoli,ITALY: Serie B,E,4,level/behind,65,1-2,home,1.85,1.61,19-8,3-3,2.67-0.29,58,4-3,2,1
 2026-12-13T17:40+00:00,0zMqKZhK,Ravenna v Grosseto,ITALY: Serie C - Group B,A,7,BATTERING,50,4-0,home,1.3,1.3,10-2,4-0,3.6-0.04,61,5-0,1,1
 2026-12-13T17:40+00:00,23ANCiof,Spezia v Guidonia,ITALY: Serie C - Group B,A,7,level/behind,50,0-1,home,1.44,1.45,20-4,11-1,1.47-0.66,68,3-2,2,1
 2026-12-13T17:40+00:00,jcSa09id,Costa Adeje Tenerife W v Eibar W,SPAIN: Liga F Women,D,4,level/behind,53,0-0,home,1.67,1.67,6-3,3-1,0.34-0.09,74,0-0,0,0
-2026-12-13T17:42+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,8,BATTERING,42,2-0,home,1.1,1.14,15-0,6-0,1.81-0,63,,,
+2026-12-13T17:42+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,8,BATTERING,42,2-0,home,1.1,1.14,15-0,6-0,1.81-0,63,4-0,2,1
 2026-12-13T17:42+00:00,zRXWz0Z1,Avellino v Empoli,ITALY: Serie B,B,5,level/behind,67,1-2,home,1.85,1.61,20-8,4-3,2.64-0.29,58,4-3,2,1
 2026-12-13T17:42+00:00,0zMqKZhK,Ravenna v Grosseto,ITALY: Serie C - Group B,A,7,BATTERING,52,4-0,home,1.3,1.3,10-2,4-0,3.6-0.04,61,5-0,1,1
 2026-12-13T17:42+00:00,23ANCiof,Spezia v Guidonia,ITALY: Serie C - Group B,A,7,level/behind,52,0-1,home,1.44,1.45,21-4,11-1,1.47-0.66,69,3-2,2,1
 2026-12-13T17:42+00:00,jcSa09id,Costa Adeje Tenerife W v Eibar W,SPAIN: Liga F Women,B,5,level/behind,55,0-0,home,1.67,1.67,8-3,3-1,0.63-0.13,73,0-0,0,0
-2026-12-13T17:44+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,8,BATTERING,44,2-0,home,1.1,1.14,15-0,6-0,1.81-0,64,,,
+2026-12-13T17:44+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,8,BATTERING,44,2-0,home,1.1,1.14,15-0,6-0,1.81-0,64,4-0,2,1
 2026-12-13T17:44+00:00,zRXWz0Z1,Avellino v Empoli,ITALY: Serie B,B,5,level/behind,69,2-2,home,1.85,1.61,20-8,4-3,3.43-0.29,58,4-3,1,1
 2026-12-13T17:44+00:00,0zMqKZhK,Ravenna v Grosseto,ITALY: Serie C - Group B,A,7,BATTERING,54,4-0,home,1.3,1.3,11-2,4-0,3.6-0.04,61,5-0,1,1
 2026-12-13T17:44+00:00,23ANCiof,Spezia v Guidonia,ITALY: Serie C - Group B,A,7,level/behind,54,0-1,home,1.44,1.45,22-4,11-1,1.59-0.66,68,3-2,2,1
-2026-12-13T17:46+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,8,BATTERING,45,2-0,home,1.1,1.14,15-0,6-0,1.85-0,64,,,
+2026-12-13T17:46+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,8,BATTERING,45,2-0,home,1.1,1.14,15-0,6-0,1.85-0,64,4-0,2,1
 2026-12-13T17:46+00:00,0zMqKZhK,Ravenna v Grosseto,ITALY: Serie C - Group B,A,7,BATTERING,56,4-0,home,1.3,1.3,11-2,4-0,3.79-0.04,59,5-0,1,1
 2026-12-13T17:46+00:00,23ANCiof,Spezia v Guidonia,ITALY: Serie C - Group B,A,7,level/behind,56,0-1,home,1.44,1.45,22-4,11-1,1.59-0.66,69,3-2,2,1
 2026-12-13T17:46+00:00,jcSa09id,Costa Adeje Tenerife W v Eibar W,SPAIN: Liga F Women,B,5,level/behind,59,0-0,home,1.67,1.67,9-5,4-1,0.69-0.22,72,0-0,0,0
 2026-12-13T17:48+00:00,prdXBkGD,FK Sarajevo v Celik Zenica,BOSNIA AND HERZEGOVINA: WWIN Liga BiH,B,5,level/behind,56,1-1,home,1.27,1.3,5-1,3-1,,56,3-1,2,1
-2026-12-13T17:48+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,8,BATTERING,45,2-0,home,1.1,1.14,16-0,6-0,1.86-0,64,,,
+2026-12-13T17:48+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,8,BATTERING,45,2-0,home,1.1,1.14,16-0,6-0,1.86-0,64,4-0,2,1
 2026-12-13T17:48+00:00,0zMqKZhK,Ravenna v Grosseto,ITALY: Serie C - Group B,A,7,BATTERING,58,4-0,home,1.3,1.3,11-2,4-0,3.79-0.04,60,5-0,1,1
 2026-12-13T17:48+00:00,23ANCiof,Spezia v Guidonia,ITALY: Serie C - Group B,A,7,level/behind,58,0-1,home,1.44,1.45,22-4,11-1,1.59-0.66,68,3-2,2,1
 2026-12-13T17:50+00:00,prdXBkGD,FK Sarajevo v Celik Zenica,BOSNIA AND HERZEGOVINA: WWIN Liga BiH,B,5,level/behind,58,1-1,home,1.27,1.3,6-1,3-1,,56,3-1,2,1
-2026-12-13T17:50+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,8,BATTERING,HT,2-0,home,1.1,1.14,16-0,6-0,1.96-0,64,,,
+2026-12-13T17:50+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,8,BATTERING,HT,2-0,home,1.1,1.14,16-0,6-0,1.96-0,64,4-0,2,1
 2026-12-13T17:50+00:00,0zMqKZhK,Ravenna v Grosseto,ITALY: Serie C - Group B,A,7,BATTERING,60,4-0,home,1.3,1.3,11-2,4-0,3.79-0.04,60,5-0,1,1
 2026-12-13T17:50+00:00,23ANCiof,Spezia v Guidonia,ITALY: Serie C - Group B,A,7,level/behind,60,0-1,home,1.44,1.45,23-4,11-1,1.61-0.66,68,3-2,2,1
 2026-12-13T17:52+00:00,prdXBkGD,FK Sarajevo v Celik Zenica,BOSNIA AND HERZEGOVINA: WWIN Liga BiH,B,5,level/behind,60,1-1,home,1.27,1.3,7-1,3-1,,57,3-1,2,1
-2026-12-13T17:52+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,8,BATTERING,HT,2-0,home,1.1,1.14,16-0,6-0,1.96-0,64,,,
+2026-12-13T17:52+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,8,BATTERING,HT,2-0,home,1.1,1.14,16-0,6-0,1.96-0,64,4-0,2,1
 2026-12-13T17:52+00:00,0zMqKZhK,Ravenna v Grosseto,ITALY: Serie C - Group B,A,7,BATTERING,62,4-0,home,1.3,1.3,11-2,4-0,3.79-0.04,60,5-0,1,1
 2026-12-13T17:52+00:00,23ANCiof,Spezia v Guidonia,ITALY: Serie C - Group B,A,7,level/behind,62,0-1,home,1.44,1.45,23-4,11-1,1.61-0.66,68,3-2,2,1
 2026-12-13T17:52+00:00,jcSa09id,Costa Adeje Tenerife W v Eibar W,SPAIN: Liga F Women,C,6,level/behind,65,0-0,home,1.67,1.67,11-6,6-2,0.98-0.31,72,0-0,0,0
 2026-12-13T17:54+00:00,prdXBkGD,FK Sarajevo v Celik Zenica,BOSNIA AND HERZEGOVINA: WWIN Liga BiH,B,5,level/behind,62,1-1,home,1.27,1.3,8-1,3-1,,58,3-1,2,1
-2026-12-13T17:54+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,8,BATTERING,HT,2-0,home,1.1,1.14,16-0,6-0,1.96-0,64,,,
+2026-12-13T17:54+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,8,BATTERING,HT,2-0,home,1.1,1.14,16-0,6-0,1.96-0,64,4-0,2,1
 2026-12-13T17:54+00:00,0zMqKZhK,Ravenna v Grosseto,ITALY: Serie C - Group B,A,7,BATTERING,64,4-0,home,1.3,1.3,13-2,4-0,3.83-0.04,61,5-0,1,1
 2026-12-13T17:54+00:00,23ANCiof,Spezia v Guidonia,ITALY: Serie C - Group B,A,7,level/behind,64,0-1,home,1.44,1.45,24-4,11-1,1.61-0.66,68,3-2,2,1
 2026-12-13T17:54+00:00,jcSa09id,Costa Adeje Tenerife W v Eibar W,SPAIN: Liga F Women,C,6,level/behind,67,0-0,home,1.67,1.67,11-6,6-2,1.01-0.31,70,0-0,0,0
-2026-12-13T17:56+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,8,BATTERING,HT,2-0,home,1.1,1.14,16-0,6-0,1.96-0,64,,,
+2026-12-13T17:56+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,8,BATTERING,HT,2-0,home,1.1,1.14,16-0,6-0,1.96-0,64,4-0,2,1
 2026-12-13T17:56+00:00,0zMqKZhK,Ravenna v Grosseto,ITALY: Serie C - Group B,A,7,BATTERING,66,4-0,home,1.3,1.3,13-2,4-0,3.89-0.04,62,5-0,1,1
 2026-12-13T17:56+00:00,23ANCiof,Spezia v Guidonia,ITALY: Serie C - Group B,A,7,level/behind,66,0-1,home,1.44,1.45,24-4,11-1,1.63-0.66,68,3-2,2,1
 2026-12-13T17:56+00:00,jcSa09id,Costa Adeje Tenerife W v Eibar W,SPAIN: Liga F Women,C,6,level/behind,69,0-0,home,1.67,1.67,11-6,6-2,1.01-0.31,70,0-0,0,0
-2026-12-13T17:58+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,8,BATTERING,HT,2-0,home,1.1,1.14,16-0,6-0,1.96-0,64,,,
+2026-12-13T17:58+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,8,BATTERING,HT,2-0,home,1.1,1.14,16-0,6-0,1.96-0,64,4-0,2,1
 2026-12-13T17:58+00:00,0zMqKZhK,Ravenna v Grosseto,ITALY: Serie C - Group B,A,7,BATTERING,68,4-0,home,1.3,1.3,15-2,5-0,4.38-0.04,63,5-0,1,1
 2026-12-13T17:58+00:00,23ANCiof,Spezia v Guidonia,ITALY: Serie C - Group B,A,7,level/behind,68,0-1,home,1.44,1.45,26-4,11-1,1.66-0.66,69,3-2,2,1
-2026-12-13T18:00+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,8,BATTERING,HT,2-0,home,1.1,1.14,16-0,6-0,1.96-0,64,,,
+2026-12-13T18:00+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,8,BATTERING,HT,2-0,home,1.1,1.14,16-0,6-0,1.96-0,64,4-0,2,1
 2026-12-13T18:00+00:00,0zMqKZhK,Ravenna v Grosseto,ITALY: Serie C - Group B,A,7,BATTERING,70,4-0,home,1.3,1.3,15-2,5-0,4.47-0.04,63,5-0,1,1
 2026-12-13T18:00+00:00,23ANCiof,Spezia v Guidonia,ITALY: Serie C - Group B,A,7,level/behind,70,1-1,home,1.44,1.45,27-4,12-1,1.9-0.66,69,3-2,1,1
 2026-12-13T18:00+00:00,nPZPDImo,Kazma SC v Al Naser,KUWAIT: Premier League,D,4,level/behind,59,1-1,home,1.6,1.5,6-1,3-1,,60,3-1,2,1
-2026-12-13T18:02+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,8,BATTERING,HT,2-0,home,1.1,1.14,16-0,6-0,1.96-0,64,,,
+2026-12-13T18:02+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,8,BATTERING,HT,2-0,home,1.1,1.14,16-0,6-0,1.96-0,64,4-0,2,1
 2026-12-13T18:04+00:00,x8oqmptT,KV Mechelen v Royale Union SG,BELGIUM: Jupiler Pro League,D,4,level/behind,33,0-0,away,1.45,1.4,5-2,2-0,0.29-0.44,60,,,
-2026-12-13T18:04+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,8,BATTERING,HT,2-0,home,1.1,1.14,16-0,6-0,1.96-0,64,,,
-2026-12-13T18:06+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,8,BATTERING,47,2-0,home,1.1,1.14,16-0,6-0,1.96-0,65,,,
-2026-12-13T18:08+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,8,BATTERING,49,2-0,home,1.1,1.14,16-0,6-0,1.96-0,65,,,
-2026-12-13T18:10+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,8,BATTERING,51,2-0,home,1.1,1.14,16-1,6-0,1.96-0.04,64,,,
+2026-12-13T18:04+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,8,BATTERING,HT,2-0,home,1.1,1.14,16-0,6-0,1.96-0,64,4-0,2,1
+2026-12-13T18:06+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,8,BATTERING,47,2-0,home,1.1,1.14,16-0,6-0,1.96-0,65,4-0,2,1
+2026-12-13T18:08+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,8,BATTERING,49,2-0,home,1.1,1.14,16-0,6-0,1.96-0,65,4-0,2,1
+2026-12-13T18:10+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,8,BATTERING,51,2-0,home,1.1,1.14,16-1,6-0,1.96-0.04,64,4-0,2,1
 2026-12-13T18:10+00:00,nVrqvDbE,Real Sociedad v Getafe,SPAIN: LaLiga,D,4,level/behind,37,0-0,home,1.6,1.65,6-3,3-0,0.46-0.27,79,,,
-2026-12-13T18:12+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,8,BATTERING,53,2-0,home,1.1,1.14,16-1,6-0,1.96-0.02,64,,,
-2026-12-13T18:14+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,8,BATTERING,55,2-0,home,1.1,1.14,16-1,6-0,1.96-0.04,64,,,
-2026-12-13T18:16+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,8,BATTERING,57,2-0,home,1.1,1.14,17-1,6-0,1.96-0.04,65,,,
-2026-12-13T18:18+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,8,BATTERING,59,2-0,home,1.1,1.14,17-1,6-0,2.17-0.04,65,,,
-2026-12-13T18:20+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,8,BATTERING,61,2-0,home,1.1,1.14,17-1,6-0,2.17-0.04,67,,,
-2026-12-13T18:22+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,8,BATTERING,63,2-0,home,1.1,1.14,17-1,6-0,2.17-0.04,68,,,
-2026-12-13T18:24+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,8,BATTERING,65,2-0,home,1.1,1.14,17-1,6-0,2.17-0.04,69,,,
-2026-12-13T18:26+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,8,BATTERING,67,2-0,home,1.1,1.14,17-1,6-0,2.17-0.04,69,,,
-2026-12-13T18:28+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,8,BATTERING,69,2-0,home,1.1,1.14,18-1,6-0,2.17-0.04,69,,,
+2026-12-13T18:12+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,8,BATTERING,53,2-0,home,1.1,1.14,16-1,6-0,1.96-0.02,64,4-0,2,1
+2026-12-13T18:14+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,8,BATTERING,55,2-0,home,1.1,1.14,16-1,6-0,1.96-0.04,64,4-0,2,1
+2026-12-13T18:16+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,8,BATTERING,57,2-0,home,1.1,1.14,17-1,6-0,1.96-0.04,65,4-0,2,1
+2026-12-13T18:18+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,8,BATTERING,59,2-0,home,1.1,1.14,17-1,6-0,2.17-0.04,65,4-0,2,1
+2026-12-13T18:20+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,8,BATTERING,61,2-0,home,1.1,1.14,17-1,6-0,2.17-0.04,67,4-0,2,1
+2026-12-13T18:22+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,8,BATTERING,63,2-0,home,1.1,1.14,17-1,6-0,2.17-0.04,68,4-0,2,1
+2026-12-13T18:24+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,8,BATTERING,65,2-0,home,1.1,1.14,17-1,6-0,2.17-0.04,69,4-0,2,1
+2026-12-13T18:26+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,8,BATTERING,67,2-0,home,1.1,1.14,17-1,6-0,2.17-0.04,69,4-0,2,1
+2026-12-13T18:28+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,8,BATTERING,69,2-0,home,1.1,1.14,18-1,6-0,2.17-0.04,69,4-0,2,1
 2026-12-13T18:42+00:00,2ybbmzOb,Sporting Lokeren v Club Brugge KV U23,BELGIUM: Challenger Pro League,B,6,level/behind,27,0-0,home,1.53,1.5,5-0,3-0,0.16-0,60,,,
 2026-12-13T18:44+00:00,2ybbmzOb,Sporting Lokeren v Club Brugge KV U23,BELGIUM: Challenger Pro League,B,6,level/behind,29,0-0,home,1.53,1.5,6-0,4-0,0.26-0,59,,,
 2026-12-13T18:46+00:00,2ybbmzOb,Sporting Lokeren v Club Brugge KV U23,BELGIUM: Challenger Pro League,B,6,level/behind,31,0-0,home,1.53,1.5,6-2,4-0,0.26-0.07,60,,,
 2026-12-13T18:48+00:00,2ybbmzOb,Sporting Lokeren v Club Brugge KV U23,BELGIUM: Challenger Pro League,B,5,level/behind,33,0-0,home,1.53,1.5,6-2,4-0,0.26-0.17,58,,,
 2026-12-13T18:50+00:00,2ybbmzOb,Sporting Lokeren v Club Brugge KV U23,BELGIUM: Challenger Pro League,B,5,level/behind,35,0-0,home,1.53,1.5,6-2,4-0,0.26-0.17,58,,,
 2026-12-13T18:52+00:00,08RAWDiT,Hansa Rostock v Verl,GERMANY: 3. Liga,B,5,level/behind,22,0-0,home,1.53,1.6,6-0,3-0,,60,,,
+2026-12-13T18:54+00:00,2ybbmzOb,Sporting Lokeren v Club Brugge KV U23,BELGIUM: Challenger Pro League,B,5,level/behind,39,0-0,home,1.53,1.5,6-2,4-0,0.26-0.17,56,,,
+2026-12-13T18:54+00:00,08RAWDiT,Hansa Rostock v Verl,GERMANY: 3. Liga,B,5,level/behind,24,0-0,home,1.53,1.6,6-0,3-0,,60,,,
+2026-12-13T18:54+00:00,6Za2CTu3,Real Murcia B v Valencia B,SPAIN: Segunda RFEF - Group 3,E,4,level/behind,49,0-0,away,2.05,1.91,6-1,3-0,,76,,,
