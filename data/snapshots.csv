@@ -8349,7 +8349,7 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-13T15:51+00:00,Ct0LAJb6,Nazarenos v Naval 1893,PORTUGAL: Campeonato de Portugal - Group C,B,5,level/behind,HT,0-0,away,1.9,1.75,6-0,4-0,,69,0-1,1,1
 2026-12-13T15:51+00:00,l8fLcGDl,Vitoria Setubal v Aljustrelense,PORTUGAL: Campeonato de Portugal - Group D,B,5,level/behind,45,0-0,home,1.36,1.22,7-2,1-0,,56,2-0,2,1
 2026-12-13T15:51+00:00,vXmxQ3vI,CD Extremadura v Arenas Getxo,SPAIN: Primera RFEF - Group 1,A,8,level/behind,45,0-0,home,1.4,1.44,13-2,2-0,1.18-0.12,63,3-0,3,1
-2026-12-13T15:51+00:00,4zw5IxWF,Al Dhafra v Al Nasr,UNITED ARAB EMIRATES: UAE League,B,5,level/behind,20,0-0,away,1.6,1.6,5-1,1-1,0.62-0.02,66,,,
+2026-12-13T15:51+00:00,4zw5IxWF,Al Dhafra v Al Nasr,UNITED ARAB EMIRATES: UAE League,B,5,level/behind,20,0-0,away,1.6,1.6,5-1,1-1,0.62-0.02,66,1-0,-1,0
 2026-12-13T15:52+00:00,ImGdE9sQ,Vllaznia v Egnatia,ALBANIA: Abissnet Superiore,D,3,level/behind,HT,0-0,away,1.83,2.05,5-2,1-0,,56,2-2,0,0
 2026-12-13T15:52+00:00,fwJAMbbq,Sabah FC v Safa Baku,AZERBAIJAN: Premier League,C,6,level/behind,63,0-0,home,1.13,1.15,14-3,3-0,,61,0-0,0,0
 2026-12-13T15:53+00:00,xWBJX5DO,Vitoria Sernache v Oliveirense,PORTUGAL: Liga 3,D,4,level/behind,HT,0-0,away,1.85,1.92,7-3,4-1,,59,0-0,0,0
@@ -8704,3 +8704,9 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-13T17:28+00:00,23ANCiof,Spezia v Guidonia,ITALY: Serie C - Group B,A,7,level/behind,HT,0-1,home,1.44,1.45,17-3,8-1,1.3-0.59,67,,,
 2026-12-13T17:28+00:00,216hGbJc,Bodo/Glimt v Sarpsborg 08,NORWAY: Eliteserien,A,7,level/behind,68,0-0,home,1.09,1.13,15-6,3-0,2.16-0.19,59,,,
 2026-12-13T17:28+00:00,bqPfE08r,Slovan Bratislava v Dun. Streda,SLOVAKIA: Nike liga,D,2,level/behind,27,0-0,home,1.95,2.0,5-2,1-1,0.29-0.32,57,,,
+2026-12-13T17:30+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,8,BATTERING,30,1-0,home,1.1,1.14,13-0,6-0,1.57-0,62,,,
+2026-12-13T17:30+00:00,zRXWz0Z1,Avellino v Empoli,ITALY: Serie B,E,4,level/behind,55,1-2,home,1.85,1.61,16-8,3-3,2.12-0.29,60,,,
+2026-12-13T17:30+00:00,0zMqKZhK,Ravenna v Grosseto,ITALY: Serie C - Group B,A,7,BATTERING,HT,4-0,home,1.3,1.3,10-2,4-0,3.65-0.04,57,,,
+2026-12-13T17:30+00:00,23ANCiof,Spezia v Guidonia,ITALY: Serie C - Group B,A,7,level/behind,HT,0-1,home,1.44,1.45,17-3,8-1,1.3-0.59,67,,,
+2026-12-13T17:30+00:00,216hGbJc,Bodo/Glimt v Sarpsborg 08,NORWAY: Eliteserien,A,7,level/behind,70,0-0,home,1.09,1.13,15-6,3-0,2.16-0.19,60,,,
+2026-12-13T17:30+00:00,bqPfE08r,Slovan Bratislava v Dun. Streda,SLOVAKIA: Nike liga,B,6,level/behind,29,0-0,home,1.95,2.0,7-2,3-1,1.08-0.02,57,,,
