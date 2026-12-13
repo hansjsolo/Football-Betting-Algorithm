@@ -855,6 +855,14 @@
    "sc": "0-0",
    "m": "Ind. del Valle v Barcelona SC",
    "void": 1
+  },
+  "KfNN7suS@0-1": {
+   "ok": null,
+   "tier": "C",
+   "ts": 1797192962.809214,
+   "main": 1,
+   "sc": "0-1",
+   "m": "Ind. del Valle v Barcelona SC"
   }
  },
  "digest_day": "2026-12-13"
