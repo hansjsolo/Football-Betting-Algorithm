@@ -665,6 +665,14 @@
    "sc": "1-0",
    "m": "Aarhus v Brabrand",
    "void": 1
+  },
+  "27YLzrgn@2-2": {
+   "ok": false,
+   "tier": "A",
+   "ts": 1797174895.9357836,
+   "main": 1,
+   "sc": "2-2",
+   "m": "Inter v Torino"
   }
  },
  "digest_day": "2026-12-13"
