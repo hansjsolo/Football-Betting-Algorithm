@@ -779,6 +779,14 @@
    "sc": "0-0",
    "m": "Viking v HamKam",
    "void": 1
+  },
+  "8Q4sg88d@0-0": {
+   "ok": false,
+   "tier": "A",
+   "ts": 1797179787.2401323,
+   "main": 1,
+   "sc": "0-0",
+   "m": "Yverdon v Rapperswil-Jona"
   }
  },
  "digest_day": "2026-12-13"
