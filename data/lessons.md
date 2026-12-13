@@ -1,7 +1,7 @@
 ## Summary
 Tier | Picks win rate (all; priceable = to-win ≥1.35) | Price reached ≥1.70 → P/L | Your on-rule bets
 A | 62/92 (67%); priceable 20/36 (56%) | 6 reached, 3–3, -0.6u | 11–5, £+1,961
-B | 135/236 (57%); priceable 63/133 (47%) | 34 reached, 13–21, -10.0u | 17–15, £+1,518
+B | 136/237 (57%); priceable 63/133 (47%) | 34 reached, 13–21, -10.0u | 17–15, £+1,518
 C | 79/157 (50%); priceable 57/122 (47%) | 37 reached, 16–21, -7.1u | 3–1, £+341
 D | 57/96 (59%); priceable 50/89 (56%) | 54 reached, 27–27, +2.3u | 1–0, £+400
 E | 37/87 (43%); priceable 30/77 (39%) | 52 reached, 17–35, -14.4u | 0–0, £+0
@@ -27,7 +27,7 @@ Off-rule bets: 10–22, £-5,977
 
 # Scanner lessons (auto-generated)
 
-Settled level/behind picks: **602** · battering picks: **66**.
+Settled level/behind picks: **602** · battering picks: **67**.
 Break-even uses each pick's live price (1 / odds). Patterns need at least 8 picks before they count; treat them as hypotheses to approve, not rules.
 
 ## Overall
@@ -102,13 +102,13 @@ Below 1.70 (skipped by the floor): 237/385 = 62% vs break-even 73% · ROI -16%
 
 ## Battering at HT
 
-Next goal / 2H over 0.5: 53/66 · rest-of-match −0.5: 43/66
+Next goal / 2H over 0.5: 54/67 · rest-of-match −0.5: 44/67
 
 ## Why picks won or lost
 
 | Result | Reason | Count |
 |---|---|---|
-| WIN | dominance_converted | 184 |
+| WIN | dominance_converted | 185 |
 | LOSS | dominance_faded | 103 |
 | WIN | won_against_run | 93 |
 | WIN | late_winner | 88 |

@@ -611,7 +611,15 @@
    "ts": 1797169729.6347249,
    "main": 1,
    "sc": "0-0",
-   "m": "Anderlecht v Charleroi"
+   "m": "Anderlecht v Charleroi",
+   "void": 1
+  },
+  "xYpax35Dhu25′": {
+   "hu": 1,
+   "tier": "A",
+   "ts": 1797169850.254917,
+   "sc": "0-1",
+   "m": "Salzburg v Wolfsberger AC"
   }
  },
  "digest_day": "2026-12-13"
