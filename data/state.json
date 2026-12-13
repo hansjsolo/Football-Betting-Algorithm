@@ -656,6 +656,14 @@
    "sc": "3-3",
    "m": "Groningen v Feyenoord",
    "void": 1
+  },
+  "4zLxvWvA@1-0": {
+   "ok": false,
+   "tier": "A",
+   "ts": 1797173453.162575,
+   "main": 1,
+   "sc": "1-0",
+   "m": "Aarhus v Brabrand"
   }
  },
  "digest_day": "2026-12-13"
