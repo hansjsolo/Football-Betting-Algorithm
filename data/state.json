@@ -542,6 +542,22 @@
    "sc": "0-0",
    "m": "PSV v Telstar",
    "void": 1
+  },
+  "8MSvRo75@0-2": {
+   "ok": null,
+   "tier": "B",
+   "ts": 1797162536.1127136,
+   "main": 1,
+   "sc": "0-2",
+   "m": "Maritimo W v Braga W"
+  },
+  "QeYKpk6K@1-1:C": {
+   "ok": false,
+   "tier": "C",
+   "ts": 1797162554.2456899,
+   "main": 1,
+   "sc": "1-1",
+   "m": "Getafe B v Atl. Madrid C"
   }
  },
  "digest_day": "2026-12-13"
