@@ -1,6 +1,39 @@
 {
- "ts": "2026-12-13T15:00:41+00:00",
+ "ts": "2026-12-13T15:01:40+00:00",
  "prices": {
+  "fwJAMbbq": {
+   "match": "Sabah FC v Safa Baku",
+   "fav": "Sabah FC",
+   "fav_back": 1.21,
+   "home": 1.21,
+   "away": 24.0,
+   "draw": 7.0,
+   "matched": 10322,
+   "home_lay": 1.23,
+   "away_lay": 28.0,
+   "fav_ah": {
+    "-4.00": 12.11,
+    "-3.75": 7.91,
+    "-3.50": 5.77,
+    "-3.25": 5.34,
+    "-3.00": 4.81,
+    "-2.75": 3.5,
+    "-2.50": 2.8,
+    "-2.25": 2.49,
+    "-2.00": 2.16,
+    "-1.75": 1.87,
+    "-1.50": 1.7,
+    "-1.25": 1.5,
+    "-1.00": 1.3,
+    "-0.75": 1.25,
+    "-0.50": 1.21,
+    "-0.25": 1.13,
+    "+0.00": 1.04,
+    "+0.25": 1.04,
+    "+0.50": 1.04,
+    "+0.75": 1.02
+   }
+  },
   "4zLxvWvA": {
    "match": "Aarhus v Brabrand",
    "fav": "Aarhus",
@@ -8,7 +41,7 @@
    "home": 1.09,
    "away": 70.0,
    "draw": 14.0,
-   "matched": 40527,
+   "matched": 40596,
    "home_lay": 1.1,
    "away_lay": 80.0,
    "fav_ah": {
@@ -36,29 +69,29 @@
   "xEhM1U4d": {
    "match": "Cittadella v Alcione Milano",
    "fav": "Cittadella",
-   "fav_back": 1.6,
-   "home": 1.6,
+   "fav_back": 1.63,
+   "home": 1.63,
    "away": 20.0,
-   "draw": 2.86,
+   "draw": 2.8,
    "matched": 2840,
-   "home_lay": 1.66,
-   "away_lay": 26.0,
+   "home_lay": 1.67,
+   "away_lay": 24.0,
    "fav_ah": {
-    "-4.00": 24.75,
-    "-3.75": 24.75,
-    "-3.50": 24.75,
-    "-3.25": 24.21,
-    "-3.00": 23.67,
+    "-4.00": 24.69,
+    "-3.75": 24.69,
+    "-3.50": 24.69,
+    "-3.25": 24.15,
+    "-3.00": 23.62,
     "-2.75": 16.08,
     "-2.50": 12.11,
-    "-2.25": 11.06,
-    "-2.00": 10.01,
-    "-1.75": 5.39,
-    "-1.50": 3.91,
-    "-1.25": 3.18,
-    "-1.00": 2.46,
-    "-0.75": 1.85,
-    "-0.50": 1.6,
+    "-2.25": 11.0,
+    "-2.00": 9.9,
+    "-1.75": 5.23,
+    "-1.50": 3.77,
+    "-1.25": 3.09,
+    "-1.00": 2.4,
+    "-0.75": 1.83,
+    "-0.50": 1.59,
     "-0.25": 1.33,
     "+0.00": 1.07,
     "+0.25": 1.05,
@@ -78,6 +111,14 @@
    "sofa_status": 200,
    "event": 17036117,
    "match_score": 0.72
+  },
+  "Sabah FC v Safa Baku": {
+   "closest": [
+    "FC Sabah v Shafa Baku FC",
+    0.97
+   ],
+   "priced": true,
+   "ah_market": true
   },
   "Aarhus v Brabrand": {
    "closest": [
@@ -103,16 +144,6 @@
    "sofa_status": 404,
    "event": 16789194
   },
-  "sofa:Chisola v Lascaris": {
-   "sofa_status": 200,
-   "event": 16789197,
-   "match_score": 1.0
-  },
-  "sofa:Gozzano v Alessandria": {
-   "sofa_status": 200,
-   "event": 16789200,
-   "match_score": 0.87
-  },
   "sofa:Ligorna v Borgosesia": {
    "sofa_status": 404,
    "event": 16789202
@@ -120,11 +151,6 @@
   "sofa:Sestri Levante v Millesimo": {
    "sofa_status": 404,
    "event": 16789211
-  },
-  "sofa:Valenzana v Imperia": {
-   "sofa_status": 200,
-   "event": 16789213,
-   "match_score": 1.0
   },
   "sofa:Saluzzo v Fezzanese": {
    "sofa_status": 404,
@@ -142,10 +168,6 @@
   "sofa:Club Milano v Rovato Vertovese": {
    "sofa_status": 404,
    "event": 16790115
-  },
-  "sofa:Leon v Pro Palazzolo": {
-   "sofa_status": 404,
-   "match_score": 0.59
   },
   "sofa:Pavonese v Nibbiano & Valtidone": {
    "sofa_status": 404,
@@ -224,11 +246,6 @@
    "sofa_status": 404,
    "event": 16791529
   },
-  "sofa:Giulianova v Trestina": {
-   "sofa_status": 200,
-   "event": 16791538,
-   "match_score": 1.0
-  },
   "sofa:L Aquila v Vigor Senigallia": {
    "sofa_status": 404,
    "event": 16791542
@@ -237,28 +254,14 @@
    "sofa_status": 404,
    "event": 16791549
   },
-  "sofa:Recanatese v Ancona": {
-   "sofa_status": 200,
-   "event": 16791551,
-   "match_score": 1.0
-  },
   "sofa:Afragolese v Budoni": {
    "sofa_status": 404,
    "event": 16791308
-  },
-  "sofa:Atl. Lodigiani v Anzio Calcio 1924": {
-   "sofa_status": 404,
-   "match_score": 0.65
   },
   "sofa:Gelbison v Unipomezia": {
    "sofa_status": 200,
    "event": 16791323,
    "match_score": 1.0
-  },
-  "sofa:Sarnese v Trastevere Calcio": {
-   "sofa_status": 200,
-   "event": 16791334,
-   "match_score": 0.87
   },
   "sofa:A.C.D. Nardo v Nocerina": {
    "sofa_status": 200,
@@ -294,11 +297,6 @@
    "sofa_status": 200,
    "event": 16788984,
    "match_score": 1.0
-  },
-  "sofa:Reggina v Milazzo": {
-   "sofa_status": 200,
-   "event": 16788993,
-   "match_score": 0.87
   },
   "sofa:Trapani v Vigor Lamezia": {
    "sofa_status": 404,
