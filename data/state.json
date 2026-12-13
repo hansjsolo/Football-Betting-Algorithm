@@ -621,6 +621,14 @@
    "sc": "0-1",
    "m": "Salzburg v Wolfsberger AC",
    "void": 1
+  },
+  "2DXkcKun@1-1:C": {
+   "ok": false,
+   "tier": "C",
+   "ts": 1797171314.2282138,
+   "main": 1,
+   "sc": "1-1",
+   "m": "Mgarr v Gudja"
   }
  },
  "digest_day": "2026-12-13"
