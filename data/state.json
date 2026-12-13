@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "Sf3Ot1lI@0-1": {
-   "ok": null,
-   "tier": "A",
-   "ts": 1796926524.0178714,
-   "main": 1,
-   "sc": "0-1",
-   "m": "Getafe v Inter Escaldes",
-   "void": 1
-  },
   "IPwOaLg4@0-0:A": {
    "ok": false,
    "tier": "A",
