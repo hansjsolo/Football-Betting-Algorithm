@@ -540,7 +540,8 @@
    "ts": 1797162171.260126,
    "main": 1,
    "sc": "0-0",
-   "m": "PSV v Telstar"
+   "m": "PSV v Telstar",
+   "void": 1
   }
  },
  "digest_day": "2026-12-13"
