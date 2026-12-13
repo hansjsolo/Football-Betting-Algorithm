@@ -8794,53 +8794,53 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-13T18:24+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,8,BATTERING,65,2-0,home,1.1,1.14,17-1,6-0,2.17-0.04,69,4-0,2,1
 2026-12-13T18:26+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,8,BATTERING,67,2-0,home,1.1,1.14,17-1,6-0,2.17-0.04,69,4-0,2,1
 2026-12-13T18:28+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,8,BATTERING,69,2-0,home,1.1,1.14,18-1,6-0,2.17-0.04,69,4-0,2,1
-2026-12-13T18:42+00:00,2ybbmzOb,Sporting Lokeren v Club Brugge KV U23,BELGIUM: Challenger Pro League,B,6,level/behind,27,0-0,home,1.53,1.5,5-0,3-0,0.16-0,60,,,
-2026-12-13T18:44+00:00,2ybbmzOb,Sporting Lokeren v Club Brugge KV U23,BELGIUM: Challenger Pro League,B,6,level/behind,29,0-0,home,1.53,1.5,6-0,4-0,0.26-0,59,,,
-2026-12-13T18:46+00:00,2ybbmzOb,Sporting Lokeren v Club Brugge KV U23,BELGIUM: Challenger Pro League,B,6,level/behind,31,0-0,home,1.53,1.5,6-2,4-0,0.26-0.07,60,,,
-2026-12-13T18:48+00:00,2ybbmzOb,Sporting Lokeren v Club Brugge KV U23,BELGIUM: Challenger Pro League,B,5,level/behind,33,0-0,home,1.53,1.5,6-2,4-0,0.26-0.17,58,,,
-2026-12-13T18:50+00:00,2ybbmzOb,Sporting Lokeren v Club Brugge KV U23,BELGIUM: Challenger Pro League,B,5,level/behind,35,0-0,home,1.53,1.5,6-2,4-0,0.26-0.17,58,,,
+2026-12-13T18:42+00:00,2ybbmzOb,Sporting Lokeren v Club Brugge KV U23,BELGIUM: Challenger Pro League,B,6,level/behind,27,0-0,home,1.53,1.5,5-0,3-0,0.16-0,60,1-0,1,1
+2026-12-13T18:44+00:00,2ybbmzOb,Sporting Lokeren v Club Brugge KV U23,BELGIUM: Challenger Pro League,B,6,level/behind,29,0-0,home,1.53,1.5,6-0,4-0,0.26-0,59,1-0,1,1
+2026-12-13T18:46+00:00,2ybbmzOb,Sporting Lokeren v Club Brugge KV U23,BELGIUM: Challenger Pro League,B,6,level/behind,31,0-0,home,1.53,1.5,6-2,4-0,0.26-0.07,60,1-0,1,1
+2026-12-13T18:48+00:00,2ybbmzOb,Sporting Lokeren v Club Brugge KV U23,BELGIUM: Challenger Pro League,B,5,level/behind,33,0-0,home,1.53,1.5,6-2,4-0,0.26-0.17,58,1-0,1,1
+2026-12-13T18:50+00:00,2ybbmzOb,Sporting Lokeren v Club Brugge KV U23,BELGIUM: Challenger Pro League,B,5,level/behind,35,0-0,home,1.53,1.5,6-2,4-0,0.26-0.17,58,1-0,1,1
 2026-12-13T18:52+00:00,08RAWDiT,Hansa Rostock v Verl,GERMANY: 3. Liga,B,5,level/behind,22,0-0,home,1.53,1.6,6-0,3-0,,60,,,
-2026-12-13T18:54+00:00,2ybbmzOb,Sporting Lokeren v Club Brugge KV U23,BELGIUM: Challenger Pro League,B,5,level/behind,39,0-0,home,1.53,1.5,6-2,4-0,0.26-0.17,56,,,
+2026-12-13T18:54+00:00,2ybbmzOb,Sporting Lokeren v Club Brugge KV U23,BELGIUM: Challenger Pro League,B,5,level/behind,39,0-0,home,1.53,1.5,6-2,4-0,0.26-0.17,56,1-0,1,1
 2026-12-13T18:54+00:00,08RAWDiT,Hansa Rostock v Verl,GERMANY: 3. Liga,B,5,level/behind,24,0-0,home,1.53,1.6,6-0,3-0,,60,,,
 2026-12-13T18:54+00:00,6Za2CTu3,Real Murcia B v Valencia B,SPAIN: Segunda RFEF - Group 3,E,4,level/behind,49,0-0,away,2.05,1.91,6-1,3-0,,76,0-2,2,1
-2026-12-13T18:56+00:00,2ybbmzOb,Sporting Lokeren v Club Brugge KV U23,BELGIUM: Challenger Pro League,B,5,level/behind,41,0-0,home,1.53,1.5,6-2,4-0,0.26-0.17,57,,,
+2026-12-13T18:56+00:00,2ybbmzOb,Sporting Lokeren v Club Brugge KV U23,BELGIUM: Challenger Pro League,B,5,level/behind,41,0-0,home,1.53,1.5,6-2,4-0,0.26-0.17,57,1-0,1,1
 2026-12-13T18:56+00:00,08RAWDiT,Hansa Rostock v Verl,GERMANY: 3. Liga,B,5,level/behind,26,0-0,home,1.53,1.6,6-0,3-0,,56,,,
 2026-12-13T18:56+00:00,WGTgrrsS,Modena v Catanzaro,ITALY: Serie B,B,5,level/behind,24,0-0,home,1.44,1.45,5-2,1-0,0.52-0.2,64,,,
 2026-12-13T18:56+00:00,6Za2CTu3,Real Murcia B v Valencia B,SPAIN: Segunda RFEF - Group 3,E,4,level/behind,51,0-0,away,2.05,1.91,6-1,3-0,,75,0-2,2,1
-2026-12-13T18:58+00:00,2ybbmzOb,Sporting Lokeren v Club Brugge KV U23,BELGIUM: Challenger Pro League,B,5,level/behind,43,0-0,home,1.53,1.5,6-2,4-0,0.26-0.17,57,,,
+2026-12-13T18:58+00:00,2ybbmzOb,Sporting Lokeren v Club Brugge KV U23,BELGIUM: Challenger Pro League,B,5,level/behind,43,0-0,home,1.53,1.5,6-2,4-0,0.26-0.17,57,1-0,1,1
 2026-12-13T18:58+00:00,08RAWDiT,Hansa Rostock v Verl,GERMANY: 3. Liga,D,4,level/behind,28,0-0,home,1.53,1.6,6-1,3-1,,56,,,
 2026-12-13T18:58+00:00,WGTgrrsS,Modena v Catanzaro,ITALY: Serie B,D,4,level/behind,26,0-0,home,1.44,1.45,7-3,2-1,0.6-0.4,63,,,
 2026-12-13T18:58+00:00,6Za2CTu3,Real Murcia B v Valencia B,SPAIN: Segunda RFEF - Group 3,E,4,level/behind,53,0-0,away,2.05,1.91,7-1,4-0,,76,0-2,2,1
-2026-12-13T19:00+00:00,2ybbmzOb,Sporting Lokeren v Club Brugge KV U23,BELGIUM: Challenger Pro League,B,5,level/behind,45,0-0,home,1.53,1.5,6-2,4-0,0.26-0.17,58,,,
+2026-12-13T19:00+00:00,2ybbmzOb,Sporting Lokeren v Club Brugge KV U23,BELGIUM: Challenger Pro League,B,5,level/behind,45,0-0,home,1.53,1.5,6-2,4-0,0.26-0.17,58,1-0,1,1
 2026-12-13T19:00+00:00,08RAWDiT,Hansa Rostock v Verl,GERMANY: 3. Liga,B,5,level/behind,30,0-0,home,1.53,1.6,7-1,4-1,,57,,,
 2026-12-13T19:00+00:00,6Za2CTu3,Real Murcia B v Valencia B,SPAIN: Segunda RFEF - Group 3,E,4,level/behind,55,0-0,away,2.05,1.91,8-1,5-0,,76,0-2,2,1
-2026-12-13T19:02+00:00,2ybbmzOb,Sporting Lokeren v Club Brugge KV U23,BELGIUM: Challenger Pro League,B,5,level/behind,45,0-0,home,1.53,1.5,6-2,4-0,0.26-0.17,57,,,
+2026-12-13T19:02+00:00,2ybbmzOb,Sporting Lokeren v Club Brugge KV U23,BELGIUM: Challenger Pro League,B,5,level/behind,45,0-0,home,1.53,1.5,6-2,4-0,0.26-0.17,57,1-0,1,1
 2026-12-13T19:02+00:00,08RAWDiT,Hansa Rostock v Verl,GERMANY: 3. Liga,B,5,level/behind,32,0-0,home,1.53,1.6,7-2,4-1,,55,,,
 2026-12-13T19:02+00:00,6Za2CTu3,Real Murcia B v Valencia B,SPAIN: Segunda RFEF - Group 3,E,4,level/behind,57,0-0,away,2.05,1.91,8-1,5-0,,75,0-2,2,1
-2026-12-13T19:04+00:00,2ybbmzOb,Sporting Lokeren v Club Brugge KV U23,BELGIUM: Challenger Pro League,D,4,level/behind,HT,0-0,home,1.53,1.5,7-3,4-0,0.26-0.17,57,,,
+2026-12-13T19:04+00:00,2ybbmzOb,Sporting Lokeren v Club Brugge KV U23,BELGIUM: Challenger Pro League,D,4,level/behind,HT,0-0,home,1.53,1.5,7-3,4-0,0.26-0.17,57,1-0,1,1
 2026-12-13T19:04+00:00,08RAWDiT,Hansa Rostock v Verl,GERMANY: 3. Liga,D,4,level/behind,34,0-0,home,1.53,1.6,6-2,3-1,,53,,,
-2026-12-13T19:06+00:00,2ybbmzOb,Sporting Lokeren v Club Brugge KV U23,BELGIUM: Challenger Pro League,D,4,level/behind,HT,0-0,home,1.53,1.5,7-3,4-0,0.32-0.21,57,,,
+2026-12-13T19:06+00:00,2ybbmzOb,Sporting Lokeren v Club Brugge KV U23,BELGIUM: Challenger Pro League,D,4,level/behind,HT,0-0,home,1.53,1.5,7-3,4-0,0.32-0.21,57,1-0,1,1
 2026-12-13T19:06+00:00,08RAWDiT,Hansa Rostock v Verl,GERMANY: 3. Liga,D,4,level/behind,36,0-0,home,1.53,1.6,6-2,3-1,,55,,,
-2026-12-13T19:08+00:00,2ybbmzOb,Sporting Lokeren v Club Brugge KV U23,BELGIUM: Challenger Pro League,D,4,level/behind,HT,0-0,home,1.53,1.5,7-3,4-0,0.32-0.21,57,,,
-2026-12-13T19:10+00:00,2ybbmzOb,Sporting Lokeren v Club Brugge KV U23,BELGIUM: Challenger Pro League,D,4,level/behind,HT,0-0,home,1.53,1.5,7-3,4-0,0.32-0.21,57,,,
-2026-12-13T19:12+00:00,2ybbmzOb,Sporting Lokeren v Club Brugge KV U23,BELGIUM: Challenger Pro League,D,4,level/behind,HT,0-0,home,1.53,1.5,8-3,4-0,0.37-0.21,57,,,
+2026-12-13T19:08+00:00,2ybbmzOb,Sporting Lokeren v Club Brugge KV U23,BELGIUM: Challenger Pro League,D,4,level/behind,HT,0-0,home,1.53,1.5,7-3,4-0,0.32-0.21,57,1-0,1,1
+2026-12-13T19:10+00:00,2ybbmzOb,Sporting Lokeren v Club Brugge KV U23,BELGIUM: Challenger Pro League,D,4,level/behind,HT,0-0,home,1.53,1.5,7-3,4-0,0.32-0.21,57,1-0,1,1
+2026-12-13T19:12+00:00,2ybbmzOb,Sporting Lokeren v Club Brugge KV U23,BELGIUM: Challenger Pro League,D,4,level/behind,HT,0-0,home,1.53,1.5,8-3,4-0,0.37-0.21,57,1-0,1,1
 2026-12-13T19:12+00:00,08RAWDiT,Hansa Rostock v Verl,GERMANY: 3. Liga,D,3,level/behind,42,0-0,home,1.53,1.6,9-4,4-2,,58,,,
-2026-12-13T19:14+00:00,2ybbmzOb,Sporting Lokeren v Club Brugge KV U23,BELGIUM: Challenger Pro League,D,4,level/behind,HT,0-0,home,1.53,1.5,8-3,4-0,0.37-0.21,57,,,
+2026-12-13T19:14+00:00,2ybbmzOb,Sporting Lokeren v Club Brugge KV U23,BELGIUM: Challenger Pro League,D,4,level/behind,HT,0-0,home,1.53,1.5,8-3,4-0,0.37-0.21,57,1-0,1,1
 2026-12-13T19:14+00:00,08RAWDiT,Hansa Rostock v Verl,GERMANY: 3. Liga,D,3,level/behind,44,0-0,home,1.53,1.6,9-5,4-2,,57,,,
-2026-12-13T19:16+00:00,2ybbmzOb,Sporting Lokeren v Club Brugge KV U23,BELGIUM: Challenger Pro League,D,4,level/behind,HT,0-0,home,1.53,1.5,8-3,4-0,0.37-0.21,57,,,
+2026-12-13T19:16+00:00,2ybbmzOb,Sporting Lokeren v Club Brugge KV U23,BELGIUM: Challenger Pro League,D,4,level/behind,HT,0-0,home,1.53,1.5,8-3,4-0,0.37-0.21,57,1-0,1,1
 2026-12-13T19:20+00:00,KfNN7suS,Ind. del Valle v Barcelona SC,ECUADOR: Liga Pro - Championship Group,B,6,level/behind,20,0-0,home,1.36,1.51,5-1,1-0,0.12-0.03,58,,,
 2026-12-13T19:22+00:00,KfNN7suS,Ind. del Valle v Barcelona SC,ECUADOR: Liga Pro - Championship Group,B,6,level/behind,22,0-0,home,1.36,1.51,5-1,1-0,0.12-0.03,56,,,
-2026-12-13T19:24+00:00,nJMrEyYF,Wydad AC v Maghreb Fez,MOROCCO: Botola Pro,E,5,level/behind,53,0-0,home,2.3,2.2,6-2,4-0,,58,,,
-2026-12-13T19:26+00:00,nJMrEyYF,Wydad AC v Maghreb Fez,MOROCCO: Botola Pro,E,5,level/behind,55,0-0,home,2.3,2.2,6-2,4-0,,59,,,
-2026-12-13T19:28+00:00,nJMrEyYF,Wydad AC v Maghreb Fez,MOROCCO: Botola Pro,E,5,level/behind,57,0-0,home,2.3,2.2,6-2,4-0,,60,,,
-2026-12-13T19:30+00:00,nJMrEyYF,Wydad AC v Maghreb Fez,MOROCCO: Botola Pro,E,5,level/behind,59,0-0,home,2.3,2.2,6-2,4-0,,61,,,
+2026-12-13T19:24+00:00,nJMrEyYF,Wydad AC v Maghreb Fez,MOROCCO: Botola Pro,E,5,level/behind,53,0-0,home,2.3,2.2,6-2,4-0,,58,0-0,0,0
+2026-12-13T19:26+00:00,nJMrEyYF,Wydad AC v Maghreb Fez,MOROCCO: Botola Pro,E,5,level/behind,55,0-0,home,2.3,2.2,6-2,4-0,,59,0-0,0,0
+2026-12-13T19:28+00:00,nJMrEyYF,Wydad AC v Maghreb Fez,MOROCCO: Botola Pro,E,5,level/behind,57,0-0,home,2.3,2.2,6-2,4-0,,60,0-0,0,0
+2026-12-13T19:30+00:00,nJMrEyYF,Wydad AC v Maghreb Fez,MOROCCO: Botola Pro,E,5,level/behind,59,0-0,home,2.3,2.2,6-2,4-0,,61,0-0,0,0
 2026-12-13T19:32+00:00,KfNN7suS,Ind. del Valle v Barcelona SC,ECUADOR: Liga Pro - Championship Group,B,6,level/behind,32,0-0,home,1.36,1.51,9-1,2-0,0.5-0.03,58,,,
-2026-12-13T19:32+00:00,nJMrEyYF,Wydad AC v Maghreb Fez,MOROCCO: Botola Pro,E,5,level/behind,61,0-0,home,2.3,2.2,8-2,5-0,,62,,,
+2026-12-13T19:32+00:00,nJMrEyYF,Wydad AC v Maghreb Fez,MOROCCO: Botola Pro,E,5,level/behind,61,0-0,home,2.3,2.2,8-2,5-0,,62,0-0,0,0
 2026-12-13T19:34+00:00,KfNN7suS,Ind. del Valle v Barcelona SC,ECUADOR: Liga Pro - Championship Group,B,6,level/behind,34,0-0,home,1.36,1.51,9-1,2-0,0.5-0.03,57,,,
-2026-12-13T19:34+00:00,nJMrEyYF,Wydad AC v Maghreb Fez,MOROCCO: Botola Pro,E,5,level/behind,63,0-0,home,2.3,2.2,8-2,5-0,,63,,,
-2026-12-13T19:36+00:00,nJMrEyYF,Wydad AC v Maghreb Fez,MOROCCO: Botola Pro,E,5,level/behind,65,0-0,home,2.3,2.2,8-2,5-0,,63,,,
+2026-12-13T19:34+00:00,nJMrEyYF,Wydad AC v Maghreb Fez,MOROCCO: Botola Pro,E,5,level/behind,63,0-0,home,2.3,2.2,8-2,5-0,,63,0-0,0,0
+2026-12-13T19:36+00:00,nJMrEyYF,Wydad AC v Maghreb Fez,MOROCCO: Botola Pro,E,5,level/behind,65,0-0,home,2.3,2.2,8-2,5-0,,63,0-0,0,0
 2026-12-13T19:38+00:00,KfNN7suS,Ind. del Valle v Barcelona SC,ECUADOR: Liga Pro - Championship Group,A,7,level/behind,38,0-0,home,1.36,1.51,11-1,2-0,0.54-0.03,57,,,
-2026-12-13T19:38+00:00,nJMrEyYF,Wydad AC v Maghreb Fez,MOROCCO: Botola Pro,E,5,level/behind,67,0-0,home,2.3,2.2,8-2,5-0,,63,,,
+2026-12-13T19:38+00:00,nJMrEyYF,Wydad AC v Maghreb Fez,MOROCCO: Botola Pro,E,5,level/behind,67,0-0,home,2.3,2.2,8-2,5-0,,63,0-0,0,0
 2026-12-13T19:40+00:00,KfNN7suS,Ind. del Valle v Barcelona SC,ECUADOR: Liga Pro - Championship Group,A,7,level/behind,40,0-0,home,1.36,1.51,11-1,2-0,0.54-0.03,58,,,
 2026-12-13T19:42+00:00,KfNN7suS,Ind. del Valle v Barcelona SC,ECUADOR: Liga Pro - Championship Group,A,7,level/behind,42,0-0,home,1.36,1.51,12-1,2-0,0.56-0.03,60,,,
 2026-12-13T19:44+00:00,KfNN7suS,Ind. del Valle v Barcelona SC,ECUADOR: Liga Pro - Championship Group,A,7,level/behind,44,0-0,home,1.36,1.51,12-1,2-0,0.56-0.03,62,,,
@@ -8859,3 +8859,4 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-13T20:04+00:00,KfNN7suS,Ind. del Valle v Barcelona SC,ECUADOR: Liga Pro - Championship Group,A,8,level/behind,HT,0-0,home,1.36,1.51,14-1,3-0,0.57-0.03,62,,,
 2026-12-13T20:06+00:00,KfNN7suS,Ind. del Valle v Barcelona SC,ECUADOR: Liga Pro - Championship Group,A,8,level/behind,HT,0-0,home,1.36,1.51,14-1,3-0,0.57-0.03,62,,,
 2026-12-13T20:08+00:00,KfNN7suS,Ind. del Valle v Barcelona SC,ECUADOR: Liga Pro - Championship Group,A,8,level/behind,HT,0-0,home,1.36,1.51,14-1,3-0,0.57-0.03,62,,,
+2026-12-13T20:10+00:00,KfNN7suS,Ind. del Valle v Barcelona SC,ECUADOR: Liga Pro - Championship Group,A,8,level/behind,49,0-0,home,1.36,1.51,14-1,3-0,0.57-0.03,61,,,
