@@ -619,7 +619,8 @@
    "tier": "A",
    "ts": 1797169850.254917,
    "sc": "0-1",
-   "m": "Salzburg v Wolfsberger AC"
+   "m": "Salzburg v Wolfsberger AC",
+   "void": 1
   }
  },
  "digest_day": "2026-12-13"
