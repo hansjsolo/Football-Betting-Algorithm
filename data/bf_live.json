@@ -1,12 +1,399 @@
 {
- "ts": "2026-12-07T22:03:47+00:00",
- "prices": {},
+ "ts": "2026-12-13T14:36:42+00:00",
+ "prices": {
+  "4zLxvWvA": {
+   "match": "Aarhus v Brabrand",
+   "fav": "Aarhus",
+   "fav_back": 1.33,
+   "home": 1.33,
+   "away": 13.0,
+   "draw": 5.5,
+   "matched": 35337,
+   "home_lay": 1.34,
+   "away_lay": 14.0,
+   "fav_ah": {
+    "-4.00": 13.49,
+    "-3.75": 10.25,
+    "-3.50": 8.19,
+    "-3.25": 7.66,
+    "-3.00": 7.04,
+    "-2.75": 4.72,
+    "-2.50": 3.68,
+    "-2.25": 3.32,
+    "-2.00": 2.9,
+    "-1.75": 2.34,
+    "-1.50": 2.04,
+    "-1.25": 1.77,
+    "-1.00": 1.51,
+    "-0.75": 1.4,
+    "-0.50": 1.33,
+    "-0.25": 1.21,
+    "+0.00": 1.09,
+    "+0.25": 1.08,
+    "+0.50": 1.07,
+    "+0.75": 1.04,
+    "+1.00": 1.01,
+    "+1.25": 1.01,
+    "+1.50": 1.01
+   }
+  }
+ },
  "sofa": {},
  "debug": {
-  "inplay_events": 4,
-  "sofa:Wembley Rangers v P17 FC": {
+  "inplay_events": 58,
+  "Salzburg v Wolfsberger AC": {
+   "closest": [
+    "Luzern v Servette",
+    0.42
+   ],
+   "priced": false,
+   "ah_market": null
+  },
+  "Aarhus v Brabrand": {
+   "closest": [
+    "AGF v Brabrand",
+    0.61
+   ],
+   "priced": true,
+   "ah_market": true
+  },
+  "sofa:Meppen W v Andernach W": {
    "sofa_status": 200,
-   "match_score": 0.24
+   "match_score": 0.7
+  },
+  "sofa:Odysseas Moschato W v Volos W": {
+   "sofa_status": 200,
+   "event": 16993505,
+   "match_score": 0.78
+  },
+  "sofa:Bra v Asti": {
+   "sofa_status": 404,
+   "event": 16789192
+  },
+  "sofa:Celle Varazze v AS Biellese": {
+   "sofa_status": 404,
+   "event": 16789194
+  },
+  "sofa:Chisola v Lascaris": {
+   "sofa_status": 200,
+   "event": 16789197,
+   "match_score": 1.0
+  },
+  "sofa:Gozzano v Alessandria": {
+   "sofa_status": 200,
+   "event": 16789200,
+   "match_score": 0.87
+  },
+  "sofa:Ligorna v Borgosesia": {
+   "sofa_status": 404,
+   "event": 16789202
+  },
+  "sofa:Sestri Levante v Millesimo": {
+   "sofa_status": 404,
+   "event": 16789211
+  },
+  "sofa:Valenzana v Imperia": {
+   "sofa_status": 200,
+   "event": 16789213,
+   "match_score": 1.0
+  },
+  "sofa:Saluzzo v Fezzanese": {
+   "sofa_status": 404,
+   "event": 16789206
+  },
+  "sofa:Sanremese v Derthona FbC": {
+   "sofa_status": 200,
+   "event": 16789208,
+   "match_score": 0.9
+  },
+  "sofa:AC Milan U23 v Scanzorosciate": {
+   "sofa_status": 404,
+   "event": 16790157
+  },
+  "sofa:Ciserano-Bergamo v Piacenza": {
+   "sofa_status": 404,
+   "match_score": 0.69
+  },
+  "sofa:Club Milano v Rovato Vertovese": {
+   "sofa_status": 404,
+   "event": 16790115
+  },
+  "sofa:Leon v Pro Palazzolo": {
+   "sofa_status": 404,
+   "match_score": 0.59
+  },
+  "sofa:Pavonese v Nibbiano & Valtidone": {
+   "sofa_status": 404,
+   "event": 16790062
+  },
+  "sofa:Real Calepina v Fiorenzuola": {
+   "sofa_status": 404,
+   "event": 16790180
+  },
+  "sofa:Tritium v Caldiero Terme": {
+   "sofa_status": 200,
+   "event": 16790200,
+   "match_score": 0.77
+  },
+  "sofa:Virtus Verona v Brusaporto": {
+   "sofa_status": 404,
+   "event": 16790220
+  },
+  "sofa:Altavilla v Conegliano": {
+   "sofa_status": 404,
+   "match_score": 0.66
+  },
+  "sofa:Bassano v Cjarlins Muzane": {
+   "sofa_status": 404,
+   "event": 16789907
+  },
+  "sofa:Brian Lignano v Schio": {
+   "sofa_status": 404,
+   "match_score": 0.69
+  },
+  "sofa:Calvi Noale v LME": {
+   "sofa_status": 404,
+   "match_score": 0.6
+  },
+  "sofa:Campodarsego v FC Obermais": {
+   "sofa_status": 404,
+   "event": 16789914
+  },
+  "sofa:Luparense v Triestina": {
+   "sofa_status": 404,
+   "event": 16789918
+  },
+  "sofa:Sandona v Mestre": {
+   "sofa_status": 200,
+   "event": 16789911,
+   "match_score": 0.96
+  },
+  "sofa:Union Clodiense v Legnago Salus": {
+   "sofa_status": 404,
+   "event": 16789921
+  },
+  "sofa:Virtus Bolzano v Este": {
+   "sofa_status": 404,
+   "event": 16789923
+  },
+  "sofa:Castellanzese v Varese FC": {
+   "sofa_status": 404,
+   "event": 16790183
+  },
+  "sofa:Correggese v Solbiatese": {
+   "sofa_status": 404,
+   "match_score": 0.6
+  },
+  "sofa:Pavia v Pontedera": {
+   "sofa_status": 404,
+   "event": 16790190
+  },
+  "sofa:Pistoiese v Oltrepo": {
+   "sofa_status": 200,
+   "event": 16790195,
+   "match_score": 0.85
+  },
+  "sofa:Pro Patria v Lentigione": {
+   "sofa_status": 404,
+   "event": 16790175
+  },
+  "sofa:Sant'Angelo v Cittadella Vis Modena": {
+   "sofa_status": 404,
+   "event": 16790202
+  },
+  "sofa:USD Casatese v Crema": {
+   "sofa_status": 404,
+   "match_score": 0.63
+  },
+  "sofa:Pro Sesto v Tropical Coriano": {
+   "sofa_status": 404,
+   "event": 16790196
+  },
+  "sofa:Flaminia v Ternana": {
+   "sofa_status": 200,
+   "event": 16790626,
+   "match_score": 0.74
+  },
+  "sofa:Mezzolara v SCD Progresso": {
+   "sofa_status": 404,
+   "event": 16790636
+  },
+  "sofa:Prato v Siena": {
+   "sofa_status": 200,
+   "event": 16790641,
+   "match_score": 0.76
+  },
+  "sofa:San Donato v Ghiviborgo": {
+   "sofa_status": 404,
+   "event": 16790644
+  },
+  "sofa:Sasso Marconi v Seravezza Pozzi": {
+   "sofa_status": 200,
+   "event": 16790648,
+   "match_score": 0.88
+  },
+  "sofa:Scandicci v Montevarchi": {
+   "sofa_status": 200,
+   "event": 16790654,
+   "match_score": 0.88
+  },
+  "sofa:Tau v Lucchese": {
+   "sofa_status": 200,
+   "match_score": 0.52
+  },
+  "sofa:Terranuova Traiana v Grassina": {
+   "sofa_status": 404,
+   "event": 16790662
+  },
+  "sofa:Angelana v Fossombrone": {
+   "sofa_status": 404,
+   "event": 16791515
+  },
+  "sofa:Foligno v Santegidiese": {
+   "sofa_status": 404,
+   "event": 16791529
+  },
+  "sofa:Giulianova v Trestina": {
+   "sofa_status": 200,
+   "event": 16791538,
+   "match_score": 1.0
+  },
+  "sofa:L Aquila v Vigor Senigallia": {
+   "sofa_status": 404,
+   "event": 16791542
+  },
+  "sofa:Maceratese v Termoli": {
+   "sofa_status": 404,
+   "event": 16791544
+  },
+  "sofa:Montecchio Gallo v Teramo": {
+   "sofa_status": 404,
+   "match_score": 0.65
+  },
+  "sofa:Notaresco Calcio v Atletico Ascoli": {
+   "sofa_status": 200,
+   "event": 16791546,
+   "match_score": 0.86
+  },
+  "sofa:Pietralunga v Lanciano FC": {
+   "sofa_status": 404,
+   "event": 16791549
+  },
+  "sofa:Recanatese v Ancona": {
+   "sofa_status": 200,
+   "event": 16791551,
+   "match_score": 1.0
+  },
+  "sofa:Sarrabus Ogliastra v Aranova": {
+   "sofa_status": 404,
+   "event": 16791314
+  },
+  "sofa:Afragolese v Budoni": {
+   "sofa_status": 404,
+   "event": 16791308
+  },
+  "sofa:Atl. Lodigiani v Anzio Calcio 1924": {
+   "sofa_status": 404,
+   "match_score": 0.65
+  },
+  "sofa:Gelbison v Unipomezia": {
+   "sofa_status": 200,
+   "event": 16791323,
+   "match_score": 1.0
+  },
+  "sofa:Paganese v Certosa V. Campagnano": {
+   "sofa_status": 200,
+   "event": 16870631,
+   "match_score": 0.77
+  },
+  "sofa:Sarnese v Trastevere Calcio": {
+   "sofa_status": 200,
+   "event": 16791334,
+   "match_score": 0.87
+  },
+  "sofa:Ossese v Albalonga": {
+   "sofa_status": 200,
+   "event": 16791331,
+   "match_score": 0.91
+  },
+  "sofa:A.C.D. Nardo v Nocerina": {
+   "sofa_status": 200,
+   "event": 16789810,
+   "match_score": 0.81
+  },
+  "sofa:Francavilla v Ebolitana": {
+   "sofa_status": 404,
+   "event": 16789779
+  },
+  "sofa:Gladiator v Brindisi": {
+   "sofa_status": 404,
+   "event": 16789790
+  },
+  "sofa:Gravina v Manfredonia": {
+   "sofa_status": 200,
+   "event": 16789802,
+   "match_score": 0.89
+  },
+  "sofa:Real Forio 2014 v Palmese 1914": {
+   "sofa_status": 404,
+   "event": 16789824
+  },
+  "sofa:Real Normanna v Bisceglie": {
+   "sofa_status": 404,
+   "event": 16789816
+  },
+  "sofa:Turris v Melfi": {
+   "sofa_status": 404,
+   "event": 16789767
+  },
+  "sofa:Virtus Francavilla v Ischia": {
+   "sofa_status": 200,
+   "event": 16789838,
+   "match_score": 1.0
+  },
+  "sofa:Castrumfavara v Digiesse PraiaTortora": {
+   "sofa_status": 200,
+   "event": 16788978,
+   "match_score": 0.99
+  },
+  "sofa:Nissa v Modica": {
+   "sofa_status": 200,
+   "event": 16788984,
+   "match_score": 1.0
+  },
+  "sofa:Reggina v Milazzo": {
+   "sofa_status": 200,
+   "event": 16788993,
+   "match_score": 0.87
+  },
+  "sofa:Trapani v Vigor Lamezia": {
+   "sofa_status": 404,
+   "event": 16788999
+  },
+  "sofa:USD Ragusa v Gela": {
+   "sofa_status": 404,
+   "event": 16788990
+  },
+  "sofa:Calcio Avola v Vibonese": {
+   "sofa_status": 404,
+   "event": 16788975
+  },
+  "sofa:Igea Virtus v Licata": {
+   "sofa_status": 404,
+   "event": 16788987
+  },
+  "sofa:Sambiase v Athletic Palermo": {
+   "sofa_status": 200,
+   "event": 16788996,
+   "match_score": 0.79
+  },
+  "Buducnost v Mladost DG": {
+   "closest": [
+    "Panionios v Ellas Syros",
+    0.36
+   ],
+   "priced": false,
+   "ah_market": true
   }
  }
 }
