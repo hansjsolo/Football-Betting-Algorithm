@@ -1,14 +1,14 @@
 {
- "ts": "2026-12-13T14:59:41+00:00",
+ "ts": "2026-12-13T15:00:41+00:00",
  "prices": {
   "4zLxvWvA": {
    "match": "Aarhus v Brabrand",
    "fav": "Aarhus",
    "fav_back": 1.09,
    "home": 1.09,
-   "away": 60.0,
+   "away": 70.0,
    "draw": 14.0,
-   "matched": 39940,
+   "matched": 40527,
    "home_lay": 1.1,
    "away_lay": 80.0,
    "fav_ah": {
@@ -32,11 +32,44 @@
     "+0.25": 1.01,
     "+0.50": 1.01
    }
+  },
+  "xEhM1U4d": {
+   "match": "Cittadella v Alcione Milano",
+   "fav": "Cittadella",
+   "fav_back": 1.6,
+   "home": 1.6,
+   "away": 20.0,
+   "draw": 2.86,
+   "matched": 2840,
+   "home_lay": 1.66,
+   "away_lay": 26.0,
+   "fav_ah": {
+    "-4.00": 24.75,
+    "-3.75": 24.75,
+    "-3.50": 24.75,
+    "-3.25": 24.21,
+    "-3.00": 23.67,
+    "-2.75": 16.08,
+    "-2.50": 12.11,
+    "-2.25": 11.06,
+    "-2.00": 10.01,
+    "-1.75": 5.39,
+    "-1.50": 3.91,
+    "-1.25": 3.18,
+    "-1.00": 2.46,
+    "-0.75": 1.85,
+    "-0.50": 1.6,
+    "-0.25": 1.33,
+    "+0.00": 1.07,
+    "+0.25": 1.05,
+    "+0.50": 1.04,
+    "+0.75": 1.02
+   }
   }
  },
  "sofa": {},
  "debug": {
-  "inplay_events": 46,
+  "inplay_events": 44,
   "sofa:FC Luanda v Petro Atletico": {
    "sofa_status": 404,
    "match_score": 0.68
@@ -46,18 +79,18 @@
    "event": 17036117,
    "match_score": 0.72
   },
-  "Salzburg v Wolfsberger AC": {
-   "closest": [
-    "Grazer AK v Sturm Graz",
-    0.37
-   ],
-   "priced": false,
-   "ah_market": true
-  },
   "Aarhus v Brabrand": {
    "closest": [
     "AGF v Brabrand",
     0.61
+   ],
+   "priced": true,
+   "ah_market": true
+  },
+  "Cittadella v Alcione Milano": {
+   "closest": [
+    "Cittadella v ASD Alcione",
+    0.78
    ],
    "priced": true,
    "ah_market": true
@@ -102,11 +135,6 @@
    "event": 16789208,
    "match_score": 0.9
   },
-  "sofa:AC Milan U23 v Scanzorosciate": {
-   "sofa_status": 200,
-   "event": 16790157,
-   "match_score": 0.79
-  },
   "sofa:Ciserano-Bergamo v Piacenza": {
    "sofa_status": 200,
    "match_score": 0.69
@@ -140,14 +168,6 @@
    "sofa_status": 404,
    "event": 16789907
   },
-  "sofa:Brian Lignano v Schio": {
-   "sofa_status": 404,
-   "match_score": 0.69
-  },
-  "sofa:Calvi Noale v LME": {
-   "sofa_status": 404,
-   "match_score": 0.6
-  },
   "sofa:Campodarsego v FC Obermais": {
    "sofa_status": 404,
    "event": 16789914
@@ -155,11 +175,6 @@
   "sofa:Luparense v Triestina": {
    "sofa_status": 404,
    "event": 16789918
-  },
-  "sofa:Sandona v Mestre": {
-   "sofa_status": 200,
-   "event": 16789911,
-   "match_score": 0.96
   },
   "sofa:Union Clodiense v Legnago Salus": {
    "sofa_status": 404,
@@ -173,18 +188,9 @@
    "sofa_status": 404,
    "event": 16790183
   },
-  "sofa:Correggese v Solbiatese": {
-   "sofa_status": 404,
-   "match_score": 0.6
-  },
   "sofa:Pavia v Pontedera": {
    "sofa_status": 404,
    "event": 16790190
-  },
-  "sofa:Pistoiese v Oltrepo": {
-   "sofa_status": 200,
-   "event": 16790195,
-   "match_score": 0.85
   },
   "sofa:Pro Patria v Lentigione": {
    "sofa_status": 404,
@@ -198,32 +204,12 @@
    "sofa_status": 404,
    "event": 16790196
   },
-  "sofa:Flaminia v Ternana": {
-   "sofa_status": 200,
-   "event": 16790626,
-   "match_score": 0.74
-  },
-  "sofa:Prato v Siena": {
-   "sofa_status": 200,
-   "event": 16790641,
-   "match_score": 0.76
-  },
   "sofa:San Donato v Ghiviborgo": {
    "sofa_status": 404,
    "event": 16790644
   },
-  "sofa:Sasso Marconi v Seravezza Pozzi": {
-   "sofa_status": 200,
-   "event": 16790648,
-   "match_score": 0.88
-  },
-  "sofa:Scandicci v Montevarchi": {
-   "sofa_status": 200,
-   "event": 16790654,
-   "match_score": 0.88
-  },
   "sofa:Tau v Lucchese": {
-   "sofa_status": 200,
+   "sofa_status": 404,
    "match_score": 0.52
   },
   "sofa:Terranuova Traiana v Grassina": {
@@ -247,15 +233,6 @@
    "sofa_status": 404,
    "event": 16791542
   },
-  "sofa:Montecchio Gallo v Teramo": {
-   "sofa_status": 404,
-   "match_score": 0.65
-  },
-  "sofa:Notaresco Calcio v Atletico Ascoli": {
-   "sofa_status": 200,
-   "event": 16791546,
-   "match_score": 0.86
-  },
   "sofa:Pietralunga v Lanciano FC": {
    "sofa_status": 404,
    "event": 16791549
@@ -277,11 +254,6 @@
    "sofa_status": 200,
    "event": 16791323,
    "match_score": 1.0
-  },
-  "sofa:Paganese v Certosa V. Campagnano": {
-   "sofa_status": 200,
-   "event": 16870631,
-   "match_score": 0.77
   },
   "sofa:Sarnese v Trastevere Calcio": {
    "sofa_status": 200,
@@ -317,11 +289,6 @@
    "sofa_status": 200,
    "event": 16789838,
    "match_score": 1.0
-  },
-  "sofa:Castrumfavara v Digiesse PraiaTortora": {
-   "sofa_status": 200,
-   "event": 16788978,
-   "match_score": 0.99
   },
   "sofa:Nissa v Modica": {
    "sofa_status": 200,
