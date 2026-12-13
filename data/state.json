@@ -531,7 +531,8 @@
    "tier": "A",
    "ts": 1797161811.1269822,
    "sc": "0-0",
-   "m": "PSV v Telstar"
+   "m": "PSV v Telstar",
+   "void": 1
   }
  },
  "digest_day": "2026-12-13"
