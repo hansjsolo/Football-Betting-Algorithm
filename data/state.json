@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "prQBcpqH@0-1": {
-   "ok": null,
-   "tier": "A",
-   "ts": 1796908858.0251992,
-   "main": 1,
-   "sc": "0-1",
-   "m": "Cong An Ha Noi v Svay Rieng",
-   "void": 1
-  },
   "Ympt9nMF@0-0:C": {
    "ok": false,
    "tier": "C",
