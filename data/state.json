@@ -549,7 +549,8 @@
    "ts": 1797162536.1127136,
    "main": 1,
    "sc": "0-2",
-   "m": "Maritimo W v Braga W"
+   "m": "Maritimo W v Braga W",
+   "void": 1
   },
   "QeYKpk6K@1-1:C": {
    "ok": false,
@@ -557,7 +558,8 @@
    "ts": 1797162554.2456899,
    "main": 1,
    "sc": "1-1",
-   "m": "Getafe B v Atl. Madrid C"
+   "m": "Getafe B v Atl. Madrid C",
+   "void": 1
   }
  },
  "digest_day": "2026-12-13"
