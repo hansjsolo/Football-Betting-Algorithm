@@ -654,7 +654,8 @@
    "tier": "A",
    "ts": 1797172853.1501164,
    "sc": "0-0",
-   "m": "Aarhus v Brabrand"
+   "m": "Aarhus v Brabrand",
+   "void": 1
   }
  },
  "digest_day": "2026-12-13"
