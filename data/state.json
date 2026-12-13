@@ -1,21 +1,5 @@
 {
  "alerts": {
-  "0YKY1IYPhuHT": {
-   "hu": 1,
-   "tier": "A",
-   "ts": 1796935301.004722,
-   "sc": "3-0",
-   "m": "Benfica v OFI Crete",
-   "void": 1
-  },
-  "riL6ugcShuHT": {
-   "hu": 1,
-   "tier": "A",
-   "ts": 1796935303.0038388,
-   "sc": "0-0",
-   "m": "Real Sociedad v Torreense",
-   "void": 1
-  },
   "0YKY1IYP@3-0": {
    "ok": null,
    "tier": "A",
@@ -881,6 +865,13 @@
    "sc": "0-0",
    "m": "Real Madrid v Osasuna",
    "void": 1
+  },
+  "fydcG967huHT": {
+   "hu": 1,
+   "tier": "A",
+   "ts": 1797194527.0127509,
+   "sc": "1-0",
+   "m": "Real Madrid v Osasuna"
   }
  },
  "digest_day": "2026-12-13"
