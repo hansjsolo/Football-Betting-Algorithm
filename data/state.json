@@ -888,7 +888,15 @@
    "ts": 1797182291.821613,
    "main": 1,
    "sc": "1-1",
-   "m": "LKS Lodz v Pogon Siedlce"
+   "m": "LKS Lodz v Pogon Siedlce",
+   "void": 1
+  },
+  "2BELelnKhu25′": {
+   "hu": 1,
+   "tier": "A",
+   "ts": 1797182406.9462953,
+   "sc": "0-0",
+   "m": "AEK Athens v Volos"
   }
  },
  "digest_day": "2026-12-13"
