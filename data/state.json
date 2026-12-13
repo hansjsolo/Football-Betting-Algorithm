@@ -819,7 +819,8 @@
    "tier": "A",
    "ts": 1797180130.0003963,
    "sc": "3-0",
-   "m": "Rosenborg v KFUM Oslo"
+   "m": "Rosenborg v KFUM Oslo",
+   "void": 1
   }
  },
  "digest_day": "2026-12-13"
