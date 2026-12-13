@@ -854,7 +854,15 @@
    "ts": 1797181690.6995661,
    "main": 1,
    "sc": "4-0",
-   "m": "Rosenborg v KFUM Oslo"
+   "m": "Rosenborg v KFUM Oslo",
+   "void": 1
+  },
+  "23ANCiofhuHT": {
+   "hu": 1,
+   "tier": "A",
+   "ts": 1797181807.0064685,
+   "sc": "0-1",
+   "m": "Spezia v Guidonia"
   }
  },
  "digest_day": "2026-12-13"
