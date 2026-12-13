@@ -844,7 +844,8 @@
    "tier": "A",
    "ts": 1797190803.835642,
    "sc": "0-0",
-   "m": "Ind. del Valle v Barcelona SC"
+   "m": "Ind. del Valle v Barcelona SC",
+   "void": 1
   }
  },
  "digest_day": "2026-12-13"
