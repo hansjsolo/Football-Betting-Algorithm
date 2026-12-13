@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-13T15:06:40+00:00",
+ "ts": "2026-12-13T15:07:38+00:00",
  "prices": {
   "fwJAMbbq": {
    "match": "Sabah FC v Safa Baku",
@@ -7,28 +7,28 @@
    "fav_back": 1.2,
    "home": 1.2,
    "away": 27.0,
-   "draw": 6.8,
+   "draw": 7.0,
    "matched": 10602,
    "home_lay": 1.22,
    "away_lay": 32.0,
    "fav_ah": {
-    "-4.00": 12.11,
-    "-3.75": 8.14,
-    "-3.50": 5.82,
-    "-3.25": 5.38,
+    "-4.00": 10.09,
+    "-3.75": 8.07,
+    "-3.50": 5.8,
+    "-3.25": 5.37,
     "-3.00": 4.86,
-    "-2.75": 3.45,
-    "-2.50": 2.77,
-    "-2.25": 2.49,
-    "-2.00": 2.15,
-    "-1.75": 1.84,
-    "-1.50": 1.67,
-    "-1.25": 1.47,
+    "-2.75": 3.52,
+    "-2.50": 2.88,
+    "-2.25": 2.53,
+    "-2.00": 2.17,
+    "-1.75": 1.87,
+    "-1.50": 1.69,
+    "-1.25": 1.48,
     "-1.00": 1.28,
-    "-0.75": 1.24,
+    "-0.75": 1.23,
     "-0.50": 1.2,
     "-0.25": 1.12,
-    "+0.00": 1.04,
+    "+0.00": 1.03,
     "+0.25": 1.03,
     "+0.50": 1.03,
     "+0.75": 1.01
@@ -41,9 +41,9 @@
    "home": 1.09,
    "away": 60.0,
    "draw": 13.5,
-   "matched": 40802,
+   "matched": 40867,
    "home_lay": 1.1,
-   "away_lay": 80.0,
+   "away_lay": 75.0,
    "fav_ah": {
     "-4.00": 11.67,
     "-3.75": 6.82,
@@ -57,46 +57,13 @@
     "-1.75": 1.53,
     "-1.50": 1.42,
     "-1.25": 1.27,
-    "-1.00": 1.12,
+    "-1.00": 1.11,
     "-0.75": 1.1,
     "-0.50": 1.09,
     "-0.25": 1.05,
     "+0.00": 1.01,
     "+0.25": 1.01,
     "+0.50": 1.01
-   }
-  },
-  "xEhM1U4d": {
-   "match": "Cittadella v Alcione Milano",
-   "fav": "Cittadella",
-   "fav_back": 1.84,
-   "home": 1.84,
-   "away": 30.0,
-   "draw": 2.26,
-   "matched": 3005,
-   "home_lay": 1.89,
-   "away_lay": 38.0,
-   "fav_ah": {
-    "-4.00": 17.66,
-    "-3.75": 17.66,
-    "-3.50": 17.66,
-    "-3.25": 17.66,
-    "-3.00": 17.62,
-    "-2.75": 16.98,
-    "-2.50": 16.35,
-    "-2.25": 15.28,
-    "-2.00": 13.86,
-    "-1.75": 6.28,
-    "-1.50": 4.33,
-    "-1.25": 3.58,
-    "-1.00": 2.84,
-    "-0.75": 2.05,
-    "-0.50": 1.74,
-    "-0.25": 1.39,
-    "+0.00": 1.04,
-    "+0.25": 1.03,
-    "+0.50": 1.02,
-    "+0.75": 1.01
    }
   }
  },
@@ -128,30 +95,6 @@
    "priced": true,
    "ah_market": true
   },
-  "Cittadella v Alcione Milano": {
-   "closest": [
-    "Cittadella v ASD Alcione",
-    0.78
-   ],
-   "priced": true,
-   "ah_market": true
-  },
-  "sofa:Bra v Asti": {
-   "sofa_status": 404,
-   "event": 16789192
-  },
-  "sofa:Celle Varazze v AS Biellese": {
-   "sofa_status": 404,
-   "event": 16789194
-  },
-  "sofa:Ligorna v Borgosesia": {
-   "sofa_status": 404,
-   "event": 16789202
-  },
-  "sofa:Sestri Levante v Millesimo": {
-   "sofa_status": 404,
-   "event": 16789211
-  },
   "sofa:Saluzzo v Fezzanese": {
    "sofa_status": 404,
    "event": 16789206
@@ -161,128 +104,13 @@
    "event": 16789208,
    "match_score": 0.9
   },
-  "sofa:Ciserano-Bergamo v Piacenza": {
-   "sofa_status": 200,
-   "match_score": 0.69
-  },
-  "sofa:Club Milano v Rovato Vertovese": {
-   "sofa_status": 404,
-   "event": 16790115
-  },
-  "sofa:Pavonese v Nibbiano & Valtidone": {
-   "sofa_status": 404,
-   "event": 16790062
-  },
-  "sofa:Real Calepina v Fiorenzuola": {
-   "sofa_status": 404,
-   "event": 16790180
-  },
-  "sofa:Tritium v Caldiero Terme": {
-   "sofa_status": 200,
-   "event": 16790200,
-   "match_score": 0.77
-  },
-  "sofa:Virtus Verona v Brusaporto": {
-   "sofa_status": 404,
-   "event": 16790220
-  },
-  "sofa:Bassano v Cjarlins Muzane": {
-   "sofa_status": 404,
-   "event": 16789907
-  },
-  "sofa:Campodarsego v FC Obermais": {
-   "sofa_status": 404,
-   "event": 16789914
-  },
-  "sofa:Luparense v Triestina": {
-   "sofa_status": 404,
-   "event": 16789918
-  },
-  "sofa:Union Clodiense v Legnago Salus": {
-   "sofa_status": 404,
-   "event": 16789921
-  },
   "sofa:Virtus Bolzano v Este": {
    "sofa_status": 404,
    "event": 16789923
   },
-  "sofa:Castellanzese v Varese FC": {
-   "sofa_status": 404,
-   "event": 16790183
-  },
-  "sofa:Pavia v Pontedera": {
-   "sofa_status": 404,
-   "event": 16790190
-  },
-  "sofa:Pro Patria v Lentigione": {
-   "sofa_status": 404,
-   "event": 16790175
-  },
-  "sofa:Sant'Angelo v Cittadella Vis Modena": {
-   "sofa_status": 404,
-   "event": 16790202
-  },
   "sofa:Pro Sesto v Tropical Coriano": {
    "sofa_status": 404,
    "event": 16790196
-  },
-  "sofa:San Donato v Ghiviborgo": {
-   "sofa_status": 404,
-   "event": 16790644
-  },
-  "sofa:Tau v Lucchese": {
-   "sofa_status": 404,
-   "match_score": 0.52
-  },
-  "sofa:Terranuova Traiana v Grassina": {
-   "sofa_status": 404,
-   "event": 16790662
-  },
-  "sofa:Angelana v Fossombrone": {
-   "sofa_status": 404,
-   "event": 16791515
-  },
-  "sofa:Foligno v Santegidiese": {
-   "sofa_status": 404,
-   "event": 16791529
-  },
-  "sofa:L Aquila v Vigor Senigallia": {
-   "sofa_status": 404,
-   "event": 16791542
-  },
-  "sofa:Pietralunga v Lanciano FC": {
-   "sofa_status": 404,
-   "event": 16791549
-  },
-  "sofa:Afragolese v Budoni": {
-   "sofa_status": 404,
-   "event": 16791308
-  },
-  "sofa:Gelbison v Unipomezia": {
-   "sofa_status": 200,
-   "event": 16791323,
-   "match_score": 1.0
-  },
-  "sofa:A.C.D. Nardo v Nocerina": {
-   "sofa_status": 200,
-   "event": 16789810,
-   "match_score": 0.81
-  },
-  "sofa:Francavilla v Ebolitana": {
-   "sofa_status": 404,
-   "event": 16789779
-  },
-  "sofa:Gladiator v Brindisi": {
-   "sofa_status": 404,
-   "event": 16789790
-  },
-  "sofa:Real Forio 2014 v Palmese 1914": {
-   "sofa_status": 404,
-   "event": 16789824
-  },
-  "sofa:Real Normanna v Bisceglie": {
-   "sofa_status": 404,
-   "event": 16789816
   },
   "sofa:Turris v Melfi": {
    "sofa_status": 404,
@@ -297,14 +125,6 @@
    "sofa_status": 200,
    "event": 16788984,
    "match_score": 1.0
-  },
-  "sofa:Trapani v Vigor Lamezia": {
-   "sofa_status": 404,
-   "event": 16788999
-  },
-  "sofa:USD Ragusa v Gela": {
-   "sofa_status": 404,
-   "event": 16788990
   },
   "sofa:Calcio Avola v Vibonese": {
    "sofa_status": 404,
