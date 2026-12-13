@@ -637,7 +637,16 @@
    "ts": 1797171890.5681448,
    "main": 1,
    "sc": "1-2",
-   "m": "Salzburg v Wolfsberger AC"
+   "m": "Salzburg v Wolfsberger AC",
+   "void": 1
+  },
+  "4zLxvWvA@0-0": {
+   "ok": false,
+   "tier": "A",
+   "ts": 1797172013.05962,
+   "main": 1,
+   "sc": "0-0",
+   "m": "Aarhus v Brabrand"
   }
  },
  "digest_day": "2026-12-13"
