@@ -818,7 +818,8 @@
    "tier": "A",
    "ts": 1797180606.805443,
    "sc": "0-0",
-   "m": "Spezia v Guidonia"
+   "m": "Spezia v Guidonia",
+   "void": 1
   },
   "b9TlhnX7@3-0": {
    "ok": null,
@@ -826,7 +827,8 @@
    "ts": 1797180610.9218771,
    "main": 1,
    "sc": "3-0",
-   "m": "Rosenborg v KFUM Oslo"
+   "m": "Rosenborg v KFUM Oslo",
+   "void": 1
   }
  },
  "digest_day": "2026-12-13"
