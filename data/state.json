@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "hvYh2TXhhu25′": {
-   "hu": 1,
-   "tier": "A",
-   "ts": 1796925925.8003833,
-   "sc": "0-0",
-   "m": "Trabzonspor v Jablonec",
-   "void": 1
-  },
   "hvYh2TXh@0-0:A": {
    "ok": false,
    "tier": "A",
