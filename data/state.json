@@ -681,7 +681,8 @@
    "ts": 1797175020.7273312,
    "main": 1,
    "sc": "0-0",
-   "m": "Buducnost v Mladost DG"
+   "m": "Buducnost v Mladost DG",
+   "void": 1
   }
  },
  "digest_day": "2026-12-13"
