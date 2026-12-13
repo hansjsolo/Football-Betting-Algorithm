@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-13T14:52:41+00:00",
+ "ts": "2026-12-13T14:53:41+00:00",
  "prices": {
   "4zLxvWvA": {
    "match": "Aarhus v Brabrand",
@@ -32,52 +32,20 @@
     "+0.25": 1.01,
     "+0.50": 1.01
    }
-  },
-  "6HSO4Et4": {
-   "match": "Groningen v Feyenoord",
-   "fav": "Feyenoord",
-   "fav_back": 5.3,
-   "home": 1.9,
-   "away": 5.3,
-   "draw": 3.35,
-   "matched": 164010,
-   "home_lay": 1.92,
-   "away_lay": 5.8,
-   "fav_ah": {
-    "+2.75": 1.02,
-    "+2.50": 1.04,
-    "+2.25": 1.04,
-    "+2.00": 1.05,
-    "+1.75": 1.14,
-    "+1.50": 1.22,
-    "+1.25": 1.29,
-    "+1.00": 1.41,
-    "+0.75": 1.81,
-    "+0.50": 2.21,
-    "+0.25": 2.77,
-    "+0.00": 4.22,
-    "-0.25": 5.06,
-    "-0.50": 5.9,
-    "-0.75": 8.59,
-    "-1.00": 17.62,
-    "-1.25": 18.81,
-    "-1.50": 20.0,
-    "-1.75": 33.27,
-    "-2.00": 105.5,
-    "-2.25": 107.75,
-    "-2.50": 110.0,
-    "-2.75": 70.89,
-    "-3.00": 219.0,
-    "-3.25": 219.5,
-    "-3.50": 1.01,
-    "-3.75": 220.0,
-    "-4.00": 220.0
-   }
   }
  },
  "sofa": {},
  "debug": {
   "inplay_events": 52,
+  "sofa:FC Luanda v Petro Atletico": {
+   "sofa_status": 200,
+   "match_score": 0.68
+  },
+  "sofa:Primeiro de Maio v Wiliete": {
+   "sofa_status": 200,
+   "event": 17036117,
+   "match_score": 0.72
+  },
   "Salzburg v Wolfsberger AC": {
    "closest": [
     "Luzern v Servette",
@@ -332,11 +300,6 @@
    "sofa_status": 404,
    "event": 16789790
   },
-  "sofa:Gravina v Manfredonia": {
-   "sofa_status": 200,
-   "event": 16789802,
-   "match_score": 0.89
-  },
   "sofa:Real Forio 2014 v Palmese 1914": {
    "sofa_status": 404,
    "event": 16789824
@@ -390,13 +353,19 @@
    "event": 16788996,
    "match_score": 0.79
   },
-  "Groningen v Feyenoord": {
-   "closest": [
-    "FC Groningen v Feyenoord",
-    1.0
-   ],
-   "priced": true,
-   "ah_market": true
+  "sofa:Jeunesse Sportive Soualem v Mouloudia Oujda": {
+   "sofa_status": 200,
+   "event": 17721421,
+   "match_score": 0.8
+  },
+  "sofa:KAC Kenitra v Chabab Mohammedia": {
+   "sofa_status": 200,
+   "event": 17721417,
+   "match_score": 0.72
+  },
+  "sofa:Robres v La Almunia": {
+   "sofa_status": 404,
+   "event": 16778381
   }
  }
 }
