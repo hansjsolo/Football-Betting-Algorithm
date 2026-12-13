@@ -8259,7 +8259,7 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-13T15:25+00:00,4Wv0rHYH,Buducnost v Mladost DG,MONTENEGRO: Prva Crnogorska Liga,E,4,level/behind,70,0-0,home,1.8,1.8,11-5,6-3,,57,0-0,0,0
 2026-12-13T15:25+00:00,zBF6cAo9,Braga B v Celoricense,PORTUGAL: Campeonato de Portugal - Group A,D,4,level/behind,26,0-0,home,1.5,1.5,5-2,2-1,,60,,,
 2026-12-13T15:26+00:00,fwJAMbbq,Sabah FC v Safa Baku,AZERBAIJAN: Premier League,B,5,level/behind,HT,0-0,home,1.13,1.15,9-1,2-0,,65,0-0,0,0
-2026-12-13T15:26+00:00,rRqTjSt4,Club Brugge KV v Westerlo,BELGIUM: Jupiler Pro League,D,4,level/behind,26,0-0,home,1.25,1.14,6-3,1-1,0.42-0.2,76,,,
+2026-12-13T15:26+00:00,rRqTjSt4,Club Brugge KV v Westerlo,BELGIUM: Jupiler Pro League,D,4,level/behind,26,0-0,home,1.25,1.14,6-3,1-1,0.42-0.2,76,2-1,1,1
 2026-12-13T15:26+00:00,vNSPoNnf,Dender v K. Lierse S.K.,BELGIUM: Challenger Pro League,A,7,level/behind,26,0-0,home,1.48,1.48,9-1,2-1,1.01-0.05,73,3-0,3,1
 2026-12-13T15:26+00:00,na0sGMOj,Anorthosis v AEL Limassol,CYPRUS: Cyprus League,E,5,level/behind,65,0-0,home,2.45,2.3,16-5,5-0,,70,1-0,1,1
 2026-12-13T15:26+00:00,Ig9SDlEN,Lorient v Lille,FRANCE: Ligue 1,E,7,level/behind,68,0-0,home,3.25,3.3,22-7,7-2,1.66-0.47,51,2-0,2,1
@@ -8299,14 +8299,14 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-13T15:38+00:00,fwJAMbbq,Sabah FC v Safa Baku,AZERBAIJAN: Premier League,B,5,level/behind,49,0-0,home,1.13,1.15,9-1,2-0,,64,0-0,0,0
 2026-12-13T15:38+00:00,IFnMO0Fh,Port City v Aduana,GHANA: Premier League,D,3,level/behind,41,0-0,home,1.85,1.95,5-2,2-1,,70,,,
 2026-12-13T15:39+00:00,ryJEelGL,Maia Lidador v Vinhais,PORTUGAL: Campeonato de Portugal - Group A,B,6,level/behind,34,0-0,home,1.36,1.16,5-0,3-0,,67,,,
-2026-12-13T15:39+00:00,0K7ZJNyK,Fatima v Alverca B,PORTUGAL: Campeonato de Portugal - Group C,D,3,level/behind,40,0-0,home,1.95,2.2,5-2,2-0,,56,,,
+2026-12-13T15:39+00:00,0K7ZJNyK,Fatima v Alverca B,PORTUGAL: Campeonato de Portugal - Group C,D,3,level/behind,40,0-0,home,1.95,2.2,5-2,2-0,,56,0-0,0,0
 2026-12-13T15:39+00:00,l8fLcGDl,Vitoria Setubal v Aljustrelense,PORTUGAL: Campeonato de Portugal - Group D,D,4,level/behind,34,0-0,home,1.36,1.22,5-1,0-0,,60,,,
 2026-12-13T15:39+00:00,vXmxQ3vI,CD Extremadura v Arenas Getxo,SPAIN: Primera RFEF - Group 1,A,8,level/behind,37,0-0,home,1.4,1.44,7-1,1-0,0.77-0.04,59,,,
 2026-12-13T15:40+00:00,ImGdE9sQ,Vllaznia v Egnatia,ALBANIA: Abissnet Superiore,D,4,level/behind,40,0-0,away,1.83,2.05,5-1,1-0,,57,,,
 2026-12-13T15:40+00:00,fwJAMbbq,Sabah FC v Safa Baku,AZERBAIJAN: Premier League,B,5,level/behind,51,0-0,home,1.13,1.15,10-1,2-0,,64,0-0,0,0
 2026-12-13T15:40+00:00,IFnMO0Fh,Port City v Aduana,GHANA: Premier League,D,3,level/behind,43,0-0,home,1.85,1.95,5-2,2-1,,69,,,
 2026-12-13T15:41+00:00,ryJEelGL,Maia Lidador v Vinhais,PORTUGAL: Campeonato de Portugal - Group A,B,6,level/behind,36,0-0,home,1.36,1.16,5-0,3-0,,66,,,
-2026-12-13T15:41+00:00,0K7ZJNyK,Fatima v Alverca B,PORTUGAL: Campeonato de Portugal - Group C,D,3,level/behind,42,0-0,home,1.95,2.2,5-2,2-0,,56,,,
+2026-12-13T15:41+00:00,0K7ZJNyK,Fatima v Alverca B,PORTUGAL: Campeonato de Portugal - Group C,D,3,level/behind,42,0-0,home,1.95,2.2,5-2,2-0,,56,0-0,0,0
 2026-12-13T15:41+00:00,l8fLcGDl,Vitoria Setubal v Aljustrelense,PORTUGAL: Campeonato de Portugal - Group D,D,4,level/behind,36,0-0,home,1.36,1.22,6-2,0-0,,60,,,
 2026-12-13T15:41+00:00,vXmxQ3vI,CD Extremadura v Arenas Getxo,SPAIN: Primera RFEF - Group 1,A,8,level/behind,39,0-0,home,1.4,1.44,8-1,2-0,0.77-0.04,60,,,
 2026-12-13T15:42+00:00,ImGdE9sQ,Vllaznia v Egnatia,ALBANIA: Abissnet Superiore,D,4,level/behind,42,0-0,away,1.83,2.05,5-1,1-0,,56,,,
@@ -8314,7 +8314,7 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-13T15:42+00:00,IFnMO0Fh,Port City v Aduana,GHANA: Premier League,D,3,level/behind,45,0-0,home,1.85,1.95,5-2,2-1,,69,,,
 2026-12-13T15:42+00:00,0rWpqz7F,Al Seeb v Dhofar,OMAN: Professional League,B,5,BATTERING,32,1-0,home,1.4,1.4,6-1,5-0,,52,,,
 2026-12-13T15:43+00:00,ryJEelGL,Maia Lidador v Vinhais,PORTUGAL: Campeonato de Portugal - Group A,B,6,level/behind,38,0-0,home,1.36,1.16,6-0,3-0,,67,,,
-2026-12-13T15:43+00:00,0K7ZJNyK,Fatima v Alverca B,PORTUGAL: Campeonato de Portugal - Group C,D,3,level/behind,44,0-0,home,1.95,2.2,5-2,2-0,,56,,,
+2026-12-13T15:43+00:00,0K7ZJNyK,Fatima v Alverca B,PORTUGAL: Campeonato de Portugal - Group C,D,3,level/behind,44,0-0,home,1.95,2.2,5-2,2-0,,56,0-0,0,0
 2026-12-13T15:43+00:00,l8fLcGDl,Vitoria Setubal v Aljustrelense,PORTUGAL: Campeonato de Portugal - Group D,D,4,level/behind,38,0-0,home,1.36,1.22,6-2,0-0,,60,,,
 2026-12-13T15:43+00:00,vXmxQ3vI,CD Extremadura v Arenas Getxo,SPAIN: Primera RFEF - Group 1,A,8,level/behind,41,0-0,home,1.4,1.44,8-2,2-0,0.84-0.04,60,,,
 2026-12-13T15:44+00:00,ImGdE9sQ,Vllaznia v Egnatia,ALBANIA: Abissnet Superiore,D,4,level/behind,44,0-0,away,1.83,2.05,5-1,1-0,,57,,,
@@ -8581,3 +8581,11 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-13T16:52+00:00,67ZhaKsI,LKS Lodz v Pogon Siedlce,POLAND: Division 1,B,5,level/behind,45,1-1,home,1.53,1.44,8-2,4-1,,55,,,
 2026-12-13T16:52+00:00,8tkZ2iRa,FC Voluntari v Dinamo Bucuresti,ROMANIA: Superliga,A,7,level/behind,HT,0-0,away,1.67,1.53,9-2,4-0,0.87-0.12,64,,,
 2026-12-13T16:52+00:00,8Q4sg88d,Yverdon v Rapperswil-Jona,SWITZERLAND: Challenge League,A,7,level/behind,65,0-0,home,1.5,1.44,8-2,3-0,0.42-0.11,69,,,
+2026-12-13T16:54+00:00,WCgfBFIF,East Riffa v Al Khalidiyah,BAHRAIN: Premier League,B,6,level/behind,HT,0-0,away,1.29,1.44,11-1,5-0,,69,,,
+2026-12-13T16:54+00:00,23ANCiof,Spezia v Guidonia,ITALY: Serie C - Group B,A,8,level/behind,24,0-0,home,1.44,1.45,9-0,4-0,0.6-0,70,,,
+2026-12-13T16:54+00:00,216hGbJc,Bodo/Glimt v Sarpsborg 08,NORWAY: Eliteserien,A,7,level/behind,HT,0-0,home,1.09,1.13,13-2,2-0,1.38-0.06,66,,,
+2026-12-13T16:54+00:00,b9TlhnX7,Rosenborg v KFUM Oslo,NORWAY: Eliteserien,A,7,BATTERING,HT,3-0,home,1.18,1.2,11-1,6-0,2.33-0.18,66,,,
+2026-12-13T16:54+00:00,6FjG87Hl,Viking v HamKam,NORWAY: Eliteserien,B,6,level/behind,HT,0-0,home,1.15,1.2,13-7,5-2,0.89-0.31,66,,,
+2026-12-13T16:54+00:00,67ZhaKsI,LKS Lodz v Pogon Siedlce,POLAND: Division 1,B,5,level/behind,HT,1-1,home,1.53,1.44,8-2,4-1,,55,,,
+2026-12-13T16:54+00:00,8tkZ2iRa,FC Voluntari v Dinamo Bucuresti,ROMANIA: Superliga,A,7,level/behind,HT,0-0,away,1.67,1.53,9-2,4-0,0.83-0.12,65,,,
+2026-12-13T16:54+00:00,8Q4sg88d,Yverdon v Rapperswil-Jona,SWITZERLAND: Challenge League,A,7,level/behind,67,0-0,home,1.5,1.44,8-2,3-0,0.42-0.11,68,,,
