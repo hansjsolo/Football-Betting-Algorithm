@@ -1,50 +1,13 @@
 {
- "ts": "2026-12-13T20:56:00+00:00",
- "prices": {
-  "AHBj7Unl": {
-   "match": "FC Porto v Estrela",
-   "fav": "FC Porto",
-   "fav_back": 1.19,
-   "home": 1.19,
-   "away": 26.0,
-   "draw": 7.8,
-   "matched": 320640,
-   "home_lay": 1.2,
-   "away_lay": 28.0,
-   "fav_ah": {
-    "-4.00": 12.11,
-    "-3.75": 7.47,
-    "-3.50": 5.56,
-    "-3.25": 5.16,
-    "-3.00": 4.76,
-    "-2.75": 3.68,
-    "-2.50": 3.08,
-    "-2.25": 2.69,
-    "-2.00": 2.31,
-    "-1.75": 1.94,
-    "-1.50": 1.74,
-    "-1.25": 1.5,
-    "-1.00": 1.27,
-    "-0.75": 1.22,
-    "-0.50": 1.19,
-    "-0.25": 1.11,
-    "+0.00": 1.04,
-    "+0.25": 1.03,
-    "+0.50": 1.03,
-    "+0.75": 1.02
-   }
-  }
- },
+ "ts": "2026-12-13T23:20:33+00:00",
+ "prices": {},
  "sofa": {},
  "debug": {
-  "inplay_events": 17,
-  "FC Porto v Estrela": {
-   "closest": [
-    "Porto v Club Football Estrela",
-    0.8
-   ],
-   "priced": true,
-   "ah_market": true
+  "inplay_events": 4,
+  "sofa:Central FC v Morvant Caledonia Utd": {
+   "sofa_status": 200,
+   "event": 17763447,
+   "match_score": 0.97
   }
  }
 }
