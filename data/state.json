@@ -922,7 +922,8 @@
    "tier": "A",
    "ts": 1797183607.0628207,
    "sc": "1-0",
-   "m": "AEK Athens v Volos"
+   "m": "AEK Athens v Volos",
+   "void": 1
   }
  },
  "digest_day": "2026-12-13"
