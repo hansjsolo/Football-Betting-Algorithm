@@ -8603,7 +8603,7 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-13T16:58+00:00,6FjG87Hl,Viking v HamKam,NORWAY: Eliteserien,B,6,level/behind,HT,0-0,home,1.15,1.2,13-7,5-2,0.89-0.31,66,3-0,3,1
 2026-12-13T16:58+00:00,67ZhaKsI,LKS Lodz v Pogon Siedlce,POLAND: Division 1,B,5,level/behind,HT,1-1,home,1.53,1.44,8-2,4-1,,55,1-1,0,0
 2026-12-13T17:00+00:00,WCgfBFIF,East Riffa v Al Khalidiyah,BAHRAIN: Premier League,B,6,level/behind,HT,0-0,away,1.29,1.44,11-1,5-0,,69,0-0,0,0
-2026-12-13T17:00+00:00,Es0CAeCG,Hoffenheim v Bayern Munich,GERMANY: Bundesliga,D,3,level/behind,30,1-1,away,1.45,1.95,6-3,2-2,0.98-1.16,65,,,
+2026-12-13T17:00+00:00,Es0CAeCG,Hoffenheim v Bayern Munich,GERMANY: Bundesliga,D,3,level/behind,30,1-1,away,1.45,1.95,6-3,2-2,0.98-1.16,65,3-1,-2,0
 2026-12-13T17:00+00:00,zRXWz0Z1,Avellino v Empoli,ITALY: Serie B,B,5,level/behind,43,1-1,home,1.85,1.61,12-6,3-2,1.49-0.12,57,4-3,1,1
 2026-12-13T17:00+00:00,23ANCiof,Spezia v Guidonia,ITALY: Serie C - Group B,A,8,level/behind,30,0-0,home,1.44,1.45,10-0,4-0,0.67-0,69,,,
 2026-12-13T17:00+00:00,216hGbJc,Bodo/Glimt v Sarpsborg 08,NORWAY: Eliteserien,A,7,level/behind,HT,0-0,home,1.09,1.13,13-2,2-0,1.38-0.06,66,1-0,1,1
@@ -8791,3 +8791,4 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-13T18:18+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,8,BATTERING,59,2-0,home,1.1,1.14,17-1,6-0,2.17-0.04,65,,,
 2026-12-13T18:20+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,8,BATTERING,61,2-0,home,1.1,1.14,17-1,6-0,2.17-0.04,67,,,
 2026-12-13T18:22+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,8,BATTERING,63,2-0,home,1.1,1.14,17-1,6-0,2.17-0.04,68,,,
+2026-12-13T18:24+00:00,2BELelnK,AEK Athens v Volos,GREECE: Super League,A,8,BATTERING,65,2-0,home,1.1,1.14,17-1,6-0,2.17-0.04,69,,,
