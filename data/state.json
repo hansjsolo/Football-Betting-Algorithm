@@ -724,7 +724,16 @@
    "tier": "A",
    "ts": 1797176587.2009451,
    "sc": "0-0",
-   "m": "CD Extremadura v Arenas Getxo"
+   "m": "CD Extremadura v Arenas Getxo",
+   "void": 1
+  },
+  "fwJAMbbq@0-0:C": {
+   "ok": false,
+   "tier": "C",
+   "ts": 1797176690.7846627,
+   "main": 1,
+   "sc": "0-0",
+   "m": "Sabah FC v Safa Baku"
   }
  },
  "digest_day": "2026-12-13"
