@@ -838,6 +838,14 @@
    "sc": "0-0",
    "m": "Spezia v Guidonia",
    "void": 1
+  },
+  "23ANCiof@0-1": {
+   "ok": null,
+   "tier": "A",
+   "ts": 1797181327.0336428,
+   "main": 1,
+   "sc": "0-1",
+   "m": "Spezia v Guidonia"
   }
  },
  "digest_day": "2026-12-13"
