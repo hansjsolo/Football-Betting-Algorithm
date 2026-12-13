@@ -683,6 +683,21 @@
    "sc": "0-0",
    "m": "Buducnost v Mladost DG",
    "void": 1
+  },
+  "vNSPoNnfhu25′": {
+   "hu": 1,
+   "tier": "A",
+   "ts": 1797175251.299372,
+   "sc": "0-0",
+   "m": "Dender v K. Lierse S.K."
+  },
+  "27YLzrgn@2-3": {
+   "ok": null,
+   "tier": "C",
+   "ts": 1797175258.4698522,
+   "main": 1,
+   "sc": "2-3",
+   "m": "Inter v Torino"
   }
  },
  "digest_day": "2026-12-13"
