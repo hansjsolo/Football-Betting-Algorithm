@@ -1,29 +1,29 @@
 {
- "ts": "2026-12-13T14:48:42+00:00",
+ "ts": "2026-12-13T14:49:41+00:00",
  "prices": {
   "4zLxvWvA": {
    "match": "Aarhus v Brabrand",
    "fav": "Aarhus",
-   "fav_back": 1.08,
-   "home": 1.08,
+   "fav_back": 1.09,
+   "home": 1.09,
    "away": 60.0,
-   "draw": 15.0,
-   "matched": 39327,
-   "home_lay": 1.09,
-   "away_lay": 85.0,
+   "draw": 14.0,
+   "matched": 39344,
+   "home_lay": 1.1,
+   "away_lay": 75.0,
    "fav_ah": {
-    "-4.00": 9.33,
-    "-3.75": 6.12,
-    "-3.50": 4.7,
-    "-3.25": 4.18,
-    "-3.00": 3.67,
-    "-2.75": 2.72,
-    "-2.50": 2.26,
-    "-2.25": 1.97,
-    "-2.00": 1.67,
-    "-1.75": 1.51,
-    "-1.50": 1.4,
-    "-1.25": 1.25,
+    "-4.00": 9.55,
+    "-3.75": 6.07,
+    "-3.50": 4.61,
+    "-3.25": 4.15,
+    "-3.00": 3.7,
+    "-2.75": 2.78,
+    "-2.50": 2.33,
+    "-2.25": 2.06,
+    "-2.00": 1.68,
+    "-1.75": 1.49,
+    "-1.50": 1.39,
+    "-1.25": 1.24,
     "-1.00": 1.1,
     "-0.75": 1.09,
     "-0.50": 1.08,
@@ -31,43 +31,6 @@
     "+0.00": 1.01,
     "+0.25": 1.01,
     "+0.50": 1.01
-   }
-  },
-  "6HSO4Et4": {
-   "match": "Groningen v Feyenoord",
-   "fav": "Feyenoord",
-   "fav_back": 2.24,
-   "home": 4.5,
-   "away": 2.24,
-   "draw": 2.96,
-   "matched": 155300,
-   "home_lay": 4.6,
-   "away_lay": 2.26,
-   "fav_ah": {
-    "+1.75": 1.02,
-    "+1.50": 1.04,
-    "+1.25": 1.04,
-    "+1.00": 1.05,
-    "+0.75": 1.15,
-    "+0.50": 1.26,
-    "+0.25": 1.33,
-    "+0.00": 1.46,
-    "-0.25": 1.84,
-    "-0.50": 2.22,
-    "-0.75": 2.74,
-    "-1.00": 4.08,
-    "-1.25": 4.84,
-    "-1.50": 5.59,
-    "-1.75": 7.66,
-    "-2.00": 13.1,
-    "-2.25": 13.92,
-    "-2.50": 14.74,
-    "-2.75": 21.08,
-    "-3.00": 38.29,
-    "-3.25": 39.14,
-    "-3.50": 40.0,
-    "-3.75": 40.0,
-    "-4.00": 40.0
    }
   }
  },
@@ -163,6 +126,10 @@
    "sofa_status": 404,
    "event": 16790220
   },
+  "sofa:Altavilla v Conegliano": {
+   "sofa_status": 404,
+   "match_score": 0.66
+  },
   "sofa:Bassano v Cjarlins Muzane": {
    "sofa_status": 404,
    "event": 16789907
@@ -221,6 +188,10 @@
    "sofa_status": 404,
    "event": 16790202
   },
+  "sofa:USD Casatese v Crema": {
+   "sofa_status": 404,
+   "match_score": 0.63
+  },
   "sofa:Pro Sesto v Tropical Coriano": {
    "sofa_status": 404,
    "event": 16790196
@@ -229,6 +200,10 @@
    "sofa_status": 200,
    "event": 16790626,
    "match_score": 0.74
+  },
+  "sofa:Mezzolara v SCD Progresso": {
+   "sofa_status": 404,
+   "event": 16790636
   },
   "sofa:Prato v Siena": {
    "sofa_status": 200,
@@ -274,6 +249,10 @@
    "sofa_status": 404,
    "event": 16791542
   },
+  "sofa:Maceratese v Termoli": {
+   "sofa_status": 404,
+   "event": 16791544
+  },
   "sofa:Montecchio Gallo v Teramo": {
    "sofa_status": 404,
    "match_score": 0.65
@@ -314,6 +293,11 @@
    "sofa_status": 200,
    "event": 16791334,
    "match_score": 0.87
+  },
+  "sofa:Ossese v Albalonga": {
+   "sofa_status": 200,
+   "event": 16791331,
+   "match_score": 0.91
   },
   "sofa:A.C.D. Nardo v Nocerina": {
    "sofa_status": 200,
@@ -385,14 +369,6 @@
    "sofa_status": 200,
    "event": 16788996,
    "match_score": 0.79
-  },
-  "Groningen v Feyenoord": {
-   "closest": [
-    "FC Groningen v Feyenoord",
-    1.0
-   ],
-   "priced": true,
-   "ah_market": true
   }
  }
 }
