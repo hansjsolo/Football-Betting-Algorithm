@@ -931,7 +931,16 @@
    "ts": 1797184206.6327925,
    "main": 1,
    "sc": "2-0",
-   "m": "AEK Athens v Volos"
+   "m": "AEK Athens v Volos",
+   "void": 1
+  },
+  "jcSa09id@0-0:C": {
+   "ok": false,
+   "tier": "C",
+   "ts": 1797184335.4720747,
+   "main": 1,
+   "sc": "0-0",
+   "m": "Costa Adeje Tenerife W v Eibar W"
   }
  },
  "digest_day": "2026-12-13"
