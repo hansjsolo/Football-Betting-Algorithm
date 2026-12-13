@@ -7602,21 +7602,21 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-13T02:34+00:00,Umwjf11M,Saprissa v Alajuelense,COSTA RICA: Primera Division - Apertura - Play Offs,D,4,level/behind,34,0-0,home,1.57,1.48,9-2,3-1,,75,1-1,0,0
 2026-12-13T02:36+00:00,Umwjf11M,Saprissa v Alajuelense,COSTA RICA: Primera Division - Apertura - Play Offs,D,4,level/behind,36,0-0,home,1.57,1.48,9-2,3-1,,74,1-1,0,0
 2026-12-13T03:38+00:00,lz51bcle,Albirex Niigata W v Sanfrecce Hiroshima W,JAPAN: Empress's Cup Women,E,4,level/behind,49,1-1,home,4.0,3.6,6-2,4-1,,55,4-3,1,1
-2026-12-13T04:26+00:00,ClSADvUg,Yokohama F. Marinos v V-Varen Nagasaki,JAPAN: J1 League,D,4,level/behind,23,0-0,home,1.65,1.61,8-4,3-2,0.56-0.24,57,,,
-2026-12-13T04:28+00:00,ClSADvUg,Yokohama F. Marinos v V-Varen Nagasaki,JAPAN: J1 League,D,4,level/behind,25,0-0,home,1.65,1.61,8-4,3-2,0.65-0.24,61,,,
+2026-12-13T04:26+00:00,ClSADvUg,Yokohama F. Marinos v V-Varen Nagasaki,JAPAN: J1 League,D,4,level/behind,23,0-0,home,1.65,1.61,8-4,3-2,0.56-0.24,57,1-0,1,1
+2026-12-13T04:28+00:00,ClSADvUg,Yokohama F. Marinos v V-Varen Nagasaki,JAPAN: J1 League,D,4,level/behind,25,0-0,home,1.65,1.61,8-4,3-2,0.65-0.24,61,1-0,1,1
 2026-12-13T04:28+00:00,M3TL94PN,Kumamoto v Kanazawa,JAPAN: J3 League,E,4,level/behind,25,0-0,home,2.3,2.25,6-2,3-0,,63,2-0,2,1
-2026-12-13T04:30+00:00,ClSADvUg,Yokohama F. Marinos v V-Varen Nagasaki,JAPAN: J1 League,E,4,level/behind,27,0-0,home,1.65,1.61,11-4,3-2,0.73-0.24,63,,,
-2026-12-13T04:32+00:00,ClSADvUg,Yokohama F. Marinos v V-Varen Nagasaki,JAPAN: J1 League,E,3,level/behind,29,0-0,home,1.65,1.61,11-5,3-3,0.93-0.33,64,,,
-2026-12-13T04:34+00:00,ClSADvUg,Yokohama F. Marinos v V-Varen Nagasaki,JAPAN: J1 League,E,3,level/behind,31,0-0,home,1.65,1.61,11-5,3-3,0.96-0.33,63,,,
-2026-12-13T04:36+00:00,ClSADvUg,Yokohama F. Marinos v V-Varen Nagasaki,JAPAN: J1 League,E,4,level/behind,33,0-0,home,1.65,1.61,12-5,4-3,0.96-0.33,64,,,
-2026-12-13T04:38+00:00,ClSADvUg,Yokohama F. Marinos v V-Varen Nagasaki,JAPAN: J1 League,E,4,level/behind,35,0-0,home,1.65,1.61,12-5,4-3,0.9-0.33,65,,,
-2026-12-13T04:40+00:00,ClSADvUg,Yokohama F. Marinos v V-Varen Nagasaki,JAPAN: J1 League,E,4,level/behind,37,0-0,home,1.65,1.61,12-5,4-3,0.97-0.33,64,,,
-2026-12-13T04:42+00:00,ClSADvUg,Yokohama F. Marinos v V-Varen Nagasaki,JAPAN: J1 League,E,4,level/behind,39,0-0,home,1.65,1.61,13-5,4-3,0.97-0.33,65,,,
-2026-12-13T04:44+00:00,ClSADvUg,Yokohama F. Marinos v V-Varen Nagasaki,JAPAN: J1 League,B,6,level/behind,41,0-0,home,1.65,1.61,15-5,4-3,1.07-0.33,65,,,
-2026-12-13T04:46+00:00,ClSADvUg,Yokohama F. Marinos v V-Varen Nagasaki,JAPAN: J1 League,B,5,level/behind,43,0-0,home,1.65,1.61,15-6,4-3,1.29-0.33,62,,,
-2026-12-13T04:48+00:00,ClSADvUg,Yokohama F. Marinos v V-Varen Nagasaki,JAPAN: J1 League,B,5,level/behind,45,0-0,home,1.65,1.61,15-6,4-3,1.29-0.36,64,,,
-2026-12-13T04:50+00:00,ClSADvUg,Yokohama F. Marinos v V-Varen Nagasaki,JAPAN: J1 League,B,5,level/behind,45,0-0,home,1.65,1.61,16-6,4-3,1.29-0.36,64,,,
-2026-12-13T04:50+00:00,ClSADvUg,Yokohama F. Marinos v V-Varen Nagasaki,JAPAN: J1 League,B,5,level/behind,45,0-0,home,1.65,1.61,16-6,4-3,1.29-0.36,64,,,
-2026-12-13T04:52+00:00,ClSADvUg,Yokohama F. Marinos v V-Varen Nagasaki,JAPAN: J1 League,B,5,level/behind,45,0-0,home,1.65,1.61,17-6,5-3,2.28-0.36,64,,,
+2026-12-13T04:30+00:00,ClSADvUg,Yokohama F. Marinos v V-Varen Nagasaki,JAPAN: J1 League,E,4,level/behind,27,0-0,home,1.65,1.61,11-4,3-2,0.73-0.24,63,1-0,1,1
+2026-12-13T04:32+00:00,ClSADvUg,Yokohama F. Marinos v V-Varen Nagasaki,JAPAN: J1 League,E,3,level/behind,29,0-0,home,1.65,1.61,11-5,3-3,0.93-0.33,64,1-0,1,1
+2026-12-13T04:34+00:00,ClSADvUg,Yokohama F. Marinos v V-Varen Nagasaki,JAPAN: J1 League,E,3,level/behind,31,0-0,home,1.65,1.61,11-5,3-3,0.96-0.33,63,1-0,1,1
+2026-12-13T04:36+00:00,ClSADvUg,Yokohama F. Marinos v V-Varen Nagasaki,JAPAN: J1 League,E,4,level/behind,33,0-0,home,1.65,1.61,12-5,4-3,0.96-0.33,64,1-0,1,1
+2026-12-13T04:38+00:00,ClSADvUg,Yokohama F. Marinos v V-Varen Nagasaki,JAPAN: J1 League,E,4,level/behind,35,0-0,home,1.65,1.61,12-5,4-3,0.9-0.33,65,1-0,1,1
+2026-12-13T04:40+00:00,ClSADvUg,Yokohama F. Marinos v V-Varen Nagasaki,JAPAN: J1 League,E,4,level/behind,37,0-0,home,1.65,1.61,12-5,4-3,0.97-0.33,64,1-0,1,1
+2026-12-13T04:42+00:00,ClSADvUg,Yokohama F. Marinos v V-Varen Nagasaki,JAPAN: J1 League,E,4,level/behind,39,0-0,home,1.65,1.61,13-5,4-3,0.97-0.33,65,1-0,1,1
+2026-12-13T04:44+00:00,ClSADvUg,Yokohama F. Marinos v V-Varen Nagasaki,JAPAN: J1 League,B,6,level/behind,41,0-0,home,1.65,1.61,15-5,4-3,1.07-0.33,65,1-0,1,1
+2026-12-13T04:46+00:00,ClSADvUg,Yokohama F. Marinos v V-Varen Nagasaki,JAPAN: J1 League,B,5,level/behind,43,0-0,home,1.65,1.61,15-6,4-3,1.29-0.33,62,1-0,1,1
+2026-12-13T04:48+00:00,ClSADvUg,Yokohama F. Marinos v V-Varen Nagasaki,JAPAN: J1 League,B,5,level/behind,45,0-0,home,1.65,1.61,15-6,4-3,1.29-0.36,64,1-0,1,1
+2026-12-13T04:50+00:00,ClSADvUg,Yokohama F. Marinos v V-Varen Nagasaki,JAPAN: J1 League,B,5,level/behind,45,0-0,home,1.65,1.61,16-6,4-3,1.29-0.36,64,1-0,1,1
+2026-12-13T04:50+00:00,ClSADvUg,Yokohama F. Marinos v V-Varen Nagasaki,JAPAN: J1 League,B,5,level/behind,45,0-0,home,1.65,1.61,16-6,4-3,1.29-0.36,64,1-0,1,1
+2026-12-13T04:52+00:00,ClSADvUg,Yokohama F. Marinos v V-Varen Nagasaki,JAPAN: J1 League,B,5,level/behind,45,0-0,home,1.65,1.61,17-6,5-3,2.28-0.36,64,1-0,1,1
 2026-12-13T05:46+00:00,zTOcF8en,Kamatamare v Ehime,JAPAN: J3 League,D,4,level/behind,44,1-1,away,2.0,2.05,5-2,3-1,,66,,,
 2026-12-13T05:48+00:00,zTOcF8en,Kamatamare v Ehime,JAPAN: J3 League,B,5,level/behind,45,1-1,away,2.0,2.05,6-2,3-1,,67,,,
