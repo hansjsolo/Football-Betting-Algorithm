@@ -795,7 +795,22 @@
    "ts": 1797179892.9192579,
    "main": 1,
    "sc": "0-0",
-   "m": "FC Voluntari v Dinamo Bucuresti"
+   "m": "FC Voluntari v Dinamo Bucuresti",
+   "void": 1
+  },
+  "216hGbJchuHT": {
+   "hu": 1,
+   "tier": "A",
+   "ts": 1797180008.5069253,
+   "sc": "0-0",
+   "m": "Bodo/Glimt v Sarpsborg 08"
+  },
+  "6FjG87HlhuHT": {
+   "hu": 1,
+   "tier": "A",
+   "ts": 1797180011.1234877,
+   "sc": "0-0",
+   "m": "Viking v HamKam"
   }
  },
  "digest_day": "2026-12-13"
