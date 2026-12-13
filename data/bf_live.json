@@ -1,37 +1,69 @@
 {
- "ts": "2026-12-13T15:27:39+00:00",
+ "ts": "2026-12-13T15:28:39+00:00",
  "prices": {
   "fwJAMbbq": {
    "match": "Sabah FC v Safa Baku",
    "fav": "Sabah FC",
-   "fav_back": 1.34,
-   "home": 1.34,
-   "away": 16.5,
-   "draw": 4.8,
-   "matched": 11986,
-   "home_lay": 1.35,
-   "away_lay": 18.5,
+   "fav_back": 1.36,
+   "home": 1.36,
+   "away": 16.0,
+   "draw": 4.7,
+   "matched": 12068,
+   "home_lay": 1.37,
+   "away_lay": 17.5,
    "fav_ah": {
     "-4.00": 17.66,
-    "-3.75": 16.19,
-    "-3.50": 12.57,
-    "-3.25": 11.92,
-    "-3.00": 11.26,
-    "-2.75": 6.55,
-    "-2.50": 4.65,
-    "-2.25": 4.18,
-    "-2.00": 3.63,
-    "-1.75": 2.62,
+    "-3.75": 16.3,
+    "-3.50": 12.91,
+    "-3.25": 12.24,
+    "-3.00": 11.43,
+    "-2.75": 6.59,
+    "-2.50": 4.75,
+    "-2.25": 4.26,
+    "-2.00": 3.69,
+    "-1.75": 2.64,
     "-1.50": 2.18,
     "-1.25": 1.87,
     "-1.00": 1.57,
     "-0.75": 1.44,
     "-0.50": 1.36,
-    "-0.25": 1.21,
-    "+0.00": 1.07,
-    "+0.25": 1.06,
+    "-0.25": 1.22,
+    "+0.00": 1.08,
+    "+0.25": 1.07,
     "+0.50": 1.06,
     "+0.75": 1.03
+   }
+  },
+  "rRqTjSt4": {
+   "match": "Club Brugge KV v Westerlo",
+   "fav": "Club Brugge KV",
+   "fav_back": 1.22,
+   "home": 1.22,
+   "away": 16.5,
+   "draw": 7.8,
+   "matched": 63745,
+   "home_lay": 1.23,
+   "away_lay": 17.5,
+   "fav_ah": {
+    "-4.00": 1.11,
+    "-3.75": 1.11,
+    "-3.50": 1.11,
+    "-3.25": 1.11,
+    "-3.00": 1.11,
+    "-2.75": 1.11,
+    "-2.50": 1.11,
+    "-2.25": 1.11,
+    "-2.00": 1.11,
+    "-1.75": 1.11,
+    "-1.50": 1.11,
+    "-1.25": 1.1,
+    "-1.00": 1.09,
+    "-0.75": 1.09,
+    "-0.50": 1.09,
+    "-0.25": 1.05,
+    "+0.00": 1.01,
+    "+0.25": 1.01,
+    "+0.50": 1.01
    }
   },
   "vNSPoNnf": {
@@ -39,107 +71,41 @@
    "fav": "Dender",
    "fav_back": 1.52,
    "home": 1.52,
-   "away": 7.6,
-   "draw": 4.3,
-   "matched": 1207,
-   "home_lay": 1.56,
-   "away_lay": 8.4,
+   "away": 7.8,
+   "draw": 4.2,
+   "matched": 1224,
+   "home_lay": 1.55,
+   "away_lay": 8.8,
    "fav_ah": {
     "-4.00": 15.65,
-    "-3.75": 13.96,
-    "-3.50": 12.62,
+    "-3.75": 13.95,
+    "-3.50": 12.61,
     "-3.25": 12.11,
     "-3.00": 11.36,
     "-2.75": 6.94,
     "-2.50": 5.16,
-    "-2.25": 4.68,
-    "-2.00": 4.2,
-    "-1.75": 3.17,
-    "-1.50": 2.63,
-    "-1.25": 2.27,
-    "-1.00": 1.91,
-    "-0.75": 1.67,
-    "-0.50": 1.53,
+    "-2.25": 4.64,
+    "-2.00": 4.13,
+    "-1.75": 3.05,
+    "-1.50": 2.53,
+    "-1.25": 2.2,
+    "-1.00": 1.87,
+    "-0.75": 1.65,
+    "-0.50": 1.52,
     "-0.25": 1.35,
-    "+0.00": 1.18,
+    "+0.00": 1.17,
     "+0.25": 1.15,
     "+0.50": 1.13,
-    "+0.75": 1.08,
-    "+1.00": 1.03,
-    "+1.25": 1.02,
-    "+1.50": 1.02,
-    "+1.75": 1.01
-   }
-  },
-  "4zLxvWvA": {
-   "match": "Aarhus v Brabrand",
-   "fav": "Aarhus",
-   "fav_back": 1.01,
-   "home": 1.01,
-   "away": 240.0,
-   "draw": 55.0,
-   "matched": 45205,
-   "home_lay": 1.02,
-   "away_lay": 760.0,
-   "fav_ah": {
-    "-4.00": 8.69,
-    "-3.75": 6.44,
-    "-3.50": 4.61,
-    "-3.25": 3.87,
-    "-3.00": 3.14,
-    "-2.75": 2.23,
-    "-2.50": 1.87,
-    "-2.25": 1.54,
-    "-2.00": 1.22,
-    "-1.75": 1.16,
-    "-1.50": 1.13,
-    "-1.25": 1.07,
-    "-1.00": 1.01,
-    "-0.75": 1.01,
-    "-0.50": 1.01
-   }
-  },
-  "27YLzrgn": {
-   "match": "Inter v Torino",
-   "fav": "Inter",
-   "fav_back": 4.9,
-   "home": 4.9,
-   "away": 2.18,
-   "draw": 2.9,
-   "matched": 966897,
-   "home_lay": 5.0,
-   "away_lay": 2.2,
-   "fav_ah": {
-    "-4.00": 44.0,
-    "-3.75": 44.0,
-    "-3.50": 44.0,
-    "-3.25": 44.0,
-    "-3.00": 44.0,
-    "-2.75": 44.0,
-    "-2.50": 44.0,
-    "-2.25": 42.98,
-    "-2.00": 41.96,
-    "-1.75": 21.32,
-    "-1.50": 14.51,
-    "-1.25": 13.66,
-    "-1.00": 12.82,
-    "-0.75": 7.41,
-    "-0.50": 5.4,
-    "-0.25": 4.48,
-    "+0.00": 3.57,
-    "+0.25": 2.34,
-    "+0.50": 1.9,
-    "+0.75": 1.53,
-    "+1.00": 1.16,
-    "+1.25": 1.11,
-    "+1.50": 1.09,
-    "+1.75": 1.04
+    "+0.75": 1.07,
+    "+1.00": 1.01,
+    "+1.25": 1.01,
+    "+1.50": 1.01
    }
   }
  },
  "sofa": {},
  "debug": {
-  "inplay_events": 46,
+  "inplay_events": 44,
   "sofa:FC Luanda v Petro Atletico": {
    "sofa_status": 200,
    "match_score": 0.68
@@ -157,6 +123,14 @@
    "priced": true,
    "ah_market": true
   },
+  "Club Brugge KV v Westerlo": {
+   "closest": [
+    "Club Brugge v Westerlo",
+    0.9
+   ],
+   "priced": true,
+   "ah_market": true
+  },
   "Dender v K. Lierse S.K.": {
    "closest": [
     "FCV Dender v Lierse",
@@ -165,21 +139,10 @@
    "priced": true,
    "ah_market": true
   },
-  "Aarhus v Brabrand": {
-   "closest": [
-    "AGF v Brabrand",
-    0.61
-   ],
-   "priced": true,
-   "ah_market": true
-  },
-  "Inter v Torino": {
-   "closest": [
-    "Inter v Torino",
-    1.0
-   ],
-   "priced": true,
-   "ah_market": true
+  "sofa:Holy Stars v Heart of Lions": {
+   "sofa_status": 200,
+   "event": 17665270,
+   "match_score": 0.87
   },
   "sofa:Saluzzo v Fezzanese": {
    "sofa_status": 404,
@@ -202,6 +165,10 @@
    "sofa_status": 200,
    "event": 16789838,
    "match_score": 1.0
+  },
+  "sofa:Fidelis Andria v Martina Calcio": {
+   "sofa_status": 404,
+   "event": 16789756
   },
   "sofa:Calcio Avola v Vibonese": {
    "sofa_status": 404,
@@ -226,14 +193,6 @@
    "event": 17624572,
    "match_score": 0.91
   },
-  "Buducnost v Mladost DG": {
-   "closest": [
-    "Sunderland v Nottm Forest",
-    0.34
-   ],
-   "priced": false,
-   "ah_market": true
-  },
   "sofa:Jeunesse Sportive Soualem v Mouloudia Oujda": {
    "sofa_status": 200,
    "event": 17721421,
@@ -243,6 +202,14 @@
    "sofa_status": 200,
    "event": 17721417,
    "match_score": 0.72
+  },
+  "Braga B v Celoricense": {
+   "closest": [
+    "Club Brugge v Westerlo",
+    0.43
+   ],
+   "priced": false,
+   "ah_market": true
   },
   "sofa:Praviano v Covadonga": {
    "sofa_status": 404,
@@ -270,6 +237,10 @@
    "sofa_status": 200,
    "event": 16778382,
    "match_score": 0.93
+  },
+  "sofa:Real Madrid B W v Real Sociedad B W": {
+   "sofa_status": 200,
+   "match_score": 0.51
   }
  }
 }
