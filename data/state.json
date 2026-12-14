@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "65hdHjPq@0-0": {
-   "ok": false,
-   "tier": "A",
-   "ts": 1797002196.549156,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Al Kholood v Al Hilal",
-   "void": 1
-  },
   "65hdHjPqhuHT": {
    "hu": 1,
    "tier": "A",
