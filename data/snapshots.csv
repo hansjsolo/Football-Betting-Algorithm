@@ -9121,12 +9121,12 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-14T17:32+00:00,hCc2H5eC,Gaziantep v Besiktas,TURKEY: Super Lig,B,6,level/behind,30,0-0,away,1.4,1.41,6-1,2-0,0.82-0.34,64,,,
 2026-12-14T17:34+00:00,hCc2H5eC,Gaziantep v Besiktas,TURKEY: Super Lig,B,6,level/behind,32,0-0,away,1.4,1.41,6-2,2-0,0.82-0.34,62,,,
 2026-12-14T17:36+00:00,hCc2H5eC,Gaziantep v Besiktas,TURKEY: Super Lig,B,6,level/behind,34,0-0,away,1.4,1.41,6-2,2-0,0.82-0.35,64,,,
-2026-12-14T17:38+00:00,jegdPQ14,Pafos v Karmiotissa,CYPRUS: Cyprus League,B,5,BATTERING,39,2-0,home,1.14,1.2,10-1,5-0,,62,,,
+2026-12-14T17:38+00:00,jegdPQ14,Pafos v Karmiotissa,CYPRUS: Cyprus League,B,5,BATTERING,39,2-0,home,1.14,1.2,10-1,5-0,,62,7-1,4,1
 2026-12-14T17:38+00:00,hCc2H5eC,Gaziantep v Besiktas,TURKEY: Super Lig,B,6,level/behind,36,0-0,away,1.4,1.41,6-2,2-0,0.82-0.35,65,,,
-2026-12-14T17:40+00:00,jegdPQ14,Pafos v Karmiotissa,CYPRUS: Cyprus League,B,5,BATTERING,41,3-0,home,1.14,1.2,11-1,6-0,,62,,,
+2026-12-14T17:40+00:00,jegdPQ14,Pafos v Karmiotissa,CYPRUS: Cyprus League,B,5,BATTERING,41,3-0,home,1.14,1.2,11-1,6-0,,62,7-1,3,1
 2026-12-14T17:40+00:00,SrLYwSyf,Bayer Leverkusen W v Koln W,GERMANY: Bundesliga Women,E,3,level/behind,38,0-1,home,1.82,1.75,6-3,2-2,0.64-0.31,63,,,
 2026-12-14T17:40+00:00,hCc2H5eC,Gaziantep v Besiktas,TURKEY: Super Lig,B,6,level/behind,38,0-0,away,1.4,1.41,6-2,2-0,0.82-0.35,68,,,
-2026-12-14T17:42+00:00,jegdPQ14,Pafos v Karmiotissa,CYPRUS: Cyprus League,B,5,BATTERING,43,4-0,home,1.14,1.2,11-1,6-0,,62,,,
+2026-12-14T17:42+00:00,jegdPQ14,Pafos v Karmiotissa,CYPRUS: Cyprus League,B,5,BATTERING,43,4-0,home,1.14,1.2,11-1,6-0,,62,7-1,2,1
 2026-12-14T17:42+00:00,SrLYwSyf,Bayer Leverkusen W v Koln W,GERMANY: Bundesliga Women,E,3,level/behind,40,0-1,home,1.82,1.75,6-3,2-2,0.7-0.31,61,,,
 2026-12-14T17:42+00:00,hCc2H5eC,Gaziantep v Besiktas,TURKEY: Super Lig,B,6,level/behind,40,0-0,away,1.4,1.41,6-2,2-0,0.82-0.35,68,,,
 2026-12-14T17:44+00:00,SrLYwSyf,Bayer Leverkusen W v Koln W,GERMANY: Bundesliga Women,E,3,level/behind,42,0-1,home,1.82,1.75,6-3,2-2,0.7-0.31,59,,,
@@ -9190,3 +9190,4 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-14T18:46+00:00,v7nmC7oo,Teplice v Sparta Prague,CZECH REPUBLIC: Chance Liga,E,2,level/behind,45,1-0,away,1.67,1.6,9-4,2-2,0.35-0.51,64,,,
 2026-12-14T18:48+00:00,v7nmC7oo,Teplice v Sparta Prague,CZECH REPUBLIC: Chance Liga,E,2,level/behind,HT,1-0,away,1.67,1.6,9-4,2-2,0.35-0.51,65,,,
 2026-12-14T18:50+00:00,v7nmC7oo,Teplice v Sparta Prague,CZECH REPUBLIC: Chance Liga,E,2,level/behind,HT,1-0,away,1.67,1.6,9-4,2-2,0.35-0.51,65,,,
+2026-12-14T18:52+00:00,v7nmC7oo,Teplice v Sparta Prague,CZECH REPUBLIC: Chance Liga,E,2,level/behind,HT,1-0,away,1.67,1.6,9-4,2-2,0.35-0.51,65,,,
