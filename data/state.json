@@ -820,6 +820,14 @@
    "sc": "0-0",
    "m": "Gaziantep v Besiktas",
    "void": 1
+  },
+  "278mgs6U@2-2": {
+   "ok": false,
+   "tier": "C",
+   "ts": 1797276132.0984569,
+   "main": 1,
+   "sc": "2-2",
+   "m": "Nordsjaelland v Lyngby"
   }
  },
  "digest_day": "2026-12-14"
