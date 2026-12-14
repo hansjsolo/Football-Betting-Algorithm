@@ -282,7 +282,7 @@ def evaluate(m, mn, od, S_):
                if tier == "D" else
                "📊 Tracking only (control group, no bet)" if tier == "E" else
                f"📊 Tier B: tracking only — {fav} −0.5 is a bet only if it becomes tier C (B+)" if tier == "B" else
-               f"{fav} −0.5 (≥{FLOOR:.2f})" + (" or −1 (≥1.90)" if tier == "A" else "") + " · £100 flat stake" + (" · tier C = B+ (55′+, ≥10 shots, SoT lead ≥2)" if tier == "C" else ""))
+               f"{fav} −0.5 (≥{FLOOR:.2f})" + (" or −1 (≥1.85)" if tier in ("A", "C") else "") + " · £100 flat stake" + (" · tier C = B+ (55′+, ≥10 shots, SoT lead ≥2)" if tier == "C" else ""))
         if n > 65:
             tag = "window passed"
         elif n >= 55:
@@ -659,7 +659,7 @@ def main():
             continue
         a = st["alerts"].get(key)
         bar = FLOOR
-        ok = (((e["px"] or 0) >= bar or (e["tier"] == "A" and (e["ah1"] or 0) >= 1.90))  # tier A: -1 at 1.90+ also OK (6 Dec)
+        ok = (((e["px"] or 0) >= bar or (e["tier"] in ("A", "C") and (e["ah1"] or 0) >= 1.85))  # -1 at 1.85+ also OK (14 Dec)
               if e["level00"] else ((e["ah05"] or 0) >= bar if e["state"] == "BATTERING" and e["ah05"] else None))
         status = (f"🚫 No realistic price — to-win {e['px']}, skip" if (e["state"] != "BATTERING" and e["px"] and e["px"] < 1.35 and not ok) else
                   (f"✅ ≥{bar:.2f} — BET NOW" if ok else f"👀 WATCH — {'Betfair' if e['bf'] else 'bet365'} {e['px']}, wait for {bar:.2f}") if e["level00"]
