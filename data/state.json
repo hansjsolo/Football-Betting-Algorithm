@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "xYvvgRmB@0-0": {
-   "ok": false,
-   "tier": "C",
-   "ts": 1797014578.8884697,
-   "main": 1,
-   "sc": "0-0",
-   "m": "First Vienna v SK Rapid II",
-   "void": 1
-  },
   "Gp5JYd2d@0-0": {
    "ok": false,
    "tier": "C",
