@@ -9077,14 +9077,14 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-14T15:26+00:00,lAujkQ8m,Ben Aknoun v MC Alger,ALGERIA: Ligue 1,B,5,level/behind,65,0-0,away,2.0,1.92,7-2,5-2,,57,0-0,0,0
 2026-12-14T15:28+00:00,lAujkQ8m,Ben Aknoun v MC Alger,ALGERIA: Ligue 1,B,5,level/behind,67,0-0,away,2.0,1.92,7-2,5-2,,57,0-0,0,0
 2026-12-14T15:30+00:00,lAujkQ8m,Ben Aknoun v MC Alger,ALGERIA: Ligue 1,B,5,level/behind,69,0-0,away,2.0,1.92,7-2,5-2,,58,0-0,0,0
-2026-12-14T15:36+00:00,SjHIKxTe,Neftci Baku v Imisli FK,AZERBAIJAN: Premier League,B,5,level/behind,21,0-0,home,1.25,1.29,6-2,1-0,,84,,,
-2026-12-14T15:38+00:00,SjHIKxTe,Neftci Baku v Imisli FK,AZERBAIJAN: Premier League,D,4,level/behind,23,0-0,home,1.25,1.29,7-3,1-0,,83,,,
-2026-12-14T15:40+00:00,SjHIKxTe,Neftci Baku v Imisli FK,AZERBAIJAN: Premier League,B,6,level/behind,25,0-0,home,1.25,1.29,9-3,3-0,,81,,,
-2026-12-14T15:42+00:00,SjHIKxTe,Neftci Baku v Imisli FK,AZERBAIJAN: Premier League,B,6,level/behind,27,0-0,home,1.25,1.29,9-3,3-0,,80,,,
+2026-12-14T15:36+00:00,SjHIKxTe,Neftci Baku v Imisli FK,AZERBAIJAN: Premier League,B,5,level/behind,21,0-0,home,1.25,1.29,6-2,1-0,,84,1-0,1,1
+2026-12-14T15:38+00:00,SjHIKxTe,Neftci Baku v Imisli FK,AZERBAIJAN: Premier League,D,4,level/behind,23,0-0,home,1.25,1.29,7-3,1-0,,83,1-0,1,1
+2026-12-14T15:40+00:00,SjHIKxTe,Neftci Baku v Imisli FK,AZERBAIJAN: Premier League,B,6,level/behind,25,0-0,home,1.25,1.29,9-3,3-0,,81,1-0,1,1
+2026-12-14T15:42+00:00,SjHIKxTe,Neftci Baku v Imisli FK,AZERBAIJAN: Premier League,B,6,level/behind,27,0-0,home,1.25,1.29,9-3,3-0,,80,1-0,1,1
 2026-12-14T15:42+00:00,dUuPZQU8,Smouha v Zamalek,EGYPT: Premier League,E,6,level/behind,42,0-0,away,2.3,2.2,12-1,3-0,0.77-0.02,64,1-0,-1,0
-2026-12-14T15:44+00:00,SjHIKxTe,Neftci Baku v Imisli FK,AZERBAIJAN: Premier League,B,6,level/behind,29,0-0,home,1.25,1.29,9-3,3-0,,77,,,
+2026-12-14T15:44+00:00,SjHIKxTe,Neftci Baku v Imisli FK,AZERBAIJAN: Premier League,B,6,level/behind,29,0-0,home,1.25,1.29,9-3,3-0,,77,1-0,1,1
 2026-12-14T15:44+00:00,dUuPZQU8,Smouha v Zamalek,EGYPT: Premier League,E,6,level/behind,44,0-0,away,2.3,2.2,12-1,3-0,0.77-0.02,63,1-0,-1,0
-2026-12-14T15:46+00:00,SjHIKxTe,Neftci Baku v Imisli FK,AZERBAIJAN: Premier League,B,6,level/behind,31,0-0,home,1.25,1.29,9-3,3-0,,77,,,
+2026-12-14T15:46+00:00,SjHIKxTe,Neftci Baku v Imisli FK,AZERBAIJAN: Premier League,B,6,level/behind,31,0-0,home,1.25,1.29,9-3,3-0,,77,1-0,1,1
 2026-12-14T15:46+00:00,dUuPZQU8,Smouha v Zamalek,EGYPT: Premier League,E,6,level/behind,45,0-0,away,2.3,2.2,12-1,3-0,0.77-0.02,60,1-0,-1,0
 2026-12-14T15:48+00:00,dUuPZQU8,Smouha v Zamalek,EGYPT: Premier League,E,6,level/behind,45,0-0,away,2.3,2.2,13-1,3-0,0.94-0.02,60,1-0,-1,0
 2026-12-14T15:50+00:00,dUuPZQU8,Smouha v Zamalek,EGYPT: Premier League,E,6,level/behind,45,0-0,away,2.3,2.2,13-1,3-0,0.94-0.02,60,1-0,-1,0
@@ -9110,3 +9110,4 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-14T16:30+00:00,dUuPZQU8,Smouha v Zamalek,EGYPT: Premier League,E,6,level/behind,69,0-0,away,2.3,2.2,19-2,4-0,1.15-0.06,65,1-0,-1,0
 2026-12-14T17:08+00:00,rRw6S38F,Karpaty Lviv v Kryvbas,UKRAINE: Premier League,E,3,level/behind,HT,0-1,home,1.44,1.4,6-3,3-3,,66,,,
 2026-12-14T17:10+00:00,rRw6S38F,Karpaty Lviv v Kryvbas,UKRAINE: Premier League,E,3,level/behind,50,0-1,home,1.44,1.4,6-3,3-3,,67,,,
+2026-12-14T17:12+00:00,rRw6S38F,Karpaty Lviv v Kryvbas,UKRAINE: Premier League,E,3,level/behind,52,0-1,home,1.44,1.4,6-3,3-3,,66,,,
