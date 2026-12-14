@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "K0CrlQc2@0-0:C": {
-   "ok": true,
-   "tier": "C",
-   "ts": 1796996673.9816797,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Besa Kavaje v Beselidhja Lezha",
-   "void": 1
-  },
   "vFMMIZGl@3-0": {
    "ok": null,
    "tier": "B",
