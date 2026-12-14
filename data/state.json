@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "4x4IOYW9@1-1": {
-   "ok": false,
-   "tier": "C",
-   "ts": 1796993677.146047,
-   "main": 1,
-   "sc": "1-1",
-   "m": "Al Qadsiah v Al Fateh",
-   "void": 1
-  },
   "4x4IOYW9@1-1:A": {
    "ok": false,
    "tier": "A",
