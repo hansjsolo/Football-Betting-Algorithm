@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "Gp5JYd2d@0-0": {
-   "ok": false,
-   "tier": "C",
-   "ts": 1797014698.3131447,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Amstetten v Kapfenberg",
-   "void": 1
-  },
   "phyjf0kU@0-0:A": {
    "ok": false,
    "tier": "A",
