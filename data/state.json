@@ -829,6 +829,14 @@
    "sc": "0-0",
    "m": "Lok. Zagreb v Din. Zagreb",
    "void": 1
+  },
+  "hCc2H5eC@0-0:A": {
+   "ok": false,
+   "tier": "A",
+   "ts": 1797270734.6840467,
+   "main": 1,
+   "sc": "0-0",
+   "m": "Gaziantep v Besiktas"
   }
  },
  "digest_day": "2026-12-14"
