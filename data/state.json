@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "G6hs1VeC@3-0": {
-   "ok": null,
-   "tier": "A",
-   "ts": 1797101394.5352113,
-   "main": 1,
-   "sc": "3-0",
-   "m": "FCSB v Sepsi Sf. Gheorghe",
-   "void": 1
-  },
   "8hoyL41n@3-0": {
    "ok": null,
    "tier": "B",
