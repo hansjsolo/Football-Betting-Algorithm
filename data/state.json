@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "6wWcfqUI@0-3": {
-   "ok": null,
-   "tier": "A",
-   "ts": 1797108470.761992,
-   "main": 1,
-   "sc": "0-3",
-   "m": "Nantes W v OL Lyonnes W",
-   "void": 1
-  },
   "lU3mO2P8huHT": {
    "hu": 1,
    "tier": "A",
