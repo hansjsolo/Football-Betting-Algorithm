@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "x8TpKLuo@1-1": {
-   "ok": false,
-   "tier": "C",
-   "ts": 1797084023.4158864,
-   "main": 1,
-   "sc": "1-1",
-   "m": "Dubai City v Al Urooba",
-   "void": 1
-  },
   "61OqzArn@0-0:C": {
    "ok": true,
    "tier": "C",
