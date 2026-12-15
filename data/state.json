@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "ljXpIqiB@0-0": {
-   "ok": false,
-   "tier": "C",
-   "ts": 1797069699.1249359,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Penang v Johor DT",
-   "void": 1
-  },
   "bXU6Zhfc@2-0": {
    "ok": null,
    "tier": "B",
