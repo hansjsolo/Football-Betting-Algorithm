@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "lU3mO2P8huHT": {
-   "hu": 1,
-   "tier": "A",
-   "ts": 1797113388.1594882,
-   "sc": "2-0",
-   "m": "Orense v Manta",
-   "void": 1
-  },
   "lU3mO2P8@2-0": {
    "ok": null,
    "tier": "A",
