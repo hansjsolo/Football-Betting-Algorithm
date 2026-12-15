@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "OfvKQciAhuHT": {
-   "hu": 1,
-   "tier": "A",
-   "ts": 1797098996.673071,
-   "sc": "0-0",
-   "m": "Oviedo v Real Sociedad B",
-   "void": 1
-  },
   "G6hs1VeChuHT": {
    "hu": 1,
    "tier": "A",
