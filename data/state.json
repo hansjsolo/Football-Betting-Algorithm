@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "fiOmxBt9@0-0:A": {
-   "ok": true,
-   "tier": "A",
-   "ts": 1797094741.307081,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Renate v Pro Vercelli",
-   "void": 1
-  },
   "M9CMajdc@1-1:C": {
    "ok": true,
    "tier": "C",
