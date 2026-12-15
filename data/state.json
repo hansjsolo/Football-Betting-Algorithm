@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "GItFByjA@1-1": {
-   "ok": false,
-   "tier": "C",
-   "ts": 1797081123.7544768,
-   "main": 1,
-   "sc": "1-1",
-   "m": "Odense Q W v Nordsjaelland W",
-   "void": 1
-  },
   "x8TpKLuo@1-1": {
    "ok": false,
    "tier": "C",
