@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "8hoyL41n@3-0": {
-   "ok": null,
-   "tier": "B",
-   "ts": 1797101628.7791524,
-   "main": 1,
-   "sc": "3-0",
-   "m": "RSC Anderlecht W v Gent W",
-   "void": 1
-  },
   "WzrivPz1huHT": {
    "hu": 1,
    "tier": "A",
