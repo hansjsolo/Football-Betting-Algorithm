@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "2qOAreHlhuHT": {
-   "hu": 1,
-   "tier": "A",
-   "ts": 1797090129.537187,
-   "sc": "0-1",
-   "m": "Luton v Wigan",
-   "void": 1
-  },
   "Mg0AhVg3@2-0": {
    "ok": null,
    "tier": "A",
