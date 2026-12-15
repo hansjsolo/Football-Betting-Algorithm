@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "WzrivPz1huHT": {
-   "hu": 1,
-   "tier": "A",
-   "ts": 1797102707.8154137,
-   "sc": "2-0",
-   "m": "SK Rapid v Ried",
-   "void": 1
-  },
   "WzrivPz1@2-0": {
    "ok": null,
    "tier": "A",
