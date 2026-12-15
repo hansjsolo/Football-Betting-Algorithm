@@ -837,6 +837,14 @@
    "sc": "1-1",
    "m": "Benfica v Braga",
    "void": 1
+  },
+  "4pUghWWs@0-0": {
+   "ok": false,
+   "tier": "A",
+   "ts": 1797298111.3416948,
+   "main": 1,
+   "sc": "0-0",
+   "m": "Club America W v UNAM Pumas W"
   }
  },
  "digest_day": "2026-12-14"
