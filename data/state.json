@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "C82RWhAj@1-1": {
-   "ok": false,
-   "tier": "A",
-   "ts": 1797079807.2268333,
-   "main": 1,
-   "sc": "1-1",
-   "m": "Hertha Berlin v Darmstadt",
-   "void": 1
-  },
   "GItFByjA@1-1": {
    "ok": false,
    "tier": "C",
@@ -817,7 +808,8 @@
    "ts": 1797338955.0488892,
    "main": 1,
    "sc": "1-0",
-   "m": "Chiangrai Utd v Mahasarakham"
+   "m": "Chiangrai Utd v Mahasarakham",
+   "void": 1
   }
  },
  "digest_day": "2026-12-15"
