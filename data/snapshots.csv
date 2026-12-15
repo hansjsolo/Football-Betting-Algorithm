@@ -9310,13 +9310,13 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-15T13:11+00:00,t8d0t59k,Chiangrai Utd v Mahasarakham,THAILAND: Thai FA Cup,B,5,BATTERING,54,1-0,home,1.05,1.02,18-2,10-0,,67,3-0,2,1
 2026-12-15T13:13+00:00,t8d0t59k,Chiangrai Utd v Mahasarakham,THAILAND: Thai FA Cup,B,5,BATTERING,56,1-0,home,1.05,1.02,18-2,10-0,,67,3-0,2,1
 2026-12-15T13:15+00:00,t8d0t59k,Chiangrai Utd v Mahasarakham,THAILAND: Thai FA Cup,B,5,BATTERING,58,1-0,home,1.05,1.02,18-2,10-0,,67,3-0,2,1
-2026-12-15T13:23+00:00,06rG8ZfM,Nagaland United v Sreenidi Deccan,INDIA: IFL,D,3,level/behind,23,0-0,away,1.95,2.05,5-2,1-0,,85,,,
-2026-12-15T13:25+00:00,06rG8ZfM,Nagaland United v Sreenidi Deccan,INDIA: IFL,D,3,level/behind,25,0-0,away,1.95,2.05,5-2,1-0,,86,,,
-2026-12-15T13:27+00:00,06rG8ZfM,Nagaland United v Sreenidi Deccan,INDIA: IFL,D,3,level/behind,27,0-0,away,1.95,2.05,5-2,1-0,,87,,,
-2026-12-15T13:29+00:00,06rG8ZfM,Nagaland United v Sreenidi Deccan,INDIA: IFL,D,3,level/behind,29,0-0,away,1.95,2.05,5-2,1-0,,88,,,
+2026-12-15T13:23+00:00,06rG8ZfM,Nagaland United v Sreenidi Deccan,INDIA: IFL,D,3,level/behind,23,0-0,away,1.95,2.05,5-2,1-0,,85,1-1,0,0
+2026-12-15T13:25+00:00,06rG8ZfM,Nagaland United v Sreenidi Deccan,INDIA: IFL,D,3,level/behind,25,0-0,away,1.95,2.05,5-2,1-0,,86,1-1,0,0
+2026-12-15T13:27+00:00,06rG8ZfM,Nagaland United v Sreenidi Deccan,INDIA: IFL,D,3,level/behind,27,0-0,away,1.95,2.05,5-2,1-0,,87,1-1,0,0
+2026-12-15T13:29+00:00,06rG8ZfM,Nagaland United v Sreenidi Deccan,INDIA: IFL,D,3,level/behind,29,0-0,away,1.95,2.05,5-2,1-0,,88,1-1,0,0
 2026-12-15T13:31+00:00,8j8Fwv6c,Wigan U21 v Sheffield Wed U21,ENGLAND: Professional Development League,D,4,level/behind,31,3-3,home,1.95,1.91,9-5,6-3,,59,5-4,1,1
-2026-12-15T13:31+00:00,06rG8ZfM,Nagaland United v Sreenidi Deccan,INDIA: IFL,D,3,level/behind,31,0-0,away,1.95,2.05,5-2,1-0,,88,,,
-2026-12-15T13:37+00:00,06rG8ZfM,Nagaland United v Sreenidi Deccan,INDIA: IFL,E,4,BATTERING,37,0-1,away,1.95,2.05,10-2,6-0,,85,,,
+2026-12-15T13:31+00:00,06rG8ZfM,Nagaland United v Sreenidi Deccan,INDIA: IFL,D,3,level/behind,31,0-0,away,1.95,2.05,5-2,1-0,,88,1-1,0,0
+2026-12-15T13:37+00:00,06rG8ZfM,Nagaland United v Sreenidi Deccan,INDIA: IFL,E,4,BATTERING,37,0-1,away,1.95,2.05,10-2,6-0,,85,1-1,-1,0
 2026-12-15T13:45+00:00,8j8Fwv6c,Wigan U21 v Sheffield Wed U21,ENGLAND: Professional Development League,E,3,level/behind,45,3-3,home,1.95,1.91,14-7,7-5,,58,5-4,1,1
 2026-12-15T13:45+00:00,llKMGMSh,UPDF v Kigezi HomeBoyz,UGANDA: Premier League,D,3,level/behind,45,1-1,home,1.75,1.91,5-2,3-1,,56,3-1,2,1
 2026-12-15T13:47+00:00,8j8Fwv6c,Wigan U21 v Sheffield Wed U21,ENGLAND: Professional Development League,E,4,level/behind,45,3-3,home,1.95,1.91,15-7,8-5,,58,5-4,1,1
@@ -9332,24 +9332,24 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-15T14:05+00:00,8j8Fwv6c,Wigan U21 v Sheffield Wed U21,ENGLAND: Professional Development League,E,4,level/behind,HT,3-3,home,1.95,1.91,15-7,8-5,,58,5-4,1,1
 2026-12-15T14:07+00:00,8j8Fwv6c,Wigan U21 v Sheffield Wed U21,ENGLAND: Professional Development League,E,4,level/behind,48,3-3,home,1.95,1.91,15-7,8-5,,56,5-4,1,1
 2026-12-15T14:09+00:00,8j8Fwv6c,Wigan U21 v Sheffield Wed U21,ENGLAND: Professional Development League,E,4,level/behind,50,3-3,home,1.95,1.91,16-8,8-5,,58,5-4,1,1
-2026-12-15T14:09+00:00,06rG8ZfM,Nagaland United v Sreenidi Deccan,INDIA: IFL,E,4,level/behind,50,1-1,away,1.95,2.05,11-5,6-2,,85,,,
+2026-12-15T14:09+00:00,06rG8ZfM,Nagaland United v Sreenidi Deccan,INDIA: IFL,E,4,level/behind,50,1-1,away,1.95,2.05,11-5,6-2,,85,1-1,0,0
 2026-12-15T14:09+00:00,llKMGMSh,UPDF v Kigezi HomeBoyz,UGANDA: Premier League,D,3,level/behind,51,1-1,home,1.75,1.91,7-3,4-2,,58,3-1,2,1
 2026-12-15T14:09+00:00,8j8Fwv6c,Wigan U21 v Sheffield Wed U21,ENGLAND: Professional Development League,E,4,level/behind,50,3-3,home,1.95,1.91,16-8,8-5,,58,5-4,1,1
-2026-12-15T14:09+00:00,06rG8ZfM,Nagaland United v Sreenidi Deccan,INDIA: IFL,E,4,level/behind,50,1-1,away,1.95,2.05,11-5,6-2,,82,,,
+2026-12-15T14:09+00:00,06rG8ZfM,Nagaland United v Sreenidi Deccan,INDIA: IFL,E,4,level/behind,50,1-1,away,1.95,2.05,11-5,6-2,,82,1-1,0,0
 2026-12-15T14:09+00:00,llKMGMSh,UPDF v Kigezi HomeBoyz,UGANDA: Premier League,D,3,level/behind,51,1-1,home,1.75,1.91,7-3,4-2,,58,3-1,2,1
 2026-12-15T14:11+00:00,8j8Fwv6c,Wigan U21 v Sheffield Wed U21,ENGLAND: Professional Development League,E,4,level/behind,52,3-3,home,1.95,1.91,16-8,8-5,,58,5-4,1,1
-2026-12-15T14:11+00:00,06rG8ZfM,Nagaland United v Sreenidi Deccan,INDIA: IFL,E,4,level/behind,52,1-1,away,1.95,2.05,11-5,6-2,,83,,,
+2026-12-15T14:11+00:00,06rG8ZfM,Nagaland United v Sreenidi Deccan,INDIA: IFL,E,4,level/behind,52,1-1,away,1.95,2.05,11-5,6-2,,83,1-1,0,0
 2026-12-15T14:13+00:00,8j8Fwv6c,Wigan U21 v Sheffield Wed U21,ENGLAND: Professional Development League,E,4,level/behind,54,3-3,home,1.95,1.91,16-8,8-5,,58,5-4,1,1
-2026-12-15T14:13+00:00,06rG8ZfM,Nagaland United v Sreenidi Deccan,INDIA: IFL,E,4,level/behind,54,1-1,away,1.95,2.05,11-5,6-2,,83,,,
+2026-12-15T14:13+00:00,06rG8ZfM,Nagaland United v Sreenidi Deccan,INDIA: IFL,E,4,level/behind,54,1-1,away,1.95,2.05,11-5,6-2,,83,1-1,0,0
 2026-12-15T14:15+00:00,8j8Fwv6c,Wigan U21 v Sheffield Wed U21,ENGLAND: Professional Development League,E,4,level/behind,56,3-3,home,1.95,1.91,17-8,9-5,,59,5-4,1,1
-2026-12-15T14:15+00:00,06rG8ZfM,Nagaland United v Sreenidi Deccan,INDIA: IFL,E,4,level/behind,56,1-1,away,1.95,2.05,11-5,6-2,,84,,,
+2026-12-15T14:15+00:00,06rG8ZfM,Nagaland United v Sreenidi Deccan,INDIA: IFL,E,4,level/behind,56,1-1,away,1.95,2.05,11-5,6-2,,84,1-1,0,0
 2026-12-15T14:17+00:00,I3jejHk3,Colchester U21 v Coventry U21,ENGLAND: Professional Development League,E,4,BATTERING,60,0-6,away,1.95,1.25,10-2,8-0,,57,0-6,0,0
 2026-12-15T14:17+00:00,8j8Fwv6c,Wigan U21 v Sheffield Wed U21,ENGLAND: Professional Development League,E,4,level/behind,58,3-3,home,1.95,1.91,18-8,9-5,,59,5-4,1,1
-2026-12-15T14:17+00:00,06rG8ZfM,Nagaland United v Sreenidi Deccan,INDIA: IFL,E,4,level/behind,58,1-1,away,1.95,2.05,13-5,7-2,,85,,,
+2026-12-15T14:17+00:00,06rG8ZfM,Nagaland United v Sreenidi Deccan,INDIA: IFL,E,4,level/behind,58,1-1,away,1.95,2.05,13-5,7-2,,85,1-1,0,0
 2026-12-15T14:19+00:00,8j8Fwv6c,Wigan U21 v Sheffield Wed U21,ENGLAND: Professional Development League,E,4,level/behind,60,3-3,home,1.95,1.91,19-8,10-5,,58,5-4,1,1
-2026-12-15T14:19+00:00,06rG8ZfM,Nagaland United v Sreenidi Deccan,INDIA: IFL,E,4,level/behind,60,1-1,away,1.95,2.05,13-5,7-2,,84,,,
-2026-12-15T14:21+00:00,06rG8ZfM,Nagaland United v Sreenidi Deccan,INDIA: IFL,E,4,level/behind,62,1-1,away,1.95,2.05,13-5,7-2,,85,,,
-2026-12-15T14:23+00:00,06rG8ZfM,Nagaland United v Sreenidi Deccan,INDIA: IFL,E,4,level/behind,64,1-1,away,1.95,2.05,13-5,7-2,,85,,,
-2026-12-15T14:25+00:00,06rG8ZfM,Nagaland United v Sreenidi Deccan,INDIA: IFL,E,4,level/behind,66,1-1,away,1.95,2.05,14-5,8-2,,85,,,
-2026-12-15T14:27+00:00,06rG8ZfM,Nagaland United v Sreenidi Deccan,INDIA: IFL,E,4,level/behind,68,1-1,away,1.95,2.05,14-5,8-2,,85,,,
-2026-12-15T14:29+00:00,06rG8ZfM,Nagaland United v Sreenidi Deccan,INDIA: IFL,E,4,level/behind,70,1-1,away,1.95,2.05,14-5,8-2,,86,,,
+2026-12-15T14:19+00:00,06rG8ZfM,Nagaland United v Sreenidi Deccan,INDIA: IFL,E,4,level/behind,60,1-1,away,1.95,2.05,13-5,7-2,,84,1-1,0,0
+2026-12-15T14:21+00:00,06rG8ZfM,Nagaland United v Sreenidi Deccan,INDIA: IFL,E,4,level/behind,62,1-1,away,1.95,2.05,13-5,7-2,,85,1-1,0,0
+2026-12-15T14:23+00:00,06rG8ZfM,Nagaland United v Sreenidi Deccan,INDIA: IFL,E,4,level/behind,64,1-1,away,1.95,2.05,13-5,7-2,,85,1-1,0,0
+2026-12-15T14:25+00:00,06rG8ZfM,Nagaland United v Sreenidi Deccan,INDIA: IFL,E,4,level/behind,66,1-1,away,1.95,2.05,14-5,8-2,,85,1-1,0,0
+2026-12-15T14:27+00:00,06rG8ZfM,Nagaland United v Sreenidi Deccan,INDIA: IFL,E,4,level/behind,68,1-1,away,1.95,2.05,14-5,8-2,,85,1-1,0,0
+2026-12-15T14:29+00:00,06rG8ZfM,Nagaland United v Sreenidi Deccan,INDIA: IFL,E,4,level/behind,70,1-1,away,1.95,2.05,14-5,8-2,,86,1-1,0,0
