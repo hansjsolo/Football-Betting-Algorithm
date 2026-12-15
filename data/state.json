@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "OfvKQciA@0-0:A": {
-   "ok": true,
-   "tier": "A",
-   "ts": 1797098280.529519,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Oviedo v Real Sociedad B",
-   "void": 1
-  },
   "OfvKQciAhuHT": {
    "hu": 1,
    "tier": "A",
