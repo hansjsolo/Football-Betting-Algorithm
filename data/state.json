@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "4ja1KTH8@0-0:C": {
-   "ok": false,
-   "tier": "C",
-   "ts": 1797091937.8037636,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Barnet v Northampton",
-   "void": 1
-  },
   "fwH8WWUp@1-1:C": {
    "ok": true,
    "tier": "C",
