@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "61OqzArn@0-0:C": {
-   "ok": true,
-   "tier": "C",
-   "ts": 1797084969.0897994,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Sakhnin v Netanya",
-   "void": 1
-  },
   "QgNscfWshu25′": {
    "hu": 1,
    "tier": "A",
