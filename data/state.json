@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "67ZhaKsI@1-1:C": {
-   "ok": false,
-   "tier": "C",
-   "ts": 1797182291.821613,
-   "main": 1,
-   "sc": "1-1",
-   "m": "LKS Lodz v Pogon Siedlce",
-   "void": 1
-  },
   "2BELelnKhu25′": {
    "hu": 1,
    "tier": "A",
