@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "2BELelnKhu25′": {
-   "hu": 1,
-   "tier": "A",
-   "ts": 1797182406.9462953,
-   "sc": "0-0",
-   "m": "AEK Athens v Volos",
-   "void": 1
-  },
   "2BELelnK@0-0": {
    "ok": false,
    "tier": "A",
