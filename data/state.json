@@ -271,6 +271,14 @@
    "sc": "1-0",
    "m": "PSG v Mamelodi Sundowns",
    "void": 1
+  },
+  "fihqWeKG@0-0:A": {
+   "ok": false,
+   "tier": "A",
+   "ts": 1797445360.42597,
+   "main": 1,
+   "sc": "0-0",
+   "m": "GVVV v Feyenoord"
   }
  },
  "digest_day": "2026-12-16"
