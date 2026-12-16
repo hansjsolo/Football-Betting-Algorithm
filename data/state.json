@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "K4vcU67T@1-2": {
-   "ok": null,
-   "tier": "A",
-   "ts": 1797167331.317867,
-   "main": 1,
-   "sc": "1-2",
-   "m": "Sigma Olomouc v Slovacko",
-   "void": 1
-  },
   "SGIwodx3@2-0": {
    "ok": null,
    "tier": "B",
