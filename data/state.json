@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "4Wv0rHYH@0-0:C": {
-   "ok": true,
-   "tier": "C",
-   "ts": 1797175020.7273312,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Buducnost v Mladost DG",
-   "void": 1
-  },
   "vNSPoNnfhu25′": {
    "hu": 1,
    "tier": "A",
