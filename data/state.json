@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "27YLzrgn@2-2": {
-   "ok": false,
-   "tier": "A",
-   "ts": 1797174895.9357836,
-   "main": 1,
-   "sc": "2-2",
-   "m": "Inter v Torino",
-   "void": 1
-  },
   "4Wv0rHYH@0-0:C": {
    "ok": true,
    "tier": "C",
