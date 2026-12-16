@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "fydcG967huHT": {
-   "hu": 1,
-   "tier": "A",
-   "ts": 1797194527.0127509,
-   "sc": "1-0",
-   "m": "Real Madrid v Osasuna",
-   "void": 1
-  },
   "fydcG967@1-0": {
    "ok": null,
    "tier": "A",
@@ -294,21 +286,24 @@
    "tier": "A",
    "ts": 1797453664.6101847,
    "sc": "1-0",
-   "m": "Manchester City W v Austria Vienna W"
+   "m": "Manchester City W v Austria Vienna W",
+   "void": 1
   },
   "KvgMlQt3huHT": {
    "hu": 1,
    "tier": "A",
    "ts": 1797453665.6669242,
    "sc": "0-0",
-   "m": "Servette Geneve FC W v Paris FC W"
+   "m": "Servette Geneve FC W v Paris FC W",
+   "void": 1
   },
   "EDjTZwLihuHT": {
    "hu": 1,
    "tier": "A",
    "ts": 1797453667.3553667,
    "sc": "0-0",
-   "m": "PSV v Vitesse"
+   "m": "PSV v Vitesse",
+   "void": 1
   }
  },
  "digest_day": "2026-12-16"
