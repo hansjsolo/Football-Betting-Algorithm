@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "YTRzRgI7@0-1:C": {
-   "ok": null,
-   "tier": "C",
-   "ts": 1797164234.8949127,
-   "main": 1,
-   "sc": "0-1",
-   "m": "PVF-CAND v Quy Nhon United",
-   "void": 1
-  },
   "IXc5XmoS@4-0": {
    "ok": null,
    "tier": "B",
