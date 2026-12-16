@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "jcSa09id@0-0:C": {
-   "ok": false,
-   "tier": "C",
-   "ts": 1797184335.4720747,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Costa Adeje Tenerife W v Eibar W",
-   "void": 1
-  },
   "KfNN7suShuHT": {
    "hu": 1,
    "tier": "A",
