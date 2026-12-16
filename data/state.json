@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "2DXkcKun@1-1:C": {
-   "ok": false,
-   "tier": "C",
-   "ts": 1797171314.2282138,
-   "main": 1,
-   "sc": "1-1",
-   "m": "Mgarr v Gudja",
-   "void": 1
-  },
   "xYpax35D@1-2": {
    "ok": null,
    "tier": "A",
