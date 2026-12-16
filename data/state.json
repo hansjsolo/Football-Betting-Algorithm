@@ -1,23 +1,5 @@
 {
  "alerts": {
-  "2BELelnK@0-0": {
-   "ok": false,
-   "tier": "A",
-   "ts": 1797182767.9050975,
-   "main": 1,
-   "sc": "0-0",
-   "m": "AEK Athens v Volos",
-   "void": 1
-  },
-  "0zMqKZhK@4-0": {
-   "ok": null,
-   "tier": "A",
-   "ts": 1797182768.866179,
-   "main": 1,
-   "sc": "4-0",
-   "m": "Ravenna v Grosseto",
-   "void": 1
-  },
   "2BELelnKhuHT": {
    "hu": 1,
    "tier": "A",
