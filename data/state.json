@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "IXc5XmoS@4-0": {
-   "ok": null,
-   "tier": "B",
-   "ts": 1797166137.0441763,
-   "main": 1,
-   "sc": "4-0",
-   "m": "Celtic W v Aberdeen W",
-   "void": 1
-  },
   "K4vcU67T@1-2": {
    "ok": null,
    "tier": "A",
