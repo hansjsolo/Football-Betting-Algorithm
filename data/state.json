@@ -278,6 +278,14 @@
    "sc": "0-0",
    "m": "Servette Geneve FC W v Paris FC W",
    "void": 1
+  },
+  "KvgMlQt3@0-0": {
+   "ok": false,
+   "tier": "A",
+   "ts": 1797452710.3549905,
+   "main": 1,
+   "sc": "0-0",
+   "m": "Servette Geneve FC W v Paris FC W"
   }
  },
  "digest_day": "2026-12-16"
