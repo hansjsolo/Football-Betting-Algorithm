@@ -1,22 +1,5 @@
 {
  "alerts": {
-  "WCgfBFIF@0-0:C": {
-   "ok": false,
-   "tier": "C",
-   "ts": 1797181923.703441,
-   "main": 1,
-   "sc": "0-0",
-   "m": "East Riffa v Al Khalidiyah",
-   "void": 1
-  },
-  "0zMqKZhKhuHT": {
-   "hu": 1,
-   "tier": "A",
-   "ts": 1797181925.939733,
-   "sc": "4-0",
-   "m": "Ravenna v Grosseto",
-   "void": 1
-  },
   "67ZhaKsI@1-1:C": {
    "ok": false,
    "tier": "C",
