@@ -9584,42 +9584,43 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-16T09:56+00:00,bq5uHa2N,Persija Jakarta v Madura United,INDONESIA: Super League,C,6,level/behind,67,0-0,home,1.25,1.36,10-1,5-0,,33,1-0,1,1
 2026-12-16T09:58+00:00,bq5uHa2N,Persija Jakarta v Madura United,INDONESIA: Super League,C,6,level/behind,69,0-0,home,1.25,1.36,10-1,5-0,,32,1-0,1,1
 2026-12-16T10:20+00:00,f1FRajj4,Sahdag Qusar v Shimal,AZERBAIJAN: I Liqa,B,5,level/behind,21,0-0,home,1.44,1.22,5-0,1-0,,58,2-0,2,1
-2026-12-16T10:24+00:00,nRKzsnxI,Kashima Antlers v Machida,JAPAN: J1 League,E,6,level/behind,21,0-0,away,2.7,2.15,9-1,4-0,1.24-0.01,63,,,
-2026-12-16T10:26+00:00,nRKzsnxI,Kashima Antlers v Machida,JAPAN: J1 League,E,6,level/behind,23,0-0,away,2.7,2.15,9-1,4-0,1.24-0.01,64,,,
-2026-12-16T10:28+00:00,nRKzsnxI,Kashima Antlers v Machida,JAPAN: J1 League,E,6,level/behind,25,0-0,away,2.7,2.15,9-1,4-0,1.24-0.01,63,,,
-2026-12-16T10:30+00:00,nRKzsnxI,Kashima Antlers v Machida,JAPAN: J1 League,E,6,level/behind,27,0-0,away,2.7,2.15,10-1,4-0,1.37-0.01,62,,,
-2026-12-16T10:32+00:00,nRKzsnxI,Kashima Antlers v Machida,JAPAN: J1 League,E,6,level/behind,29,0-0,away,2.7,2.15,10-1,4-0,1.37-0.01,64,,,
-2026-12-16T10:34+00:00,nRKzsnxI,Kashima Antlers v Machida,JAPAN: J1 League,E,6,level/behind,31,0-0,away,2.7,2.15,10-1,4-0,1.37-0.01,64,,,
-2026-12-16T10:36+00:00,nRKzsnxI,Kashima Antlers v Machida,JAPAN: J1 League,E,6,level/behind,33,0-0,away,2.7,2.15,10-2,4-0,1.37-0.01,64,,,
-2026-12-16T10:38+00:00,nRKzsnxI,Kashima Antlers v Machida,JAPAN: J1 League,E,6,level/behind,35,0-0,away,2.7,2.15,10-2,4-0,1.37-0.03,65,,,
-2026-12-16T10:40+00:00,nRKzsnxI,Kashima Antlers v Machida,JAPAN: J1 League,E,6,level/behind,37,0-0,away,2.7,2.15,11-2,5-0,1.39-0.03,65,,,
-2026-12-16T10:42+00:00,nRKzsnxI,Kashima Antlers v Machida,JAPAN: J1 League,E,6,level/behind,39,0-0,away,2.7,2.15,11-2,5-0,1.39-0.03,61,,,
+2026-12-16T10:24+00:00,nRKzsnxI,Kashima Antlers v Machida,JAPAN: J1 League,E,6,level/behind,21,0-0,away,2.7,2.15,9-1,4-0,1.24-0.01,63,1-0,-1,0
+2026-12-16T10:26+00:00,nRKzsnxI,Kashima Antlers v Machida,JAPAN: J1 League,E,6,level/behind,23,0-0,away,2.7,2.15,9-1,4-0,1.24-0.01,64,1-0,-1,0
+2026-12-16T10:28+00:00,nRKzsnxI,Kashima Antlers v Machida,JAPAN: J1 League,E,6,level/behind,25,0-0,away,2.7,2.15,9-1,4-0,1.24-0.01,63,1-0,-1,0
+2026-12-16T10:30+00:00,nRKzsnxI,Kashima Antlers v Machida,JAPAN: J1 League,E,6,level/behind,27,0-0,away,2.7,2.15,10-1,4-0,1.37-0.01,62,1-0,-1,0
+2026-12-16T10:32+00:00,nRKzsnxI,Kashima Antlers v Machida,JAPAN: J1 League,E,6,level/behind,29,0-0,away,2.7,2.15,10-1,4-0,1.37-0.01,64,1-0,-1,0
+2026-12-16T10:34+00:00,nRKzsnxI,Kashima Antlers v Machida,JAPAN: J1 League,E,6,level/behind,31,0-0,away,2.7,2.15,10-1,4-0,1.37-0.01,64,1-0,-1,0
+2026-12-16T10:36+00:00,nRKzsnxI,Kashima Antlers v Machida,JAPAN: J1 League,E,6,level/behind,33,0-0,away,2.7,2.15,10-2,4-0,1.37-0.01,64,1-0,-1,0
+2026-12-16T10:38+00:00,nRKzsnxI,Kashima Antlers v Machida,JAPAN: J1 League,E,6,level/behind,35,0-0,away,2.7,2.15,10-2,4-0,1.37-0.03,65,1-0,-1,0
+2026-12-16T10:40+00:00,nRKzsnxI,Kashima Antlers v Machida,JAPAN: J1 League,E,6,level/behind,37,0-0,away,2.7,2.15,11-2,5-0,1.39-0.03,65,1-0,-1,0
+2026-12-16T10:42+00:00,nRKzsnxI,Kashima Antlers v Machida,JAPAN: J1 League,E,6,level/behind,39,0-0,away,2.7,2.15,11-2,5-0,1.39-0.03,61,1-0,-1,0
 2026-12-16T10:44+00:00,f1FRajj4,Sahdag Qusar v Shimal,AZERBAIJAN: I Liqa,B,5,BATTERING,45,2-0,home,1.44,1.22,16-0,6-0,,62,2-0,0,0
-2026-12-16T10:44+00:00,nRKzsnxI,Kashima Antlers v Machida,JAPAN: J1 League,E,6,level/behind,41,0-0,away,2.7,2.15,11-3,5-0,1.39-0.03,60,,,
-2026-12-16T10:46+00:00,nRKzsnxI,Kashima Antlers v Machida,JAPAN: J1 League,E,5,level/behind,43,0-0,away,2.7,2.15,11-3,5-0,1.39-0.51,61,,,
-2026-12-16T10:48+00:00,nRKzsnxI,Kashima Antlers v Machida,JAPAN: J1 League,E,6,level/behind,45,0-0,away,2.7,2.15,11-3,5-0,1.39-0.35,60,,,
-2026-12-16T10:50+00:00,nRKzsnxI,Kashima Antlers v Machida,JAPAN: J1 League,E,6,level/behind,45,0-0,away,2.7,2.15,11-3,5-0,1.39-0.35,60,,,
-2026-12-16T10:52+00:00,nRKzsnxI,Kashima Antlers v Machida,JAPAN: J1 League,E,6,level/behind,HT,0-0,away,2.7,2.15,11-3,5-0,1.39-0.35,60,,,
-2026-12-16T10:54+00:00,nRKzsnxI,Kashima Antlers v Machida,JAPAN: J1 League,E,6,level/behind,HT,0-0,away,2.7,2.15,11-3,5-0,1.39-0.35,60,,,
-2026-12-16T10:56+00:00,nRKzsnxI,Kashima Antlers v Machida,JAPAN: J1 League,E,6,level/behind,HT,0-0,away,2.7,2.15,11-3,5-0,1.39-0.35,60,,,
-2026-12-16T10:58+00:00,nRKzsnxI,Kashima Antlers v Machida,JAPAN: J1 League,E,6,level/behind,HT,0-0,away,2.7,2.15,11-3,5-0,1.39-0.35,60,,,
-2026-12-16T11:00+00:00,nRKzsnxI,Kashima Antlers v Machida,JAPAN: J1 League,E,6,level/behind,HT,0-0,away,2.7,2.15,11-3,5-0,1.39-0.35,60,,,
-2026-12-16T11:02+00:00,nRKzsnxI,Kashima Antlers v Machida,JAPAN: J1 League,E,6,level/behind,HT,0-0,away,2.7,2.15,11-3,5-0,1.39-0.35,60,,,
-2026-12-16T11:04+00:00,nRKzsnxI,Kashima Antlers v Machida,JAPAN: J1 League,E,6,level/behind,HT,0-0,away,2.7,2.15,11-3,5-0,1.39-0.35,60,,,
-2026-12-16T11:06+00:00,nRKzsnxI,Kashima Antlers v Machida,JAPAN: J1 League,E,6,level/behind,48,0-0,away,2.7,2.15,12-3,6-0,1.44-0.35,60,,,
-2026-12-16T11:08+00:00,nRKzsnxI,Kashima Antlers v Machida,JAPAN: J1 League,E,6,level/behind,50,0-0,away,2.7,2.15,12-3,6-0,1.46-0.35,60,,,
-2026-12-16T11:10+00:00,nRKzsnxI,Kashima Antlers v Machida,JAPAN: J1 League,E,6,level/behind,52,0-0,away,2.7,2.15,13-3,6-0,1.48-0.35,60,,,
-2026-12-16T11:12+00:00,nRKzsnxI,Kashima Antlers v Machida,JAPAN: J1 League,E,6,level/behind,54,0-0,away,2.7,2.15,14-3,6-0,1.49-0.35,61,,,
-2026-12-16T11:14+00:00,nRKzsnxI,Kashima Antlers v Machida,JAPAN: J1 League,E,6,level/behind,56,0-0,away,2.7,2.15,14-3,6-0,1.56-0.35,61,,,
-2026-12-16T11:16+00:00,nRKzsnxI,Kashima Antlers v Machida,JAPAN: J1 League,E,6,level/behind,58,0-0,away,2.7,2.15,14-4,6-0,1.56-0.35,61,,,
-2026-12-16T11:18+00:00,nRKzsnxI,Kashima Antlers v Machida,JAPAN: J1 League,E,6,level/behind,60,0-0,away,2.7,2.15,14-4,6-0,1.56-0.38,60,,,
-2026-12-16T11:20+00:00,nRKzsnxI,Kashima Antlers v Machida,JAPAN: J1 League,E,6,level/behind,62,0-0,away,2.7,2.15,14-4,6-0,1.56-0.41,61,,,
-2026-12-16T11:22+00:00,nRKzsnxI,Kashima Antlers v Machida,JAPAN: J1 League,E,6,level/behind,64,0-0,away,2.7,2.15,15-4,6-0,1.56-0.41,61,,,
-2026-12-16T11:24+00:00,nRKzsnxI,Kashima Antlers v Machida,JAPAN: J1 League,E,6,level/behind,66,0-0,away,2.7,2.15,15-4,6-0,1.63-0.41,61,,,
-2026-12-16T11:26+00:00,zgWYXZG7,Mathare Utd. v Mombasa United,KENYA: Premier League,D,3,level/behind,69,0-0,home,1.73,1.8,9-7,4-2,,53,,,
+2026-12-16T10:44+00:00,nRKzsnxI,Kashima Antlers v Machida,JAPAN: J1 League,E,6,level/behind,41,0-0,away,2.7,2.15,11-3,5-0,1.39-0.03,60,1-0,-1,0
+2026-12-16T10:46+00:00,nRKzsnxI,Kashima Antlers v Machida,JAPAN: J1 League,E,5,level/behind,43,0-0,away,2.7,2.15,11-3,5-0,1.39-0.51,61,1-0,-1,0
+2026-12-16T10:48+00:00,nRKzsnxI,Kashima Antlers v Machida,JAPAN: J1 League,E,6,level/behind,45,0-0,away,2.7,2.15,11-3,5-0,1.39-0.35,60,1-0,-1,0
+2026-12-16T10:50+00:00,nRKzsnxI,Kashima Antlers v Machida,JAPAN: J1 League,E,6,level/behind,45,0-0,away,2.7,2.15,11-3,5-0,1.39-0.35,60,1-0,-1,0
+2026-12-16T10:52+00:00,nRKzsnxI,Kashima Antlers v Machida,JAPAN: J1 League,E,6,level/behind,HT,0-0,away,2.7,2.15,11-3,5-0,1.39-0.35,60,1-0,-1,0
+2026-12-16T10:54+00:00,nRKzsnxI,Kashima Antlers v Machida,JAPAN: J1 League,E,6,level/behind,HT,0-0,away,2.7,2.15,11-3,5-0,1.39-0.35,60,1-0,-1,0
+2026-12-16T10:56+00:00,nRKzsnxI,Kashima Antlers v Machida,JAPAN: J1 League,E,6,level/behind,HT,0-0,away,2.7,2.15,11-3,5-0,1.39-0.35,60,1-0,-1,0
+2026-12-16T10:58+00:00,nRKzsnxI,Kashima Antlers v Machida,JAPAN: J1 League,E,6,level/behind,HT,0-0,away,2.7,2.15,11-3,5-0,1.39-0.35,60,1-0,-1,0
+2026-12-16T11:00+00:00,nRKzsnxI,Kashima Antlers v Machida,JAPAN: J1 League,E,6,level/behind,HT,0-0,away,2.7,2.15,11-3,5-0,1.39-0.35,60,1-0,-1,0
+2026-12-16T11:02+00:00,nRKzsnxI,Kashima Antlers v Machida,JAPAN: J1 League,E,6,level/behind,HT,0-0,away,2.7,2.15,11-3,5-0,1.39-0.35,60,1-0,-1,0
+2026-12-16T11:04+00:00,nRKzsnxI,Kashima Antlers v Machida,JAPAN: J1 League,E,6,level/behind,HT,0-0,away,2.7,2.15,11-3,5-0,1.39-0.35,60,1-0,-1,0
+2026-12-16T11:06+00:00,nRKzsnxI,Kashima Antlers v Machida,JAPAN: J1 League,E,6,level/behind,48,0-0,away,2.7,2.15,12-3,6-0,1.44-0.35,60,1-0,-1,0
+2026-12-16T11:08+00:00,nRKzsnxI,Kashima Antlers v Machida,JAPAN: J1 League,E,6,level/behind,50,0-0,away,2.7,2.15,12-3,6-0,1.46-0.35,60,1-0,-1,0
+2026-12-16T11:10+00:00,nRKzsnxI,Kashima Antlers v Machida,JAPAN: J1 League,E,6,level/behind,52,0-0,away,2.7,2.15,13-3,6-0,1.48-0.35,60,1-0,-1,0
+2026-12-16T11:12+00:00,nRKzsnxI,Kashima Antlers v Machida,JAPAN: J1 League,E,6,level/behind,54,0-0,away,2.7,2.15,14-3,6-0,1.49-0.35,61,1-0,-1,0
+2026-12-16T11:14+00:00,nRKzsnxI,Kashima Antlers v Machida,JAPAN: J1 League,E,6,level/behind,56,0-0,away,2.7,2.15,14-3,6-0,1.56-0.35,61,1-0,-1,0
+2026-12-16T11:16+00:00,nRKzsnxI,Kashima Antlers v Machida,JAPAN: J1 League,E,6,level/behind,58,0-0,away,2.7,2.15,14-4,6-0,1.56-0.35,61,1-0,-1,0
+2026-12-16T11:18+00:00,nRKzsnxI,Kashima Antlers v Machida,JAPAN: J1 League,E,6,level/behind,60,0-0,away,2.7,2.15,14-4,6-0,1.56-0.38,60,1-0,-1,0
+2026-12-16T11:20+00:00,nRKzsnxI,Kashima Antlers v Machida,JAPAN: J1 League,E,6,level/behind,62,0-0,away,2.7,2.15,14-4,6-0,1.56-0.41,61,1-0,-1,0
+2026-12-16T11:22+00:00,nRKzsnxI,Kashima Antlers v Machida,JAPAN: J1 League,E,6,level/behind,64,0-0,away,2.7,2.15,15-4,6-0,1.56-0.41,61,1-0,-1,0
+2026-12-16T11:24+00:00,nRKzsnxI,Kashima Antlers v Machida,JAPAN: J1 League,E,6,level/behind,66,0-0,away,2.7,2.15,15-4,6-0,1.63-0.41,61,1-0,-1,0
+2026-12-16T11:26+00:00,zgWYXZG7,Mathare Utd. v Mombasa United,KENYA: Premier League,D,3,level/behind,69,0-0,home,1.73,1.8,9-7,4-2,,53,1-0,1,1
 2026-12-16T11:26+00:00,UFunZwsH,Nam Dinh v Bac Ninh,VIETNAM: V.League 1,B,6,level/behind,26,0-0,home,1.3,1.33,5-1,4-0,,58,,,
 2026-12-16T11:40+00:00,UFunZwsH,Nam Dinh v Bac Ninh,VIETNAM: V.League 1,B,5,BATTERING,40,1-0,home,1.3,1.33,7-1,5-0,,61,,,
 2026-12-16T11:42+00:00,UFunZwsH,Nam Dinh v Bac Ninh,VIETNAM: V.League 1,B,5,BATTERING,42,1-0,home,1.3,1.33,7-1,5-0,,63,,,
 2026-12-16T11:44+00:00,UFunZwsH,Nam Dinh v Bac Ninh,VIETNAM: V.League 1,B,5,BATTERING,44,1-0,home,1.3,1.33,7-1,5-0,,60,,,
 2026-12-16T11:50+00:00,0jf3LaGt,Chennaiyin v Inter Kashi,INDIA: ISL,B,6,level/behind,20,0-0,home,1.15,1.14,5-0,1-0,0.36-0,71,,,
 2026-12-16T11:52+00:00,0jf3LaGt,Chennaiyin v Inter Kashi,INDIA: ISL,B,6,level/behind,22,0-0,home,1.15,1.14,6-0,1-0,0.36-0,73,,,
+2026-12-16T11:54+00:00,0jf3LaGt,Chennaiyin v Inter Kashi,INDIA: ISL,B,6,level/behind,24,0-0,home,1.15,1.14,7-0,1-0,0.38-0,74,,,
