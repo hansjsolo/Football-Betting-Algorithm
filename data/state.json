@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "ryJEelGL@0-0:C": {
-   "ok": false,
-   "tier": "C",
-   "ts": 1797178819.1487541,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Maia Lidador v Vinhais",
-   "void": 1
-  },
   "216hGbJchu25′": {
    "hu": 1,
    "tier": "A",
