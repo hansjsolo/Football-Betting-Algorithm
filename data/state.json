@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "fydcG967hu25′": {
-   "hu": 1,
-   "tier": "A",
-   "ts": 1797193568.0280197,
-   "sc": "0-0",
-   "m": "Real Madrid v Osasuna",
-   "void": 1
-  },
   "fydcG967huHT": {
    "hu": 1,
    "tier": "A",
@@ -285,7 +277,8 @@
    "ts": 1797452710.3549905,
    "main": 1,
    "sc": "0-0",
-   "m": "Servette Geneve FC W v Paris FC W"
+   "m": "Servette Geneve FC W v Paris FC W",
+   "void": 1
   }
  },
  "digest_day": "2026-12-16"
