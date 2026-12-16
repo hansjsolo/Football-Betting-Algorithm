@@ -1,23 +1,5 @@
 {
  "alerts": {
-  "fydcG967@1-0": {
-   "ok": null,
-   "tier": "A",
-   "ts": 1797196087.526242,
-   "main": 1,
-   "sc": "1-0",
-   "m": "Real Madrid v Osasuna",
-   "void": 1
-  },
-  "2azftN8O@0-0": {
-   "ok": false,
-   "tier": "A",
-   "ts": 1797196088.3631716,
-   "main": 1,
-   "sc": "0-0",
-   "m": "USA v Jamaica",
-   "void": 1
-  },
   "jJ1XILXA@2-2:C": {
    "ok": false,
    "tier": "C",
@@ -328,7 +310,8 @@
    "ts": 1797455223.5850863,
    "main": 1,
    "sc": "0-2",
-   "m": "Leuven W v Chelsea W"
+   "m": "Leuven W v Chelsea W",
+   "void": 1
   }
  },
  "digest_day": "2026-12-16"
