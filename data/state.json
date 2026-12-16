@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "vXmxQ3vI@0-0": {
-   "ok": false,
-   "tier": "A",
-   "ts": 1797175750.77068,
-   "main": 1,
-   "sc": "0-0",
-   "m": "CD Extremadura v Arenas Getxo",
-   "void": 1
-  },
   "vXmxQ3vIhuHT": {
    "hu": 1,
    "tier": "A",
