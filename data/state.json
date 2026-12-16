@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "KfNN7suS@1-1": {
-   "ok": false,
-   "tier": "A",
-   "ts": 1797193325.0969243,
-   "main": 1,
-   "sc": "1-1",
-   "m": "Ind. del Valle v Barcelona SC",
-   "void": 1
-  },
   "fydcG967hu25′": {
    "hu": 1,
    "tier": "A",
@@ -277,14 +268,16 @@
    "tier": "A",
    "ts": 1797452467.88493,
    "sc": "0-0",
-   "m": "AS Roma W v Real Madrid W"
+   "m": "AS Roma W v Real Madrid W",
+   "void": 1
   },
   "KvgMlQt3hu25′": {
    "hu": 1,
    "tier": "A",
    "ts": 1797452470.7225263,
    "sc": "0-0",
-   "m": "Servette Geneve FC W v Paris FC W"
+   "m": "Servette Geneve FC W v Paris FC W",
+   "void": 1
   }
  },
  "digest_day": "2026-12-16"
