@@ -288,6 +288,27 @@
    "sc": "0-0",
    "m": "PSV v Vitesse",
    "void": 1
+  },
+  "CfDxxSu0huHT": {
+   "hu": 1,
+   "tier": "A",
+   "ts": 1797453664.6101847,
+   "sc": "1-0",
+   "m": "Manchester City W v Austria Vienna W"
+  },
+  "KvgMlQt3huHT": {
+   "hu": 1,
+   "tier": "A",
+   "ts": 1797453665.6669242,
+   "sc": "0-0",
+   "m": "Servette Geneve FC W v Paris FC W"
+  },
+  "EDjTZwLihuHT": {
+   "hu": 1,
+   "tier": "A",
+   "ts": 1797453667.3553667,
+   "sc": "0-0",
+   "m": "PSV v Vitesse"
   }
  },
  "digest_day": "2026-12-16"
