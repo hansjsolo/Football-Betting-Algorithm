@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "216hGbJchu25′": {
-   "hu": 1,
-   "tier": "A",
-   "ts": 1797178934.0088224,
-   "sc": "0-0",
-   "m": "Bodo/Glimt v Sarpsborg 08",
-   "void": 1
-  },
   "216hGbJc@0-0:A": {
    "ok": false,
    "tier": "A",
