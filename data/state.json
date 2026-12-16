@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "CQezMTQG@1-0": {
-   "ok": null,
-   "tier": "B",
-   "ts": 1797158929.7376254,
-   "main": 1,
-   "sc": "1-0",
-   "m": "Spartak Varna v Dobrudzha",
-   "void": 1
-  },
   "IXmb6RH8hu25′": {
    "hu": 1,
    "tier": "A",
