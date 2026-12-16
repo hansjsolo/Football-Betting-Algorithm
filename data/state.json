@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "4zLxvWvA@0-0": {
-   "ok": false,
-   "tier": "A",
-   "ts": 1797172013.05962,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Aarhus v Brabrand",
-   "void": 1
-  },
   "4zLxvWvAhuHT": {
    "hu": 1,
    "tier": "A",
