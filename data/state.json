@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "8tkZ2iRa@0-0:A": {
-   "ok": false,
-   "tier": "A",
-   "ts": 1797179892.9192579,
-   "main": 1,
-   "sc": "0-0",
-   "m": "FC Voluntari v Dinamo Bucuresti",
-   "void": 1
-  },
   "216hGbJchuHT": {
    "hu": 1,
    "tier": "A",
