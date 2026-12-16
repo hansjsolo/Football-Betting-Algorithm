@@ -1,22 +1,5 @@
 {
  "alerts": {
-  "23ANCiofhu25′": {
-   "hu": 1,
-   "tier": "A",
-   "ts": 1797180606.805443,
-   "sc": "0-0",
-   "m": "Spezia v Guidonia",
-   "void": 1
-  },
-  "b9TlhnX7@3-0": {
-   "ok": null,
-   "tier": "A",
-   "ts": 1797180610.9218771,
-   "main": 1,
-   "sc": "3-0",
-   "m": "Rosenborg v KFUM Oslo",
-   "void": 1
-  },
   "23ANCiof@0-0": {
    "ok": false,
    "tier": "A",
