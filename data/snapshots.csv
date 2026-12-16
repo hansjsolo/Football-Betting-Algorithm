@@ -9792,22 +9792,22 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-16T18:38+00:00,E1vymfAF,Maritimo v Lusitania FC,PORTUGAL: Taça de Portugal,E,2,level/behind,39,0-1,home,1.88,2.0,6-3,2-2,,64,4-1,4,1
 2026-12-16T18:40+00:00,E1vymfAF,Maritimo v Lusitania FC,PORTUGAL: Taça de Portugal,D,3,level/behind,41,1-1,home,1.88,2.0,7-3,3-2,,65,4-1,3,1
 2026-12-16T18:42+00:00,E1vymfAF,Maritimo v Lusitania FC,PORTUGAL: Taça de Portugal,D,3,level/behind,43,1-1,home,1.88,2.0,8-3,4-2,,66,4-1,3,1
-2026-12-16T19:11+00:00,SrFRu9M0,Reus FCR v Real Sociedad,SPAIN: Copa del Rey,B,6,level/behind,52,1-1,away,1.22,1.27,12-5,4-1,1.49-0.51,56,,,
-2026-12-16T19:13+00:00,SrFRu9M0,Reus FCR v Real Sociedad,SPAIN: Copa del Rey,B,6,level/behind,53,1-1,away,1.22,1.27,13-5,4-1,1.51-0.51,56,,,
-2026-12-16T19:15+00:00,SrFRu9M0,Reus FCR v Real Sociedad,SPAIN: Copa del Rey,A,7,level/behind,55,1-1,away,1.22,1.27,13-5,4-1,1.53-0.51,56,,,
-2026-12-16T19:17+00:00,SrFRu9M0,Reus FCR v Real Sociedad,SPAIN: Copa del Rey,A,7,level/behind,57,1-1,away,1.22,1.27,13-5,4-1,1.53-0.51,57,,,
-2026-12-16T19:19+00:00,SrFRu9M0,Reus FCR v Real Sociedad,SPAIN: Copa del Rey,A,7,level/behind,59,1-1,away,1.22,1.27,13-5,4-1,1.53-0.51,58,,,
-2026-12-16T19:21+00:00,SrFRu9M0,Reus FCR v Real Sociedad,SPAIN: Copa del Rey,A,8,level/behind,61,1-1,away,1.22,1.27,16-5,5-1,1.64-0.51,58,,,
+2026-12-16T19:11+00:00,SrFRu9M0,Reus FCR v Real Sociedad,SPAIN: Copa del Rey,B,6,level/behind,52,1-1,away,1.22,1.27,12-5,4-1,1.49-0.51,56,1-2,1,1
+2026-12-16T19:13+00:00,SrFRu9M0,Reus FCR v Real Sociedad,SPAIN: Copa del Rey,B,6,level/behind,53,1-1,away,1.22,1.27,13-5,4-1,1.51-0.51,56,1-2,1,1
+2026-12-16T19:15+00:00,SrFRu9M0,Reus FCR v Real Sociedad,SPAIN: Copa del Rey,A,7,level/behind,55,1-1,away,1.22,1.27,13-5,4-1,1.53-0.51,56,1-2,1,1
+2026-12-16T19:17+00:00,SrFRu9M0,Reus FCR v Real Sociedad,SPAIN: Copa del Rey,A,7,level/behind,57,1-1,away,1.22,1.27,13-5,4-1,1.53-0.51,57,1-2,1,1
+2026-12-16T19:19+00:00,SrFRu9M0,Reus FCR v Real Sociedad,SPAIN: Copa del Rey,A,7,level/behind,59,1-1,away,1.22,1.27,13-5,4-1,1.53-0.51,58,1-2,1,1
+2026-12-16T19:21+00:00,SrFRu9M0,Reus FCR v Real Sociedad,SPAIN: Copa del Rey,A,8,level/behind,61,1-1,away,1.22,1.27,16-5,5-1,1.64-0.51,58,1-2,1,1
 2026-12-16T19:21+00:00,MuyUKLGk,Costa Adeje Tenerife W v Alaves W,SPAIN: Liga F Women,D,4,level/behind,21,0-0,home,1.65,1.67,5-2,3-1,0.2-0.05,69,,,
 2026-12-16T19:23+00:00,zykBnrLc,Crystal Palace W v Wolverhampton W,ENGLAND: Women's League Cup,B,5,BATTERING,24,2-0,home,1.33,1.15,5-1,5-0,,57,,,
 2026-12-16T19:23+00:00,SjF6JqiB,Ipswich W v Tottenham W,ENGLAND: Women's League Cup,B,5,level/behind,23,0-0,away,1.13,1.06,5-1,1-0,,73,,,
-2026-12-16T19:23+00:00,SrFRu9M0,Reus FCR v Real Sociedad,SPAIN: Copa del Rey,A,8,level/behind,63,1-1,away,1.22,1.27,16-5,5-1,1.64-0.51,58,,,
+2026-12-16T19:23+00:00,SrFRu9M0,Reus FCR v Real Sociedad,SPAIN: Copa del Rey,A,8,level/behind,63,1-1,away,1.22,1.27,16-5,5-1,1.64-0.51,58,1-2,1,1
 2026-12-16T19:23+00:00,MuyUKLGk,Costa Adeje Tenerife W v Alaves W,SPAIN: Liga F Women,D,4,level/behind,23,0-0,home,1.65,1.67,5-2,3-1,0.2-0.05,67,,,
 2026-12-16T19:25+00:00,4KEbyv6D,Al Masry v Ghazl El Mahallah,EGYPT: Premier League,E,2,level/behind,60,1-2,home,1.73,1.62,12-5,2-3,0.48-1.03,58,,,
 2026-12-16T19:25+00:00,MgCbL5Mb,Burnley W v Liverpool W,ENGLAND: Women's League Cup,B,5,BATTERING,24,0-1,away,1.07,1.07,6-0,5-0,,78,,,
 2026-12-16T19:25+00:00,zykBnrLc,Crystal Palace W v Wolverhampton W,ENGLAND: Women's League Cup,B,5,BATTERING,26,2-0,home,1.33,1.15,5-1,5-0,,56,,,
 2026-12-16T19:25+00:00,SjF6JqiB,Ipswich W v Tottenham W,ENGLAND: Women's League Cup,B,5,level/behind,25,0-0,away,1.13,1.06,5-1,1-0,,75,,,
-2026-12-16T19:25+00:00,SrFRu9M0,Reus FCR v Real Sociedad,SPAIN: Copa del Rey,A,8,level/behind,65,1-1,away,1.22,1.27,17-5,5-1,1.64-0.51,59,,,
+2026-12-16T19:25+00:00,SrFRu9M0,Reus FCR v Real Sociedad,SPAIN: Copa del Rey,A,8,level/behind,65,1-1,away,1.22,1.27,17-5,5-1,1.64-0.51,59,1-2,1,1
 2026-12-16T19:25+00:00,MuyUKLGk,Costa Adeje Tenerife W v Alaves W,SPAIN: Liga F Women,D,4,level/behind,25,0-0,home,1.65,1.67,5-2,3-1,0.2-0.05,65,,,
 2026-12-16T19:27+00:00,MgCbL5Mb,Burnley W v Liverpool W,ENGLAND: Women's League Cup,B,5,BATTERING,26,0-2,away,1.07,1.07,6-1,5-0,,74,,,
 2026-12-16T19:27+00:00,zykBnrLc,Crystal Palace W v Wolverhampton W,ENGLAND: Women's League Cup,B,5,BATTERING,28,2-0,home,1.33,1.15,5-1,5-0,,56,,,
@@ -9872,3 +9872,6 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-16T19:55+00:00,zykBnrLc,Crystal Palace W v Wolverhampton W,ENGLAND: Women's League Cup,B,5,BATTERING,HT,2-0,home,1.33,1.15,6-1,5-0,,54,,,
 2026-12-16T19:55+00:00,04DEHNLN,London City Lionesses W v Bristol City W,ENGLAND: Women's League Cup,E,3,level/behind,HT,0-0,home,1.07,1.07,10-4,2-2,,72,,,
 2026-12-16T19:55+00:00,4CKLjhT9,Nottingham U21 v Real Sociedad B,EUROPE: Premier League International Cup,E,4,level/behind,HT,0-0,away,1.91,2.3,12-5,7-0,,64,,,
+2026-12-16T19:57+00:00,zykBnrLc,Crystal Palace W v Wolverhampton W,ENGLAND: Women's League Cup,B,5,BATTERING,HT,2-0,home,1.33,1.15,6-1,5-0,,54,,,
+2026-12-16T19:57+00:00,04DEHNLN,London City Lionesses W v Bristol City W,ENGLAND: Women's League Cup,E,3,level/behind,HT,0-0,home,1.07,1.07,10-4,2-2,,72,,,
+2026-12-16T19:57+00:00,4CKLjhT9,Nottingham U21 v Real Sociedad B,EUROPE: Premier League International Cup,E,4,level/behind,HT,0-0,away,1.91,2.3,12-5,7-0,,64,,,
