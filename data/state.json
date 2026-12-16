@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "IXmb6RH8@2-0": {
-   "ok": null,
-   "tier": "A",
-   "ts": 1797163612.4170218,
-   "main": 1,
-   "sc": "2-0",
-   "m": "PSV v Telstar",
-   "void": 1
-  },
   "YTRzRgI7@0-1:C": {
    "ok": null,
    "tier": "C",
