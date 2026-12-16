@@ -1,22 +1,5 @@
 {
  "alerts": {
-  "vNSPoNnfhu25′": {
-   "hu": 1,
-   "tier": "A",
-   "ts": 1797175251.299372,
-   "sc": "0-0",
-   "m": "Dender v K. Lierse S.K.",
-   "void": 1
-  },
-  "27YLzrgn@2-3": {
-   "ok": null,
-   "tier": "C",
-   "ts": 1797175258.4698522,
-   "main": 1,
-   "sc": "2-3",
-   "m": "Inter v Torino",
-   "void": 1
-  },
   "vNSPoNnf@0-0": {
    "ok": true,
    "tier": "A",
