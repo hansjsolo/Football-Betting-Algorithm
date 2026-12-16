@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "KfNN7suS@0-0:A": {
-   "ok": false,
-   "tier": "A",
-   "ts": 1797191522.9494169,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Ind. del Valle v Barcelona SC",
-   "void": 1
-  },
   "KfNN7suS@0-1": {
    "ok": null,
    "tier": "C",
@@ -296,7 +287,8 @@
    "ts": 1797450666.4351308,
    "main": 1,
    "sc": "2-0",
-   "m": "Crystal Palace W v Wolverhampton W"
+   "m": "Crystal Palace W v Wolverhampton W",
+   "void": 1
   }
  },
  "digest_day": "2026-12-16"
