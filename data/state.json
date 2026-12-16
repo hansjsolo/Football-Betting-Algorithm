@@ -1,23 +1,5 @@
 {
  "alerts": {
-  "216hGbJc@0-0:A": {
-   "ok": false,
-   "tier": "A",
-   "ts": 1797179529.8024828,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Bodo/Glimt v Sarpsborg 08",
-   "void": 1
-  },
-  "6FjG87Hl@0-0:A": {
-   "ok": false,
-   "tier": "A",
-   "ts": 1797179532.1299057,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Viking v HamKam",
-   "void": 1
-  },
   "8Q4sg88d@0-0": {
    "ok": false,
    "tier": "A",
