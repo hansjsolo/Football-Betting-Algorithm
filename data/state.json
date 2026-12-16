@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "23ANCiof@0-0": {
-   "ok": false,
-   "tier": "A",
-   "ts": 1797180967.7307112,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Spezia v Guidonia",
-   "void": 1
-  },
   "23ANCiof@0-1": {
    "ok": null,
    "tier": "A",
