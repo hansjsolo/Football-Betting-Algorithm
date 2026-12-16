@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "xrIchK0B@0-0": {
-   "ok": true,
-   "tier": "C",
-   "ts": 1797169729.6347249,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Anderlecht v Charleroi",
-   "void": 1
-  },
   "xYpax35Dhu25′": {
    "hu": 1,
    "tier": "A",
