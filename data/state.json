@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "2BELelnKhuHT": {
-   "hu": 1,
-   "tier": "A",
-   "ts": 1797183607.0628207,
-   "sc": "1-0",
-   "m": "AEK Athens v Volos",
-   "void": 1
-  },
   "2BELelnK@2-0": {
    "ok": null,
    "tier": "A",
