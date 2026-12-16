@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "8Q4sg88d@0-0": {
-   "ok": false,
-   "tier": "A",
-   "ts": 1797179787.2401323,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Yverdon v Rapperswil-Jona",
-   "void": 1
-  },
   "8tkZ2iRa@0-0:A": {
    "ok": false,
    "tier": "A",
