@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "fwJAMbbq@0-0:C": {
-   "ok": false,
-   "tier": "C",
-   "ts": 1797176690.7846627,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Sabah FC v Safa Baku",
-   "void": 1
-  },
   "Ct0LAJb6@0-0:C": {
    "ok": true,
    "tier": "C",
