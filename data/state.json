@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "6HSO4Et4@3-3": {
-   "ok": true,
-   "tier": "C",
-   "ts": 1797173118.91763,
-   "main": 1,
-   "sc": "3-3",
-   "m": "Groningen v Feyenoord",
-   "void": 1
-  },
   "4zLxvWvA@1-0": {
    "ok": false,
    "tier": "A",
@@ -546,7 +537,8 @@
    "ts": 1797432278.8592792,
    "main": 1,
    "sc": "0-0",
-   "m": "Richards Bay v Orlando Pirates"
+   "m": "Richards Bay v Orlando Pirates",
+   "void": 1
   }
  },
  "digest_day": "2026-12-16"
