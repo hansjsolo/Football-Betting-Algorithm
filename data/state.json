@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "SGIwodx3@2-0": {
-   "ok": null,
-   "tier": "B",
-   "ts": 1797168898.4458148,
-   "main": 1,
-   "sc": "2-0",
-   "m": "Al Nahda v Al Samail",
-   "void": 1
-  },
   "xrIchK0B@0-0": {
    "ok": true,
    "tier": "C",
