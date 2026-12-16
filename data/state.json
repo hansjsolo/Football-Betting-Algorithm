@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "Ct0LAJb6@0-0:C": {
-   "ok": true,
-   "tier": "C",
-   "ts": 1797178623.2611306,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Nazarenos v Naval 1893",
-   "void": 1
-  },
   "ryJEelGL@0-0:C": {
    "ok": false,
    "tier": "C",
