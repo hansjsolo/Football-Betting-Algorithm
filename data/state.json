@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "xYpax35Dhu25′": {
-   "hu": 1,
-   "tier": "A",
-   "ts": 1797169850.254917,
-   "sc": "0-1",
-   "m": "Salzburg v Wolfsberger AC",
-   "void": 1
-  },
   "2DXkcKun@1-1:C": {
    "ok": false,
    "tier": "C",
