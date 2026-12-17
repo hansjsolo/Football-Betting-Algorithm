@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "IcPWTt69@0-0:C": {
-   "ok": false,
-   "tier": "C",
-   "ts": 1797257579.1028423,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Turan Tovuz v Araz",
-   "void": 1
-  },
   "AXadaRK0hu25′": {
    "hu": 1,
    "tier": "A",
@@ -321,6 +312,14 @@
    "sc": "0-0",
    "m": "Pharco v Tanta",
    "void": 1
+  },
+  "67afVLsn@0-0:C": {
+   "ok": false,
+   "tier": "C",
+   "ts": 1797516836.934329,
+   "main": 1,
+   "sc": "0-0",
+   "m": "BUL v Maroons"
   }
  },
  "digest_day": "2026-12-17"
