@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "AXadaRK0hu25′": {
-   "hu": 1,
-   "tier": "A",
-   "ts": 1797268931.7670023,
-   "sc": "0-0",
-   "m": "Lok. Zagreb v Din. Zagreb",
-   "void": 1
-  },
   "hCc2H5eC@0-0:A": {
    "ok": false,
    "tier": "A",
