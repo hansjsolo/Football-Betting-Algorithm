@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "GEEb58H0@1-0": {
-   "ok": null,
-   "tier": "A",
-   "ts": 1797282392.999883,
-   "main": 1,
-   "sc": "1-0",
-   "m": "Benfica v Braga",
-   "void": 1
-  },
   "GEEb58H0@1-1": {
    "ok": false,
    "tier": "A",
