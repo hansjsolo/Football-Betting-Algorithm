@@ -346,6 +346,14 @@
    "sc": "2-0",
    "m": "Atalanta v Mjallby",
    "void": 1
+  },
+  "dbLRLpf2@5-0": {
+   "ok": null,
+   "tier": "A",
+   "ts": 1797540620.1306694,
+   "main": 1,
+   "sc": "5-0",
+   "m": "Monaco v Lincoln Red Imps"
   }
  },
  "digest_day": "2026-12-17"
