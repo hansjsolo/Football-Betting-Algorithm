@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "jJ1XILXA@2-2:C": {
-   "ok": false,
-   "tier": "C",
-   "ts": 1797254461.3471084,
-   "main": 1,
-   "sc": "2-2",
-   "m": "Persib Bandung v PSS Sleman",
-   "void": 1
-  },
   "IcPWTt69@0-0:C": {
    "ok": false,
    "tier": "C",
