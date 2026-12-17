@@ -328,14 +328,23 @@
    "tier": "A",
    "ts": 1797540015.5947602,
    "sc": "1-1",
-   "m": "Gent v Brann"
+   "m": "Gent v Brann",
+   "void": 1
   },
   "dbLRLpf2huHT": {
    "hu": 1,
    "tier": "A",
    "ts": 1797540017.5739708,
    "sc": "3-0",
-   "m": "Monaco v Lincoln Red Imps"
+   "m": "Monaco v Lincoln Red Imps",
+   "void": 1
+  },
+  "8zxn4LSahuHT": {
+   "hu": 1,
+   "tier": "A",
+   "ts": 1797540133.848348,
+   "sc": "2-0",
+   "m": "Atalanta v Mjallby"
   }
  },
  "digest_day": "2026-12-17"
