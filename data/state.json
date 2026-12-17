@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "278mgs6U@2-2": {
-   "ok": false,
-   "tier": "C",
-   "ts": 1797276132.0984569,
-   "main": 1,
-   "sc": "2-2",
-   "m": "Nordsjaelland v Lyngby",
-   "void": 1
-  },
   "AXyUYLNbhuHT": {
    "hu": 1,
    "tier": "A",
