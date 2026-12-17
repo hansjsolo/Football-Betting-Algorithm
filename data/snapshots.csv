@@ -10230,37 +10230,38 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-17T14:21+00:00,67afVLsn,BUL v Maroons,UGANDA: Premier League,C,6,level/behind,65,0-0,home,1.36,1.33,11-0,7-0,,61,0-0,0,0
 2026-12-17T14:23+00:00,67afVLsn,BUL v Maroons,UGANDA: Premier League,C,6,level/behind,67,0-0,home,1.36,1.33,11-0,7-0,,62,0-0,0,0
 2026-12-17T14:25+00:00,67afVLsn,BUL v Maroons,UGANDA: Premier League,C,6,level/behind,69,0-0,home,1.36,1.33,11-0,7-0,,61,0-0,0,0
-2026-12-17T15:09+00:00,jZHZRpHu,Qarabag v Kapaz,AZERBAIJAN: Premier League,B,5,level/behind,39,0-0,home,1.2,1.36,6-2,1-0,,62,,,
-2026-12-17T15:11+00:00,jZHZRpHu,Qarabag v Kapaz,AZERBAIJAN: Premier League,B,5,level/behind,41,0-0,home,1.2,1.36,6-2,1-0,,62,,,
-2026-12-17T15:13+00:00,jZHZRpHu,Qarabag v Kapaz,AZERBAIJAN: Premier League,B,5,level/behind,43,0-0,home,1.2,1.36,6-2,1-0,,63,,,
-2026-12-17T15:15+00:00,jZHZRpHu,Qarabag v Kapaz,AZERBAIJAN: Premier League,B,5,level/behind,45,0-0,home,1.2,1.36,7-2,1-0,,63,,,
-2026-12-17T15:17+00:00,jZHZRpHu,Qarabag v Kapaz,AZERBAIJAN: Premier League,D,3,level/behind,45,0-0,home,1.2,1.36,7-3,1-1,,62,,,
-2026-12-17T15:19+00:00,jZHZRpHu,Qarabag v Kapaz,AZERBAIJAN: Premier League,E,3,level/behind,45,0-1,home,1.2,1.36,7-3,1-1,,60,,,
-2026-12-17T15:21+00:00,jZHZRpHu,Qarabag v Kapaz,AZERBAIJAN: Premier League,E,3,level/behind,HT,0-1,home,1.2,1.36,7-3,1-1,,60,,,
+2026-12-17T15:09+00:00,jZHZRpHu,Qarabag v Kapaz,AZERBAIJAN: Premier League,B,5,level/behind,39,0-0,home,1.2,1.36,6-2,1-0,,62,1-1,0,0
+2026-12-17T15:11+00:00,jZHZRpHu,Qarabag v Kapaz,AZERBAIJAN: Premier League,B,5,level/behind,41,0-0,home,1.2,1.36,6-2,1-0,,62,1-1,0,0
+2026-12-17T15:13+00:00,jZHZRpHu,Qarabag v Kapaz,AZERBAIJAN: Premier League,B,5,level/behind,43,0-0,home,1.2,1.36,6-2,1-0,,63,1-1,0,0
+2026-12-17T15:15+00:00,jZHZRpHu,Qarabag v Kapaz,AZERBAIJAN: Premier League,B,5,level/behind,45,0-0,home,1.2,1.36,7-2,1-0,,63,1-1,0,0
+2026-12-17T15:17+00:00,jZHZRpHu,Qarabag v Kapaz,AZERBAIJAN: Premier League,D,3,level/behind,45,0-0,home,1.2,1.36,7-3,1-1,,62,1-1,0,0
+2026-12-17T15:19+00:00,jZHZRpHu,Qarabag v Kapaz,AZERBAIJAN: Premier League,E,3,level/behind,45,0-1,home,1.2,1.36,7-3,1-1,,60,1-1,1,1
+2026-12-17T15:21+00:00,jZHZRpHu,Qarabag v Kapaz,AZERBAIJAN: Premier League,E,3,level/behind,HT,0-1,home,1.2,1.36,7-3,1-1,,60,1-1,1,1
 2026-12-17T15:21+00:00,6FTtXvN5,Mardin 1969 v Sariyer,TURKEY: 1. Lig,B,5,level/behind,59,1-1,home,1.78,1.95,9-5,4-1,1.15-1.47,67,1-1,0,0
-2026-12-17T15:23+00:00,jZHZRpHu,Qarabag v Kapaz,AZERBAIJAN: Premier League,E,3,level/behind,HT,0-1,home,1.2,1.36,7-3,1-1,,60,,,
+2026-12-17T15:23+00:00,jZHZRpHu,Qarabag v Kapaz,AZERBAIJAN: Premier League,E,3,level/behind,HT,0-1,home,1.2,1.36,7-3,1-1,,60,1-1,1,1
 2026-12-17T15:23+00:00,6FTtXvN5,Mardin 1969 v Sariyer,TURKEY: 1. Lig,B,5,level/behind,61,1-1,home,1.78,1.95,9-5,4-1,1.18-1.47,68,1-1,0,0
-2026-12-17T15:25+00:00,jZHZRpHu,Qarabag v Kapaz,AZERBAIJAN: Premier League,E,3,level/behind,HT,0-1,home,1.2,1.36,7-3,1-1,,60,,,
+2026-12-17T15:25+00:00,jZHZRpHu,Qarabag v Kapaz,AZERBAIJAN: Premier League,E,3,level/behind,HT,0-1,home,1.2,1.36,7-3,1-1,,60,1-1,1,1
 2026-12-17T15:25+00:00,6FTtXvN5,Mardin 1969 v Sariyer,TURKEY: 1. Lig,B,5,level/behind,63,1-1,home,1.78,1.95,9-5,4-1,1.18-1.47,67,1-1,0,0
-2026-12-17T15:27+00:00,jZHZRpHu,Qarabag v Kapaz,AZERBAIJAN: Premier League,E,3,level/behind,HT,0-1,home,1.2,1.36,7-3,1-1,,60,,,
+2026-12-17T15:27+00:00,jZHZRpHu,Qarabag v Kapaz,AZERBAIJAN: Premier League,E,3,level/behind,HT,0-1,home,1.2,1.36,7-3,1-1,,60,1-1,1,1
 2026-12-17T15:27+00:00,6FTtXvN5,Mardin 1969 v Sariyer,TURKEY: 1. Lig,C,5,level/behind,65,1-1,home,1.78,1.95,10-5,4-1,1.18-1.47,68,1-1,0,0
-2026-12-17T15:29+00:00,jZHZRpHu,Qarabag v Kapaz,AZERBAIJAN: Premier League,E,3,level/behind,HT,0-1,home,1.2,1.36,7-3,1-1,,60,,,
+2026-12-17T15:29+00:00,jZHZRpHu,Qarabag v Kapaz,AZERBAIJAN: Premier League,E,3,level/behind,HT,0-1,home,1.2,1.36,7-3,1-1,,60,1-1,1,1
 2026-12-17T15:29+00:00,6FTtXvN5,Mardin 1969 v Sariyer,TURKEY: 1. Lig,C,5,level/behind,67,1-1,home,1.78,1.95,11-5,4-1,1.25-1.47,68,1-1,0,0
-2026-12-17T15:31+00:00,jZHZRpHu,Qarabag v Kapaz,AZERBAIJAN: Premier League,E,3,level/behind,HT,0-1,home,1.2,1.36,7-3,1-1,,60,,,
+2026-12-17T15:31+00:00,jZHZRpHu,Qarabag v Kapaz,AZERBAIJAN: Premier League,E,3,level/behind,HT,0-1,home,1.2,1.36,7-3,1-1,,60,1-1,1,1
 2026-12-17T15:31+00:00,6FTtXvN5,Mardin 1969 v Sariyer,TURKEY: 1. Lig,C,5,level/behind,69,1-1,home,1.78,1.95,12-5,4-1,1.25-1.47,69,1-1,0,0
-2026-12-17T15:33+00:00,jZHZRpHu,Qarabag v Kapaz,AZERBAIJAN: Premier League,E,3,level/behind,HT,0-1,home,1.2,1.36,7-3,1-1,,60,,,
-2026-12-17T15:35+00:00,jZHZRpHu,Qarabag v Kapaz,AZERBAIJAN: Premier League,E,3,level/behind,HT,0-1,home,1.2,1.36,7-3,1-1,,60,,,
-2026-12-17T15:37+00:00,jZHZRpHu,Qarabag v Kapaz,AZERBAIJAN: Premier League,E,3,level/behind,HT,0-1,home,1.2,1.36,7-3,1-1,,60,,,
-2026-12-17T15:39+00:00,jZHZRpHu,Qarabag v Kapaz,AZERBAIJAN: Premier League,E,3,level/behind,48,0-1,home,1.2,1.36,7-3,1-1,,63,,,
-2026-12-17T15:41+00:00,jZHZRpHu,Qarabag v Kapaz,AZERBAIJAN: Premier League,E,3,level/behind,50,0-1,home,1.2,1.36,7-3,1-1,,64,,,
-2026-12-17T15:43+00:00,jZHZRpHu,Qarabag v Kapaz,AZERBAIJAN: Premier League,E,4,level/behind,52,0-1,home,1.2,1.36,8-3,2-1,,64,,,
-2026-12-17T15:45+00:00,jZHZRpHu,Qarabag v Kapaz,AZERBAIJAN: Premier League,E,3,level/behind,54,0-1,home,1.2,1.36,8-4,2-2,,63,,,
-2026-12-17T15:47+00:00,jZHZRpHu,Qarabag v Kapaz,AZERBAIJAN: Premier League,E,3,level/behind,56,0-1,home,1.2,1.36,8-4,2-2,,61,,,
-2026-12-17T15:49+00:00,jZHZRpHu,Qarabag v Kapaz,AZERBAIJAN: Premier League,E,3,level/behind,58,0-1,home,1.2,1.36,8-4,2-2,,62,,,
-2026-12-17T15:51+00:00,jZHZRpHu,Qarabag v Kapaz,AZERBAIJAN: Premier League,E,3,level/behind,60,0-1,home,1.2,1.36,9-4,2-2,,63,,,
-2026-12-17T15:53+00:00,jZHZRpHu,Qarabag v Kapaz,AZERBAIJAN: Premier League,E,3,level/behind,62,0-1,home,1.2,1.36,9-4,2-2,,64,,,
-2026-12-17T15:55+00:00,jZHZRpHu,Qarabag v Kapaz,AZERBAIJAN: Premier League,E,3,level/behind,64,0-1,home,1.2,1.36,10-4,2-2,,65,,,
-2026-12-17T15:57+00:00,jZHZRpHu,Qarabag v Kapaz,AZERBAIJAN: Premier League,E,4,level/behind,66,1-1,home,1.2,1.36,11-5,3-2,,65,,,
-2026-12-17T15:59+00:00,jZHZRpHu,Qarabag v Kapaz,AZERBAIJAN: Premier League,E,4,level/behind,68,1-1,home,1.2,1.36,11-5,3-2,,66,,,
-2026-12-17T16:01+00:00,jZHZRpHu,Qarabag v Kapaz,AZERBAIJAN: Premier League,E,4,level/behind,70,1-1,home,1.2,1.36,11-5,3-2,,66,,,
+2026-12-17T15:33+00:00,jZHZRpHu,Qarabag v Kapaz,AZERBAIJAN: Premier League,E,3,level/behind,HT,0-1,home,1.2,1.36,7-3,1-1,,60,1-1,1,1
+2026-12-17T15:35+00:00,jZHZRpHu,Qarabag v Kapaz,AZERBAIJAN: Premier League,E,3,level/behind,HT,0-1,home,1.2,1.36,7-3,1-1,,60,1-1,1,1
+2026-12-17T15:37+00:00,jZHZRpHu,Qarabag v Kapaz,AZERBAIJAN: Premier League,E,3,level/behind,HT,0-1,home,1.2,1.36,7-3,1-1,,60,1-1,1,1
+2026-12-17T15:39+00:00,jZHZRpHu,Qarabag v Kapaz,AZERBAIJAN: Premier League,E,3,level/behind,48,0-1,home,1.2,1.36,7-3,1-1,,63,1-1,1,1
+2026-12-17T15:41+00:00,jZHZRpHu,Qarabag v Kapaz,AZERBAIJAN: Premier League,E,3,level/behind,50,0-1,home,1.2,1.36,7-3,1-1,,64,1-1,1,1
+2026-12-17T15:43+00:00,jZHZRpHu,Qarabag v Kapaz,AZERBAIJAN: Premier League,E,4,level/behind,52,0-1,home,1.2,1.36,8-3,2-1,,64,1-1,1,1
+2026-12-17T15:45+00:00,jZHZRpHu,Qarabag v Kapaz,AZERBAIJAN: Premier League,E,3,level/behind,54,0-1,home,1.2,1.36,8-4,2-2,,63,1-1,1,1
+2026-12-17T15:47+00:00,jZHZRpHu,Qarabag v Kapaz,AZERBAIJAN: Premier League,E,3,level/behind,56,0-1,home,1.2,1.36,8-4,2-2,,61,1-1,1,1
+2026-12-17T15:49+00:00,jZHZRpHu,Qarabag v Kapaz,AZERBAIJAN: Premier League,E,3,level/behind,58,0-1,home,1.2,1.36,8-4,2-2,,62,1-1,1,1
+2026-12-17T15:51+00:00,jZHZRpHu,Qarabag v Kapaz,AZERBAIJAN: Premier League,E,3,level/behind,60,0-1,home,1.2,1.36,9-4,2-2,,63,1-1,1,1
+2026-12-17T15:53+00:00,jZHZRpHu,Qarabag v Kapaz,AZERBAIJAN: Premier League,E,3,level/behind,62,0-1,home,1.2,1.36,9-4,2-2,,64,1-1,1,1
+2026-12-17T15:55+00:00,jZHZRpHu,Qarabag v Kapaz,AZERBAIJAN: Premier League,E,3,level/behind,64,0-1,home,1.2,1.36,10-4,2-2,,65,1-1,1,1
+2026-12-17T15:57+00:00,jZHZRpHu,Qarabag v Kapaz,AZERBAIJAN: Premier League,E,4,level/behind,66,1-1,home,1.2,1.36,11-5,3-2,,65,1-1,0,0
+2026-12-17T15:59+00:00,jZHZRpHu,Qarabag v Kapaz,AZERBAIJAN: Premier League,E,4,level/behind,68,1-1,home,1.2,1.36,11-5,3-2,,66,1-1,0,0
+2026-12-17T16:01+00:00,jZHZRpHu,Qarabag v Kapaz,AZERBAIJAN: Premier League,E,4,level/behind,70,1-1,home,1.2,1.36,11-5,3-2,,66,1-1,0,0
 2026-12-17T16:11+00:00,EV3uZDEM,Al Muharraq v Al Khalidiyah,BAHRAIN: Super Cup,D,3,level/behind,40,0-0,away,1.91,2.05,5-2,2-0,,57,,,
+2026-12-17T16:27+00:00,42ZqS7w2,Al Hilal v Abha,SAUDI ARABIA: Saudi Professional League,A,7,level/behind,26,0-0,home,1.06,1.07,5-0,1-0,1.2-0,72,,,
