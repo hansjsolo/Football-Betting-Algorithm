@@ -322,6 +322,20 @@
    "sc": "2-2",
    "m": "Excelsior 31 v Nijmegen",
    "void": 1
+  },
+  "jwxWcaOGhuHT": {
+   "hu": 1,
+   "tier": "A",
+   "ts": 1797540015.5947602,
+   "sc": "1-1",
+   "m": "Gent v Brann"
+  },
+  "dbLRLpf2huHT": {
+   "hu": 1,
+   "tier": "A",
+   "ts": 1797540017.5739708,
+   "sc": "3-0",
+   "m": "Monaco v Lincoln Red Imps"
   }
  },
  "digest_day": "2026-12-17"
