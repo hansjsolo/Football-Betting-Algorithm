@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "hCc2H5eC@0-0:A": {
-   "ok": false,
-   "tier": "A",
-   "ts": 1797270734.6840467,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Gaziantep v Besiktas",
-   "void": 1
-  },
   "278mgs6U@2-2": {
    "ok": false,
    "tier": "C",
