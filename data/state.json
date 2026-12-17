@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "AXyUYLNbhuHT": {
-   "hu": 1,
-   "tier": "A",
-   "ts": 1797279974.8106441,
-   "sc": "1-0",
-   "m": "Juventus v Monza",
-   "void": 1
-  },
   "GEEb58H0@1-0": {
    "ok": null,
    "tier": "A",
