@@ -346,6 +346,14 @@
    "sc": "3-0",
    "m": "Atalanta v Mjallby",
    "void": 1
+  },
+  "zuPDbFp1@1-1": {
+   "ok": false,
+   "tier": "C",
+   "ts": 1797544813.3925667,
+   "main": 1,
+   "sc": "1-1",
+   "m": "Benfica v Tondela"
   }
  },
  "digest_day": "2026-12-17"
