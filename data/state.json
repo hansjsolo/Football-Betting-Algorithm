@@ -352,7 +352,15 @@
    "tier": "A",
    "ts": 1797624704.4469543,
    "sc": "1-0",
-   "m": "Bayern Munich v Werder Bremen"
+   "m": "Bayern Munich v Werder Bremen",
+   "void": 1
+  },
+  "SxOfL6m3huHT": {
+   "hu": 1,
+   "tier": "A",
+   "ts": 1797624826.81212,
+   "sc": "0-0",
+   "m": "Monopoli v Picerno"
   }
  },
  "digest_day": "2026-12-18"
