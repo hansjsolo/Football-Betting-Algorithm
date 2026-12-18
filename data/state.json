@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "0hqCvm1U@0-0:C": {
-   "ok": true,
-   "tier": "C",
-   "ts": 1797352536.9263654,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Chaves v FC Porto B",
-   "void": 1
-  },
   "OGqwlk0LhuHT": {
    "hu": 1,
    "tier": "A",
