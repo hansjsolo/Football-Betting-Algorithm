@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "t8d0t59k@1-0": {
-   "ok": null,
-   "tier": "B",
-   "ts": 1797338955.0488892,
-   "main": 1,
-   "sc": "1-0",
-   "m": "Chiangrai Utd v Mahasarakham",
-   "void": 1
-  },
   "0hqCvm1U@0-0:C": {
    "ok": true,
    "tier": "C",
