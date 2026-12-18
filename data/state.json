@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "OGqwlk0LhuHT": {
-   "hu": 1,
-   "tier": "A",
-   "ts": 1797356737.9552314,
-   "sc": "2-0",
-   "m": "Al Ahli SC v Al Ettifaq",
-   "void": 1
-  },
   "WSo51b5d@6-0": {
    "ok": null,
    "tier": "B",
