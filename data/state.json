@@ -337,6 +337,14 @@
    "sc": "2-0",
    "m": "Eintracht Frankfurt W v Freiburg W",
    "void": 1
+  },
+  "zTEzbmTP@3-0": {
+   "ok": null,
+   "tier": "A",
+   "ts": 1797618100.0084617,
+   "main": 1,
+   "sc": "3-0",
+   "m": "Eintracht Frankfurt W v Freiburg W"
   }
  },
  "digest_day": "2026-12-18"
