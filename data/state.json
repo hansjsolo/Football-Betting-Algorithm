@@ -380,6 +380,14 @@
    "sc": "0-0",
    "m": "Monopoli v Picerno",
    "void": 1
+  },
+  "lE599704@0-0:C": {
+   "ok": true,
+   "tier": "C",
+   "ts": 1797629617.6125944,
+   "main": 1,
+   "sc": "0-0",
+   "m": "Academica v AFS"
   }
  },
  "digest_day": "2026-12-18"
