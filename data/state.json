@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "pdcxbBSg@0-2": {
-   "ok": null,
-   "tier": "B",
-   "ts": 1797367916.338202,
-   "main": 1,
-   "sc": "0-2",
-   "m": "Queens Univ. v Cliftonville",
-   "void": 1
-  },
   "bq5uHa2N@0-0:C": {
    "ok": false,
    "tier": "C",
