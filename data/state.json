@@ -369,7 +369,8 @@
    "ts": 1797625305.6708317,
    "main": 1,
    "sc": "1-0",
-   "m": "Bayern Munich v Werder Bremen"
+   "m": "Bayern Munich v Werder Bremen",
+   "void": 1
   },
   "Q1Xl7RhK@2-0": {
    "ok": null,
@@ -377,7 +378,16 @@
    "ts": 1797625308.5178592,
    "main": 1,
    "sc": "2-0",
-   "m": "Mosta v Santa Lucia"
+   "m": "Mosta v Santa Lucia",
+   "void": 1
+  },
+  "SxOfL6m3@0-0": {
+   "ok": true,
+   "tier": "A",
+   "ts": 1797625428.0702314,
+   "main": 1,
+   "sc": "0-0",
+   "m": "Monopoli v Picerno"
   }
  },
  "digest_day": "2026-12-18"

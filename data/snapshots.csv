@@ -10654,7 +10654,7 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-18T18:55+00:00,zTEzbmTP,Eintracht Frankfurt W v Freiburg W,GERMANY: Bundesliga Women,A,7,BATTERING,68,3-0,home,1.25,1.2,16-3,10-0,1.86-0.1,56,3-0,0,0
 2026-12-18T18:57+00:00,OMbLcME6,Nurnberg v VfL Osnabruck,GERMANY: 2. Bundesliga,C,5,level/behind,69,1-1,home,1.71,1.9,11-6,5-2,1.24-0.46,65,2-2,0,0
 2026-12-18T18:57+00:00,zTEzbmTP,Eintracht Frankfurt W v Freiburg W,GERMANY: Bundesliga Women,A,7,BATTERING,70,3-0,home,1.25,1.2,17-3,10-0,1.96-0.1,56,3-0,0,0
-2026-12-18T18:59+00:00,IBhGRSEL,Wil v Lausanne Ouchy,SWITZERLAND: Challenge League,D,3,level/behind,29,1-1,away,1.87,2.3,5-1,1-1,0.25-0.64,59,,,
+2026-12-18T18:59+00:00,IBhGRSEL,Wil v Lausanne Ouchy,SWITZERLAND: Challenge League,D,3,level/behind,29,1-1,away,1.87,2.3,5-1,1-1,0.25-0.64,59,1-1,0,0
 2026-12-18T19:17+00:00,6Dp3SsmQ,Atl. Madrid B v Algeciras,SPAIN: Primera RFEF - Group 2,E,5,level/behind,57,1-1,away,3.3,3.8,13-4,5-2,2.6-0.94,54,1-1,0,0
 2026-12-18T19:19+00:00,b5U4YJCG,CR Belouizdad (Alg) v Maniema (Drc),AFRICA: CAF Confederation Cup,B,6,level/behind,20,0-0,home,1.22,1.4,5-0,0-0,0.69-0,70,,,
 2026-12-18T19:19+00:00,6Dp3SsmQ,Atl. Madrid B v Algeciras,SPAIN: Primera RFEF - Group 2,E,5,level/behind,59,1-1,away,3.3,3.8,14-4,5-2,2.6-0.94,54,1-1,0,0
@@ -10667,7 +10667,7 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-18T19:27+00:00,b5U4YJCG,CR Belouizdad (Alg) v Maniema (Drc),AFRICA: CAF Confederation Cup,B,6,level/behind,28,0-0,home,1.22,1.4,6-0,0-0,0.71-0,70,,,
 2026-12-18T19:29+00:00,b5U4YJCG,CR Belouizdad (Alg) v Maniema (Drc),AFRICA: CAF Confederation Cup,B,6,level/behind,30,0-0,home,1.22,1.4,6-0,0-0,0.71-0,70,,,
 2026-12-18T19:31+00:00,b5U4YJCG,CR Belouizdad (Alg) v Maniema (Drc),AFRICA: CAF Confederation Cup,B,6,level/behind,32,0-0,home,1.22,1.4,6-0,0-0,0.71-0,70,,,
-2026-12-18T19:31+00:00,bLU4j4WF,Maastricht v Oss,NETHERLANDS: Eerste Divisie,E,5,level/behind,29,1-1,away,3.14,3.1,7-2,5-1,1.47-0.62,39,,,
+2026-12-18T19:31+00:00,bLU4j4WF,Maastricht v Oss,NETHERLANDS: Eerste Divisie,E,5,level/behind,29,1-1,away,3.14,3.1,7-2,5-1,1.47-0.62,39,1-4,3,1
 2026-12-18T19:33+00:00,b5U4YJCG,CR Belouizdad (Alg) v Maniema (Drc),AFRICA: CAF Confederation Cup,B,6,level/behind,34,0-0,home,1.22,1.4,7-0,0-0,0.71-0,69,,,
 2026-12-18T19:35+00:00,b5U4YJCG,CR Belouizdad (Alg) v Maniema (Drc),AFRICA: CAF Confederation Cup,B,6,level/behind,36,0-0,home,1.22,1.4,7-0,0-0,0.85-0,69,,,
 2026-12-18T19:37+00:00,b5U4YJCG,CR Belouizdad (Alg) v Maniema (Drc),AFRICA: CAF Confederation Cup,B,6,level/behind,38,0-0,home,1.22,1.4,7-0,0-0,0.85-0,71,,,
@@ -10744,3 +10744,9 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-18T20:21+00:00,SxOfL6m3,Monopoli v Picerno,ITALY: Serie C - Group C,A,7,level/behind,45,0-0,home,1.8,1.75,9-1,2-1,0.82-0.02,60,,,
 2026-12-18T20:21+00:00,Q1Xl7RhK,Mosta v Santa Lucia,MALTA: FA Trophy,B,5,BATTERING,HT,2-0,home,1.5,1.53,8-1,6-0,,57,,,
 2026-12-18T20:21+00:00,0xktJpEa,Newport City v Caerphilly,WALES: Cymru South,D,3,level/behind,HT,1-1,home,1.8,1.8,7-3,4-3,,66,,,
+2026-12-18T20:23+00:00,b5U4YJCG,CR Belouizdad (Alg) v Maniema (Drc),AFRICA: CAF Confederation Cup,B,5,BATTERING,61,1-0,home,1.22,1.4,10-2,1-1,1.74-0.11,69,,,
+2026-12-18T20:23+00:00,8brfdV6T,Patro Eisden v Virton,BELGIUM: Challenger Pro League,E,4,level/behind,65,1-1,home,1.75,1.67,16-16,8-4,2.48-2.19,61,,,
+2026-12-18T20:23+00:00,S4nVFjld,Bayern Munich v Werder Bremen,GERMANY: Bundesliga,A,7,BATTERING,HT,1-0,home,1.18,1.25,12-2,6-1,1.48-0.15,73,,,
+2026-12-18T20:23+00:00,SxOfL6m3,Monopoli v Picerno,ITALY: Serie C - Group C,A,7,level/behind,HT,0-0,home,1.8,1.75,10-1,2-1,0.82-0.02,60,,,
+2026-12-18T20:23+00:00,Q1Xl7RhK,Mosta v Santa Lucia,MALTA: FA Trophy,B,5,BATTERING,HT,2-0,home,1.5,1.53,8-1,6-0,,57,,,
+2026-12-18T20:23+00:00,0xktJpEa,Newport City v Caerphilly,WALES: Cymru South,D,3,level/behind,HT,1-1,home,1.8,1.8,7-3,4-3,,66,,,
