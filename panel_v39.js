@@ -20,6 +20,7 @@ function status(g){
  if(g.tier==='B'&&g.state!=='BATTERING')return['#9ca3af','📊 Tier B: tracking only — bet only if it becomes tier C (B+)'];
  if(g.tier==='D')return['#60a5fa','📉 LAY TEST — paper only, no bet (fav <10 shots)'];
  if(g.tier==='E')return['#9ca3af','📊 Tracking only — control group, no bet'];
+ if(g.tier==='F'||g.tier==='G')return['#a78bfa','📊 Tier '+g.tier+' paper test — '+(g.tier==='F'?'early battering 25–35′':'ahead on big xG lead')+', no bet'];
  if(g.state!=='BATTERING'&&+g.live&&+g.live<1.35)return['#6b7280',`🚫 No realistic price — to-win ${g.live}, skip`];
  const win=(n>=25&&n<=35)||(n>=55&&n<=65)||(ht&&(g.tier==='A'||(g.tier==='B'&&live>=bar)));
  if(win&&live>=bar)return['#22c55e',`✅ BET NOW — live ${live} ≥ ${bar.toFixed(2)}${g.tier==='D'?' · tier D: watching only':' · £100 flat'}`];
@@ -27,9 +28,9 @@ function status(g){
  return['#9ca3af',`⏳ Next window ${n<25?'25′':n<55?(g.tier==='A'?'HT':'55′'):'—'} · live ${live||'?'}`];
 }
 function summary(log,vb,mb){
- const rows=[];for(const t of 'ABCDE'){const WIN=t==='D'?'L':'W',p=log.filter(r=>r.tier===t&&'WL'.includes(outc(r))&&outc(r)&&('AB'.includes(t)||r.logged_utc>='2026-12-06T18:40'));
+ const rows=[];for(const t of 'ABCDEFG'){const WIN=t==='D'?'L':'W',p=log.filter(r=>r.tier===t&&'WL'.includes(outc(r))&&outc(r)&&('AB'.includes(t)||r.logged_utc>=('FG'.includes(t)?'2026-12-19T23:40':'2026-12-06T18:40')));
   const v=vb.filter(r=>r.tier===t&&r.result),m=mb.filter(r=>r.tier===t&&r.on_rule==='1');
-  if(!p.length&&'CDE'.includes(t)){rows.push(`<tr><td>${badge(t)}</td><td colspan=3 style="color:#9ca3af">${{C:'B+ back',D:'lay test',E:'control'}[t]} — new from 6 Dec 18:40, no settled picks yet</td></tr>`);continue}
+  if(!p.length&&'CDEFG'.includes(t)){rows.push(`<tr><td>${badge(t)}</td><td colspan=3 style="color:#9ca3af">${{C:'B+ back',D:'lay test',E:'control',F:'early battering (paper)',G:'xG lead (paper)'}[t]} — no settled picks yet</td></tr>`);continue}
   const pb=p.filter(r=>r.state!=='BATTERING'&&+r.live_price>=1.35),wb=pb.filter(r=>outc(r)===WIN).length;
   const w=p.filter(r=>outc(r)===WIN).length,vw=v.filter(r=>r.result==='WIN').length,vu=v.reduce((a,r)=>a+(+r.pl_units||0),0);
   const mw=m.filter(r=>+r.pl>0).length,ml=m.filter(r=>+r.pl<0).length,mp=m.reduce((a,r)=>a+(+r.pl||0),0);

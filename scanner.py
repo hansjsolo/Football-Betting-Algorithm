@@ -252,9 +252,12 @@ def evaluate(m, mn, od, S_):
             bat = bat or (X[0] >= 2.0 and X[1] <= 0.40 and ot <= 1 and fs >= 10 * max(os_, 1) and pre <= 1.40)
         else:
             bat = ot == 0 and ft >= 5 and fs >= 5 * max(os_, 1)
-        if not bat:
+        # Tier G (paper test, 19 Dec): ahead with a big xG lead but not a battering on shots (River Plate, Villarreal,
+        # Man City) — in the 25-35', HT-54' or 55-65' windows
+        xg_lead = bool(X) and X[0] - X[1] >= 1.5 and X[1] <= 0.25 and (25 <= n <= 35 or 45 <= n <= 65)
+        if not bat and not xg_lead:
             return {"reject": f"fav ahead {fg}-{og}, not battering"}
-        state = "BATTERING"
+        state = "BATTERING" if bat else "XG LEAD"
     pre_pts = 2 if pre <= 1.5 else 1 if pre <= 2.0 else 0
     sc = pre_pts
     sc += 2 if ft - ot >= 3 else 1 if ft - ot >= 1 else 0
@@ -271,9 +274,18 @@ def evaluate(m, mn, od, S_):
     lay = state == "level/behind" and lead == 0 and fs < 10
     tier = ("E" if dmode else "A" if sc >= 7 else ("C" if bplus else "B") if sc >= 5
             else "D" if lay else "E")
+    # Tier F (paper test, 19 Dec): a battering already at 25-35' (historic: fav won the rest 76%, 1-goal leads 79%)
+    if state == "BATTERING" and mn != "HT" and 25 <= n <= 35:
+        tier = "F"
+    if state == "XG LEAD":
+        tier = "G"
     fav = m["away"] if fi else m["home"]
     ht = mn == "HT"
-    if state == "BATTERING":
+    if tier in ("F", "G"):
+        bet = (f"📊 Tier {tier} PAPER TEST — {fav} rest −0.5 (AH −{lead + 0.5}) · "
+               + ("early battering 25-35′" if tier == "F" else "ahead on a big xG lead") + " · no bet")
+        tag = "PRICE NOW"
+    elif state == "BATTERING":
         bet = (f"{fav} Betfair AH −{lead + 0.5} (or quarter −{lead + 0.5} & −{lead + 1.0}) at ≥{FLOOR:.2f} · £100 flat · "
                "AH only: no line, no bet")
         tag = "PRICE NOW" if ht or 46 <= n <= 50 else ("price at HT" if n <= 45 else "HT window passed")
@@ -633,7 +645,7 @@ def main():
         ctx = table_ctx(m, e["fi"])
         # one entry/alert per match per score; a goal = a new situation. A tier UPGRADE at the same score
         # (e.g. C at 25' -> B at 60') is also new (3 Dec, Omonia v Pafos was hidden by the dedupe).
-        rank = {"A": 0, "C": 1, "B": 2, "D": 3, "E": 4}
+        rank = {"A": 0, "C": 1, "B": 2, "D": 3, "E": 4, "F": 5, "G": 6}
         same = [r for r in log if r["id"] == m["id"] and r.get("score_at_log") == f"{m['hg']}-{m['ag']}"]
         best = min((rank.get(r.get("tier"), 9) for r in same), default=9)
         upgrade = rank.get(e["tier"], 9) < best
