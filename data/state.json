@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "0bQSMtI5huHT": {
-   "hu": 1,
-   "tier": "A",
-   "ts": 1797453904.2426314,
-   "sc": "0-2",
-   "m": "Leuven W v Chelsea W",
-   "void": 1
-  },
   "CfDxxSu0@1-0": {
    "ok": null,
    "tier": "A",
