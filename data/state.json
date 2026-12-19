@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "0jf3LaGt@0-0": {
-   "ok": false,
-   "tier": "A",
-   "ts": 1797422180.9578724,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Chennaiyin v Inter Kashi",
-   "void": 1
-  },
   "0jf3LaGthuHT": {
    "hu": 1,
    "tier": "A",
@@ -429,7 +420,8 @@
    "ts": 1797681297.6466422,
    "main": 1,
    "sc": "0-0",
-   "m": "Chiangrai Utd v Rasisalai Utd"
+   "m": "Chiangrai Utd v Rasisalai Utd",
+   "void": 1
   }
  },
  "digest_day": "2026-12-19"
