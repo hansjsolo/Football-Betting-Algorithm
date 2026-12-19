@@ -148,7 +148,7 @@ $('balBtn').addEventListener('click',()=>{const v=parseFloat($('balIn').value.re
 function status(g){
   const n=g.minute==='HT'?45:+g.minute,ht=g.minute==='HT'||(n>=46&&n<=54),live=+g.live||0;
   if(g.tier==='B'&&g.state!=='BATTERING')return['m','Tier B: tracking only — bet only if it becomes tier C (B+)'];
-  if(g.tier==='D')return['m','Tier D: LAY TEST — paper only, no bet'];if(g.tier==='E')return['m','Tracking only — control group'];
+  if(g.tier==='D')return['m','Tier D: LAY TEST — paper only, no bet'];if(g.tier==='E')return['m','Tracking only — control group'];if(g.tier==='F'||g.tier==='G')return['m','Tier '+g.tier+' paper test — no bet'];
   if(g.state==='BATTERING')return ht&&n<=50?['w','Battering: next goal / 2H over 0.5, else Betfair AH −'+(+g.score.split('-').reduce((a,b)=>Math.abs(a-b))+0.5)+' at 1.70+']:['m','Battering: HT window only'];
   if(n>65)return['m','Window passed'];
   if(live&&live<1.35)return['m',`No realistic price (to-win ${live}): skip`];
@@ -200,11 +200,11 @@ function drawHills(){
 const hro=new ResizeObserver(drawHills);hro.observe($('hills'));
 
 function renderTiers(){
-  const rows=['A','B','C','D','E'].map(t=>{const lay=t==='D',WIN=lay?'L':'W',p=D.log.filter(r=>r.tier===t&&'WL'.includes(outc(r))&&outc(r)&&('AB'.includes(t)||r.logged_utc>='2026-12-06T18:40')),w=p.filter(r=>outc(r)===WIN).length;
+  const rows=['A','B','C','D','E','F','G'].map(t=>{const lay=t==='D',WIN=lay?'L':'W',p=D.log.filter(r=>r.tier===t&&'WL'.includes(outc(r))&&outc(r)&&('AB'.includes(t)||r.logged_utc>=('FG'.includes(t)?'2026-12-19T23:40':'2026-12-06T18:40'))),w=p.filter(r=>outc(r)===WIN).length;
     const pb=p.filter(r=>r.state!=='BATTERING'&&+r.live_price>=1.35),wb=pb.filter(r=>outc(r)===WIN).length;const p5=pb.filter(r=>+r.live_price>=1.5);
     const v=D.vb.filter(r=>r.tier===t&&r.result),vw=v.filter(r=>r.result==='WIN').length,vu=v.reduce((a,r)=>a+(+r.pl_units||0),0);
     const m=D.mb.filter(r=>r.tier===t&&r.on_rule==='1'),mp=m.reduce((a,r)=>a+(+r.pl||0),0);
-    const use={A:'Back',B:'Tracked · HT batterings bet',C:'B+ · back (from 6 Dec 18:40)',D:'Lay test · lay wins (from 18:40)',E:'Control · tracked (from 18:40)'}[t];
+    const use={A:'Back',B:'Tracked · HT batterings bet',C:'B+ · back (from 6 Dec 18:40)',D:'Lay test · lay wins (from 18:40)',E:'Control · tracked (from 18:40)',F:'Early battering 25–35′ · paper',G:'Ahead on big xG lead · paper'}[t];
     return `<tr><td>${tierPill(t)} <span class="m">${use}</span></td><td class="r num"><b>${wb}/${pb.length} · ${pct(wb,pb.length)}</b></td><td class="r num">${p5.filter(r=>outc(r)===WIN).length}/${p5.length} · ${pct(p5.filter(r=>outc(r)===WIN).length,p5.length)}</td><td class="r num m">${w}/${p.length} · ${pct(w,p.length)}</td><td class="r num ${vu>=0?'w':'l'}">${v.length?`${vw}–${v.length-vw} · ${vu>=0?'+':''}${vu.toFixed(1)}u`:'—'}</td><td class="r num ${mp>=0?'w':'l'}"><b>${m.length?`${m.filter(r=>+r.pl>0).length}–${m.filter(r=>+r.pl<0).length} · ${gbp(mp)}`:'—'}</b></td></tr>`}).join('');
   $('tiers').innerHTML=`<tr><th>Tier</th><th class="r">Realistic picks win (to-win ≥1.35)</th><th class="r">Near 1.70 (≥1.50 when flagged)</th><th class="r">All picks, incl. unbettable</th><th class="r">Reached 1.70+ in a window</th><th class="r">Your rule bets</th></tr>${rows}`;
 }
