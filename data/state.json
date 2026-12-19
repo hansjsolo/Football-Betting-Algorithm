@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "EDjTZwLi@0-0:A": {
-   "ok": false,
-   "tier": "A",
-   "ts": 1797453067.4167762,
-   "main": 1,
-   "sc": "0-0",
-   "m": "PSV v Vitesse",
-   "void": 1
-  },
   "CfDxxSu0huHT": {
    "hu": 1,
    "tier": "A",
