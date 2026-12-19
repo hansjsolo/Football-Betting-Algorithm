@@ -11142,7 +11142,7 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-19T13:20+00:00,6uNvNRNb,Aston Villa W v London City Lionesses W,ENGLAND: WSL,A,7,level/behind,36,0-0,away,1.36,1.45,8-2,2-1,0.87-0.08,52,0-1,1,1
 2026-12-19T13:21+00:00,06GuoqV0,Wolfsburg v Arminia Bielefeld,GERMANY: 2. Bundesliga,C,5,level/behind,60,1-1,home,1.83,2.0,16-3,6-2,1.31-0.71,70,1-1,0,0
 2026-12-19T13:21+00:00,Slb7SIm3,Al Wehdat v Ittihad Al Ramtha,JORDAN: Jordan Cup,B,5,level/behind,22,0-0,home,1.22,1.2,5-1,2-1,,64,3-1,2,1
-2026-12-19T13:21+00:00,l29p05W0,Den Haag W v PEC Zwolle W,NETHERLANDS: Eredivisie Women,D,3,level/behind,20,0-0,away,1.6,1.57,6-3,2-0,,58,,,
+2026-12-19T13:21+00:00,l29p05W0,Den Haag W v PEC Zwolle W,NETHERLANDS: Eredivisie Women,D,3,level/behind,20,0-0,away,1.6,1.57,6-3,2-0,,58,1-5,4,1
 2026-12-19T13:21+00:00,YyWq9KbC,Sisaket United v Sukhothai,THAILAND: Thai League 1,C,5,level/behind,63,0-0,home,1.85,1.8,12-3,3-1,0.32-0.13,57,0-0,0,0
 2026-12-19T13:21+00:00,d6aKYCF7,Erokspor v Bandirmaspor,TURKEY: 1. Lig,B,6,level/behind,20,1-1,home,1.42,1.44,5-1,3-1,0.5-0.04,71,8-1,7,1
 2026-12-19T13:22+00:00,MmkzfGoL,Pogradeci v Korabi Peshkopi,ALBANIA: Kategoria e Parë,B,5,level/behind,45,1-1,home,1.11,1.13,7-1,2-1,,50,1-1,0,0
@@ -11164,25 +11164,25 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-19T13:27+00:00,YyWq9KbC,Sisaket United v Sukhothai,THAILAND: Thai League 1,C,6,level/behind,69,0-0,home,1.85,1.8,12-3,3-1,0.98-0.13,56,0-0,0,0
 2026-12-19T13:28+00:00,MmkzfGoL,Pogradeci v Korabi Peshkopi,ALBANIA: Kategoria e Parë,B,5,level/behind,HT,1-1,home,1.11,1.13,7-1,2-1,,50,1-1,0,0
 2026-12-19T13:29+00:00,06GuoqV0,Wolfsburg v Arminia Bielefeld,GERMANY: 2. Bundesliga,C,6,level/behind,68,1-1,home,1.83,2.0,18-3,6-2,1.52-0.71,70,1-1,0,0
-2026-12-19T13:29+00:00,88TSQlKE,Wurzburger Kickers v Grossaspach,GERMANY: 3. Liga,E,4,level/behind,29,1-0,away,2.38,2.15,9-3,5-1,,58,,,
+2026-12-19T13:29+00:00,88TSQlKE,Wurzburger Kickers v Grossaspach,GERMANY: 3. Liga,E,4,level/behind,29,1-0,away,2.38,2.15,9-3,5-1,,58,1-3,3,1
 2026-12-19T13:29+00:00,E9E84asA,Kalamaria v Ellas Syrou,GREECE: Super League 2,D,4,level/behind,27,0-0,away,2.0,1.85,5-1,2-0,,61,0-2,2,1
 2026-12-19T13:29+00:00,42Xg1imd,Gokulam v Lajong,INDIA: IFL,B,5,level/behind,29,1-1,home,1.6,1.65,6-1,4-1,,44,2-2,0,0
 2026-12-19T13:29+00:00,SGCPcF5d,Kuala Lumpur City v Terengganu,MALAYSIA: Super League,E,4,level/behind,55,1-1,away,2.3,1.95,13-4,6-1,,54,1-2,1,1
 2026-12-19T13:30+00:00,MmkzfGoL,Pogradeci v Korabi Peshkopi,ALBANIA: Kategoria e Parë,B,5,level/behind,HT,1-1,home,1.11,1.13,7-1,2-1,,50,1-1,0,0
 2026-12-19T13:31+00:00,06GuoqV0,Wolfsburg v Arminia Bielefeld,GERMANY: 2. Bundesliga,C,6,level/behind,70,1-1,home,1.83,2.0,19-3,6-2,1.54-0.71,71,1-1,0,0
-2026-12-19T13:31+00:00,88TSQlKE,Wurzburger Kickers v Grossaspach,GERMANY: 3. Liga,E,4,level/behind,31,1-1,away,2.38,2.15,9-3,5-1,,56,,,
+2026-12-19T13:31+00:00,88TSQlKE,Wurzburger Kickers v Grossaspach,GERMANY: 3. Liga,E,4,level/behind,31,1-1,away,2.38,2.15,9-3,5-1,,56,1-3,2,1
 2026-12-19T13:31+00:00,E9E84asA,Kalamaria v Ellas Syrou,GREECE: Super League 2,D,4,level/behind,29,0-0,away,2.0,1.85,5-1,2-0,,62,0-2,2,1
 2026-12-19T13:31+00:00,42Xg1imd,Gokulam v Lajong,INDIA: IFL,B,5,level/behind,31,1-1,home,1.6,1.65,6-1,4-1,,42,2-2,0,0
 2026-12-19T13:31+00:00,SGCPcF5d,Kuala Lumpur City v Terengganu,MALAYSIA: Super League,E,4,level/behind,57,1-1,away,2.3,1.95,13-4,6-1,,55,1-2,1,1
 2026-12-19T13:31+00:00,f9mDpQP1,Kozakken Boys v RKAV Volendam,NETHERLANDS: Tweede Divisie,D,3,level/behind,29,0-0,home,1.53,1.5,5-1,1-1,,71,2-3,-1,0
 2026-12-19T13:32+00:00,MmkzfGoL,Pogradeci v Korabi Peshkopi,ALBANIA: Kategoria e Parë,B,5,level/behind,HT,1-1,home,1.11,1.13,7-1,2-1,,50,1-1,0,0
-2026-12-19T13:33+00:00,88TSQlKE,Wurzburger Kickers v Grossaspach,GERMANY: 3. Liga,E,4,level/behind,33,1-1,away,2.38,2.15,9-3,5-1,,55,,,
+2026-12-19T13:33+00:00,88TSQlKE,Wurzburger Kickers v Grossaspach,GERMANY: 3. Liga,E,4,level/behind,33,1-1,away,2.38,2.15,9-3,5-1,,55,1-3,2,1
 2026-12-19T13:33+00:00,E9E84asA,Kalamaria v Ellas Syrou,GREECE: Super League 2,D,3,level/behind,31,0-0,away,2.0,1.85,5-2,2-0,,59,0-2,2,1
 2026-12-19T13:33+00:00,42Xg1imd,Gokulam v Lajong,INDIA: IFL,B,5,level/behind,33,1-1,home,1.6,1.65,6-1,4-1,,46,2-2,0,0
 2026-12-19T13:33+00:00,SGCPcF5d,Kuala Lumpur City v Terengganu,MALAYSIA: Super League,E,4,level/behind,59,1-1,away,2.3,1.95,13-4,6-1,,55,1-2,1,1
 2026-12-19T13:33+00:00,f9mDpQP1,Kozakken Boys v RKAV Volendam,NETHERLANDS: Tweede Divisie,D,3,level/behind,31,0-0,home,1.53,1.5,5-1,1-1,,69,2-3,-1,0
 2026-12-19T13:34+00:00,MmkzfGoL,Pogradeci v Korabi Peshkopi,ALBANIA: Kategoria e Parë,B,5,level/behind,HT,1-1,home,1.11,1.13,7-1,2-1,,50,1-1,0,0
-2026-12-19T13:35+00:00,88TSQlKE,Wurzburger Kickers v Grossaspach,GERMANY: 3. Liga,E,4,level/behind,35,1-1,away,2.38,2.15,10-3,6-1,,57,,,
+2026-12-19T13:35+00:00,88TSQlKE,Wurzburger Kickers v Grossaspach,GERMANY: 3. Liga,E,4,level/behind,35,1-1,away,2.38,2.15,10-3,6-1,,57,1-3,2,1
 2026-12-19T13:35+00:00,E9E84asA,Kalamaria v Ellas Syrou,GREECE: Super League 2,D,3,level/behind,33,0-0,away,2.0,1.85,5-2,2-0,,59,0-2,2,1
 2026-12-19T13:35+00:00,42Xg1imd,Gokulam v Lajong,INDIA: IFL,B,5,level/behind,35,1-1,home,1.6,1.65,6-1,4-1,,44,2-2,0,0
 2026-12-19T13:35+00:00,SGCPcF5d,Kuala Lumpur City v Terengganu,MALAYSIA: Super League,E,4,level/behind,61,1-1,away,2.3,1.95,13-4,6-1,,54,1-2,1,1
@@ -11190,14 +11190,14 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-19T13:35+00:00,WpiYW9yp,Al Duhail v Al Markhiya,QATAR: QSL Cup,B,5,level/behind,34,1-1,home,1.47,4.6,7-2,3-1,,45,,,
 2026-12-19T13:36+00:00,MmkzfGoL,Pogradeci v Korabi Peshkopi,ALBANIA: Kategoria e Parë,B,5,level/behind,HT,1-1,home,1.11,1.13,7-1,2-1,,50,1-1,0,0
 2026-12-19T13:36+00:00,EkKjVLA6,Millwall v Charlton,ENGLAND: Championship,E,3,level/behind,50,1-1,home,1.75,1.95,10-4,2-2,1.85-0.7,73,1-1,0,0
-2026-12-19T13:37+00:00,88TSQlKE,Wurzburger Kickers v Grossaspach,GERMANY: 3. Liga,E,4,level/behind,37,1-1,away,2.38,2.15,10-3,6-1,,58,,,
+2026-12-19T13:37+00:00,88TSQlKE,Wurzburger Kickers v Grossaspach,GERMANY: 3. Liga,E,4,level/behind,37,1-1,away,2.38,2.15,10-3,6-1,,58,1-3,2,1
 2026-12-19T13:37+00:00,E9E84asA,Kalamaria v Ellas Syrou,GREECE: Super League 2,D,3,level/behind,35,0-0,away,2.0,1.85,5-2,2-0,,58,0-2,2,1
 2026-12-19T13:37+00:00,42Xg1imd,Gokulam v Lajong,INDIA: IFL,B,5,level/behind,37,1-1,home,1.6,1.65,6-1,4-1,,45,2-2,0,0
 2026-12-19T13:37+00:00,f9mDpQP1,Kozakken Boys v RKAV Volendam,NETHERLANDS: Tweede Divisie,D,3,level/behind,35,0-0,home,1.53,1.5,5-1,1-1,,67,2-3,-1,0
 2026-12-19T13:38+00:00,vwN1A0th,Vora v Laci,ALBANIA: Abissnet Superiore,E,4,level/behind,53,0-0,home,2.55,2.7,9-3,4-0,,54,1-0,1,1
 2026-12-19T13:38+00:00,MmkzfGoL,Pogradeci v Korabi Peshkopi,ALBANIA: Kategoria e Parë,B,5,level/behind,HT,1-1,home,1.11,1.13,7-1,2-1,,51,1-1,0,0
 2026-12-19T13:38+00:00,EkKjVLA6,Millwall v Charlton,ENGLAND: Championship,E,4,level/behind,52,1-1,home,1.75,1.95,11-4,3-2,2.07-0.7,74,1-1,0,0
-2026-12-19T13:39+00:00,88TSQlKE,Wurzburger Kickers v Grossaspach,GERMANY: 3. Liga,E,4,level/behind,39,1-1,away,2.38,2.15,10-3,6-1,,57,,,
+2026-12-19T13:39+00:00,88TSQlKE,Wurzburger Kickers v Grossaspach,GERMANY: 3. Liga,E,4,level/behind,39,1-1,away,2.38,2.15,10-3,6-1,,57,1-3,2,1
 2026-12-19T13:39+00:00,E9E84asA,Kalamaria v Ellas Syrou,GREECE: Super League 2,D,3,level/behind,37,0-0,away,2.0,1.85,5-2,2-0,,57,0-2,2,1
 2026-12-19T13:39+00:00,42Xg1imd,Gokulam v Lajong,INDIA: IFL,B,5,level/behind,39,1-1,home,1.6,1.65,6-1,4-1,,44,2-2,0,0
 2026-12-19T13:39+00:00,f9mDpQP1,Kozakken Boys v RKAV Volendam,NETHERLANDS: Tweede Divisie,D,4,level/behind,37,0-0,home,1.53,1.5,6-1,2-1,,66,2-3,-1,0
@@ -11211,7 +11211,7 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-19T13:41+00:00,lM3Vwrmf,Kiyovu v Gicumbi,RWANDA: Premier League,E,4,level/behind,41,0-0,away,3.6,3.4,8-0,3-0,,47,1-0,-1,0
 2026-12-19T13:42+00:00,vwN1A0th,Vora v Laci,ALBANIA: Abissnet Superiore,E,4,level/behind,57,0-0,home,2.55,2.7,9-3,4-0,,52,1-0,1,1
 2026-12-19T13:42+00:00,MmkzfGoL,Pogradeci v Korabi Peshkopi,ALBANIA: Kategoria e Parë,B,5,level/behind,51,1-1,home,1.11,1.13,8-1,2-1,,53,1-1,0,0
-2026-12-19T13:42+00:00,O2fdFUBk,RC Kouba v El Bayadh,ALGERIA: Ligue 2,D,3,level/behind,42,0-0,home,1.2,1.2,6-3,3-3,,67,,,
+2026-12-19T13:42+00:00,O2fdFUBk,RC Kouba v El Bayadh,ALGERIA: Ligue 2,D,3,level/behind,42,0-0,home,1.2,1.2,6-3,3-3,,67,1-0,1,1
 2026-12-19T13:42+00:00,EkKjVLA6,Millwall v Charlton,ENGLAND: Championship,E,4,level/behind,56,1-1,home,1.75,1.95,11-4,3-2,2-0.7,73,1-1,0,0
 2026-12-19T13:42+00:00,Oblrq2EE,Swansea v Preston,ENGLAND: Championship,B,6,level/behind,55,1-1,home,1.5,1.5,9-4,4-3,0.75-0.12,62,1-1,0,0
 2026-12-19T13:43+00:00,E9E84asA,Kalamaria v Ellas Syrou,GREECE: Super League 2,D,3,level/behind,41,0-0,away,2.0,1.85,6-3,2-1,,59,0-2,2,1
@@ -11324,46 +11324,46 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-19T14:11+00:00,lM3Vwrmf,Kiyovu v Gicumbi,RWANDA: Premier League,E,4,level/behind,53,0-0,away,3.6,3.4,8-2,3-0,,43,1-0,-1,0
 2026-12-19T14:11+00:00,Ik5fOD8d,Basaksehir v Erzurumspor,TURKEY: Super Lig,B,5,level/behind,52,1-1,home,1.73,1.56,5-1,3-1,0.27-0.02,70,1-1,0,0
 2026-12-19T14:11+00:00,CtCJhtnA,Palm City v Al Ittifaq,UNITED ARAB EMIRATES: Division 1,D,4,level/behind,64,0-0,home,1.44,1.62,9-5,6-4,,65,1-2,-1,0
-2026-12-19T14:12+00:00,O2fdFUBk,RC Kouba v El Bayadh,ALGERIA: Ligue 2,D,4,level/behind,53,0-0,home,1.2,1.2,8-4,4-3,,69,,,
+2026-12-19T14:12+00:00,O2fdFUBk,RC Kouba v El Bayadh,ALGERIA: Ligue 2,D,4,level/behind,53,0-0,home,1.2,1.2,8-4,4-3,,69,1-0,1,1
 2026-12-19T14:12+00:00,6uNvNRNb,Aston Villa W v London City Lionesses W,ENGLAND: WSL,A,8,level/behind,70,0-0,away,1.36,1.45,26-5,8-2,2.97-0.97,60,0-1,1,1
 2026-12-19T14:13+00:00,f9mDpQP1,Kozakken Boys v RKAV Volendam,NETHERLANDS: Tweede Divisie,E,2,level/behind,53,1-2,home,1.53,1.5,9-5,4-4,,63,2-3,0,0
 2026-12-19T14:13+00:00,lM3Vwrmf,Kiyovu v Gicumbi,RWANDA: Premier League,E,4,level/behind,55,0-0,away,3.6,3.4,8-2,3-0,,43,1-0,-1,0
 2026-12-19T14:13+00:00,Ik5fOD8d,Basaksehir v Erzurumspor,TURKEY: Super Lig,B,5,level/behind,54,1-1,home,1.73,1.56,5-1,3-1,0.27-0.02,67,1-1,0,0
-2026-12-19T14:14+00:00,O2fdFUBk,RC Kouba v El Bayadh,ALGERIA: Ligue 2,D,4,level/behind,55,0-0,home,1.2,1.2,9-4,4-3,,69,,,
+2026-12-19T14:14+00:00,O2fdFUBk,RC Kouba v El Bayadh,ALGERIA: Ligue 2,D,4,level/behind,55,0-0,home,1.2,1.2,9-4,4-3,,69,1-0,1,1
 2026-12-19T14:15+00:00,f9mDpQP1,Kozakken Boys v RKAV Volendam,NETHERLANDS: Tweede Divisie,E,3,level/behind,55,1-2,home,1.53,1.5,10-5,5-4,,63,2-3,0,0
 2026-12-19T14:15+00:00,Ik5fOD8d,Basaksehir v Erzurumspor,TURKEY: Super Lig,B,5,level/behind,56,1-1,home,1.73,1.56,5-1,3-1,0.27-0.02,65,1-1,0,0
 2026-12-19T14:15+00:00,Ieb4xeGr,Kayserispor v Boluspor,TURKEY: 1. Lig,B,5,level/behind,52,1-1,home,1.06,1.08,12-6,7-2,0.54-1.31,57,,,
 2026-12-19T14:15+00:00,CtCJhtnA,Palm City v Al Ittifaq,UNITED ARAB EMIRATES: Division 1,C,5,level/behind,68,0-0,home,1.44,1.62,11-6,8-5,,66,1-2,-1,0
 2026-12-19T14:16+00:00,IZxBxmPs,Khenchela v Rouisset,ALGERIA: Ligue 1,B,5,level/behind,52,0-0,home,1.91,1.85,5-1,4-1,,75,,,
-2026-12-19T14:16+00:00,O2fdFUBk,RC Kouba v El Bayadh,ALGERIA: Ligue 2,D,4,level/behind,57,0-0,home,1.2,1.2,9-4,4-3,,70,,,
+2026-12-19T14:16+00:00,O2fdFUBk,RC Kouba v El Bayadh,ALGERIA: Ligue 2,D,4,level/behind,57,0-0,home,1.2,1.2,9-4,4-3,,70,1-0,1,1
 2026-12-19T14:17+00:00,f9mDpQP1,Kozakken Boys v RKAV Volendam,NETHERLANDS: Tweede Divisie,E,3,level/behind,57,1-2,home,1.53,1.5,10-5,5-4,,63,2-3,0,0
 2026-12-19T14:17+00:00,Ik5fOD8d,Basaksehir v Erzurumspor,TURKEY: Super Lig,B,5,level/behind,58,1-1,home,1.73,1.56,5-1,3-1,0.27-0.02,65,1-1,0,0
 2026-12-19T14:17+00:00,Ieb4xeGr,Kayserispor v Boluspor,TURKEY: 1. Lig,B,5,level/behind,54,1-1,home,1.06,1.08,12-6,7-2,0.82-1.31,57,,,
 2026-12-19T14:18+00:00,IZxBxmPs,Khenchela v Rouisset,ALGERIA: Ligue 1,B,5,level/behind,54,0-0,home,1.91,1.85,5-1,4-1,,75,,,
-2026-12-19T14:18+00:00,O2fdFUBk,RC Kouba v El Bayadh,ALGERIA: Ligue 2,D,4,level/behind,59,0-0,home,1.2,1.2,9-4,4-3,,70,,,
+2026-12-19T14:18+00:00,O2fdFUBk,RC Kouba v El Bayadh,ALGERIA: Ligue 2,D,4,level/behind,59,0-0,home,1.2,1.2,9-4,4-3,,70,1-0,1,1
 2026-12-19T14:19+00:00,f9mDpQP1,Kozakken Boys v RKAV Volendam,NETHERLANDS: Tweede Divisie,E,3,level/behind,59,1-2,home,1.53,1.5,10-5,5-4,,64,2-3,0,0
 2026-12-19T14:19+00:00,Ik5fOD8d,Basaksehir v Erzurumspor,TURKEY: Super Lig,B,5,level/behind,60,1-1,home,1.73,1.56,5-1,3-1,0.27-0.02,67,1-1,0,0
 2026-12-19T14:20+00:00,IZxBxmPs,Khenchela v Rouisset,ALGERIA: Ligue 1,B,5,level/behind,56,0-0,home,1.91,1.85,6-1,4-1,,75,,,
-2026-12-19T14:20+00:00,O2fdFUBk,RC Kouba v El Bayadh,ALGERIA: Ligue 2,D,4,level/behind,61,0-0,home,1.2,1.2,9-4,4-3,,71,,,
+2026-12-19T14:20+00:00,O2fdFUBk,RC Kouba v El Bayadh,ALGERIA: Ligue 2,D,4,level/behind,61,0-0,home,1.2,1.2,9-4,4-3,,71,1-0,1,1
 2026-12-19T14:21+00:00,f9mDpQP1,Kozakken Boys v RKAV Volendam,NETHERLANDS: Tweede Divisie,E,3,level/behind,61,1-2,home,1.53,1.5,10-5,5-4,,64,2-3,0,0
 2026-12-19T14:21+00:00,Ik5fOD8d,Basaksehir v Erzurumspor,TURKEY: Super Lig,B,5,level/behind,62,1-1,home,1.73,1.56,6-1,3-1,0.32-0.02,67,1-1,0,0
 2026-12-19T14:22+00:00,IZxBxmPs,Khenchela v Rouisset,ALGERIA: Ligue 1,B,5,level/behind,58,0-0,home,1.91,1.85,6-1,4-1,,76,,,
-2026-12-19T14:22+00:00,O2fdFUBk,RC Kouba v El Bayadh,ALGERIA: Ligue 2,D,4,level/behind,63,0-0,home,1.2,1.2,9-4,4-3,,72,,,
+2026-12-19T14:22+00:00,O2fdFUBk,RC Kouba v El Bayadh,ALGERIA: Ligue 2,D,4,level/behind,63,0-0,home,1.2,1.2,9-4,4-3,,72,1-0,1,1
 2026-12-19T14:23+00:00,f9mDpQP1,Kozakken Boys v RKAV Volendam,NETHERLANDS: Tweede Divisie,E,3,level/behind,63,1-2,home,1.53,1.5,10-5,5-4,,64,2-3,0,0
 2026-12-19T14:23+00:00,Ik5fOD8d,Basaksehir v Erzurumspor,TURKEY: Super Lig,B,5,level/behind,64,1-1,home,1.73,1.56,6-1,3-1,0.32-0.02,67,1-1,0,0
 2026-12-19T14:24+00:00,IZxBxmPs,Khenchela v Rouisset,ALGERIA: Ligue 1,B,5,level/behind,60,0-0,home,1.91,1.85,6-2,4-1,,75,,,
-2026-12-19T14:24+00:00,O2fdFUBk,RC Kouba v El Bayadh,ALGERIA: Ligue 2,E,4,level/behind,65,0-0,home,1.2,1.2,10-4,5-3,,73,,,
-2026-12-19T14:24+00:00,4vFwPqzo,Hapoel Tel Aviv v Hapoel Haifa,ISRAEL: Ligat ha'Al,B,5,level/behind,65,1-1,home,1.4,1.53,9-5,3-1,0.66-0.26,56,,,
+2026-12-19T14:24+00:00,O2fdFUBk,RC Kouba v El Bayadh,ALGERIA: Ligue 2,E,4,level/behind,65,0-0,home,1.2,1.2,10-4,5-3,,73,1-0,1,1
+2026-12-19T14:24+00:00,4vFwPqzo,Hapoel Tel Aviv v Hapoel Haifa,ISRAEL: Ligat ha'Al,B,5,level/behind,65,1-1,home,1.4,1.53,9-5,3-1,0.66-0.26,56,1-1,0,0
 2026-12-19T14:25+00:00,f9mDpQP1,Kozakken Boys v RKAV Volendam,NETHERLANDS: Tweede Divisie,E,2,level/behind,65,1-2,home,1.53,1.5,11-6,5-5,,64,2-3,0,0
 2026-12-19T14:25+00:00,Ik5fOD8d,Basaksehir v Erzurumspor,TURKEY: Super Lig,B,5,level/behind,66,1-1,home,1.73,1.56,6-1,3-1,0.32-0.02,67,1-1,0,0
 2026-12-19T14:26+00:00,IZxBxmPs,Khenchela v Rouisset,ALGERIA: Ligue 1,D,4,level/behind,62,0-0,home,1.91,1.85,6-3,4-1,,75,,,
-2026-12-19T14:26+00:00,O2fdFUBk,RC Kouba v El Bayadh,ALGERIA: Ligue 2,C,6,level/behind,67,0-0,home,1.2,1.2,12-4,6-3,,72,,,
-2026-12-19T14:26+00:00,4vFwPqzo,Hapoel Tel Aviv v Hapoel Haifa,ISRAEL: Ligat ha'Al,B,5,level/behind,67,1-1,home,1.4,1.53,9-5,3-1,0.66-0.26,56,,,
+2026-12-19T14:26+00:00,O2fdFUBk,RC Kouba v El Bayadh,ALGERIA: Ligue 2,C,6,level/behind,67,0-0,home,1.2,1.2,12-4,6-3,,72,1-0,1,1
+2026-12-19T14:26+00:00,4vFwPqzo,Hapoel Tel Aviv v Hapoel Haifa,ISRAEL: Ligat ha'Al,B,5,level/behind,67,1-1,home,1.4,1.53,9-5,3-1,0.66-0.26,56,1-1,0,0
 2026-12-19T14:27+00:00,f9mDpQP1,Kozakken Boys v RKAV Volendam,NETHERLANDS: Tweede Divisie,E,2,level/behind,67,1-2,home,1.53,1.5,11-6,5-5,,64,2-3,0,0
 2026-12-19T14:27+00:00,Ik5fOD8d,Basaksehir v Erzurumspor,TURKEY: Super Lig,B,5,level/behind,68,1-1,home,1.73,1.56,6-1,3-1,0.32-0.02,66,1-1,0,0
 2026-12-19T14:28+00:00,IZxBxmPs,Khenchela v Rouisset,ALGERIA: Ligue 1,D,4,level/behind,64,0-0,home,1.91,1.85,6-3,4-1,,76,,,
-2026-12-19T14:28+00:00,O2fdFUBk,RC Kouba v El Bayadh,ALGERIA: Ligue 2,C,6,level/behind,69,0-0,home,1.2,1.2,12-4,6-3,,72,,,
-2026-12-19T14:28+00:00,4vFwPqzo,Hapoel Tel Aviv v Hapoel Haifa,ISRAEL: Ligat ha'Al,C,5,level/behind,69,1-1,home,1.4,1.53,10-5,3-1,0.66-0.26,57,,,
+2026-12-19T14:28+00:00,O2fdFUBk,RC Kouba v El Bayadh,ALGERIA: Ligue 2,C,6,level/behind,69,0-0,home,1.2,1.2,12-4,6-3,,72,1-0,1,1
+2026-12-19T14:28+00:00,4vFwPqzo,Hapoel Tel Aviv v Hapoel Haifa,ISRAEL: Ligat ha'Al,C,5,level/behind,69,1-1,home,1.4,1.53,10-5,3-1,0.66-0.26,57,1-1,0,0
 2026-12-19T14:29+00:00,f9mDpQP1,Kozakken Boys v RKAV Volendam,NETHERLANDS: Tweede Divisie,E,2,level/behind,69,1-2,home,1.53,1.5,12-6,5-5,,65,2-3,0,0
 2026-12-19T14:29+00:00,E3ZUBnAU,Petrolul v FC Voluntari,ROMANIA: Superliga,E,2,level/behind,27,0-1,home,1.7,1.62,5-2,1-1,0.99-0.84,57,,,
 2026-12-19T14:29+00:00,UoCWfxw0,Fiorentino v Tre Penne,SAN MARINO: Campionato Sammarinese,B,5,level/behind,28,0-0,away,1.29,1.35,5-0,2-0,,64,,,
@@ -11403,3 +11403,7 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-19T14:56+00:00,rXlSujFt,Pianese v Spezia,ITALY: Serie C - Group B,A,7,level/behind,64,1-0,away,1.57,1.6,13-7,4-1,1.28-0.33,82,,,
 2026-12-19T14:57+00:00,E3ZUBnAU,Petrolul v FC Voluntari,ROMANIA: Superliga,B,5,level/behind,HT,1-1,home,1.7,1.62,12-4,4-2,2.01-0.93,61,,,
 2026-12-19T14:57+00:00,zZTePPbC,Marumo Gallants v Kaizer Chiefs,SOUTH AFRICA: Betway Premiership,B,6,level/behind,67,0-0,away,1.7,2.1,5-2,1-0,0.61-0.04,63,,,
+2026-12-19T14:58+00:00,IDu9TWgM,Brentford U21 v Crystal Palace U21,ENGLAND: Premier League 2,B,5,level/behind,HT,1-1,home,1.95,1.62,6-1,4-1,,29,,,
+2026-12-19T14:58+00:00,rXlSujFt,Pianese v Spezia,ITALY: Serie C - Group B,A,7,level/behind,66,1-0,away,1.57,1.6,13-7,4-1,1.28-0.33,82,,,
+2026-12-19T14:59+00:00,E3ZUBnAU,Petrolul v FC Voluntari,ROMANIA: Superliga,B,5,level/behind,HT,1-1,home,1.7,1.62,12-4,4-2,2.01-0.93,61,,,
+2026-12-19T14:59+00:00,zZTePPbC,Marumo Gallants v Kaizer Chiefs,SOUTH AFRICA: Betway Premiership,A,7,level/behind,69,0-0,away,1.7,2.1,6-2,1-0,0.61-0.04,63,,,
