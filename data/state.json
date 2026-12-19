@@ -561,7 +561,16 @@
    "ts": 1797697193.2887743,
    "main": 1,
    "sc": "1-1",
-   "m": "Beveren v KV Mechelen"
+   "m": "Beveren v KV Mechelen",
+   "void": 1
+  },
+  "v7hH4veJ@4-0": {
+   "ok": null,
+   "tier": "A",
+   "ts": 1797697388.1982887,
+   "main": 1,
+   "sc": "4-0",
+   "m": "Alcorcon v Rayo Majadahonda"
   }
  },
  "digest_day": "2026-12-19"
