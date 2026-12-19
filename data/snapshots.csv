@@ -11144,7 +11144,7 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-19T13:21+00:00,Slb7SIm3,Al Wehdat v Ittihad Al Ramtha,JORDAN: Jordan Cup,B,5,level/behind,22,0-0,home,1.22,1.2,5-1,2-1,,64,,,
 2026-12-19T13:21+00:00,l29p05W0,Den Haag W v PEC Zwolle W,NETHERLANDS: Eredivisie Women,D,3,level/behind,20,0-0,away,1.6,1.57,6-3,2-0,,58,,,
 2026-12-19T13:21+00:00,YyWq9KbC,Sisaket United v Sukhothai,THAILAND: Thai League 1,C,5,level/behind,63,0-0,home,1.85,1.8,12-3,3-1,0.32-0.13,57,0-0,0,0
-2026-12-19T13:21+00:00,d6aKYCF7,Erokspor v Bandirmaspor,TURKEY: 1. Lig,B,6,level/behind,20,1-1,home,1.42,1.44,5-1,3-1,0.5-0.04,71,,,
+2026-12-19T13:21+00:00,d6aKYCF7,Erokspor v Bandirmaspor,TURKEY: 1. Lig,B,6,level/behind,20,1-1,home,1.42,1.44,5-1,3-1,0.5-0.04,71,8-1,7,1
 2026-12-19T13:22+00:00,MmkzfGoL,Pogradeci v Korabi Peshkopi,ALBANIA: Kategoria e Parë,B,5,level/behind,45,1-1,home,1.11,1.13,7-1,2-1,,50,1-1,0,0
 2026-12-19T13:23+00:00,6uNvNRNb,Aston Villa W v London City Lionesses W,ENGLAND: WSL,A,7,level/behind,38,0-0,away,1.36,1.45,9-2,2-1,0.94-0.08,51,0-1,1,1
 2026-12-19T13:23+00:00,06GuoqV0,Wolfsburg v Arminia Bielefeld,GERMANY: 2. Bundesliga,C,6,level/behind,62,1-1,home,1.83,2.0,17-3,6-2,1.48-0.71,70,1-1,0,0
@@ -11393,3 +11393,6 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-19T14:48+00:00,E3ZUBnAU,Petrolul v FC Voluntari,ROMANIA: Superliga,B,5,level/behind,45,1-1,home,1.7,1.62,12-4,4-2,2.01-0.93,61,,,
 2026-12-19T14:50+00:00,IDu9TWgM,Brentford U21 v Crystal Palace U21,ENGLAND: Premier League 2,B,5,level/behind,45,1-1,home,1.95,1.62,6-1,4-1,,28,,,
 2026-12-19T14:51+00:00,E3ZUBnAU,Petrolul v FC Voluntari,ROMANIA: Superliga,B,5,level/behind,45,1-1,home,1.7,1.62,12-4,4-2,2.01-0.93,61,,,
+2026-12-19T14:52+00:00,IDu9TWgM,Brentford U21 v Crystal Palace U21,ENGLAND: Premier League 2,B,5,level/behind,45,1-1,home,1.95,1.62,6-1,4-1,,29,,,
+2026-12-19T14:52+00:00,rXlSujFt,Pianese v Spezia,ITALY: Serie C - Group B,C,6,level/behind,60,1-0,away,1.57,1.6,13-7,4-1,1.28-0.33,82,,,
+2026-12-19T14:53+00:00,E3ZUBnAU,Petrolul v FC Voluntari,ROMANIA: Superliga,B,5,level/behind,HT,1-1,home,1.7,1.62,12-4,4-2,2.01-0.93,61,,,
