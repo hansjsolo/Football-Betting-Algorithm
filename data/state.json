@@ -511,6 +511,21 @@
    "sc": "0-0",
    "m": "Elversberg v Hamburger SV",
    "void": 1
+  },
+  "dY1e9H04huHT": {
+   "hu": 1,
+   "tier": "A",
+   "ts": 1797695011.1331093,
+   "sc": "0-0",
+   "m": "Manchester City v Hull"
+  },
+  "8KBzqkIr@1-1": {
+   "ok": false,
+   "tier": "A",
+   "ts": 1797695052.9830592,
+   "main": 1,
+   "sc": "1-1",
+   "m": "Elversberg v Hamburger SV"
   }
  },
  "digest_day": "2026-12-19"
