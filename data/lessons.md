@@ -4,7 +4,7 @@ A | 99/144 (69%); priceable 33/58 (57%) | 7 reached, 4–3, +0.2u | 18–9, £+2
 B | 199/336 (59%); priceable 92/188 (49%) | 46 reached, 19–27, -10.6u | 18–15, £+1,553
 C | 91/190 (48%); priceable 64/144 (44%) | 39 reached, 17–22, -7.2u | 7–6, £+376
 D | 94/163 (58%); priceable 77/143 (54%) | 83 reached, 37–46, -7.6u | 1–0, £+400
-E | 80/167 (48%); priceable 68/151 (45%) | 96 reached, 40–56, -2.6u | 0–0, £+0
+E | 81/168 (48%); priceable 68/151 (45%) | 96 reached, 40–56, -2.6u | 0–0, £+0
 Since 6 Dec: C (B+) back 27/58 → -18.6u · D lay test: fav failed 105/278 → lay +16.7u (paper)
 Off-rule bets: 16–28, £-6,069
 
@@ -27,7 +27,7 @@ Off-rule bets: 16–28, £-6,069
 
 # Scanner lessons (auto-generated)
 
-Settled level/behind picks: **908** · battering picks: **92**.
+Settled level/behind picks: **908** · battering picks: **93**.
 Break-even uses each pick's live price (1 / odds). Patterns need at least 8 picks before they count; treat them as hypotheses to approve, not rules.
 
 ## Overall
@@ -102,13 +102,13 @@ Below 1.70 (skipped by the floor): 362/576 = 63% vs break-even 73% · ROI -15%
 
 ## Battering at HT
 
-Next goal / 2H over 0.5: 77/92 · rest-of-match −0.5: 62/92
+Next goal / 2H over 0.5: 78/93 · rest-of-match −0.5: 63/93
 
 ## Why picks won or lost
 
 | Result | Reason | Count |
 |---|---|---|
-| WIN | dominance_converted | 288 |
+| WIN | dominance_converted | 289 |
 | LOSS | dominance_faded | 149 |
 | WIN | won_against_run | 145 |
 | LOSS | blunt | 121 |
