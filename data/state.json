@@ -414,6 +414,14 @@
    "sc": "1-1",
    "m": "Rayong FC v Bangkok Utd",
    "void": 1
+  },
+  "Oblrq2EE@0-0": {
+   "ok": false,
+   "tier": "A",
+   "ts": 1797685016.0443492,
+   "main": 1,
+   "sc": "0-0",
+   "m": "Swansea v Preston"
   }
  },
  "digest_day": "2026-12-19"
