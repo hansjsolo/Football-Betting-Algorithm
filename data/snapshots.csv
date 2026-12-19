@@ -12053,11 +12053,11 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-19T19:36+00:00,YTmNcXsJ,Hapoel Tirat Karmel v Ironi Nesher,ISRAEL: Liga Alef North,E,3,level/behind,48,3-1,away,1.5,1.35,8-4,3-3,,71,5-3,0,0
 2026-12-19T19:38+00:00,YTmNcXsJ,Hapoel Tirat Karmel v Ironi Nesher,ISRAEL: Liga Alef North,E,4,level/behind,50,3-1,away,1.5,1.35,9-4,4-3,,71,5-3,0,0
 2026-12-19T19:40+00:00,YTmNcXsJ,Hapoel Tirat Karmel v Ironi Nesher,ISRAEL: Liga Alef North,E,4,level/behind,52,3-1,away,1.5,1.35,9-4,4-3,,72,5-3,0,0
-2026-12-19T19:42+00:00,6acwfwbK,Berkane (Mar) v Simba (Tan),AFRICA: CAF Champions League,A,7,level/behind,43,0-0,home,1.4,1.5,9-3,1-0,0.68-0.04,52,,,
+2026-12-19T19:42+00:00,6acwfwbK,Berkane (Mar) v Simba (Tan),AFRICA: CAF Champions League,A,7,level/behind,43,0-0,home,1.4,1.5,9-3,1-0,0.68-0.04,52,1-0,1,1
 2026-12-19T19:42+00:00,YTmNcXsJ,Hapoel Tirat Karmel v Ironi Nesher,ISRAEL: Liga Alef North,E,4,level/behind,54,3-1,away,1.5,1.35,10-4,5-3,,72,5-3,0,0
 2026-12-19T19:44+00:00,YTmNcXsJ,Hapoel Tirat Karmel v Ironi Nesher,ISRAEL: Liga Alef North,E,4,level/behind,56,3-2,away,1.5,1.35,10-5,5-4,,71,5-3,-1,0
-2026-12-19T20:08+00:00,6acwfwbK,Berkane (Mar) v Simba (Tan),AFRICA: CAF Champions League,A,7,level/behind,50,0-0,home,1.4,1.5,12-4,1-0,0.88-0.06,53,,,
-2026-12-19T20:10+00:00,6acwfwbK,Berkane (Mar) v Simba (Tan),AFRICA: CAF Champions League,A,7,level/behind,52,0-0,home,1.4,1.5,12-4,1-0,0.88-0.06,53,,,
+2026-12-19T20:08+00:00,6acwfwbK,Berkane (Mar) v Simba (Tan),AFRICA: CAF Champions League,A,7,level/behind,50,0-0,home,1.4,1.5,12-4,1-0,0.88-0.06,53,1-0,1,1
+2026-12-19T20:10+00:00,6acwfwbK,Berkane (Mar) v Simba (Tan),AFRICA: CAF Champions League,A,7,level/behind,52,0-0,home,1.4,1.5,12-4,1-0,0.88-0.06,53,1-0,1,1
 2026-12-19T20:38+00:00,n7A2Nsb5,OL Lyonnes W v Fleury 91 W,FRANCE: Premiere Ligue Women,A,7,BATTERING,38,3-0,home,1.03,1.03,13-1,4-1,1.28-0.05,74,,,
 2026-12-19T20:40+00:00,n7A2Nsb5,OL Lyonnes W v Fleury 91 W,FRANCE: Premiere Ligue Women,A,7,BATTERING,40,3-0,home,1.03,1.03,14-1,4-1,1.32-0.05,74,,,
 2026-12-19T20:42+00:00,n7A2Nsb5,OL Lyonnes W v Fleury 91 W,FRANCE: Premiere Ligue Women,A,7,BATTERING,42,3-0,home,1.03,1.03,14-1,4-1,1.32-0.05,74,,,
@@ -12077,3 +12077,6 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-19T20:54+00:00,rZ1Kxnas,Milizac v PSG,FRANCE: Coupe de France,A,7,BATTERING,HT,0-2,away,1.01,1.01,13-1,4-0,1.45-0.03,75,,,
 2026-12-19T20:54+00:00,n7A2Nsb5,OL Lyonnes W v Fleury 91 W,FRANCE: Premiere Ligue Women,A,7,BATTERING,HT,4-0,home,1.03,1.03,17-2,5-1,1.82-0.13,74,,,
 2026-12-19T20:54+00:00,S8lie197,Utrecht v Heerenveen,NETHERLANDS: Eredivisie,E,6,level/behind,HT,0-0,away,2.15,2.3,9-2,4-0,1.11-0.09,54,,,
+2026-12-19T20:56+00:00,rZ1Kxnas,Milizac v PSG,FRANCE: Coupe de France,A,7,BATTERING,HT,0-2,away,1.01,1.01,13-1,4-0,1.45-0.03,75,,,
+2026-12-19T20:56+00:00,n7A2Nsb5,OL Lyonnes W v Fleury 91 W,FRANCE: Premiere Ligue Women,A,7,BATTERING,HT,4-0,home,1.03,1.03,17-2,5-1,1.82-0.13,74,,,
+2026-12-19T20:56+00:00,S8lie197,Utrecht v Heerenveen,NETHERLANDS: Eredivisie,E,6,level/behind,HT,0-0,away,2.15,2.3,9-2,4-0,1.11-0.09,54,,,
