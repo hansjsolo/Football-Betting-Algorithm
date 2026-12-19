@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "bq5uHa2N@0-0:C": {
-   "ok": false,
-   "tier": "C",
-   "ts": 1797414859.9361806,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Persija Jakarta v Madura United",
-   "void": 1
-  },
   "0jf3LaGt@0-0": {
    "ok": false,
    "tier": "A",
