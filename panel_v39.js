@@ -12,7 +12,7 @@ function csv(t){const rows=[];let r=[],f='',q=false;for(let i=0;i<t.length;i++){
 const get=async f=>{const r=await fetch(RAW+f+'?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw new Error(f+' '+r.status);return r.text()};
 const outc=r=>{let x=r.result||'';if(x.includes('rest'))x=x.split('·').pop();return x.includes('WIN')?'W':x.includes('LOSS')?'L':x?'V':''};
 const COL={A:'#22c55e',B:'#eab308',C:'#f97316',D:'#3b82f6',E:'#9ca3af',F:'#a78bfa',G:'#ec4899'};
-const DESC={A:'Back: strong dominance, fav level/behind (−0.5 ≥1.70 / −1 ≥1.85) + HT batterings',B:'Tracked: medium dominance; bet only HT batterings with pre ≤1.25',C:'B+: 55–65′, fav ≥10 shots & SoT lead ≥2 (−0.5 ≥1.70)',D:'Lay test (retired): level, fav <10 shots',E:'Control: weak dominance or no clear favourite, tracked only',F:'Paper: battering already at 25–35′',G:'Paper: fav ahead on xG lead ≥1.5, opp xG ≤0.25'};
+const DESC={A:'Back: strong dominance, fav level/behind (−0.5 ≥1.70 / −1 ≥1.85) + HT batterings',B:'Tracked: medium dominance; bet only HT batterings with pre ≤1.25',C:'B+: 55–65′, fav ≥10 shots & SoT lead ≥2 (−0.5 ≥1.70)',D:'Lay test (retired): level, fav <10 shots',E:'Control: weak dominance / no clear favourite. Not a bet: the baseline the other tiers must beat',F:'Paper: battering already at 25–35′',G:'Paper: fav ahead on xG lead ≥1.5, opp xG ≤0.25'};
 const badge=t=>`<span style="display:inline-block;min-width:16px;text-align:center;border-radius:4px;padding:0 4px;font-weight:700;color:#111;background:${COL[t]||'#666'}">${esc(t)}</span>`;
 function status(g){
  const n=g.minute==='HT'?45:+g.minute, ht=g.minute==='HT'||(n>=46&&n<=54), bar=1.70, live=+g.live||0;
@@ -29,7 +29,7 @@ function status(g){
  return['#9ca3af',`⏳ Next window ${n<25?'25′':n<55?(g.tier==='A'?'HT':'55′'):'—'} · live ${live||'?'}`];
 }
 function summary(log,vb,mb){
- const rows=[];for(const t of 'ABCDEFG'){const WIN=t==='D'?'L':'W',p=log.filter(r=>r.tier===t&&'WL'.includes(outc(r))&&outc(r)&&('AB'.includes(t)||r.logged_utc>=('FG'.includes(t)?'2026-12-19T23:40':'2026-12-06T18:40')));
+ const rows=[];for(const t of 'ABCEFG'){const WIN=t==='D'?'L':'W',p=log.filter(r=>r.tier===t&&'WL'.includes(outc(r))&&outc(r)&&('AB'.includes(t)||r.logged_utc>=('FG'.includes(t)?'2026-12-19T23:40':'2026-12-06T18:40')));
   const v=vb.filter(r=>r.tier===t&&r.result),m=mb.filter(r=>r.tier===t&&r.on_rule==='1');
   if(!p.length&&'CDEFG'.includes(t)){rows.push(`<tr><td colspan=4 style="color:#9ca3af;font-size:10px;padding-top:6px">${badge(t)} ${DESC[t]} — no settled picks yet</td></tr>`);continue}
   const pb=p.filter(r=>r.state!=='BATTERING'&&+r.live_price>=1.35),wb=pb.filter(r=>outc(r)===WIN).length;

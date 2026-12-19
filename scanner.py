@@ -272,8 +272,8 @@ def evaluate(m, mn, od, S_):
     # (score <=4, and the retired "in-play dominance without a clear favourite" test).
     bplus = state == "level/behind" and n >= 55 and fs >= 10 and ft - ot >= 2
     lay = state == "level/behind" and lead == 0 and fs < 10
-    tier = ("E" if dmode else "A" if sc >= 7 else ("C" if bplus else "B") if sc >= 5
-            else "D" if lay else "E")
+    # Tier D (lay test) retired 19 Dec after 20/65 lay wins: those games are now plain E (control)
+    tier = "E" if dmode else "A" if sc >= 7 else ("C" if bplus else "B") if sc >= 5 else "E"
     # Tier F (paper test, 19 Dec): a battering already at 25-35' (historic: fav won the rest 76%, 1-goal leads 79%)
     if state == "BATTERING" and mn != "HT" and 25 <= n <= 35:
         tier = "F"
