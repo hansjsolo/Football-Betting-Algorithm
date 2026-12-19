@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "0jf3LaGt@2-0": {
-   "ok": null,
-   "tier": "A",
-   "ts": 1797423741.0135174,
-   "main": 1,
-   "sc": "2-0",
-   "m": "Chennaiyin v Inter Kashi",
-   "void": 1
-  },
   "OCyAYTyQ@0-0": {
    "ok": false,
    "tier": "C",
