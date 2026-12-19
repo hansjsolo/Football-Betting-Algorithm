@@ -10884,40 +10884,40 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-19T03:38+00:00,SlW3k2gJ,Vancouver Whitecaps v New England Revolution,USA: MLS - Play Offs,A,8,level/behind,58,0-0,home,1.5,1.46,16-1,7-0,1.58-0.03,51,1-0,1,1
 2026-12-19T03:40+00:00,SlW3k2gJ,Vancouver Whitecaps v New England Revolution,USA: MLS - Play Offs,A,8,level/behind,60,0-0,home,1.5,1.46,16-1,7-0,1.58-0.03,51,1-0,1,1
 2026-12-19T03:42+00:00,SlW3k2gJ,Vancouver Whitecaps v New England Revolution,USA: MLS - Play Offs,A,8,level/behind,62,0-0,home,1.5,1.46,16-1,7-0,1.58-0.03,51,1-0,1,1
-2026-12-19T05:42+00:00,8CqXP8JG,Mito v FC Tokyo,JAPAN: J1 League,B,5,level/behind,38,0-0,away,1.42,1.46,5-2,1-0,0.48-0.08,68,,,
-2026-12-19T05:44+00:00,8CqXP8JG,Mito v FC Tokyo,JAPAN: J1 League,A,7,level/behind,40,0-0,away,1.42,1.46,6-2,1-0,0.6-0.08,68,,,
-2026-12-19T05:46+00:00,8CqXP8JG,Mito v FC Tokyo,JAPAN: J1 League,A,7,level/behind,42,0-0,away,1.42,1.46,6-2,1-0,0.6-0.08,66,,,
-2026-12-19T05:48+00:00,8CqXP8JG,Mito v FC Tokyo,JAPAN: J1 League,A,7,level/behind,44,0-0,away,1.42,1.46,6-2,1-0,0.6-0.08,65,,,
-2026-12-19T05:50+00:00,8CqXP8JG,Mito v FC Tokyo,JAPAN: J1 League,A,7,level/behind,45,0-0,away,1.42,1.46,8-2,1-0,0.6-0.08,66,,,
-2026-12-19T05:52+00:00,8CqXP8JG,Mito v FC Tokyo,JAPAN: J1 League,A,7,level/behind,45,0-0,away,1.42,1.46,10-2,1-0,0.77-0.08,67,,,
-2026-12-19T05:54+00:00,8CqXP8JG,Mito v FC Tokyo,JAPAN: J1 League,A,7,level/behind,HT,0-0,away,1.42,1.46,10-2,1-0,0.77-0.08,68,,,
+2026-12-19T05:42+00:00,8CqXP8JG,Mito v FC Tokyo,JAPAN: J1 League,B,5,level/behind,38,0-0,away,1.42,1.46,5-2,1-0,0.48-0.08,68,0-0,0,0
+2026-12-19T05:44+00:00,8CqXP8JG,Mito v FC Tokyo,JAPAN: J1 League,A,7,level/behind,40,0-0,away,1.42,1.46,6-2,1-0,0.6-0.08,68,0-0,0,0
+2026-12-19T05:46+00:00,8CqXP8JG,Mito v FC Tokyo,JAPAN: J1 League,A,7,level/behind,42,0-0,away,1.42,1.46,6-2,1-0,0.6-0.08,66,0-0,0,0
+2026-12-19T05:48+00:00,8CqXP8JG,Mito v FC Tokyo,JAPAN: J1 League,A,7,level/behind,44,0-0,away,1.42,1.46,6-2,1-0,0.6-0.08,65,0-0,0,0
+2026-12-19T05:50+00:00,8CqXP8JG,Mito v FC Tokyo,JAPAN: J1 League,A,7,level/behind,45,0-0,away,1.42,1.46,8-2,1-0,0.6-0.08,66,0-0,0,0
+2026-12-19T05:52+00:00,8CqXP8JG,Mito v FC Tokyo,JAPAN: J1 League,A,7,level/behind,45,0-0,away,1.42,1.46,10-2,1-0,0.77-0.08,67,0-0,0,0
+2026-12-19T05:54+00:00,8CqXP8JG,Mito v FC Tokyo,JAPAN: J1 League,A,7,level/behind,HT,0-0,away,1.42,1.46,10-2,1-0,0.77-0.08,68,0-0,0,0
 2026-12-19T05:54+00:00,SI3xg7m3,V-Varen Nagasaki v Urawa Reds,JAPAN: J1 League,D,4,level/behind,21,0-0,away,1.88,1.76,6-2,1-1,0.36-0.13,60,,,
-2026-12-19T05:56+00:00,8CqXP8JG,Mito v FC Tokyo,JAPAN: J1 League,A,7,level/behind,HT,0-0,away,1.42,1.46,10-2,1-0,0.77-0.08,68,,,
+2026-12-19T05:56+00:00,8CqXP8JG,Mito v FC Tokyo,JAPAN: J1 League,A,7,level/behind,HT,0-0,away,1.42,1.46,10-2,1-0,0.77-0.08,68,0-0,0,0
 2026-12-19T05:56+00:00,SI3xg7m3,V-Varen Nagasaki v Urawa Reds,JAPAN: J1 League,D,4,level/behind,23,0-0,away,1.88,1.76,6-2,1-1,0.36-0.13,63,,,
-2026-12-19T05:58+00:00,8CqXP8JG,Mito v FC Tokyo,JAPAN: J1 League,A,7,level/behind,HT,0-0,away,1.42,1.46,10-2,1-0,0.77-0.08,68,,,
+2026-12-19T05:58+00:00,8CqXP8JG,Mito v FC Tokyo,JAPAN: J1 League,A,7,level/behind,HT,0-0,away,1.42,1.46,10-2,1-0,0.77-0.08,68,0-0,0,0
 2026-12-19T05:58+00:00,SI3xg7m3,V-Varen Nagasaki v Urawa Reds,JAPAN: J1 League,D,3,level/behind,25,0-0,away,1.88,1.76,6-3,1-1,0.36-0.15,60,,,
-2026-12-19T06:00+00:00,8CqXP8JG,Mito v FC Tokyo,JAPAN: J1 League,A,7,level/behind,HT,0-0,away,1.42,1.46,10-2,1-0,0.77-0.08,68,,,
+2026-12-19T06:00+00:00,8CqXP8JG,Mito v FC Tokyo,JAPAN: J1 League,A,7,level/behind,HT,0-0,away,1.42,1.46,10-2,1-0,0.77-0.08,68,0-0,0,0
 2026-12-19T06:00+00:00,SI3xg7m3,V-Varen Nagasaki v Urawa Reds,JAPAN: J1 League,D,4,level/behind,27,0-0,away,1.88,1.76,9-3,1-1,0.36-0.15,62,,,
-2026-12-19T06:02+00:00,8CqXP8JG,Mito v FC Tokyo,JAPAN: J1 League,A,7,level/behind,HT,0-0,away,1.42,1.46,10-2,1-0,0.77-0.08,68,,,
+2026-12-19T06:02+00:00,8CqXP8JG,Mito v FC Tokyo,JAPAN: J1 League,A,7,level/behind,HT,0-0,away,1.42,1.46,10-2,1-0,0.77-0.08,68,0-0,0,0
 2026-12-19T06:02+00:00,SI3xg7m3,V-Varen Nagasaki v Urawa Reds,JAPAN: J1 League,D,4,level/behind,29,0-0,away,1.88,1.76,9-3,1-1,0.55-0.15,66,,,
-2026-12-19T06:04+00:00,8CqXP8JG,Mito v FC Tokyo,JAPAN: J1 League,A,7,level/behind,HT,0-0,away,1.42,1.46,10-2,1-0,0.77-0.08,68,,,
+2026-12-19T06:04+00:00,8CqXP8JG,Mito v FC Tokyo,JAPAN: J1 League,A,7,level/behind,HT,0-0,away,1.42,1.46,10-2,1-0,0.77-0.08,68,0-0,0,0
 2026-12-19T06:04+00:00,SI3xg7m3,V-Varen Nagasaki v Urawa Reds,JAPAN: J1 League,E,4,level/behind,31,0-0,away,1.88,1.76,11-3,1-1,0.64-0.15,66,,,
-2026-12-19T06:06+00:00,8CqXP8JG,Mito v FC Tokyo,JAPAN: J1 League,A,7,level/behind,HT,0-0,away,1.42,1.46,10-2,1-0,0.77-0.08,68,,,
+2026-12-19T06:06+00:00,8CqXP8JG,Mito v FC Tokyo,JAPAN: J1 League,A,7,level/behind,HT,0-0,away,1.42,1.46,10-2,1-0,0.77-0.08,68,0-0,0,0
 2026-12-19T06:06+00:00,SI3xg7m3,V-Varen Nagasaki v Urawa Reds,JAPAN: J1 League,E,4,level/behind,33,0-0,away,1.88,1.76,11-3,1-1,0.64-0.15,64,,,
-2026-12-19T06:08+00:00,8CqXP8JG,Mito v FC Tokyo,JAPAN: J1 League,A,7,level/behind,HT,0-0,away,1.42,1.46,10-2,1-0,0.77-0.08,68,,,
+2026-12-19T06:08+00:00,8CqXP8JG,Mito v FC Tokyo,JAPAN: J1 League,A,7,level/behind,HT,0-0,away,1.42,1.46,10-2,1-0,0.77-0.08,68,0-0,0,0
 2026-12-19T06:08+00:00,SI3xg7m3,V-Varen Nagasaki v Urawa Reds,JAPAN: J1 League,E,4,level/behind,35,0-0,away,1.88,1.76,11-3,1-1,0.64-0.15,63,,,
-2026-12-19T06:10+00:00,8CqXP8JG,Mito v FC Tokyo,JAPAN: J1 League,A,7,level/behind,HT,0-0,away,1.42,1.46,10-2,1-0,0.8-0.04,67,,,
+2026-12-19T06:10+00:00,8CqXP8JG,Mito v FC Tokyo,JAPAN: J1 League,A,7,level/behind,HT,0-0,away,1.42,1.46,10-2,1-0,0.8-0.04,67,0-0,0,0
 2026-12-19T06:10+00:00,SI3xg7m3,V-Varen Nagasaki v Urawa Reds,JAPAN: J1 League,E,4,level/behind,37,0-0,away,1.88,1.76,12-3,1-1,0.64-0.15,64,,,
-2026-12-19T06:12+00:00,8CqXP8JG,Mito v FC Tokyo,JAPAN: J1 League,A,7,level/behind,49,0-0,away,1.42,1.46,10-2,1-0,0.8-0.04,68,,,
+2026-12-19T06:12+00:00,8CqXP8JG,Mito v FC Tokyo,JAPAN: J1 League,A,7,level/behind,49,0-0,away,1.42,1.46,10-2,1-0,0.8-0.04,68,0-0,0,0
 2026-12-19T06:12+00:00,SI3xg7m3,V-Varen Nagasaki v Urawa Reds,JAPAN: J1 League,B,5,level/behind,39,0-0,away,1.88,1.76,12-3,1-1,0.67-0.15,64,,,
-2026-12-19T06:14+00:00,8CqXP8JG,Mito v FC Tokyo,JAPAN: J1 League,A,7,level/behind,51,0-0,away,1.42,1.46,10-2,1-0,0.8-0.04,68,,,
+2026-12-19T06:14+00:00,8CqXP8JG,Mito v FC Tokyo,JAPAN: J1 League,A,7,level/behind,51,0-0,away,1.42,1.46,10-2,1-0,0.8-0.04,68,0-0,0,0
 2026-12-19T06:14+00:00,SI3xg7m3,V-Varen Nagasaki v Urawa Reds,JAPAN: J1 League,B,5,level/behind,41,0-0,away,1.88,1.76,12-4,1-1,0.67-0.17,62,,,
-2026-12-19T06:16+00:00,8CqXP8JG,Mito v FC Tokyo,JAPAN: J1 League,A,7,level/behind,53,0-0,away,1.42,1.46,10-2,1-0,0.8-0.04,68,,,
-2026-12-19T06:18+00:00,8CqXP8JG,Mito v FC Tokyo,JAPAN: J1 League,A,7,level/behind,55,0-0,away,1.42,1.46,11-2,1-0,0.8-0.04,69,,,
-2026-12-19T06:20+00:00,8CqXP8JG,Mito v FC Tokyo,JAPAN: J1 League,A,7,level/behind,57,0-0,away,1.42,1.46,11-2,1-0,0.87-0.04,68,,,
-2026-12-19T06:22+00:00,8CqXP8JG,Mito v FC Tokyo,JAPAN: J1 League,A,7,level/behind,59,0-0,away,1.42,1.46,12-2,1-0,0.91-0.04,67,,,
-2026-12-19T06:24+00:00,8CqXP8JG,Mito v FC Tokyo,JAPAN: J1 League,A,7,level/behind,61,0-0,away,1.42,1.46,11-2,1-0,0.85-0.04,67,,,
-2026-12-19T06:26+00:00,8CqXP8JG,Mito v FC Tokyo,JAPAN: J1 League,A,7,level/behind,63,0-0,away,1.42,1.46,11-2,1-0,0.85-0.04,66,,,
-2026-12-19T06:28+00:00,8CqXP8JG,Mito v FC Tokyo,JAPAN: J1 League,B,6,level/behind,65,0-0,away,1.42,1.46,11-3,1-1,0.85-0.14,65,,,
-2026-12-19T06:30+00:00,8CqXP8JG,Mito v FC Tokyo,JAPAN: J1 League,B,6,level/behind,67,0-0,away,1.42,1.46,11-3,1-1,0.85-0.14,65,,,
-2026-12-19T06:32+00:00,8CqXP8JG,Mito v FC Tokyo,JAPAN: J1 League,A,7,level/behind,69,0-0,away,1.42,1.46,12-4,2-1,0.94-0.14,65,,,
+2026-12-19T06:16+00:00,8CqXP8JG,Mito v FC Tokyo,JAPAN: J1 League,A,7,level/behind,53,0-0,away,1.42,1.46,10-2,1-0,0.8-0.04,68,0-0,0,0
+2026-12-19T06:18+00:00,8CqXP8JG,Mito v FC Tokyo,JAPAN: J1 League,A,7,level/behind,55,0-0,away,1.42,1.46,11-2,1-0,0.8-0.04,69,0-0,0,0
+2026-12-19T06:20+00:00,8CqXP8JG,Mito v FC Tokyo,JAPAN: J1 League,A,7,level/behind,57,0-0,away,1.42,1.46,11-2,1-0,0.87-0.04,68,0-0,0,0
+2026-12-19T06:22+00:00,8CqXP8JG,Mito v FC Tokyo,JAPAN: J1 League,A,7,level/behind,59,0-0,away,1.42,1.46,12-2,1-0,0.91-0.04,67,0-0,0,0
+2026-12-19T06:24+00:00,8CqXP8JG,Mito v FC Tokyo,JAPAN: J1 League,A,7,level/behind,61,0-0,away,1.42,1.46,11-2,1-0,0.85-0.04,67,0-0,0,0
+2026-12-19T06:26+00:00,8CqXP8JG,Mito v FC Tokyo,JAPAN: J1 League,A,7,level/behind,63,0-0,away,1.42,1.46,11-2,1-0,0.85-0.04,66,0-0,0,0
+2026-12-19T06:28+00:00,8CqXP8JG,Mito v FC Tokyo,JAPAN: J1 League,B,6,level/behind,65,0-0,away,1.42,1.46,11-3,1-1,0.85-0.14,65,0-0,0,0
+2026-12-19T06:30+00:00,8CqXP8JG,Mito v FC Tokyo,JAPAN: J1 League,B,6,level/behind,67,0-0,away,1.42,1.46,11-3,1-1,0.85-0.14,65,0-0,0,0
+2026-12-19T06:32+00:00,8CqXP8JG,Mito v FC Tokyo,JAPAN: J1 League,A,7,level/behind,69,0-0,away,1.42,1.46,12-4,2-1,0.94-0.14,65,0-0,0,0
