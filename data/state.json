@@ -440,6 +440,14 @@
    "sc": "0-0",
    "m": "Aston Villa W v London City Lionesses W",
    "void": 1
+  },
+  "06GuoqV0@1-1:C": {
+   "ok": true,
+   "tier": "C",
+   "ts": 1797686220.4274874,
+   "main": 1,
+   "sc": "1-1",
+   "m": "Wolfsburg v Arminia Bielefeld"
   }
  },
  "digest_day": "2026-12-19"
