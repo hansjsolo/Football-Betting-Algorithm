@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "YazrrErC@2-0": {
-   "ok": null,
-   "tier": "B",
-   "ts": 1797436359.614934,
-   "main": 1,
-   "sc": "2-0",
-   "m": "Al Hussein v Doqarah",
-   "void": 1
-  },
   "SCYGt7he@1-1": {
    "ok": true,
    "tier": "C",
@@ -535,7 +526,8 @@
    "ts": 1797695447.3023021,
    "main": 1,
    "sc": "0-0",
-   "m": "Porthmadog v Gresford"
+   "m": "Porthmadog v Gresford",
+   "void": 1
   }
  },
  "digest_day": "2026-12-19"
