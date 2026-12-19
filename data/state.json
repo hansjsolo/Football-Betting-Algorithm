@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "ryJ8UHOM@1-0": {
-   "ok": null,
-   "tier": "B",
-   "ts": 1797439960.2652557,
-   "main": 1,
-   "sc": "1-0",
-   "m": "PSG v Mamelodi Sundowns",
-   "void": 1
-  },
   "fihqWeKG@0-0:A": {
    "ok": false,
    "tier": "A",
