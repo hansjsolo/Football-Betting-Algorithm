@@ -502,6 +502,14 @@
    "sc": "1-0",
    "m": "Pianese v Spezia",
    "void": 1
+  },
+  "8KBzqkIr@0-0:A": {
+   "ok": false,
+   "tier": "A",
+   "ts": 1797693535.4421103,
+   "main": 1,
+   "sc": "0-0",
+   "m": "Elversberg v Hamburger SV"
   }
  },
  "digest_day": "2026-12-19"
