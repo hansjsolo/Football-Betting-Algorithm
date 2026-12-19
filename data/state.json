@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "fihqWeKG@0-0:A": {
-   "ok": false,
-   "tier": "A",
-   "ts": 1797445360.42597,
-   "main": 1,
-   "sc": "0-0",
-   "m": "GVVV v Feyenoord",
-   "void": 1
-  },
   "fihqWeKGhuHT": {
    "hu": 1,
    "tier": "A",
