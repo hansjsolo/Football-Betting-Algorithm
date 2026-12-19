@@ -528,6 +528,14 @@
    "sc": "1-1",
    "m": "Elversberg v Hamburger SV",
    "void": 1
+  },
+  "fyOlSqKP@0-0": {
+   "ok": false,
+   "tier": "C",
+   "ts": 1797695447.3023021,
+   "main": 1,
+   "sc": "0-0",
+   "m": "Porthmadog v Gresford"
   }
  },
  "digest_day": "2026-12-19"
