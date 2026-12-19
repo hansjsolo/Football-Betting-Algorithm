@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "SrFRu9M0@1-1": {
-   "ok": false,
-   "tier": "A",
-   "ts": 1797448504.5437276,
-   "main": 1,
-   "sc": "1-1",
-   "m": "Reus FCR v Real Sociedad",
-   "void": 1
-  },
   "zykBnrLc@2-0": {
    "ok": null,
    "tier": "B",
