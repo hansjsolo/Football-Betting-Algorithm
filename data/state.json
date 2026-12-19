@@ -535,7 +535,8 @@
    "ts": 1797696871.5557425,
    "main": 1,
    "sc": "0-0",
-   "m": "Coleraine v Bangor FC"
+   "m": "Coleraine v Bangor FC",
+   "void": 1
   },
   "nyts2SKh@0-0:C": {
    "ok": false,
@@ -543,14 +544,16 @@
    "ts": 1797696872.7747166,
    "main": 1,
    "sc": "0-0",
-   "m": "Limavady v Larne"
+   "m": "Limavady v Larne",
+   "void": 1
   },
   "v7hH4veJhuHT": {
    "hu": 1,
    "tier": "A",
    "ts": 1797696891.736656,
    "sc": "3-0",
-   "m": "Alcorcon v Rayo Majadahonda"
+   "m": "Alcorcon v Rayo Majadahonda",
+   "void": 1
   }
  },
  "digest_day": "2026-12-19"
