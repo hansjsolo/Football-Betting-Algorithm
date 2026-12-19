@@ -581,6 +581,14 @@
    "sc": "0-0",
    "m": "Primeiro de Agosto (Ang) v Kara (Tog)",
    "void": 1
+  },
+  "faheP3Th@0-0": {
+   "ok": false,
+   "tier": "A",
+   "ts": 1797701416.2145023,
+   "main": 1,
+   "sc": "0-0",
+   "m": "Strasbourg W v PSG W"
   }
  },
  "digest_day": "2026-12-19"
