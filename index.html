@@ -68,7 +68,7 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--g2);outline-off
 <style>
 .live{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
 .g{border-left:6px solid var(--g2)}.g .st{font-weight:700;margin:4px 0}.g .bt{font-size:15px}.g .sx{font-size:13px;color:var(--mute)}
-.tA{background:#2f9e57;color:#fff}.tB{background:#e6c44a;color:#2b2507}.tC{background:#b9c7bd;color:#1b2a20}.tD{background:#4c8fd6;color:#fff}
+.tA{background:#2f9e57;color:#fff}.tB{background:#e6c44a;color:#2b2507}.tC{background:#f08a3c;color:#fff}.tD{background:#4c8fd6;color:#fff}.tE{background:#b9c7bd;color:#1b2a20}.tF{background:#9b7be0;color:#fff}.tG{background:#e0559a;color:#fff}
 details summary{cursor:pointer;color:var(--g4);font-weight:600;min-height:32px}
 </style>
 <section class="band">
@@ -204,7 +204,7 @@ function renderTiers(){
     const pb=p.filter(r=>r.state!=='BATTERING'&&+r.live_price>=1.35),wb=pb.filter(r=>outc(r)===WIN).length;const p5=pb.filter(r=>+r.live_price>=1.5);
     const v=D.vb.filter(r=>r.tier===t&&r.result),vw=v.filter(r=>r.result==='WIN').length,vu=v.reduce((a,r)=>a+(+r.pl_units||0),0);
     const m=D.mb.filter(r=>r.tier===t&&r.on_rule==='1'),mp=m.reduce((a,r)=>a+(+r.pl||0),0);
-    const use={A:'Back',B:'Tracked · HT batterings bet',C:'B+ · back (from 6 Dec 18:40)',D:'Lay test · lay wins (from 18:40)',E:'Control · tracked (from 18:40)',F:'Early battering 25–35′ · paper',G:'Ahead on big xG lead · paper'}[t];
+    const use={A:'Back: strong dominance, fav level/behind + HT batterings',B:'Tracked: medium dominance; bet HT batterings with pre ≤1.25',C:'B+: 55–65′, fav ≥10 shots & SoT lead ≥2',D:'Lay test (retired): level, fav <10 shots · lay wins',E:'Control: weak dominance / no clear favourite',F:'Paper: battering already at 25–35′',G:'Paper: fav ahead on xG lead ≥1.5'}[t];
     return `<tr><td>${tierPill(t)} <span class="m">${use}</span></td><td class="r num"><b>${wb}/${pb.length} · ${pct(wb,pb.length)}</b></td><td class="r num">${p5.filter(r=>outc(r)===WIN).length}/${p5.length} · ${pct(p5.filter(r=>outc(r)===WIN).length,p5.length)}</td><td class="r num m">${w}/${p.length} · ${pct(w,p.length)}</td><td class="r num ${vu>=0?'w':'l'}">${v.length?`${vw}–${v.length-vw} · ${vu>=0?'+':''}${vu.toFixed(1)}u`:'—'}</td><td class="r num ${mp>=0?'w':'l'}"><b>${m.length?`${m.filter(r=>+r.pl>0).length}–${m.filter(r=>+r.pl<0).length} · ${gbp(mp)}`:'—'}</b></td></tr>`}).join('');
   $('tiers').innerHTML=`<tr><th>Tier</th><th class="r">Realistic picks win (to-win ≥1.35)</th><th class="r">Near 1.70 (≥1.50 when flagged)</th><th class="r">All picks, incl. unbettable</th><th class="r">Reached 1.70+ in a window</th><th class="r">Your rule bets</th></tr>${rows}`;
 }
