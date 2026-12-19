@@ -615,6 +615,14 @@
    "sc": "0-0",
    "m": "Lannion v Le Mans",
    "void": 1
+  },
+  "CMeU9vgo@0-0": {
+   "ok": false,
+   "tier": "C",
+   "ts": 1797704050.9337833,
+   "main": 1,
+   "sc": "0-0",
+   "m": "RAAL La Louviere W v RSC Anderlecht W"
   }
  },
  "digest_day": "2026-12-19"
