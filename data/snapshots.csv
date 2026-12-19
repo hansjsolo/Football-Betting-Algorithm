@@ -11458,9 +11458,9 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-19T15:26+00:00,6ecyC446,Varazdin v Lok. Zagreb,CROATIA: HNL,E,4,level/behind,67,1-1,home,1.9,1.65,11-8,6-3,1.65-1.09,52,2-2,0,0
 2026-12-19T15:26+00:00,dY1e9H04,Manchester City v Hull,ENGLAND: Premier League,B,6,level/behind,25,0-0,home,1.2,1.2,7-1,2-1,0.22-0.02,87,,,
 2026-12-19T15:26+00:00,6PGrXstf,Middlesbrough v Portsmouth,ENGLAND: Championship,B,5,level/behind,27,0-0,home,1.4,1.48,5-0,0-0,0.22-0,68,1-0,1,1
-2026-12-19T15:27+00:00,OYMm0Wsg,Slough v Dover,ENGLAND: National League South,E,4,level/behind,26,0-0,home,2.5,2.2,6-1,3-0,,57,,,
+2026-12-19T15:27+00:00,OYMm0Wsg,Slough v Dover,ENGLAND: National League South,E,4,level/behind,26,0-0,home,2.5,2.2,6-1,3-0,,57,2-0,2,1
 2026-12-19T15:27+00:00,8KBzqkIr,Elversberg v Hamburger SV,GERMANY: Bundesliga,A,7,level/behind,HT,0-0,home,2.0,1.65,10-2,4-0,1.23-0.03,61,1-1,0,0
-2026-12-19T15:27+00:00,zLOLra0d,Debrecen v Paks,HUNGARY: NB I.,E,4,level/behind,26,0-1,home,1.75,1.8,5-2,2-1,0.27-0.12,62,,,
+2026-12-19T15:27+00:00,zLOLra0d,Debrecen v Paks,HUNGARY: NB I.,E,4,level/behind,26,0-1,home,1.75,1.8,5-2,2-1,0.27-0.12,62,2-3,0,0
 2026-12-19T15:27+00:00,Gloxxnz8,Sassuolo v Parma,ITALY: Serie A,C,6,level/behind,70,0-1,home,1.75,1.73,20-7,5-2,2.7-0.74,56,4-1,4,1
 2026-12-19T15:27+00:00,nyts2SKh,Limavady v Larne,NORTHERN IRELAND: NIFL Premiership,B,5,level/behind,27,0-0,away,1.23,1.25,6-1,2-0,,61,0-1,1,1
 2026-12-19T15:27+00:00,tE5AjhMG,Dundee Utd v Kilmarnock,SCOTLAND: Premiership,B,5,level/behind,26,0-0,home,1.7,1.95,8-1,3-1,0.37-0.05,72,1-0,1,1
@@ -11471,9 +11471,9 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-19T15:28+00:00,E9Api3XP,Southampton v Blackburn,ENGLAND: Championship,D,4,level/behind,29,1-1,home,1.53,1.48,8-4,2-2,1.05-0.19,67,3-2,1,1
 2026-12-19T15:29+00:00,dSWXim8k,Merthyr Town v Spennymoor,ENGLAND: National League North,D,4,level/behind,30,0-0,home,1.8,1.65,5-1,1-0,,58,2-2,0,0
 2026-12-19T15:29+00:00,xIOu2hDt,Salisbury v Horsham FC,ENGLAND: National League South,E,4,level/behind,27,0-0,away,3.0,4.75,6-0,3-0,,36,2-3,1,1
-2026-12-19T15:29+00:00,OYMm0Wsg,Slough v Dover,ENGLAND: National League South,E,4,level/behind,28,0-0,home,2.5,2.2,7-1,3-0,,57,,,
+2026-12-19T15:29+00:00,OYMm0Wsg,Slough v Dover,ENGLAND: National League South,E,4,level/behind,28,0-0,home,2.5,2.2,7-1,3-0,,57,2-0,2,1
 2026-12-19T15:29+00:00,8KBzqkIr,Elversberg v Hamburger SV,GERMANY: Bundesliga,A,7,level/behind,HT,0-0,home,2.0,1.65,10-2,4-0,1.23-0.03,61,1-1,0,0
-2026-12-19T15:29+00:00,zLOLra0d,Debrecen v Paks,HUNGARY: NB I.,D,4,level/behind,28,1-1,home,1.75,1.8,5-2,2-1,0.27-0.12,62,,,
+2026-12-19T15:29+00:00,zLOLra0d,Debrecen v Paks,HUNGARY: NB I.,D,4,level/behind,28,1-1,home,1.75,1.8,5-2,2-1,0.27-0.12,62,2-3,-1,0
 2026-12-19T15:29+00:00,nyts2SKh,Limavady v Larne,NORTHERN IRELAND: NIFL Premiership,B,5,level/behind,29,0-0,away,1.23,1.25,6-1,2-0,,60,0-1,1,1
 2026-12-19T15:29+00:00,tE5AjhMG,Dundee Utd v Kilmarnock,SCOTLAND: Premiership,B,5,level/behind,28,0-0,home,1.7,1.95,8-1,3-1,0.37-0.05,71,1-0,1,1
 2026-12-19T15:29+00:00,ATTfGSK5,Montrose v East Kilbride,SCOTLAND: League One,E,4,BATTERING,30,0-3,away,1.8,1.57,8-0,7-0,,29,0-6,3,1
@@ -11483,9 +11483,9 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-19T15:30+00:00,E9Api3XP,Southampton v Blackburn,ENGLAND: Championship,B,5,level/behind,31,1-1,home,1.53,1.48,9-4,3-2,1.31-0.19,66,3-2,1,1
 2026-12-19T15:31+00:00,dSWXim8k,Merthyr Town v Spennymoor,ENGLAND: National League North,D,4,level/behind,32,0-0,home,1.8,1.65,5-1,1-0,,56,2-2,0,0
 2026-12-19T15:31+00:00,xIOu2hDt,Salisbury v Horsham FC,ENGLAND: National League South,E,4,level/behind,29,0-0,away,3.0,4.75,7-0,4-0,,36,2-3,1,1
-2026-12-19T15:31+00:00,OYMm0Wsg,Slough v Dover,ENGLAND: National League South,E,4,level/behind,30,0-0,home,2.5,2.2,7-1,3-0,,58,,,
+2026-12-19T15:31+00:00,OYMm0Wsg,Slough v Dover,ENGLAND: National League South,E,4,level/behind,30,0-0,home,2.5,2.2,7-1,3-0,,58,2-0,2,1
 2026-12-19T15:31+00:00,8KBzqkIr,Elversberg v Hamburger SV,GERMANY: Bundesliga,A,7,level/behind,HT,0-0,home,2.0,1.65,10-2,4-0,1.23-0.03,61,1-1,0,0
-2026-12-19T15:31+00:00,zLOLra0d,Debrecen v Paks,HUNGARY: NB I.,D,4,level/behind,30,1-1,home,1.75,1.8,5-2,2-1,0.27-0.12,60,,,
+2026-12-19T15:31+00:00,zLOLra0d,Debrecen v Paks,HUNGARY: NB I.,D,4,level/behind,30,1-1,home,1.75,1.8,5-2,2-1,0.27-0.12,60,2-3,-1,0
 2026-12-19T15:31+00:00,nyts2SKh,Limavady v Larne,NORTHERN IRELAND: NIFL Premiership,B,5,level/behind,31,0-0,away,1.23,1.25,6-1,2-0,,61,0-1,1,1
 2026-12-19T15:31+00:00,tE5AjhMG,Dundee Utd v Kilmarnock,SCOTLAND: Premiership,B,5,level/behind,30,0-0,home,1.7,1.95,10-1,3-1,0.37-0.05,70,1-0,1,1
 2026-12-19T15:31+00:00,ATTfGSK5,Montrose v East Kilbride,SCOTLAND: League One,E,4,BATTERING,32,0-3,away,1.8,1.57,9-0,8-0,,26,0-6,3,1
@@ -11496,9 +11496,9 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-19T15:33+00:00,fyzkNpjt,Walsall v Shrewsbury,ENGLAND: League Two,D,4,level/behind,33,0-0,home,1.91,1.73,6-2,0-0,0.69-0.22,71,,,
 2026-12-19T15:33+00:00,2PPlrbM7,Dorking v Maidenhead,ENGLAND: National League South,E,4,level/behind,34,0-0,away,4.0,3.8,7-0,3-0,,50,1-4,3,1
 2026-12-19T15:33+00:00,xIOu2hDt,Salisbury v Horsham FC,ENGLAND: National League South,E,4,level/behind,31,0-0,away,3.0,4.75,7-0,4-0,,36,2-3,1,1
-2026-12-19T15:33+00:00,OYMm0Wsg,Slough v Dover,ENGLAND: National League South,E,4,level/behind,32,0-0,home,2.5,2.2,7-1,3-0,,56,,,
+2026-12-19T15:33+00:00,OYMm0Wsg,Slough v Dover,ENGLAND: National League South,E,4,level/behind,32,0-0,home,2.5,2.2,7-1,3-0,,56,2-0,2,1
 2026-12-19T15:33+00:00,8KBzqkIr,Elversberg v Hamburger SV,GERMANY: Bundesliga,A,7,level/behind,HT,0-0,home,2.0,1.65,10-2,4-0,1.23-0.03,61,1-1,0,0
-2026-12-19T15:33+00:00,zLOLra0d,Debrecen v Paks,HUNGARY: NB I.,B,5,level/behind,32,1-1,home,1.75,1.8,6-2,3-1,0.37-0.12,60,,,
+2026-12-19T15:33+00:00,zLOLra0d,Debrecen v Paks,HUNGARY: NB I.,B,5,level/behind,32,1-1,home,1.75,1.8,6-2,3-1,0.37-0.12,60,2-3,-1,0
 2026-12-19T15:33+00:00,GYCJ1b9C,Coleraine v Bangor FC,NORTHERN IRELAND: NIFL Premiership,B,5,level/behind,34,0-0,home,1.14,1.15,6-2,1-0,,17,4-0,4,1
 2026-12-19T15:33+00:00,nyts2SKh,Limavady v Larne,NORTHERN IRELAND: NIFL Premiership,B,5,level/behind,33,0-0,away,1.23,1.25,6-2,2-0,,60,0-1,1,1
 2026-12-19T15:33+00:00,tE5AjhMG,Dundee Utd v Kilmarnock,SCOTLAND: Premiership,B,5,level/behind,32,0-0,home,1.7,1.95,10-2,3-1,0.42-0.1,67,1-0,1,1
@@ -11509,9 +11509,9 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-19T15:34+00:00,6PGrXstf,Middlesbrough v Portsmouth,ENGLAND: Championship,B,5,level/behind,35,0-0,home,1.4,1.48,5-0,0-0,0.24-0,59,1-0,1,1
 2026-12-19T15:34+00:00,E9Api3XP,Southampton v Blackburn,ENGLAND: Championship,B,5,level/behind,35,1-1,home,1.53,1.48,9-4,3-2,1.31-0.19,62,3-2,1,1
 2026-12-19T15:35+00:00,fyzkNpjt,Walsall v Shrewsbury,ENGLAND: League Two,B,5,level/behind,35,0-0,home,1.91,1.73,6-2,0-0,0.86-0.22,72,,,
-2026-12-19T15:35+00:00,OYMm0Wsg,Slough v Dover,ENGLAND: National League South,E,4,level/behind,34,0-0,home,2.5,2.2,9-1,5-0,,57,,,
+2026-12-19T15:35+00:00,OYMm0Wsg,Slough v Dover,ENGLAND: National League South,E,4,level/behind,34,0-0,home,2.5,2.2,9-1,5-0,,57,2-0,2,1
 2026-12-19T15:35+00:00,8KBzqkIr,Elversberg v Hamburger SV,GERMANY: Bundesliga,A,7,level/behind,HT,0-0,home,2.0,1.65,10-2,4-0,1.29-0.05,60,1-1,0,0
-2026-12-19T15:35+00:00,zLOLra0d,Debrecen v Paks,HUNGARY: NB I.,B,5,level/behind,34,1-1,home,1.75,1.8,6-2,3-1,0.37-0.12,61,,,
+2026-12-19T15:35+00:00,zLOLra0d,Debrecen v Paks,HUNGARY: NB I.,B,5,level/behind,34,1-1,home,1.75,1.8,6-2,3-1,0.37-0.12,61,2-3,-1,0
 2026-12-19T15:35+00:00,GYCJ1b9C,Coleraine v Bangor FC,NORTHERN IRELAND: NIFL Premiership,B,5,level/behind,36,0-0,home,1.14,1.15,6-2,1-0,,17,4-0,4,1
 2026-12-19T15:35+00:00,nyts2SKh,Limavady v Larne,NORTHERN IRELAND: NIFL Premiership,B,5,level/behind,35,0-0,away,1.23,1.25,6-2,2-0,,59,0-1,1,1
 2026-12-19T15:35+00:00,tE5AjhMG,Dundee Utd v Kilmarnock,SCOTLAND: Premiership,B,5,level/behind,34,0-0,home,1.7,1.95,10-3,3-1,0.42-0.1,67,1-0,1,1
@@ -11522,10 +11522,10 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-19T15:36+00:00,dY1e9H04,Manchester City v Hull,ENGLAND: Premier League,B,6,level/behind,35,0-0,home,1.2,1.2,8-1,2-1,0.25-0.02,84,,,
 2026-12-19T15:36+00:00,6PGrXstf,Middlesbrough v Portsmouth,ENGLAND: Championship,B,5,level/behind,37,0-0,home,1.4,1.48,5-0,0-0,0.24-0,61,1-0,1,1
 2026-12-19T15:36+00:00,E9Api3XP,Southampton v Blackburn,ENGLAND: Championship,B,5,level/behind,37,1-1,home,1.53,1.48,11-4,4-2,1.31-0.19,64,3-2,1,1
-2026-12-19T15:36+00:00,8bnG2yQH,Stockport County v MK Dons,ENGLAND: League One,B,5,level/behind,37,0-0,home,1.5,1.62,5-1,0-0,0.47-0.03,62,,,
+2026-12-19T15:36+00:00,8bnG2yQH,Stockport County v MK Dons,ENGLAND: League One,B,5,level/behind,37,0-0,home,1.5,1.62,5-1,0-0,0.47-0.03,62,2-0,2,1
 2026-12-19T15:37+00:00,fyzkNpjt,Walsall v Shrewsbury,ENGLAND: League Two,B,5,level/behind,37,0-0,home,1.91,1.73,7-2,0-0,0.88-0.22,72,,,
 2026-12-19T15:37+00:00,8KBzqkIr,Elversberg v Hamburger SV,GERMANY: Bundesliga,A,7,level/behind,48,0-0,home,2.0,1.65,10-2,4-0,1.29-0.05,60,1-1,0,0
-2026-12-19T15:37+00:00,zLOLra0d,Debrecen v Paks,HUNGARY: NB I.,B,5,level/behind,36,1-1,home,1.75,1.8,7-2,3-1,0.37-0.12,62,,,
+2026-12-19T15:37+00:00,zLOLra0d,Debrecen v Paks,HUNGARY: NB I.,B,5,level/behind,36,1-1,home,1.75,1.8,7-2,3-1,0.37-0.12,62,2-3,-1,0
 2026-12-19T15:37+00:00,GYCJ1b9C,Coleraine v Bangor FC,NORTHERN IRELAND: NIFL Premiership,B,5,level/behind,38,0-0,home,1.14,1.15,7-2,1-0,,15,4-0,4,1
 2026-12-19T15:37+00:00,nyts2SKh,Limavady v Larne,NORTHERN IRELAND: NIFL Premiership,B,5,level/behind,37,0-0,away,1.23,1.25,6-2,2-0,,59,0-1,1,1
 2026-12-19T15:37+00:00,tE5AjhMG,Dundee Utd v Kilmarnock,SCOTLAND: Premiership,B,6,level/behind,36,0-0,home,1.7,1.95,11-3,3-1,0.72-0.12,64,1-0,1,1
@@ -11537,11 +11537,11 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-19T15:38+00:00,dY1e9H04,Manchester City v Hull,ENGLAND: Premier League,B,6,level/behind,37,0-0,home,1.2,1.2,8-1,2-1,0.25-0.02,84,,,
 2026-12-19T15:38+00:00,6PGrXstf,Middlesbrough v Portsmouth,ENGLAND: Championship,B,5,level/behind,39,0-0,home,1.4,1.48,5-0,0-0,0.24-0,62,1-0,1,1
 2026-12-19T15:38+00:00,E9Api3XP,Southampton v Blackburn,ENGLAND: Championship,B,6,level/behind,39,1-1,home,1.53,1.48,12-4,4-2,1.75-0.19,62,3-2,1,1
-2026-12-19T15:38+00:00,8bnG2yQH,Stockport County v MK Dons,ENGLAND: League One,B,5,level/behind,39,0-0,home,1.5,1.62,6-1,0-0,0.47-0.03,63,,,
+2026-12-19T15:38+00:00,8bnG2yQH,Stockport County v MK Dons,ENGLAND: League One,B,5,level/behind,39,0-0,home,1.5,1.62,6-1,0-0,0.47-0.03,63,2-0,2,1
 2026-12-19T15:39+00:00,fyzkNpjt,Walsall v Shrewsbury,ENGLAND: League Two,B,5,level/behind,39,0-0,home,1.91,1.73,7-2,0-0,0.88-0.22,71,,,
 2026-12-19T15:39+00:00,dSWXim8k,Merthyr Town v Spennymoor,ENGLAND: National League North,D,4,level/behind,40,0-0,home,1.8,1.65,6-1,1-0,,56,2-2,0,0
 2026-12-19T15:39+00:00,8KBzqkIr,Elversberg v Hamburger SV,GERMANY: Bundesliga,A,7,level/behind,50,0-0,home,2.0,1.65,10-3,4-1,1.29-0.05,60,1-1,0,0
-2026-12-19T15:39+00:00,zLOLra0d,Debrecen v Paks,HUNGARY: NB I.,D,4,level/behind,38,1-1,home,1.75,1.8,7-3,3-1,0.4-0.12,64,,,
+2026-12-19T15:39+00:00,zLOLra0d,Debrecen v Paks,HUNGARY: NB I.,D,4,level/behind,38,1-1,home,1.75,1.8,7-3,3-1,0.4-0.12,64,2-3,-1,0
 2026-12-19T15:39+00:00,nyts2SKh,Limavady v Larne,NORTHERN IRELAND: NIFL Premiership,B,5,level/behind,39,0-0,away,1.23,1.25,6-2,2-0,,61,0-1,1,1
 2026-12-19T15:39+00:00,tE5AjhMG,Dundee Utd v Kilmarnock,SCOTLAND: Premiership,B,6,level/behind,38,0-0,home,1.7,1.95,12-3,3-1,0.72-0.12,64,1-0,1,1
 2026-12-19T15:39+00:00,ATTfGSK5,Montrose v East Kilbride,SCOTLAND: League One,E,4,BATTERING,40,0-3,away,1.8,1.57,11-0,10-0,,26,0-6,3,1
@@ -11550,11 +11550,11 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-19T15:40+00:00,dY1e9H04,Manchester City v Hull,ENGLAND: Premier League,B,6,level/behind,39,0-0,home,1.2,1.2,8-1,2-1,0.25-0.02,84,,,
 2026-12-19T15:40+00:00,6PGrXstf,Middlesbrough v Portsmouth,ENGLAND: Championship,B,5,level/behind,41,0-0,home,1.4,1.48,5-0,0-0,0.24-0,62,1-0,1,1
 2026-12-19T15:40+00:00,E9Api3XP,Southampton v Blackburn,ENGLAND: Championship,B,5,level/behind,41,1-1,home,1.53,1.48,12-5,4-2,1.93-0.19,61,3-2,1,1
-2026-12-19T15:40+00:00,8bnG2yQH,Stockport County v MK Dons,ENGLAND: League One,B,6,level/behind,41,0-0,home,1.5,1.62,6-1,0-0,0.56-0.03,64,,,
+2026-12-19T15:40+00:00,8bnG2yQH,Stockport County v MK Dons,ENGLAND: League One,B,6,level/behind,41,0-0,home,1.5,1.62,6-1,0-0,0.56-0.03,64,2-0,2,1
 2026-12-19T15:40+00:00,fyzkNpjt,Walsall v Shrewsbury,ENGLAND: League Two,D,4,level/behind,41,0-0,home,1.91,1.73,7-3,0-0,0.88-0.22,70,,,
 2026-12-19T15:41+00:00,dSWXim8k,Merthyr Town v Spennymoor,ENGLAND: National League North,D,4,level/behind,42,0-0,home,1.8,1.65,7-1,1-0,,55,2-2,0,0
 2026-12-19T15:41+00:00,8KBzqkIr,Elversberg v Hamburger SV,GERMANY: Bundesliga,A,7,level/behind,53,0-1,home,2.0,1.65,11-3,5-1,1.29-0.18,61,1-1,1,1
-2026-12-19T15:41+00:00,zLOLra0d,Debrecen v Paks,HUNGARY: NB I.,B,5,level/behind,41,1-1,home,1.75,1.8,8-3,4-1,0.4-0.15,64,,,
+2026-12-19T15:41+00:00,zLOLra0d,Debrecen v Paks,HUNGARY: NB I.,B,5,level/behind,41,1-1,home,1.75,1.8,8-3,4-1,0.4-0.15,64,2-3,-1,0
 2026-12-19T15:41+00:00,nyts2SKh,Limavady v Larne,NORTHERN IRELAND: NIFL Premiership,B,5,level/behind,42,0-0,away,1.23,1.25,7-2,2-0,,60,0-1,1,1
 2026-12-19T15:41+00:00,tE5AjhMG,Dundee Utd v Kilmarnock,SCOTLAND: Premiership,B,6,level/behind,40,0-0,home,1.7,1.95,12-4,3-1,0.85-0.12,65,1-0,1,1
 2026-12-19T15:42+00:00,ATTfGSK5,Montrose v East Kilbride,SCOTLAND: League One,E,4,BATTERING,42,0-4,away,1.8,1.57,12-0,11-0,,50,0-6,2,1
@@ -11589,7 +11589,7 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-19T15:47+00:00,WzQXKIun,Wycombe v Doncaster,ENGLAND: League One,D,3,level/behind,45,0-0,home,1.78,1.91,5-2,1-0,0.34-0.2,65,,,
 2026-12-19T15:47+00:00,fyzkNpjt,Walsall v Shrewsbury,ENGLAND: League Two,D,3,level/behind,45,0-0,home,1.91,1.73,8-3,0-0,0.93-0.32,70,,,
 2026-12-19T15:48+00:00,8KBzqkIr,Elversberg v Hamburger SV,GERMANY: Bundesliga,A,7,level/behind,59,1-1,home,2.0,1.65,12-3,5-1,1.94-0.18,60,1-1,0,0
-2026-12-19T15:48+00:00,zLOLra0d,Debrecen v Paks,HUNGARY: NB I.,D,4,level/behind,45,2-2,home,1.75,1.8,9-5,4-3,0.81-0.35,62,,,
+2026-12-19T15:48+00:00,zLOLra0d,Debrecen v Paks,HUNGARY: NB I.,D,4,level/behind,45,2-2,home,1.75,1.8,9-5,4-3,0.81-0.35,62,2-3,-1,0
 2026-12-19T15:48+00:00,nyts2SKh,Limavady v Larne,NORTHERN IRELAND: NIFL Premiership,D,4,level/behind,45,0-0,away,1.23,1.25,8-3,2-0,,59,0-1,1,1
 2026-12-19T15:48+00:00,tE5AjhMG,Dundee Utd v Kilmarnock,SCOTLAND: Premiership,B,5,level/behind,45,0-0,home,1.7,1.95,15-4,3-1,0.89-0.31,68,1-0,1,1
 2026-12-19T15:48+00:00,ATTfGSK5,Montrose v East Kilbride,SCOTLAND: League One,E,4,BATTERING,45,0-4,away,1.8,1.57,12-0,11-0,,50,0-6,2,1
@@ -11598,7 +11598,7 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-19T15:49+00:00,WzQXKIun,Wycombe v Doncaster,ENGLAND: League One,D,3,level/behind,45,0-0,home,1.78,1.91,5-2,1-0,0.34-0.2,65,,,
 2026-12-19T15:49+00:00,fyzkNpjt,Walsall v Shrewsbury,ENGLAND: League Two,B,5,level/behind,45,0-0,home,1.91,1.73,9-3,0-0,1.09-0.32,70,,,
 2026-12-19T15:50+00:00,8KBzqkIr,Elversberg v Hamburger SV,GERMANY: Bundesliga,A,7,level/behind,61,1-1,home,2.0,1.65,13-3,6-1,1.94-0.18,61,1-1,0,0
-2026-12-19T15:50+00:00,zLOLra0d,Debrecen v Paks,HUNGARY: NB I.,D,4,level/behind,45,2-2,home,1.75,1.8,9-5,4-3,0.85-0.35,60,,,
+2026-12-19T15:50+00:00,zLOLra0d,Debrecen v Paks,HUNGARY: NB I.,D,4,level/behind,45,2-2,home,1.75,1.8,9-5,4-3,0.85-0.35,60,2-3,-1,0
 2026-12-19T15:50+00:00,nyts2SKh,Limavady v Larne,NORTHERN IRELAND: NIFL Premiership,D,4,level/behind,HT,0-0,away,1.23,1.25,8-3,2-0,,59,0-1,1,1
 2026-12-19T15:50+00:00,tE5AjhMG,Dundee Utd v Kilmarnock,SCOTLAND: Premiership,B,6,level/behind,45,0-0,home,1.7,1.95,17-4,3-1,0.95-0.31,68,1-0,1,1
 2026-12-19T15:50+00:00,ATTfGSK5,Montrose v East Kilbride,SCOTLAND: League One,E,4,BATTERING,HT,0-4,away,1.8,1.57,12-0,11-0,,50,0-6,2,1
@@ -11609,7 +11609,7 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-19T15:51+00:00,WzQXKIun,Wycombe v Doncaster,ENGLAND: League One,D,3,level/behind,45,0-0,home,1.78,1.91,5-2,1-0,0.34-0.2,65,,,
 2026-12-19T15:51+00:00,fyzkNpjt,Walsall v Shrewsbury,ENGLAND: League Two,B,5,level/behind,45,0-0,home,1.91,1.73,10-3,0-0,1.12-0.32,70,,,
 2026-12-19T15:52+00:00,8KBzqkIr,Elversberg v Hamburger SV,GERMANY: Bundesliga,A,7,level/behind,63,1-1,home,2.0,1.65,13-3,6-1,1.97-0.18,60,1-1,0,0
-2026-12-19T15:52+00:00,zLOLra0d,Debrecen v Paks,HUNGARY: NB I.,E,4,level/behind,45,2-2,home,1.75,1.8,10-5,4-3,0.85-0.35,60,,,
+2026-12-19T15:52+00:00,zLOLra0d,Debrecen v Paks,HUNGARY: NB I.,E,4,level/behind,45,2-2,home,1.75,1.8,10-5,4-3,0.85-0.35,60,2-3,-1,0
 2026-12-19T15:52+00:00,nyts2SKh,Limavady v Larne,NORTHERN IRELAND: NIFL Premiership,D,4,level/behind,HT,0-0,away,1.23,1.25,8-3,2-0,,59,0-1,1,1
 2026-12-19T15:52+00:00,tE5AjhMG,Dundee Utd v Kilmarnock,SCOTLAND: Premiership,B,6,level/behind,45,0-0,home,1.7,1.95,17-5,3-2,1.04-0.31,67,1-0,1,1
 2026-12-19T15:52+00:00,ATTfGSK5,Montrose v East Kilbride,SCOTLAND: League One,E,4,BATTERING,HT,0-4,away,1.8,1.57,12-0,11-0,,50,0-6,2,1
@@ -11620,7 +11620,7 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-19T15:53+00:00,WzQXKIun,Wycombe v Doncaster,ENGLAND: League One,D,3,level/behind,HT,0-0,home,1.78,1.91,5-2,1-0,0.34-0.2,65,,,
 2026-12-19T15:53+00:00,fyzkNpjt,Walsall v Shrewsbury,ENGLAND: League Two,B,5,level/behind,HT,0-0,home,1.91,1.73,10-3,0-0,1.12-0.32,70,,,
 2026-12-19T15:54+00:00,8KBzqkIr,Elversberg v Hamburger SV,GERMANY: Bundesliga,A,7,level/behind,65,1-1,home,2.0,1.65,13-3,6-1,1.97-0.18,60,1-1,0,0
-2026-12-19T15:54+00:00,zLOLra0d,Debrecen v Paks,HUNGARY: NB I.,B,5,level/behind,HT,2-2,home,1.75,1.8,13-5,4-3,1.06-0.35,60,,,
+2026-12-19T15:54+00:00,zLOLra0d,Debrecen v Paks,HUNGARY: NB I.,B,5,level/behind,HT,2-2,home,1.75,1.8,13-5,4-3,1.06-0.35,60,2-3,-1,0
 2026-12-19T15:54+00:00,nyts2SKh,Limavady v Larne,NORTHERN IRELAND: NIFL Premiership,D,4,level/behind,HT,0-0,away,1.23,1.25,8-3,2-0,,59,0-1,1,1
 2026-12-19T15:54+00:00,tE5AjhMG,Dundee Utd v Kilmarnock,SCOTLAND: Premiership,E,4,level/behind,HT,0-0,home,1.7,1.95,17-5,3-2,1-0.59,67,1-0,1,1
 2026-12-19T15:54+00:00,ATTfGSK5,Montrose v East Kilbride,SCOTLAND: League One,E,4,BATTERING,HT,0-4,away,1.8,1.57,12-0,11-0,,50,0-6,2,1
@@ -11631,7 +11631,7 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-19T15:55+00:00,WzQXKIun,Wycombe v Doncaster,ENGLAND: League One,D,3,level/behind,HT,0-0,home,1.78,1.91,5-2,1-0,0.34-0.2,65,,,
 2026-12-19T15:56+00:00,fyzkNpjt,Walsall v Shrewsbury,ENGLAND: League Two,B,5,level/behind,HT,0-0,home,1.91,1.73,10-3,0-0,1.12-0.32,70,,,
 2026-12-19T15:56+00:00,8KBzqkIr,Elversberg v Hamburger SV,GERMANY: Bundesliga,A,7,level/behind,67,1-1,home,2.0,1.65,13-4,6-2,1.97-0.18,61,1-1,0,0
-2026-12-19T15:56+00:00,zLOLra0d,Debrecen v Paks,HUNGARY: NB I.,B,5,level/behind,HT,2-2,home,1.75,1.8,13-5,4-3,1.14-0.35,60,,,
+2026-12-19T15:56+00:00,zLOLra0d,Debrecen v Paks,HUNGARY: NB I.,B,5,level/behind,HT,2-2,home,1.75,1.8,13-5,4-3,1.14-0.35,60,2-3,-1,0
 2026-12-19T15:56+00:00,nyts2SKh,Limavady v Larne,NORTHERN IRELAND: NIFL Premiership,D,4,level/behind,HT,0-0,away,1.23,1.25,8-3,2-0,,59,0-1,1,1
 2026-12-19T15:56+00:00,tE5AjhMG,Dundee Utd v Kilmarnock,SCOTLAND: Premiership,E,4,level/behind,HT,0-0,home,1.7,1.95,17-5,3-2,1-0.59,67,1-0,1,1
 2026-12-19T15:56+00:00,ATTfGSK5,Montrose v East Kilbride,SCOTLAND: League One,E,4,BATTERING,HT,0-4,away,1.8,1.57,12-0,11-0,,50,0-6,2,1
@@ -11642,7 +11642,7 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-19T15:57+00:00,WzQXKIun,Wycombe v Doncaster,ENGLAND: League One,D,3,level/behind,HT,0-0,home,1.78,1.91,5-2,1-0,0.34-0.2,65,,,
 2026-12-19T15:58+00:00,fyzkNpjt,Walsall v Shrewsbury,ENGLAND: League Two,B,5,level/behind,HT,0-0,home,1.91,1.73,10-3,0-0,1.12-0.32,70,,,
 2026-12-19T15:58+00:00,8KBzqkIr,Elversberg v Hamburger SV,GERMANY: Bundesliga,C,6,level/behind,69,1-1,home,2.0,1.65,13-5,6-3,1.97-0.24,60,1-1,0,0
-2026-12-19T15:58+00:00,zLOLra0d,Debrecen v Paks,HUNGARY: NB I.,B,5,level/behind,HT,2-2,home,1.75,1.8,14-5,4-3,1.21-0.35,60,,,
+2026-12-19T15:58+00:00,zLOLra0d,Debrecen v Paks,HUNGARY: NB I.,B,5,level/behind,HT,2-2,home,1.75,1.8,14-5,4-3,1.21-0.35,60,2-3,-1,0
 2026-12-19T15:58+00:00,nyts2SKh,Limavady v Larne,NORTHERN IRELAND: NIFL Premiership,D,4,level/behind,HT,0-0,away,1.23,1.25,8-3,2-0,,59,0-1,1,1
 2026-12-19T15:58+00:00,tE5AjhMG,Dundee Utd v Kilmarnock,SCOTLAND: Premiership,E,4,level/behind,HT,0-0,home,1.7,1.95,17-5,3-2,1-0.59,67,1-0,1,1
 2026-12-19T15:58+00:00,ATTfGSK5,Montrose v East Kilbride,SCOTLAND: League One,E,4,BATTERING,HT,0-4,away,1.8,1.57,12-0,11-0,,50,0-6,2,1
@@ -11651,7 +11651,7 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-19T15:59+00:00,E9Api3XP,Southampton v Blackburn,ENGLAND: Championship,B,5,level/behind,HT,1-1,home,1.53,1.48,15-8,6-4,1.9-0.39,61,3-2,1,1
 2026-12-19T15:59+00:00,WzQXKIun,Wycombe v Doncaster,ENGLAND: League One,D,3,level/behind,HT,0-0,home,1.78,1.91,5-2,1-0,0.34-0.2,65,,,
 2026-12-19T16:00+00:00,fyzkNpjt,Walsall v Shrewsbury,ENGLAND: League Two,D,4,level/behind,HT,0-0,home,1.91,1.73,9-3,0-0,0.7-0.32,70,,,
-2026-12-19T16:00+00:00,zLOLra0d,Debrecen v Paks,HUNGARY: NB I.,B,5,level/behind,HT,2-2,home,1.75,1.8,14-5,4-3,1.21-0.35,60,,,
+2026-12-19T16:00+00:00,zLOLra0d,Debrecen v Paks,HUNGARY: NB I.,B,5,level/behind,HT,2-2,home,1.75,1.8,14-5,4-3,1.21-0.35,60,2-3,-1,0
 2026-12-19T16:00+00:00,nyts2SKh,Limavady v Larne,NORTHERN IRELAND: NIFL Premiership,D,4,level/behind,HT,0-0,away,1.23,1.25,8-3,2-0,,59,0-1,1,1
 2026-12-19T16:00+00:00,tE5AjhMG,Dundee Utd v Kilmarnock,SCOTLAND: Premiership,E,4,level/behind,HT,0-0,home,1.7,1.95,17-5,3-2,1-0.59,67,1-0,1,1
 2026-12-19T16:00+00:00,ATTfGSK5,Montrose v East Kilbride,SCOTLAND: League One,E,4,BATTERING,HT,0-4,away,1.8,1.57,12-0,11-0,,50,0-6,2,1
@@ -11660,7 +11660,7 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-19T16:01+00:00,E9Api3XP,Southampton v Blackburn,ENGLAND: Championship,B,5,level/behind,HT,1-1,home,1.53,1.48,15-8,6-4,1.9-0.39,61,3-2,1,1
 2026-12-19T16:01+00:00,WzQXKIun,Wycombe v Doncaster,ENGLAND: League One,D,3,level/behind,HT,0-0,home,1.78,1.91,5-2,1-0,0.34-0.2,65,,,
 2026-12-19T16:01+00:00,fyzkNpjt,Walsall v Shrewsbury,ENGLAND: League Two,D,4,level/behind,HT,0-0,home,1.91,1.73,9-3,0-0,0.7-0.32,70,,,
-2026-12-19T16:02+00:00,zLOLra0d,Debrecen v Paks,HUNGARY: NB I.,B,5,level/behind,HT,2-2,home,1.75,1.8,14-5,4-3,1.21-0.35,60,,,
+2026-12-19T16:02+00:00,zLOLra0d,Debrecen v Paks,HUNGARY: NB I.,B,5,level/behind,HT,2-2,home,1.75,1.8,14-5,4-3,1.21-0.35,60,2-3,-1,0
 2026-12-19T16:02+00:00,nyts2SKh,Limavady v Larne,NORTHERN IRELAND: NIFL Premiership,D,4,level/behind,HT,0-0,away,1.23,1.25,8-3,2-0,,59,0-1,1,1
 2026-12-19T16:02+00:00,tE5AjhMG,Dundee Utd v Kilmarnock,SCOTLAND: Premiership,E,4,level/behind,HT,0-0,home,1.7,1.95,17-5,3-2,1-0.59,67,1-0,1,1
 2026-12-19T16:02+00:00,ATTfGSK5,Montrose v East Kilbride,SCOTLAND: League One,E,4,BATTERING,HT,0-4,away,1.8,1.57,12-0,11-0,,56,0-6,2,1
@@ -11669,7 +11669,7 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-19T16:03+00:00,E9Api3XP,Southampton v Blackburn,ENGLAND: Championship,B,5,level/behind,HT,1-1,home,1.53,1.48,15-8,6-4,1.9-0.39,61,3-2,1,1
 2026-12-19T16:03+00:00,WzQXKIun,Wycombe v Doncaster,ENGLAND: League One,D,3,level/behind,HT,0-0,home,1.78,1.91,5-2,1-0,0.34-0.2,65,,,
 2026-12-19T16:04+00:00,fyzkNpjt,Walsall v Shrewsbury,ENGLAND: League Two,D,4,level/behind,HT,0-0,home,1.91,1.73,9-3,0-0,0.7-0.32,70,,,
-2026-12-19T16:04+00:00,zLOLra0d,Debrecen v Paks,HUNGARY: NB I.,B,5,level/behind,HT,2-2,home,1.75,1.8,14-5,4-3,1.21-0.35,61,,,
+2026-12-19T16:04+00:00,zLOLra0d,Debrecen v Paks,HUNGARY: NB I.,B,5,level/behind,HT,2-2,home,1.75,1.8,14-5,4-3,1.21-0.35,61,2-3,-1,0
 2026-12-19T16:04+00:00,nyts2SKh,Limavady v Larne,NORTHERN IRELAND: NIFL Premiership,D,4,level/behind,HT,0-0,away,1.23,1.25,8-3,2-0,,59,0-1,1,1
 2026-12-19T16:04+00:00,tE5AjhMG,Dundee Utd v Kilmarnock,SCOTLAND: Premiership,E,4,level/behind,HT,0-0,home,1.7,1.95,17-4,3-2,1-0.57,67,1-0,1,1
 2026-12-19T16:04+00:00,ATTfGSK5,Montrose v East Kilbride,SCOTLAND: League One,E,4,BATTERING,49,0-4,away,1.8,1.57,12-0,11-0,,56,0-6,2,1
@@ -11680,7 +11680,7 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-19T16:05+00:00,WzQXKIun,Wycombe v Doncaster,ENGLAND: League One,D,3,level/behind,HT,0-0,home,1.78,1.91,5-2,1-0,0.34-0.2,65,,,
 2026-12-19T16:05+00:00,fyzkNpjt,Walsall v Shrewsbury,ENGLAND: League Two,D,4,level/behind,HT,0-0,home,1.91,1.73,9-3,0-0,0.7-0.32,70,,,
 2026-12-19T16:06+00:00,dSWXim8k,Merthyr Town v Spennymoor,ENGLAND: National League North,E,2,level/behind,HT,0-1,home,1.8,1.65,8-4,2-2,,57,2-2,1,1
-2026-12-19T16:06+00:00,zLOLra0d,Debrecen v Paks,HUNGARY: NB I.,B,5,level/behind,HT,2-2,home,1.75,1.8,14-5,4-3,1.21-0.35,60,,,
+2026-12-19T16:06+00:00,zLOLra0d,Debrecen v Paks,HUNGARY: NB I.,B,5,level/behind,HT,2-2,home,1.75,1.8,14-5,4-3,1.21-0.35,60,2-3,-1,0
 2026-12-19T16:06+00:00,nyts2SKh,Limavady v Larne,NORTHERN IRELAND: NIFL Premiership,D,4,level/behind,HT,0-0,away,1.23,1.25,8-3,2-0,,58,0-1,1,1
 2026-12-19T16:06+00:00,tE5AjhMG,Dundee Utd v Kilmarnock,SCOTLAND: Premiership,E,4,level/behind,HT,0-0,home,1.7,1.95,17-4,3-2,1.01-0.57,67,1-0,1,1
 2026-12-19T16:06+00:00,ATTfGSK5,Montrose v East Kilbride,SCOTLAND: League One,E,4,BATTERING,51,0-4,away,1.8,1.57,12-0,11-0,,56,0-6,2,1
@@ -11690,7 +11690,7 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-19T16:07+00:00,WzQXKIun,Wycombe v Doncaster,ENGLAND: League One,D,4,level/behind,49,0-0,home,1.78,1.91,6-2,2-0,0.34-0.2,65,,,
 2026-12-19T16:08+00:00,fyzkNpjt,Walsall v Shrewsbury,ENGLAND: League Two,D,3,level/behind,HT,0-0,home,1.91,1.73,9-3,0-0,0.73-0.41,71,,,
 2026-12-19T16:08+00:00,dSWXim8k,Merthyr Town v Spennymoor,ENGLAND: National League North,D,2,level/behind,49,1-1,home,1.8,1.65,9-4,2-2,,57,2-2,0,0
-2026-12-19T16:08+00:00,zLOLra0d,Debrecen v Paks,HUNGARY: NB I.,B,5,level/behind,HT,2-2,home,1.75,1.8,14-5,4-3,1.35-0.35,61,,,
+2026-12-19T16:08+00:00,zLOLra0d,Debrecen v Paks,HUNGARY: NB I.,B,5,level/behind,HT,2-2,home,1.75,1.8,14-5,4-3,1.35-0.35,61,2-3,-1,0
 2026-12-19T16:08+00:00,nyts2SKh,Limavady v Larne,NORTHERN IRELAND: NIFL Premiership,D,4,level/behind,50,0-0,away,1.23,1.25,8-3,2-0,,58,0-1,1,1
 2026-12-19T16:08+00:00,tE5AjhMG,Dundee Utd v Kilmarnock,SCOTLAND: Premiership,E,4,level/behind,48,0-0,home,1.7,1.95,17-4,3-2,1.01-0.57,68,1-0,1,1
 2026-12-19T16:08+00:00,ATTfGSK5,Montrose v East Kilbride,SCOTLAND: League One,E,4,BATTERING,53,0-4,away,1.8,1.57,13-0,12-0,,56,0-6,2,1
@@ -11700,18 +11700,18 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-19T16:10+00:00,fyzkNpjt,Walsall v Shrewsbury,ENGLAND: League Two,E,3,level/behind,HT,0-0,home,1.91,1.73,10-3,0-0,0.73-0.41,71,,,
 2026-12-19T16:10+00:00,SlYdLOKh,York City v Crawley,ENGLAND: League Two,A,7,BATTERING,54,3-0,home,1.36,1.42,11-2,5-0,1.25-0.13,73,4-1,0,0
 2026-12-19T16:10+00:00,dSWXim8k,Merthyr Town v Spennymoor,ENGLAND: National League North,D,2,level/behind,51,1-1,home,1.8,1.65,9-4,2-2,,58,2-2,0,0
-2026-12-19T16:10+00:00,zLOLra0d,Debrecen v Paks,HUNGARY: NB I.,B,6,level/behind,HT,2-2,home,1.75,1.8,15-5,4-3,1.35-0.35,60,,,
+2026-12-19T16:10+00:00,zLOLra0d,Debrecen v Paks,HUNGARY: NB I.,B,6,level/behind,HT,2-2,home,1.75,1.8,15-5,4-3,1.35-0.35,60,2-3,-1,0
 2026-12-19T16:10+00:00,nyts2SKh,Limavady v Larne,NORTHERN IRELAND: NIFL Premiership,B,6,level/behind,52,0-0,away,1.23,1.25,10-3,3-0,,59,0-1,1,1
 2026-12-19T16:10+00:00,tE5AjhMG,Dundee Utd v Kilmarnock,SCOTLAND: Premiership,E,4,level/behind,50,0-0,home,1.7,1.95,17-4,3-2,1.01-0.57,69,1-0,1,1
 2026-12-19T16:10+00:00,ATTfGSK5,Montrose v East Kilbride,SCOTLAND: League One,E,4,BATTERING,55,0-4,away,1.8,1.57,13-0,12-0,,56,0-6,2,1
-2026-12-19T16:11+00:00,OfYpKzr4,Al Hidd v Malkia,BAHRAIN: King's Cup,B,5,BATTERING,50,2-0,home,1.33,1.57,6-0,5-0,,58,,,
+2026-12-19T16:11+00:00,OfYpKzr4,Al Hidd v Malkia,BAHRAIN: King's Cup,B,5,BATTERING,50,2-0,home,1.33,1.57,6-0,5-0,,58,4-0,2,1
 2026-12-19T16:11+00:00,lOnLczfl,Beveren v KV Mechelen,BELGIUM: Jupiler Pro League,E,4,level/behind,55,1-1,home,2.0,1.7,10-4,5-3,0.74-0.37,60,1-1,0,0
 2026-12-19T16:11+00:00,6PGrXstf,Middlesbrough v Portsmouth,ENGLAND: Championship,B,6,level/behind,53,0-0,home,1.4,1.48,8-1,1-0,0.45-0.08,60,1-0,1,1
 2026-12-19T16:11+00:00,WzQXKIun,Wycombe v Doncaster,ENGLAND: League One,D,4,level/behind,53,0-0,home,1.78,1.91,6-2,2-0,0.36-0.2,64,,,
 2026-12-19T16:12+00:00,fyzkNpjt,Walsall v Shrewsbury,ENGLAND: League Two,E,3,level/behind,51,0-0,home,1.91,1.73,10-3,0-0,0.76-0.41,71,,,
 2026-12-19T16:12+00:00,SlYdLOKh,York City v Crawley,ENGLAND: League Two,A,7,BATTERING,56,3-0,home,1.36,1.42,12-2,5-0,1.35-0.13,73,4-1,0,0
 2026-12-19T16:12+00:00,dSWXim8k,Merthyr Town v Spennymoor,ENGLAND: National League North,D,2,level/behind,53,1-1,home,1.8,1.65,9-4,2-2,,58,2-2,0,0
-2026-12-19T16:12+00:00,zLOLra0d,Debrecen v Paks,HUNGARY: NB I.,B,5,level/behind,51,2-2,home,1.75,1.8,15-6,4-3,1.36-0.35,59,,,
+2026-12-19T16:12+00:00,zLOLra0d,Debrecen v Paks,HUNGARY: NB I.,B,5,level/behind,51,2-2,home,1.75,1.8,15-6,4-3,1.36-0.35,59,2-3,-1,0
 2026-12-19T16:12+00:00,nyts2SKh,Limavady v Larne,NORTHERN IRELAND: NIFL Premiership,B,6,level/behind,54,0-0,away,1.23,1.25,10-3,3-0,,60,0-1,1,1
 2026-12-19T16:12+00:00,tE5AjhMG,Dundee Utd v Kilmarnock,SCOTLAND: Premiership,E,4,level/behind,52,0-0,home,1.7,1.95,17-4,3-2,1.01-0.57,69,1-0,1,1
 2026-12-19T16:12+00:00,ATTfGSK5,Montrose v East Kilbride,SCOTLAND: League One,E,4,BATTERING,57,0-4,away,1.8,1.57,13-0,12-0,,56,0-6,2,1
@@ -11722,7 +11722,7 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-19T16:14+00:00,fyzkNpjt,Walsall v Shrewsbury,ENGLAND: League Two,E,3,level/behind,53,0-0,home,1.91,1.73,10-3,0-0,0.76-0.41,71,,,
 2026-12-19T16:14+00:00,SlYdLOKh,York City v Crawley,ENGLAND: League Two,A,7,BATTERING,58,3-0,home,1.36,1.42,12-2,5-0,1.36-0.13,72,4-1,0,0
 2026-12-19T16:14+00:00,dSWXim8k,Merthyr Town v Spennymoor,ENGLAND: National League North,D,2,level/behind,55,1-1,home,1.8,1.65,9-4,2-2,,59,2-2,0,0
-2026-12-19T16:14+00:00,zLOLra0d,Debrecen v Paks,HUNGARY: NB I.,E,4,level/behind,53,2-2,home,1.75,1.8,15-8,4-4,1.36-0.43,58,,,
+2026-12-19T16:14+00:00,zLOLra0d,Debrecen v Paks,HUNGARY: NB I.,E,4,level/behind,53,2-2,home,1.75,1.8,15-8,4-4,1.36-0.43,58,2-3,-1,0
 2026-12-19T16:14+00:00,GYCJ1b9C,Coleraine v Bangor FC,NORTHERN IRELAND: NIFL Premiership,C,6,level/behind,59,0-0,home,1.14,1.15,12-4,4-1,,21,4-0,4,1
 2026-12-19T16:14+00:00,nyts2SKh,Limavady v Larne,NORTHERN IRELAND: NIFL Premiership,C,6,level/behind,56,0-0,away,1.23,1.25,10-3,3-0,,60,0-1,1,1
 2026-12-19T16:14+00:00,tE5AjhMG,Dundee Utd v Kilmarnock,SCOTLAND: Premiership,E,4,level/behind,54,0-0,home,1.7,1.95,19-4,4-2,1.02-0.57,69,1-0,1,1
@@ -11740,65 +11740,65 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-19T16:16+00:00,v7hH4veJ,Alcorcon v Rayo Majadahonda,SPAIN: Primera RFEF - Group 2,A,7,BATTERING,45,3-0,home,1.36,1.42,11-2,4-1,1.57-0.15,63,,,
 2026-12-19T16:17+00:00,lOnLczfl,Beveren v KV Mechelen,BELGIUM: Jupiler Pro League,E,4,level/behind,62,1-1,home,2.0,1.7,11-4,5-3,0.83-0.37,60,1-1,0,0
 2026-12-19T16:17+00:00,IgmLgtsm,Blackpool v Burton,ENGLAND: League One,D,4,level/behind,60,0-0,home,1.93,1.9,6-3,1-0,0.64-0.17,63,0-1,-1,0
-2026-12-19T16:18+00:00,8bnG2yQH,Stockport County v MK Dons,ENGLAND: League One,E,3,level/behind,61,0-0,home,1.5,1.62,10-4,2-2,0.6-0.69,67,,,
+2026-12-19T16:18+00:00,8bnG2yQH,Stockport County v MK Dons,ENGLAND: League One,E,3,level/behind,61,0-0,home,1.5,1.62,10-4,2-2,0.6-0.69,67,2-0,2,1
 2026-12-19T16:18+00:00,WzQXKIun,Wycombe v Doncaster,ENGLAND: League One,D,4,level/behind,59,0-0,home,1.78,1.91,8-3,2-1,0.46-0.21,65,,,
 2026-12-19T16:18+00:00,fyzkNpjt,Walsall v Shrewsbury,ENGLAND: League Two,E,2,level/behind,57,0-0,home,1.91,1.73,11-4,0-0,0.77-0.45,68,,,
 2026-12-19T16:18+00:00,SlYdLOKh,York City v Crawley,ENGLAND: League Two,A,7,BATTERING,62,3-0,home,1.36,1.42,13-2,5-0,1.36-0.13,72,4-1,0,0
 2026-12-19T16:18+00:00,dSWXim8k,Merthyr Town v Spennymoor,ENGLAND: National League North,E,2,level/behind,59,1-1,home,1.8,1.65,10-4,2-2,,59,2-2,0,0
 2026-12-19T16:18+00:00,GYCJ1b9C,Coleraine v Bangor FC,NORTHERN IRELAND: NIFL Premiership,C,6,level/behind,63,0-0,home,1.14,1.15,14-4,5-1,,22,4-0,4,1
 2026-12-19T16:18+00:00,nyts2SKh,Limavady v Larne,NORTHERN IRELAND: NIFL Premiership,C,6,level/behind,60,0-0,away,1.23,1.25,10-3,3-0,,60,0-1,1,1
-2026-12-19T16:18+00:00,4ABTCgED,Airdrieonians v Ross County,SCOTLAND: League One,D,4,level/behind,58,0-0,away,1.55,1.45,5-1,2-0,,56,,,
+2026-12-19T16:18+00:00,4ABTCgED,Airdrieonians v Ross County,SCOTLAND: League One,D,4,level/behind,58,0-0,away,1.55,1.45,5-1,2-0,,56,0-1,1,1
 2026-12-19T16:18+00:00,ATTfGSK5,Montrose v East Kilbride,SCOTLAND: League One,E,4,BATTERING,63,0-4,away,1.8,1.57,15-0,14-0,,57,0-6,2,1
 2026-12-19T16:18+00:00,v7hH4veJ,Alcorcon v Rayo Majadahonda,SPAIN: Primera RFEF - Group 2,A,7,BATTERING,45,3-0,home,1.36,1.42,11-2,4-1,1.57-0.15,60,,,
 2026-12-19T16:19+00:00,lOnLczfl,Beveren v KV Mechelen,BELGIUM: Jupiler Pro League,C,5,level/behind,64,1-1,home,2.0,1.7,12-4,5-3,0.83-0.37,61,1-1,0,0
 2026-12-19T16:20+00:00,IgmLgtsm,Blackpool v Burton,ENGLAND: League One,D,4,level/behind,62,0-0,home,1.93,1.9,7-3,1-0,0.64-0.17,63,0-1,-1,0
-2026-12-19T16:20+00:00,8bnG2yQH,Stockport County v MK Dons,ENGLAND: League One,E,3,level/behind,63,0-0,home,1.5,1.62,10-5,2-2,0.62-0.69,67,,,
+2026-12-19T16:20+00:00,8bnG2yQH,Stockport County v MK Dons,ENGLAND: League One,E,3,level/behind,63,0-0,home,1.5,1.62,10-5,2-2,0.62-0.69,67,2-0,2,1
 2026-12-19T16:20+00:00,WzQXKIun,Wycombe v Doncaster,ENGLAND: League One,B,5,level/behind,61,0-0,home,1.78,1.91,9-3,2-1,0.5-0.21,63,,,
 2026-12-19T16:20+00:00,SlYdLOKh,York City v Crawley,ENGLAND: League Two,A,7,BATTERING,64,3-0,home,1.36,1.42,14-2,5-0,1.43-0.13,70,4-1,0,0
 2026-12-19T16:20+00:00,dSWXim8k,Merthyr Town v Spennymoor,ENGLAND: National League North,E,3,level/behind,61,1-1,home,1.8,1.65,11-4,3-2,,59,2-2,0,0
 2026-12-19T16:20+00:00,nyts2SKh,Limavady v Larne,NORTHERN IRELAND: NIFL Premiership,C,6,level/behind,62,0-0,away,1.23,1.25,10-3,3-0,,61,0-1,1,1
-2026-12-19T16:20+00:00,4ABTCgED,Airdrieonians v Ross County,SCOTLAND: League One,D,4,level/behind,60,0-0,away,1.55,1.45,6-1,2-0,,56,,,
+2026-12-19T16:20+00:00,4ABTCgED,Airdrieonians v Ross County,SCOTLAND: League One,D,4,level/behind,60,0-0,away,1.55,1.45,6-1,2-0,,56,0-1,1,1
 2026-12-19T16:20+00:00,ATTfGSK5,Montrose v East Kilbride,SCOTLAND: League One,E,4,BATTERING,65,0-5,away,1.8,1.57,16-0,14-0,,57,0-6,1,1
 2026-12-19T16:20+00:00,v7hH4veJ,Alcorcon v Rayo Majadahonda,SPAIN: Primera RFEF - Group 2,A,7,BATTERING,45,3-0,home,1.36,1.42,13-2,6-1,1.57-0.15,60,,,
 2026-12-19T16:22+00:00,lOnLczfl,Beveren v KV Mechelen,BELGIUM: Jupiler Pro League,C,5,level/behind,66,1-1,home,2.0,1.7,12-4,5-3,0.88-0.37,60,1-1,0,0
-2026-12-19T16:22+00:00,8bnG2yQH,Stockport County v MK Dons,ENGLAND: League One,E,3,level/behind,65,0-0,home,1.5,1.62,10-5,2-2,0.62-0.71,67,,,
+2026-12-19T16:22+00:00,8bnG2yQH,Stockport County v MK Dons,ENGLAND: League One,E,3,level/behind,65,0-0,home,1.5,1.62,10-5,2-2,0.62-0.71,67,2-0,2,1
 2026-12-19T16:22+00:00,WzQXKIun,Wycombe v Doncaster,ENGLAND: League One,E,3,level/behind,63,0-0,home,1.78,1.91,10-4,2-1,0.53-0.34,63,,,
 2026-12-19T16:22+00:00,pp7Xk2Rs,Radcliffe v Macclesfield,ENGLAND: National League North,E,3,level/behind,64,1-0,away,1.6,1.85,6-3,4-3,,66,2-0,-1,0
 2026-12-19T16:22+00:00,nyts2SKh,Limavady v Larne,NORTHERN IRELAND: NIFL Premiership,C,6,level/behind,64,0-0,away,1.23,1.25,10-3,3-0,,60,0-1,1,1
 2026-12-19T16:22+00:00,r3anAsDT,Partick Thistle v Ayr,SCOTLAND: Championship,B,6,level/behind,66,1-1,home,1.44,1.53,7-2,5-1,,61,2-1,1,1
-2026-12-19T16:22+00:00,4ABTCgED,Airdrieonians v Ross County,SCOTLAND: League One,D,4,level/behind,62,0-0,away,1.55,1.45,6-1,2-0,,56,,,
+2026-12-19T16:22+00:00,4ABTCgED,Airdrieonians v Ross County,SCOTLAND: League One,D,4,level/behind,62,0-0,away,1.55,1.45,6-1,2-0,,56,0-1,1,1
 2026-12-19T16:23+00:00,ATTfGSK5,Montrose v East Kilbride,SCOTLAND: League One,E,4,BATTERING,67,0-5,away,1.8,1.57,16-0,14-0,,50,0-6,1,1
 2026-12-19T16:23+00:00,v7hH4veJ,Alcorcon v Rayo Majadahonda,SPAIN: Primera RFEF - Group 2,A,7,BATTERING,HT,4-0,home,1.36,1.42,12-2,5-1,1.75-0.15,60,,,
 2026-12-19T16:24+00:00,lOnLczfl,Beveren v KV Mechelen,BELGIUM: Jupiler Pro League,C,5,level/behind,68,1-1,home,2.0,1.7,12-4,5-3,0.88-0.37,60,1-1,0,0
 2026-12-19T16:24+00:00,IgmLgtsm,Blackpool v Burton,ENGLAND: League One,D,4,level/behind,66,0-0,home,1.93,1.9,8-4,2-0,0.71-0.31,64,0-1,-1,0
-2026-12-19T16:24+00:00,8bnG2yQH,Stockport County v MK Dons,ENGLAND: League One,E,3,level/behind,67,0-0,home,1.5,1.62,10-5,2-2,0.62-0.71,67,,,
+2026-12-19T16:24+00:00,8bnG2yQH,Stockport County v MK Dons,ENGLAND: League One,E,3,level/behind,67,0-0,home,1.5,1.62,10-5,2-2,0.62-0.71,67,2-0,2,1
 2026-12-19T16:24+00:00,WzQXKIun,Wycombe v Doncaster,ENGLAND: League One,E,3,level/behind,66,0-0,home,1.78,1.91,10-4,2-1,0.61-0.34,62,,,
 2026-12-19T16:24+00:00,SlYdLOKh,York City v Crawley,ENGLAND: League Two,A,7,BATTERING,68,3-0,home,1.36,1.42,16-3,6-0,1.48-0.18,70,4-1,0,0
 2026-12-19T16:24+00:00,pp7Xk2Rs,Radcliffe v Macclesfield,ENGLAND: National League North,E,3,level/behind,66,1-0,away,1.6,1.85,6-3,4-3,,66,2-0,-1,0
 2026-12-19T16:25+00:00,nyts2SKh,Limavady v Larne,NORTHERN IRELAND: NIFL Premiership,C,6,level/behind,67,0-0,away,1.23,1.25,10-3,3-0,,59,0-1,1,1
 2026-12-19T16:25+00:00,r3anAsDT,Partick Thistle v Ayr,SCOTLAND: Championship,B,6,level/behind,68,1-1,home,1.44,1.53,7-2,5-1,,59,2-1,1,1
-2026-12-19T16:25+00:00,4ABTCgED,Airdrieonians v Ross County,SCOTLAND: League One,D,4,level/behind,64,0-0,away,1.55,1.45,7-1,2-0,,56,,,
+2026-12-19T16:25+00:00,4ABTCgED,Airdrieonians v Ross County,SCOTLAND: League One,D,4,level/behind,64,0-0,away,1.55,1.45,7-1,2-0,,56,0-1,1,1
 2026-12-19T16:25+00:00,ATTfGSK5,Montrose v East Kilbride,SCOTLAND: League One,E,4,BATTERING,70,0-5,away,1.8,1.57,17-0,15-0,,50,0-6,1,1
 2026-12-19T16:25+00:00,v7hH4veJ,Alcorcon v Rayo Majadahonda,SPAIN: Primera RFEF - Group 2,A,7,BATTERING,HT,4-0,home,1.36,1.42,12-2,5-1,1.62-0.15,60,,,
 2026-12-19T16:26+00:00,lOnLczfl,Beveren v KV Mechelen,BELGIUM: Jupiler Pro League,C,5,level/behind,70,1-1,home,2.0,1.7,12-4,5-3,0.88-0.37,60,1-1,0,0
 2026-12-19T16:26+00:00,IgmLgtsm,Blackpool v Burton,ENGLAND: League One,B,5,level/behind,68,0-0,home,1.93,1.9,9-4,3-0,0.71-0.31,64,0-1,-1,0
-2026-12-19T16:26+00:00,8bnG2yQH,Stockport County v MK Dons,ENGLAND: League One,E,3,level/behind,69,0-0,home,1.5,1.62,10-5,2-2,0.62-0.71,67,,,
+2026-12-19T16:26+00:00,8bnG2yQH,Stockport County v MK Dons,ENGLAND: League One,E,3,level/behind,69,0-0,home,1.5,1.62,10-5,2-2,0.62-0.71,67,2-0,2,1
 2026-12-19T16:26+00:00,WzQXKIun,Wycombe v Doncaster,ENGLAND: League One,E,3,level/behind,68,0-0,home,1.78,1.91,10-4,2-1,0.61-0.34,62,,,
 2026-12-19T16:26+00:00,SlYdLOKh,York City v Crawley,ENGLAND: League Two,A,7,BATTERING,70,3-0,home,1.36,1.42,16-3,6-0,1.56-0.18,70,4-1,0,0
 2026-12-19T16:26+00:00,pp7Xk2Rs,Radcliffe v Macclesfield,ENGLAND: National League North,E,3,level/behind,68,1-0,away,1.6,1.85,6-3,4-3,,65,2-0,-1,0
 2026-12-19T16:26+00:00,nyts2SKh,Limavady v Larne,NORTHERN IRELAND: NIFL Premiership,C,6,level/behind,68,0-0,away,1.23,1.25,10-3,3-0,,59,0-1,1,1
 2026-12-19T16:27+00:00,r3anAsDT,Partick Thistle v Ayr,SCOTLAND: Championship,B,6,level/behind,70,1-1,home,1.44,1.53,7-2,5-1,,59,2-1,1,1
-2026-12-19T16:27+00:00,4ABTCgED,Airdrieonians v Ross County,SCOTLAND: League One,D,4,level/behind,66,0-0,away,1.55,1.45,7-1,2-0,,56,,,
+2026-12-19T16:27+00:00,4ABTCgED,Airdrieonians v Ross County,SCOTLAND: League One,D,4,level/behind,66,0-0,away,1.55,1.45,7-1,2-0,,56,0-1,1,1
 2026-12-19T16:27+00:00,v7hH4veJ,Alcorcon v Rayo Majadahonda,SPAIN: Primera RFEF - Group 2,A,7,BATTERING,HT,4-0,home,1.36,1.42,12-2,5-1,1.62-0.15,60,,,
 2026-12-19T16:28+00:00,IgmLgtsm,Blackpool v Burton,ENGLAND: League One,B,6,level/behind,70,0-0,home,1.93,1.9,9-4,3-0,1.5-0.31,63,0-1,-1,0
 2026-12-19T16:28+00:00,WzQXKIun,Wycombe v Doncaster,ENGLAND: League One,E,2,level/behind,69,0-1,home,1.78,1.91,10-5,2-2,0.61-0.72,62,,,
 2026-12-19T16:28+00:00,pp7Xk2Rs,Radcliffe v Macclesfield,ENGLAND: National League North,E,3,level/behind,70,1-0,away,1.6,1.85,6-3,4-3,,65,2-0,-1,0
 2026-12-19T16:28+00:00,nyts2SKh,Limavady v Larne,NORTHERN IRELAND: NIFL Premiership,C,6,level/behind,70,0-0,away,1.23,1.25,10-3,3-0,,57,0-1,1,1
-2026-12-19T16:28+00:00,4ABTCgED,Airdrieonians v Ross County,SCOTLAND: League One,B,5,level/behind,68,0-0,away,1.55,1.45,8-1,3-0,,57,,,
+2026-12-19T16:28+00:00,4ABTCgED,Airdrieonians v Ross County,SCOTLAND: League One,B,5,level/behind,68,0-0,away,1.55,1.45,8-1,3-0,,57,0-1,1,1
 2026-12-19T16:28+00:00,v7hH4veJ,Alcorcon v Rayo Majadahonda,SPAIN: Primera RFEF - Group 2,A,7,BATTERING,HT,4-0,home,1.36,1.42,12-2,5-1,1.62-0.15,60,,,
 2026-12-19T16:30+00:00,69SGDFyR,Primeiro de Agosto (Ang) v Kara (Tog),AFRICA: CAF Confederation Cup,B,5,level/behind,30,0-0,home,1.4,1.4,5-0,0-0,0.2-0,65,,,
 2026-12-19T16:30+00:00,dEB1mzvo,Leeds v Fulham,ENGLAND: Premier League,A,7,level/behind,67,0-0,home,1.75,1.85,9-3,2-0,0.93-0.2,53,,,
-2026-12-19T16:30+00:00,4ABTCgED,Airdrieonians v Ross County,SCOTLAND: League One,B,5,level/behind,70,0-0,away,1.55,1.45,8-1,3-0,,57,,,
+2026-12-19T16:30+00:00,4ABTCgED,Airdrieonians v Ross County,SCOTLAND: League One,B,5,level/behind,70,0-0,away,1.55,1.45,8-1,3-0,,57,0-1,1,1
 2026-12-19T16:30+00:00,v7hH4veJ,Alcorcon v Rayo Majadahonda,SPAIN: Primera RFEF - Group 2,A,7,BATTERING,HT,4-0,home,1.36,1.42,12-2,5-1,1.62-0.15,61,,,
 2026-12-19T16:32+00:00,69SGDFyR,Primeiro de Agosto (Ang) v Kara (Tog),AFRICA: CAF Confederation Cup,B,5,level/behind,32,0-0,home,1.4,1.4,6-0,0-0,0.2-0,66,,,
 2026-12-19T16:32+00:00,dEB1mzvo,Leeds v Fulham,ENGLAND: Premier League,A,7,level/behind,69,0-0,home,1.75,1.85,9-3,2-0,1.04-0.2,53,,,
@@ -11828,3 +11828,5 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-19T16:54+00:00,AVWYFeyh,Floriana v Sirens,MALTA: FA Trophy,B,5,BATTERING,66,2-0,home,1.36,1.15,13-0,9-0,,75,,,
 2026-12-19T16:56+00:00,69SGDFyR,Primeiro de Agosto (Ang) v Kara (Tog),AFRICA: CAF Confederation Cup,B,6,level/behind,HT,0-0,home,1.4,1.4,11-1,1-0,0.44-0.03,67,,,
 2026-12-19T16:56+00:00,AVWYFeyh,Floriana v Sirens,MALTA: FA Trophy,B,5,BATTERING,68,3-0,home,1.36,1.15,13-0,9-0,,75,,,
+2026-12-19T16:58+00:00,69SGDFyR,Primeiro de Agosto (Ang) v Kara (Tog),AFRICA: CAF Confederation Cup,B,6,level/behind,HT,0-0,home,1.4,1.4,11-1,1-0,0.44-0.03,67,,,
+2026-12-19T16:58+00:00,AVWYFeyh,Floriana v Sirens,MALTA: FA Trophy,B,5,BATTERING,70,3-0,home,1.36,1.15,13-0,9-0,,74,,,
