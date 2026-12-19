@@ -1,6 +1,6 @@
 ## Summary
 Tier | Picks win rate (all; priceable = to-win ≥1.35) | Price reached ≥1.70 → P/L | Your on-rule bets
-A | 100/145 (69%); priceable 34/59 (58%) | 7 reached, 4–3, +0.2u | 18–9, £+2,144
+A | 100/146 (68%); priceable 34/59 (58%) | 7 reached, 4–3, +0.2u | 18–9, £+2,144
 B | 208/348 (60%); priceable 95/194 (49%) | 47 reached, 20–27, -9.7u | 18–15, £+1,553
 C | 93/193 (48%); priceable 64/145 (44%) | 39 reached, 17–22, -7.2u | 7–6, £+376
 D | 96/171 (56%); priceable 79/151 (52%) | 86 reached, 37–49, -10.6u | 1–0, £+400
@@ -27,7 +27,7 @@ Off-rule bets: 16–28, £-6,069
 
 # Scanner lessons (auto-generated)
 
-Settled level/behind picks: **938** · battering picks: **95**.
+Settled level/behind picks: **938** · battering picks: **96**.
 Break-even uses each pick's live price (1 / odds). Patterns need at least 8 picks before they count; treat them as hypotheses to approve, not rules.
 
 ## Overall
@@ -102,14 +102,14 @@ Below 1.70 (skipped by the floor): 374/590 = 63% vs break-even 73% · ROI -14%
 
 ## Battering at HT
 
-Next goal / 2H over 0.5: 80/95 · rest-of-match −0.5: 65/95
+Next goal / 2H over 0.5: 80/96 · rest-of-match −0.5: 65/96
 
 ## Why picks won or lost
 
 | Result | Reason | Count |
 |---|---|---|
 | WIN | dominance_converted | 302 |
-| LOSS | dominance_faded | 153 |
+| LOSS | dominance_faded | 154 |
 | WIN | won_against_run | 150 |
 | LOSS | blunt | 121 |
 | WIN | late_winner | 116 |
@@ -120,5 +120,5 @@ Next goal / 2H over 0.5: 80/95 · rest-of-match −0.5: 65/95
 | LOSS | sucker_punch | 20 |
 | WIN | manual | 1 |
 
-Most common loss reason: **dominance_faded** (153). pressure fades after the pick — consider requiring 2H surge confirmation or a later entry.
+Most common loss reason: **dominance_faded** (154). pressure fades after the pick — consider requiring 2H surge confirmation or a later entry.
 
