@@ -11440,10 +11440,10 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-19T15:16+00:00,8KBzqkIr,Elversberg v Hamburger SV,GERMANY: Bundesliga,A,7,level/behind,45,0-0,home,2.0,1.65,10-2,4-0,1.36-0.03,61,1-1,0,0
 2026-12-19T15:16+00:00,Gloxxnz8,Sassuolo v Parma,ITALY: Serie A,E,4,level/behind,60,0-1,home,1.75,1.73,18-7,4-2,1.84-0.74,57,4-1,4,1
 2026-12-19T15:16+00:00,E3ZUBnAU,Petrolul v FC Voluntari,ROMANIA: Superliga,E,3,level/behind,57,1-1,home,1.7,1.62,14-6,4-2,1.71-1.05,60,4-1,3,1
-2026-12-19T15:18+00:00,2JjXGALN,Saint-Pryve v Orleans,FRANCE: Coupe de France,D,3,level/behind,45,0-0,away,1.53,1.57,8-4,1-1,0.48-0.79,70,,,
+2026-12-19T15:18+00:00,2JjXGALN,Saint-Pryve v Orleans,FRANCE: Coupe de France,D,3,level/behind,45,0-0,away,1.53,1.57,8-4,1-1,0.48-0.79,70,2-1,-1,0
 2026-12-19T15:18+00:00,8KBzqkIr,Elversberg v Hamburger SV,GERMANY: Bundesliga,A,7,level/behind,HT,0-0,home,2.0,1.65,10-2,4-0,1.23-0.03,61,1-1,0,0
 2026-12-19T15:18+00:00,Gloxxnz8,Sassuolo v Parma,ITALY: Serie A,E,4,level/behind,62,0-1,home,1.75,1.73,18-7,4-2,1.84-0.74,57,4-1,4,1
-2026-12-19T15:21+00:00,2JjXGALN,Saint-Pryve v Orleans,FRANCE: Coupe de France,D,3,level/behind,45,0-0,away,1.53,1.57,8-4,1-1,1.27-0.79,70,,,
+2026-12-19T15:21+00:00,2JjXGALN,Saint-Pryve v Orleans,FRANCE: Coupe de France,D,3,level/behind,45,0-0,away,1.53,1.57,8-4,1-1,1.27-0.79,70,2-1,-1,0
 2026-12-19T15:21+00:00,8KBzqkIr,Elversberg v Hamburger SV,GERMANY: Bundesliga,A,7,level/behind,HT,0-0,home,2.0,1.65,10-2,4-0,1.23-0.03,61,1-1,0,0
 2026-12-19T15:21+00:00,Gloxxnz8,Sassuolo v Parma,ITALY: Serie A,E,4,level/behind,64,0-1,home,1.75,1.73,18-7,4-2,1.84-0.74,58,4-1,4,1
 2026-12-19T15:22+00:00,dY1e9H04,Manchester City v Hull,ENGLAND: Premier League,B,6,level/behind,21,0-0,home,1.2,1.2,6-1,2-1,0.21-0.02,89,,,
@@ -11812,3 +11812,5 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-19T16:40+00:00,AVWYFeyh,Floriana v Sirens,MALTA: FA Trophy,B,5,BATTERING,52,1-0,home,1.36,1.15,10-0,6-0,,74,,,
 2026-12-19T16:42+00:00,69SGDFyR,Primeiro de Agosto (Ang) v Kara (Tog),AFRICA: CAF Confederation Cup,B,5,level/behind,42,0-0,home,1.4,1.4,9-0,0-0,0.24-0,66,,,
 2026-12-19T16:42+00:00,AVWYFeyh,Floriana v Sirens,MALTA: FA Trophy,B,5,BATTERING,54,1-0,home,1.36,1.15,11-0,7-0,,74,,,
+2026-12-19T16:44+00:00,69SGDFyR,Primeiro de Agosto (Ang) v Kara (Tog),AFRICA: CAF Confederation Cup,B,5,level/behind,44,0-0,home,1.4,1.4,9-0,0-0,0.37-0,66,,,
+2026-12-19T16:44+00:00,AVWYFeyh,Floriana v Sirens,MALTA: FA Trophy,B,5,BATTERING,56,1-0,home,1.36,1.15,11-0,7-0,,75,,,
