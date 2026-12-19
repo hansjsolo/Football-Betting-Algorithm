@@ -528,6 +528,14 @@
    "sc": "0-0",
    "m": "Porthmadog v Gresford",
    "void": 1
+  },
+  "6PGrXstf@0-0:A": {
+   "ok": false,
+   "tier": "A",
+   "ts": 1797695619.6589427,
+   "main": 1,
+   "sc": "0-0",
+   "m": "Middlesbrough v Portsmouth"
   }
  },
  "digest_day": "2026-12-19"
