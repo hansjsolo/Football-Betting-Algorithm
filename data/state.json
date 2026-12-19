@@ -1,21 +1,5 @@
 {
  "alerts": {
-  "2VvnyhfDhu25′": {
-   "hu": 1,
-   "tier": "A",
-   "ts": 1797452467.88493,
-   "sc": "0-0",
-   "m": "AS Roma W v Real Madrid W",
-   "void": 1
-  },
-  "KvgMlQt3hu25′": {
-   "hu": 1,
-   "tier": "A",
-   "ts": 1797452470.7225263,
-   "sc": "0-0",
-   "m": "Servette Geneve FC W v Paris FC W",
-   "void": 1
-  },
   "KvgMlQt3@0-0": {
    "ok": false,
    "tier": "A",
