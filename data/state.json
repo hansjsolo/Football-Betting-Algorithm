@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "SCYGt7he@1-1": {
-   "ok": true,
-   "tier": "C",
-   "ts": 1797437078.9678278,
-   "main": 1,
-   "sc": "1-1",
-   "m": "Al Shabab v Neom SC",
-   "void": 1
-  },
   "ryJ8UHOM@1-0": {
    "ok": null,
    "tier": "B",
