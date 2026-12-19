@@ -596,14 +596,16 @@
    "tier": "A",
    "ts": 1797702013.967461,
    "sc": "0-0",
-   "m": "Lannion v Le Mans"
+   "m": "Lannion v Le Mans",
+   "void": 1
   },
   "faheP3ThhuHT": {
    "hu": 1,
    "tier": "A",
    "ts": 1797702016.2559152,
    "sc": "0-0",
-   "m": "Strasbourg W v PSG W"
+   "m": "Strasbourg W v PSG W",
+   "void": 1
   }
  },
  "digest_day": "2026-12-19"
