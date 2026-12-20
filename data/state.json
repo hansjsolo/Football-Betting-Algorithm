@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "dbLRLpf2@5-0": {
-   "ok": null,
-   "tier": "A",
-   "ts": 1797540620.1306694,
-   "main": 1,
-   "sc": "5-0",
-   "m": "Monaco v Lincoln Red Imps",
-   "void": 1
-  },
   "8zxn4LSa@3-0": {
    "ok": null,
    "tier": "A",
@@ -862,7 +853,8 @@
    "ts": 1797799745.3143482,
    "main": 1,
    "sc": "2-0",
-   "m": "Lens v Reipertswiller"
+   "m": "Lens v Reipertswiller",
+   "void": 1
   }
  },
  "digest_day": "2026-12-20"
