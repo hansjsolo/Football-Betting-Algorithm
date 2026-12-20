@@ -573,7 +573,16 @@
    "ts": 1797768854.451172,
    "main": 1,
    "sc": "0-1",
-   "m": "Svay Rieng v Kirivong Sok Sen Chey"
+   "m": "Svay Rieng v Kirivong Sok Sen Chey",
+   "void": 1
+  },
+  "6ZLIZqFG@0-0:C": {
+   "ok": false,
+   "tier": "C",
+   "ts": 1797768979.9067829,
+   "main": 1,
+   "sc": "0-0",
+   "m": "Navalcarnero v Albacete B"
   }
  },
  "digest_day": "2026-12-20"
