@@ -13380,7 +13380,7 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-20T19:29+00:00,WQv0rmN8,Logrono W v Barcelona W,SPAIN: Copa de la Reina Women,F,5,BATTERING,29,0-3,away,1.02,1.04,7-1,5-0,,76,0-5,2,1
 2026-12-20T19:31+00:00,CYyX7vgD,PSV v Zwolle,NETHERLANDS: Eredivisie,B,6,level/behind,29,0-0,home,1.1,1.09,8-0,0-0,0.71-0,76,1-0,1,1
 2026-12-20T19:31+00:00,WQv0rmN8,Logrono W v Barcelona W,SPAIN: Copa de la Reina Women,F,5,BATTERING,31,0-3,away,1.02,1.04,7-1,5-0,,78,0-5,2,1
-2026-12-20T19:33+00:00,QF2SPIQj,USM Alger (Alg) v CS Sfaxien (Tun),AFRICA: CAF Confederation Cup,E,2,level/behind,33,0-0,home,1.7,1.6,5-2,0-0,0.18-0.3,60,,,
+2026-12-20T19:33+00:00,QF2SPIQj,USM Alger (Alg) v CS Sfaxien (Tun),AFRICA: CAF Confederation Cup,E,2,level/behind,33,0-0,home,1.7,1.6,5-2,0-0,0.18-0.3,60,2-2,0,0
 2026-12-20T19:33+00:00,CYyX7vgD,PSV v Zwolle,NETHERLANDS: Eredivisie,B,6,level/behind,31,0-0,home,1.1,1.09,8-0,0-0,0.71-0,77,1-0,1,1
 2026-12-20T19:33+00:00,WQv0rmN8,Logrono W v Barcelona W,SPAIN: Copa de la Reina Women,F,5,BATTERING,33,0-3,away,1.02,1.04,7-1,5-0,,80,0-5,2,1
 2026-12-20T19:35+00:00,CYyX7vgD,PSV v Zwolle,NETHERLANDS: Eredivisie,B,6,level/behind,33,0-0,home,1.1,1.09,9-0,0-0,0.71-0,77,1-0,1,1
@@ -13498,3 +13498,6 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-20T20:57+00:00,OC3zZ3b6,Lens v Reipertswiller,FRANCE: Coupe de France,A,7,BATTERING,HT,2-0,home,1.03,1.03,18-1,6-0,2.65-0.01,69,,,
 2026-12-20T20:57+00:00,vwNaqHa3,Humble Lions v Tivoli,JAMAICA: Premier League,E,4,level/behind,HT,0-0,away,1.29,1.09,6-0,0-0,,60,,,
 2026-12-20T20:57+00:00,M3JJHoj5,Villarreal B v Sant Andreu,SPAIN: Primera RFEF - Group 2,E,3,level/behind,62,1-1,home,1.87,1.9,8-3,3-2,0.3-0.8,61,,,
+2026-12-20T20:59+00:00,OC3zZ3b6,Lens v Reipertswiller,FRANCE: Coupe de France,A,7,BATTERING,HT,2-0,home,1.03,1.03,18-1,6-0,2.65-0.01,69,,,
+2026-12-20T20:59+00:00,vwNaqHa3,Humble Lions v Tivoli,JAMAICA: Premier League,E,4,level/behind,HT,0-0,away,1.29,1.09,6-0,0-0,,60,,,
+2026-12-20T20:59+00:00,M3JJHoj5,Villarreal B v Sant Andreu,SPAIN: Primera RFEF - Group 2,E,4,level/behind,64,1-1,home,1.87,1.9,10-3,3-2,0.3-1.59,62,,,
