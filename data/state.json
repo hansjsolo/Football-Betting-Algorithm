@@ -1,21 +1,5 @@
 {
  "alerts": {
-  "jwxWcaOGhuHT": {
-   "hu": 1,
-   "tier": "A",
-   "ts": 1797540015.5947602,
-   "sc": "1-1",
-   "m": "Gent v Brann",
-   "void": 1
-  },
-  "dbLRLpf2huHT": {
-   "hu": 1,
-   "tier": "A",
-   "ts": 1797540017.5739708,
-   "sc": "3-0",
-   "m": "Monaco v Lincoln Red Imps",
-   "void": 1
-  },
   "8zxn4LSahuHT": {
    "hu": 1,
    "tier": "A",
@@ -871,6 +855,13 @@
    "sc": "0-4",
    "m": "Logrono W v Barcelona W",
    "void": 1
+  },
+  "OC3zZ3b6huHT": {
+   "hu": 1,
+   "tier": "A",
+   "ts": 1797799265.1958933,
+   "sc": "2-0",
+   "m": "Lens v Reipertswiller"
   }
  },
  "digest_day": "2026-12-20"
