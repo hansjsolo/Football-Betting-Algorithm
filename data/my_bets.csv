@@ -154,3 +154,6 @@ date,match,tier,bet,odds,stake,pl,on_rule
 2026-12-20,Muaither v Qatar SC,,b365 rest -1 at HT 5-0 (scanner: no clear favourite pre 2.90; not a pick),2.00,100,100,0
 2026-12-20,Aljustrelense v Real SC Queluz,E,b365 rest 0 at 0-0 ~63' (tier E control),2.075,100,-100,0
 2026-12-20,Recreativo Huelva v Don Benito,C,b365 rest -0.5 at 1-1 ~61' (tier C pick),2.15,100,115,1
+2026-12-20,Olympiakos v Panaitolikos,,Betfair AH -2.0 (no scanner pick),1.70,100,70,0
+2026-12-20,Al Riffa v Manama Club,F,Betfair AH -4.0 at 3-0 ~31' (tier F paper test),1.70,100,-100,0
+2026-12-20,Alaves v Elche,A,Betfair match odds at 0-0 ~28' (= rest -0.5; tier A),1.80,100,80,1
