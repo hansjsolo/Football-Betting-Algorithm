@@ -1,6 +1,6 @@
 (()=>{
 // Scanner panel v3.9 — a view of the cloud scanner (single source of truth, 2 Dec).
-const RAW='https://raw.githubusercontent.com/hansjsolo/Football-Betting-Algorithm/main/data/';
+const RAW='https://api.github.com/repos/hansjsolo/Football-Betting-Algorithm/contents/data/';
 const ID='v39panel';
 if(window.__v3scan&&window.__v3scan.timer)clearInterval(window.__v3scan.timer);
 document.querySelectorAll('[id^=v3]').forEach(n=>n.remove());
@@ -9,7 +9,7 @@ function csv(t){const rows=[];let r=[],f='',q=false;for(let i=0;i<t.length;i++){
  if(q){if(c==='"'){if(t[i+1]==='"'){f+='"';i++}else q=false}else f+=c}
  else if(c==='"')q=true;else if(c===','){r.push(f);f=''}else if(c==='\n'){r.push(f);rows.push(r);r=[];f=''}else if(c!=='\r')f+=c}
  if(f||r.length){r.push(f);rows.push(r)}const h=rows.shift()||[];return rows.filter(x=>x.length>1).map(x=>Object.fromEntries(h.map((k,i)=>[k,x[i]??''])))}
-const get=async f=>{const r=await fetch(RAW+f+'?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw new Error(f+' '+r.status);return r.text()};
+const get=async f=>{const r=await fetch(RAW+f+'?t='+Date.now(),{cache:'no-store',headers:{Accept:'application/vnd.github.raw'}});if(!r.ok)throw new Error(f+' '+r.status);return r.text()};
 const outc=r=>{let x=r.result||'';if(x.includes('rest'))x=x.split('·').pop();return x.includes('WIN')?'W':x.includes('LOSS')?'L':x?'V':''};
 const COL={A:'#22c55e',B:'#eab308',C:'#f97316',D:'#3b82f6',E:'#9ca3af',F:'#a78bfa',G:'#ec4899'};
 const DESC={A:'Back: strong dominance, fav level/behind (−0.5 ≥1.70 / −1 ≥1.85) + HT batterings',B:'Tracked: medium dominance; bet only HT batterings with pre ≤1.25',C:'B+: 55–65′, fav ≥10 shots & SoT lead ≥2 (−0.5 ≥1.70)',D:'Lay test (retired): level, fav <10 shots',E:'Control: weak dominance / no clear favourite. Not a bet: the baseline the other tiers must beat',F:'Paper: battering already at 25–35′',G:'Paper: fav ahead, xG lead ≥1.0, opp xG ≤0.40 (no shots/SoT/pre-match tests)'};
