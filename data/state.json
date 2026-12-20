@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "WzIOBRY1@2-2": {
-   "ok": false,
-   "tier": "C",
-   "ts": 1797534132.818144,
-   "main": 1,
-   "sc": "2-2",
-   "m": "Excelsior 31 v Nijmegen",
-   "void": 1
-  },
   "jwxWcaOGhuHT": {
    "hu": 1,
    "tier": "A",
