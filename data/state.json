@@ -653,6 +653,14 @@
    "sc": "1-1",
    "m": "Manchester City W v Everton W",
    "void": 1
+  },
+  "ET6Z6QiK@1-1": {
+   "ok": true,
+   "tier": "A",
+   "ts": 1797773178.3357377,
+   "main": 1,
+   "sc": "1-1",
+   "m": "Heidenheim v Braunschweig"
   }
  },
  "digest_day": "2026-12-20"
