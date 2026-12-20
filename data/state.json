@@ -852,7 +852,15 @@
    "tier": "A",
    "ts": 1797790268.9623952,
    "sc": "0-0",
-   "m": "Alaves v Elche"
+   "m": "Alaves v Elche",
+   "void": 1
+  },
+  "8MMlzpyJhuHT": {
+   "hu": 1,
+   "tier": "A",
+   "ts": 1797790386.2805388,
+   "sc": "0-1",
+   "m": "Mainz W v Bayer Leverkusen W"
   }
  },
  "digest_day": "2026-12-20"
