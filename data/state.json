@@ -801,6 +801,14 @@
    "sc": "1-0",
    "m": "Panathinaikos v Iraklis 1908",
    "void": 1
+  },
+  "nejgEpfo@3-0:B": {
+   "ok": null,
+   "tier": "B",
+   "ts": 1797785466.8110654,
+   "main": 1,
+   "sc": "3-0",
+   "m": "Al Riffa v Manama Club"
   }
  },
  "digest_day": "2026-12-20"
