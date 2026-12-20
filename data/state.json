@@ -862,6 +862,14 @@
    "sc": "0-1",
    "m": "Mainz W v Bayer Leverkusen W",
    "void": 1
+  },
+  "WQv0rmN8@0-4": {
+   "ok": null,
+   "tier": "B",
+   "ts": 1797796388.227572,
+   "main": 1,
+   "sc": "0-4",
+   "m": "Logrono W v Barcelona W"
   }
  },
  "digest_day": "2026-12-20"
