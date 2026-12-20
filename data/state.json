@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "42ZqS7w2@0-0": {
-   "ok": false,
-   "tier": "A",
-   "ts": 1797524878.1937792,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Al Hilal v Abha",
-   "void": 1
-  },
   "42ZqS7w2huHT": {
    "hu": 1,
    "tier": "A",
@@ -791,6 +782,14 @@
    "sc": "1-1",
    "m": "Heart of Lions v Debibi",
    "void": 1
+  },
+  "8Mrzyih2@0-0:A": {
+   "ok": false,
+   "tier": "A",
+   "ts": 1797784061.9803321,
+   "main": 1,
+   "sc": "0-0",
+   "m": "Besiktas v Rizespor"
   }
  },
  "digest_day": "2026-12-20"
