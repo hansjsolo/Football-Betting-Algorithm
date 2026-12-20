@@ -791,6 +791,14 @@
    "sc": "0-0",
    "m": "Besiktas v Rizespor",
    "void": 1
+  },
+  "dSChbq1D@3-0": {
+   "ok": null,
+   "tier": "B",
+   "ts": 1797784395.0295367,
+   "main": 1,
+   "sc": "3-0",
+   "m": "Ajax W v Utrecht W"
   }
  },
  "digest_day": "2026-12-20"
