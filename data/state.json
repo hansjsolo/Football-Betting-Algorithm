@@ -726,7 +726,8 @@
    "ts": 1797778334.8876286,
    "main": 1,
    "sc": "1-0",
-   "m": "Brighton v Ipswich"
+   "m": "Brighton v Ipswich",
+   "void": 1
   },
   "WMO8tRNr@0-1": {
    "ok": null,
@@ -734,7 +735,8 @@
    "ts": 1797778362.7100692,
    "main": 1,
    "sc": "0-1",
-   "m": "Spartans W v Celtic W"
+   "m": "Spartans W v Celtic W",
+   "void": 1
   }
  },
  "digest_day": "2026-12-20"
