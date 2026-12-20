@@ -12180,21 +12180,25 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-20T03:29+00:00,QREcnMDN,Wellington Phoenix W v Brisbane Roar W,AUSTRALIA: A-League Women,A,7,BATTERING,66,2-0,home,1.3,1.33,22-4,9-1,2.27-0.22,47,4-0,2,1
 2026-12-20T09:21+00:00,x22Ds7Et,AmaZulu v Kruger United,SOUTH AFRICA: Betway Premiership,E,4,level/behind,20,0-0,home,1.75,1.8,5-0,0-0,0.27-0,59,1-0,1,1
 2026-12-20T09:23+00:00,x22Ds7Et,AmaZulu v Kruger United,SOUTH AFRICA: Betway Premiership,E,4,level/behind,22,0-0,home,1.75,1.8,5-0,0-0,0.3-0,58,1-0,1,1
-2026-12-20T10:06+00:00,lS4lUkS8,Yadanarbon v Yangon Utd,MYANMAR: M League,E,4,level/behind,36,0-0,away,1.3,1.18,5-0,0-0,,63,,,
-2026-12-20T10:08+00:00,lS4lUkS8,Yadanarbon v Yangon Utd,MYANMAR: M League,B,5,level/behind,38,0-0,away,1.3,1.18,6-0,1-0,,64,,,
-2026-12-20T10:10+00:00,lS4lUkS8,Yadanarbon v Yangon Utd,MYANMAR: M League,B,5,level/behind,40,0-0,away,1.3,1.18,6-0,1-0,,62,,,
-2026-12-20T10:38+00:00,lS4lUkS8,Yadanarbon v Yangon Utd,MYANMAR: M League,E,4,level/behind,50,1-1,away,1.3,1.18,8-1,1-1,,65,,,
-2026-12-20T10:40+00:00,lS4lUkS8,Yadanarbon v Yangon Utd,MYANMAR: M League,E,4,level/behind,52,1-1,away,1.3,1.18,8-1,1-1,,63,,,
-2026-12-20T10:42+00:00,lS4lUkS8,Yadanarbon v Yangon Utd,MYANMAR: M League,B,5,level/behind,54,1-1,away,1.3,1.18,9-1,2-1,,62,,,
-2026-12-20T10:44+00:00,lS4lUkS8,Yadanarbon v Yangon Utd,MYANMAR: M League,B,5,level/behind,56,1-1,away,1.3,1.18,9-1,2-1,,62,,,
-2026-12-20T10:46+00:00,lS4lUkS8,Yadanarbon v Yangon Utd,MYANMAR: M League,B,5,level/behind,58,1-1,away,1.3,1.18,9-1,2-1,,62,,,
-2026-12-20T10:48+00:00,lS4lUkS8,Yadanarbon v Yangon Utd,MYANMAR: M League,B,5,level/behind,60,1-1,away,1.3,1.18,9-2,2-1,,62,,,
-2026-12-20T10:50+00:00,lS4lUkS8,Yadanarbon v Yangon Utd,MYANMAR: M League,B,5,level/behind,62,1-1,away,1.3,1.18,9-3,2-1,,62,,,
-2026-12-20T10:52+00:00,lS4lUkS8,Yadanarbon v Yangon Utd,MYANMAR: M League,B,5,level/behind,64,1-1,away,1.3,1.18,9-3,2-1,,62,,,
-2026-12-20T10:54+00:00,lS4lUkS8,Yadanarbon v Yangon Utd,MYANMAR: M League,B,5,level/behind,66,1-1,away,1.3,1.18,9-3,2-1,,61,,,
-2026-12-20T10:56+00:00,lS4lUkS8,Yadanarbon v Yangon Utd,MYANMAR: M League,B,5,level/behind,68,1-1,away,1.3,1.18,9-3,2-1,,61,,,
-2026-12-20T10:58+00:00,lS4lUkS8,Yadanarbon v Yangon Utd,MYANMAR: M League,B,5,level/behind,70,1-1,away,1.3,1.18,9-3,2-1,,61,,,
+2026-12-20T10:06+00:00,lS4lUkS8,Yadanarbon v Yangon Utd,MYANMAR: M League,E,4,level/behind,36,0-0,away,1.3,1.18,5-0,0-0,,63,1-2,1,1
+2026-12-20T10:08+00:00,lS4lUkS8,Yadanarbon v Yangon Utd,MYANMAR: M League,B,5,level/behind,38,0-0,away,1.3,1.18,6-0,1-0,,64,1-2,1,1
+2026-12-20T10:10+00:00,lS4lUkS8,Yadanarbon v Yangon Utd,MYANMAR: M League,B,5,level/behind,40,0-0,away,1.3,1.18,6-0,1-0,,62,1-2,1,1
+2026-12-20T10:38+00:00,lS4lUkS8,Yadanarbon v Yangon Utd,MYANMAR: M League,E,4,level/behind,50,1-1,away,1.3,1.18,8-1,1-1,,65,1-2,1,1
+2026-12-20T10:40+00:00,lS4lUkS8,Yadanarbon v Yangon Utd,MYANMAR: M League,E,4,level/behind,52,1-1,away,1.3,1.18,8-1,1-1,,63,1-2,1,1
+2026-12-20T10:42+00:00,lS4lUkS8,Yadanarbon v Yangon Utd,MYANMAR: M League,B,5,level/behind,54,1-1,away,1.3,1.18,9-1,2-1,,62,1-2,1,1
+2026-12-20T10:44+00:00,lS4lUkS8,Yadanarbon v Yangon Utd,MYANMAR: M League,B,5,level/behind,56,1-1,away,1.3,1.18,9-1,2-1,,62,1-2,1,1
+2026-12-20T10:46+00:00,lS4lUkS8,Yadanarbon v Yangon Utd,MYANMAR: M League,B,5,level/behind,58,1-1,away,1.3,1.18,9-1,2-1,,62,1-2,1,1
+2026-12-20T10:48+00:00,lS4lUkS8,Yadanarbon v Yangon Utd,MYANMAR: M League,B,5,level/behind,60,1-1,away,1.3,1.18,9-2,2-1,,62,1-2,1,1
+2026-12-20T10:50+00:00,lS4lUkS8,Yadanarbon v Yangon Utd,MYANMAR: M League,B,5,level/behind,62,1-1,away,1.3,1.18,9-3,2-1,,62,1-2,1,1
+2026-12-20T10:52+00:00,lS4lUkS8,Yadanarbon v Yangon Utd,MYANMAR: M League,B,5,level/behind,64,1-1,away,1.3,1.18,9-3,2-1,,62,1-2,1,1
+2026-12-20T10:54+00:00,lS4lUkS8,Yadanarbon v Yangon Utd,MYANMAR: M League,B,5,level/behind,66,1-1,away,1.3,1.18,9-3,2-1,,61,1-2,1,1
+2026-12-20T10:56+00:00,lS4lUkS8,Yadanarbon v Yangon Utd,MYANMAR: M League,B,5,level/behind,68,1-1,away,1.3,1.18,9-3,2-1,,61,1-2,1,1
+2026-12-20T10:58+00:00,lS4lUkS8,Yadanarbon v Yangon Utd,MYANMAR: M League,B,5,level/behind,70,1-1,away,1.3,1.18,9-3,2-1,,61,1-2,1,1
 2026-12-20T11:26+00:00,KCf2KJiA,Svay Rieng v Kirivong Sok Sen Chey,CAMBODIA: CPL,B,5,level/behind,26,0-1,home,1.07,1.09,5-1,3-1,,74,,,
 2026-12-20T11:28+00:00,KCf2KJiA,Svay Rieng v Kirivong Sok Sen Chey,CAMBODIA: CPL,B,5,level/behind,28,0-1,home,1.07,1.09,5-1,3-1,,73,,,
 2026-12-20T11:28+00:00,vXiEKqV1,Valencia W v Real Sociedad W,SPAIN: Copa de la Reina Women,E,4,level/behind,28,0-0,away,1.62,1.6,5-1,2-0,,59,,,
 2026-12-20T11:28+00:00,rV79Puqg,Buriram v Lamphun Warrior,THAILAND: Thai League 1,B,6,level/behind,29,0-0,home,1.22,1.22,8-4,3-1,0.76-0.11,66,,,
+2026-12-20T11:30+00:00,KCf2KJiA,Svay Rieng v Kirivong Sok Sen Chey,CAMBODIA: CPL,B,5,level/behind,30,0-1,home,1.07,1.09,6-1,3-1,,74,,,
+2026-12-20T11:30+00:00,6ZLIZqFG,Navalcarnero v Albacete B,SPAIN: Segunda RFEF - Group 5,B,5,level/behind,26,0-0,home,1.62,1.45,5-1,3-0,,71,,,
+2026-12-20T11:30+00:00,vXiEKqV1,Valencia W v Real Sociedad W,SPAIN: Copa de la Reina Women,E,4,level/behind,30,0-0,away,1.62,1.6,6-1,2-0,,58,,,
+2026-12-20T11:30+00:00,rV79Puqg,Buriram v Lamphun Warrior,THAILAND: Thai League 1,B,6,level/behind,31,0-0,home,1.22,1.22,10-4,3-1,0.88-0.11,67,,,
