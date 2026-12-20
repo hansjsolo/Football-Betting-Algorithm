@@ -290,7 +290,7 @@ ts,id,match,league,tier,shadow_tier,sot_gate,minute,score,fav_side,price,not_on_
 2026-12-20T12:04+00:00,zqy9c3ed,Inter U23 v Casarano,ITALY: Serie C - Group C,B,B,0,33,0-0,home,1.87,0,4-0,4,WIN,0.87
 2026-12-20T12:16+00:00,EPndDHye,Truong Tuoi Dong Nai v Song Lam Nghe An,VIETNAM: V.League 1,E,B,1,61,1-1,home,2.9,0,1-1,0,LOSS,-1
 2026-12-20T12:20+00:00,OrMZ1Byq,Boeung Ket v Dangkor,CAMBODIA: CPL,B,B,1,56,0-0,home,1.91,0,0-1,-1,LOSS,-1
-2026-12-20T13:02+00:00,ET6Z6QiK,Heidenheim v Braunschweig,GERMANY: 2. Bundesliga,B,B,0,30,0-1,home,1.7,0,,,,
+2026-12-20T13:02+00:00,ET6Z6QiK,Heidenheim v Braunschweig,GERMANY: 2. Bundesliga,B,B,0,30,0-1,home,1.7,0,3-2,2,WIN,0.7
 2026-12-20T13:34+00:00,zchXc3vQ,Etincelles v Etoile de L'Est,RWANDA: Premier League,B,B,1,33,0-1,home,2.9,1,,,,
 2026-12-20T13:34+00:00,SCUb2qlf,Vaduz v Lugano,SWITZERLAND: Super League,E,C,0,35,1-0,away,1.86,0,,,,
 2026-12-20T13:34+00:00,6Votbht1,Hammam-Lif v Monastir,TUNISIA: Ligue Professionnelle 1,E,B,1,35,0-0,home,3.6,0,,,,
@@ -299,3 +299,4 @@ ts,id,match,league,tier,shadow_tier,sot_gate,minute,score,fav_side,price,not_on_
 2026-12-20T14:20+00:00,8j0oz0nJ,Gasogi United v Amagaju,RWANDA: Premier League,E,B,1,61,1-0,away,2.8,1,,,,
 2026-12-20T14:22+00:00,YHmYaEBl,PS Sakiet Eddaier v Ben Guerdane,TUNISIA: Ligue Professionnelle 1,E,B,1,59,0-0,home,2.05,0,,,,
 2026-12-20T14:26+00:00,YyUQ1TwI,Catanzaro v Arezzo,ITALY: Serie B,E,C,0,25,0-1,home,1.71,0,,,,
+2026-12-20T14:30+00:00,r3qN4p8U,West Ham W v Birmingham W,ENGLAND: WSL,B,A,1,31,0-0,home,1.75,0,,,,
