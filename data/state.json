@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "8zxn4LSahuHT": {
-   "hu": 1,
-   "tier": "A",
-   "ts": 1797540133.848348,
-   "sc": "2-0",
-   "m": "Atalanta v Mjallby",
-   "void": 1
-  },
   "dbLRLpf2@5-0": {
    "ok": null,
    "tier": "A",
@@ -861,7 +853,8 @@
    "tier": "A",
    "ts": 1797799265.1958933,
    "sc": "2-0",
-   "m": "Lens v Reipertswiller"
+   "m": "Lens v Reipertswiller",
+   "void": 1
   }
  },
  "digest_day": "2026-12-20"
