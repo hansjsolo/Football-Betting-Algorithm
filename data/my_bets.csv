@@ -157,3 +157,5 @@ date,match,tier,bet,odds,stake,pl,on_rule
 2026-12-20,Olympiakos v Panaitolikos,A,Betfair AH -2.0 ~44' at 1-0 (tier A 27', HT battering B pre 1.08),1.70,100,70,1
 2026-12-20,Al Riffa v Manama Club,B,Betfair AH -4.0 at 3-0 ~31' (tier F then B HT battering pre 1.14; counted at Hans's call),1.70,100,-100,1
 2026-12-20,Alaves v Elche,A,Betfair match odds at 0-0 ~28' (= rest -0.5; tier A),1.80,100,80,1
+2026-12-20,Mainz W v Bayer Leverkusen W,A,b365 rest -1 at HT 0-1 battering pre 1.14 (rule needs 1.85; 5x stake),1.825,500,-500,0
+2026-12-20,Logrono W v Barcelona W,F,b365 rest -2.5 at 0-3 ~25' (tier F paper; rule line rest -0.5; 5x stake),1.85,500,-500,0
