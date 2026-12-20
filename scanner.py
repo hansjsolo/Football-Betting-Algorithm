@@ -254,7 +254,7 @@ def evaluate(m, mn, od, S_):
             bat = ot == 0 and ft >= 5 and fs >= 5 * max(os_, 1)
         # Tier G (paper test, 19 Dec): ahead with a big xG lead but not a battering on shots (River Plate, Villarreal,
         # Man City) — in the 25-35', HT-54' or 55-65' windows
-        xg_lead = bool(X) and X[0] - X[1] >= 1.5 and X[1] <= 0.25 and (25 <= n <= 35 or 45 <= n <= 65)
+        xg_lead = bool(X) and X[0] - X[1] >= 1.0 and X[1] <= 0.40 and (25 <= n <= 35 or 45 <= n <= 65)  # loosened 20 Dec
         if not bat and not xg_lead:
             return {"reject": f"fav ahead {fg}-{og}, not battering"}
         state = "BATTERING" if bat else "XG LEAD"
