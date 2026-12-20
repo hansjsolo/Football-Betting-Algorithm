@@ -251,7 +251,9 @@ def evaluate(m, mn, od, S_):
             # overwhelming dominance: one half-chance from the underdog doesn't cancel it (4 Dec, Germany W 6-0 v Peru)
             bat = bat or (X[0] >= 2.0 and X[1] <= 0.40 and ot <= 1 and fs >= 10 * max(os_, 1) and pre <= 1.40)
         else:
-            bat = ot == 0 and ft >= 5 and fs >= 5 * max(os_, 1)
+            # 20 Dec (Hans): one or two long-range efforts on target shouldn't cancel it — opponent SoT <=2 as long as
+            # the favourite has >=3x as many (was: opponent SoT must be 0)
+            bat = ot <= 2 and ft >= 5 and ft >= 3 * max(ot, 1) and fs >= 5 * max(os_, 1)
         # Tier G (paper test, 19 Dec): ahead with a big xG lead but not a battering on shots (River Plate, Villarreal,
         # Man City) — in the 25-35', HT-54' or 55-65' windows
         xg_lead = bool(X) and X[0] - X[1] >= 1.0 and X[1] <= 0.40 and (25 <= n <= 35 or 45 <= n <= 65)  # loosened 20 Dec
