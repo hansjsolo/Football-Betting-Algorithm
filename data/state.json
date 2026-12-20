@@ -708,7 +708,8 @@
    "tier": "A",
    "ts": 1797777856.4284205,
    "sc": "0-0",
-   "m": "Newcastle Utd W v Watford W"
+   "m": "Newcastle Utd W v Watford W",
+   "void": 1
   },
   "EXEVUmjt@0-0": {
    "ok": false,
@@ -716,7 +717,8 @@
    "ts": 1797777860.1272948,
    "main": 1,
    "sc": "0-0",
-   "m": "Brescia v Lumezzane"
+   "m": "Brescia v Lumezzane",
+   "void": 1
   }
  },
  "digest_day": "2026-12-20"
