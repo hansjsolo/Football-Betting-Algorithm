@@ -642,7 +642,8 @@
    "ts": 1797776200.3979185,
    "main": 1,
    "sc": "1-0",
-   "m": "Vaduz v Lugano"
+   "m": "Vaduz v Lugano",
+   "void": 1
   }
  },
  "digest_day": "2026-12-20"
