@@ -633,7 +633,8 @@
    "ts": 1797770898.722935,
    "main": 1,
    "sc": "2-2",
-   "m": "Frosinone W v Juventus W"
+   "m": "Frosinone W v Juventus W",
+   "void": 1
   },
   "jeBHNJD5@1-0": {
    "ok": null,
@@ -641,7 +642,8 @@
    "ts": 1797770902.9307637,
    "main": 1,
    "sc": "1-0",
-   "m": "Ratchaburi v Pattani"
+   "m": "Ratchaburi v Pattani",
+   "void": 1
   }
  },
  "digest_day": "2026-12-20"
