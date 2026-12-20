@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "67afVLsn@0-0:C": {
-   "ok": false,
-   "tier": "C",
-   "ts": 1797516836.934329,
-   "main": 1,
-   "sc": "0-0",
-   "m": "BUL v Maroons",
-   "void": 1
-  },
   "6FTtXvN5@1-1:C": {
    "ok": true,
    "tier": "C",
