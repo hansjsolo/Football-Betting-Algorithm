@@ -13360,23 +13360,23 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-20T18:51+00:00,UFidJVTg,Andorra v Cadiz CF,SPAIN: LaLiga2,B,5,level/behind,62,0-0,home,1.62,1.62,14-5,2-1,1.05-0.25,61,1-0,1,1
 2026-12-20T18:53+00:00,ALiMWUjl,Alaves v Elche,SPAIN: LaLiga,G,6,XG LEAD,65,1-0,home,1.75,1.75,14-3,6-1,2.03-0.13,45,2-0,1,1
 2026-12-20T18:53+00:00,UFidJVTg,Andorra v Cadiz CF,SPAIN: LaLiga2,B,5,level/behind,64,0-0,home,1.62,1.62,14-5,2-1,1.05-0.25,60,1-0,1,1
-2026-12-20T19:11+00:00,2yhSE2xp,Torreense v Feirense,PORTUGAL: Liga Portugal 2,E,3,level/behind,52,0-0,home,1.73,1.65,8-4,1-0,,66,,,
-2026-12-20T19:13+00:00,2yhSE2xp,Torreense v Feirense,PORTUGAL: Liga Portugal 2,E,3,level/behind,54,0-0,home,1.73,1.65,8-4,1-0,,66,,,
-2026-12-20T19:15+00:00,2yhSE2xp,Torreense v Feirense,PORTUGAL: Liga Portugal 2,E,3,level/behind,56,0-0,home,1.73,1.65,8-4,1-0,,67,,,
-2026-12-20T19:17+00:00,2yhSE2xp,Torreense v Feirense,PORTUGAL: Liga Portugal 2,E,3,level/behind,58,0-0,home,1.73,1.65,8-4,1-0,,66,,,
-2026-12-20T19:19+00:00,2yhSE2xp,Torreense v Feirense,PORTUGAL: Liga Portugal 2,E,3,level/behind,60,0-0,home,1.73,1.65,9-4,2-0,,67,,,
-2026-12-20T19:21+00:00,2yhSE2xp,Torreense v Feirense,PORTUGAL: Liga Portugal 2,E,3,level/behind,62,0-0,home,1.73,1.65,9-4,2-0,,66,,,
+2026-12-20T19:11+00:00,2yhSE2xp,Torreense v Feirense,PORTUGAL: Liga Portugal 2,E,3,level/behind,52,0-0,home,1.73,1.65,8-4,1-0,,66,1-1,0,0
+2026-12-20T19:13+00:00,2yhSE2xp,Torreense v Feirense,PORTUGAL: Liga Portugal 2,E,3,level/behind,54,0-0,home,1.73,1.65,8-4,1-0,,66,1-1,0,0
+2026-12-20T19:15+00:00,2yhSE2xp,Torreense v Feirense,PORTUGAL: Liga Portugal 2,E,3,level/behind,56,0-0,home,1.73,1.65,8-4,1-0,,67,1-1,0,0
+2026-12-20T19:17+00:00,2yhSE2xp,Torreense v Feirense,PORTUGAL: Liga Portugal 2,E,3,level/behind,58,0-0,home,1.73,1.65,8-4,1-0,,66,1-1,0,0
+2026-12-20T19:19+00:00,2yhSE2xp,Torreense v Feirense,PORTUGAL: Liga Portugal 2,E,3,level/behind,60,0-0,home,1.73,1.65,9-4,2-0,,67,1-1,0,0
+2026-12-20T19:21+00:00,2yhSE2xp,Torreense v Feirense,PORTUGAL: Liga Portugal 2,E,3,level/behind,62,0-0,home,1.73,1.65,9-4,2-0,,66,1-1,0,0
 2026-12-20T19:23+00:00,CYyX7vgD,PSV v Zwolle,NETHERLANDS: Eredivisie,B,6,level/behind,21,0-0,home,1.1,1.09,7-0,0-0,0.67-0,78,,,
-2026-12-20T19:23+00:00,2yhSE2xp,Torreense v Feirense,PORTUGAL: Liga Portugal 2,E,4,level/behind,64,0-0,home,1.73,1.65,10-4,3-0,,66,,,
+2026-12-20T19:23+00:00,2yhSE2xp,Torreense v Feirense,PORTUGAL: Liga Portugal 2,E,4,level/behind,64,0-0,home,1.73,1.65,10-4,3-0,,66,1-1,0,0
 2026-12-20T19:23+00:00,WQv0rmN8,Logrono W v Barcelona W,SPAIN: Copa de la Reina Women,B,5,BATTERING,23,0-3,away,1.02,1.04,6-1,5-0,,82,,,
 2026-12-20T19:25+00:00,CYyX7vgD,PSV v Zwolle,NETHERLANDS: Eredivisie,B,6,level/behind,23,0-0,home,1.1,1.09,7-0,0-0,0.67-0,80,,,
-2026-12-20T19:25+00:00,2yhSE2xp,Torreense v Feirense,PORTUGAL: Liga Portugal 2,E,3,level/behind,66,0-0,home,1.73,1.65,10-5,3-1,,67,,,
+2026-12-20T19:25+00:00,2yhSE2xp,Torreense v Feirense,PORTUGAL: Liga Portugal 2,E,3,level/behind,66,0-0,home,1.73,1.65,10-5,3-1,,67,1-1,0,0
 2026-12-20T19:25+00:00,WQv0rmN8,Logrono W v Barcelona W,SPAIN: Copa de la Reina Women,F,5,BATTERING,25,0-3,away,1.02,1.04,6-1,5-0,,77,,,
 2026-12-20T19:27+00:00,CYyX7vgD,PSV v Zwolle,NETHERLANDS: Eredivisie,B,6,level/behind,25,0-0,home,1.1,1.09,7-0,0-0,0.67-0,79,,,
-2026-12-20T19:27+00:00,2yhSE2xp,Torreense v Feirense,PORTUGAL: Liga Portugal 2,E,3,level/behind,68,0-0,home,1.73,1.65,10-5,3-1,,67,,,
+2026-12-20T19:27+00:00,2yhSE2xp,Torreense v Feirense,PORTUGAL: Liga Portugal 2,E,3,level/behind,68,0-0,home,1.73,1.65,10-5,3-1,,67,1-1,0,0
 2026-12-20T19:27+00:00,WQv0rmN8,Logrono W v Barcelona W,SPAIN: Copa de la Reina Women,F,5,BATTERING,27,0-3,away,1.02,1.04,6-1,5-0,,76,,,
 2026-12-20T19:29+00:00,CYyX7vgD,PSV v Zwolle,NETHERLANDS: Eredivisie,B,6,level/behind,27,0-0,home,1.1,1.09,8-0,0-0,0.71-0,76,,,
-2026-12-20T19:29+00:00,2yhSE2xp,Torreense v Feirense,PORTUGAL: Liga Portugal 2,E,3,level/behind,70,0-0,home,1.73,1.65,12-5,3-1,,67,,,
+2026-12-20T19:29+00:00,2yhSE2xp,Torreense v Feirense,PORTUGAL: Liga Portugal 2,E,3,level/behind,70,0-0,home,1.73,1.65,12-5,3-1,,67,1-1,0,0
 2026-12-20T19:29+00:00,WQv0rmN8,Logrono W v Barcelona W,SPAIN: Copa de la Reina Women,F,5,BATTERING,29,0-3,away,1.02,1.04,7-1,5-0,,76,,,
 2026-12-20T19:31+00:00,CYyX7vgD,PSV v Zwolle,NETHERLANDS: Eredivisie,B,6,level/behind,29,0-0,home,1.1,1.09,8-0,0-0,0.71-0,76,,,
 2026-12-20T19:31+00:00,WQv0rmN8,Logrono W v Barcelona W,SPAIN: Copa de la Reina Women,F,5,BATTERING,31,0-3,away,1.02,1.04,7-1,5-0,,78,,,
@@ -13418,3 +13418,6 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-20T19:57+00:00,pEEpIH9t,Academia del Balompie v Mineros Potosi,BOLIVIA: Division Profesional - Relegation,B,6,level/behind,HT,0-0,home,1.5,1.07,7-2,1-0,0.3-0.04,56,,,
 2026-12-20T19:57+00:00,CYyX7vgD,PSV v Zwolle,NETHERLANDS: Eredivisie,B,5,level/behind,HT,0-0,home,1.1,1.09,11-1,0-0,0.89-0.32,77,,,
 2026-12-20T19:57+00:00,WQv0rmN8,Logrono W v Barcelona W,SPAIN: Copa de la Reina Women,B,5,BATTERING,HT,0-4,away,1.02,1.04,10-1,7-0,,80,,,
+2026-12-20T19:59+00:00,pEEpIH9t,Academia del Balompie v Mineros Potosi,BOLIVIA: Division Profesional - Relegation,B,6,level/behind,HT,0-0,home,1.5,1.07,7-2,1-0,0.3-0.04,56,,,
+2026-12-20T19:59+00:00,CYyX7vgD,PSV v Zwolle,NETHERLANDS: Eredivisie,B,5,level/behind,HT,0-0,home,1.1,1.09,11-1,0-0,0.89-0.32,77,,,
+2026-12-20T19:59+00:00,WQv0rmN8,Logrono W v Barcelona W,SPAIN: Copa de la Reina Women,B,5,BATTERING,HT,0-4,away,1.02,1.04,10-1,7-0,,80,,,
