@@ -590,7 +590,8 @@
    "tier": "A",
    "ts": 1797769230.6702638,
    "sc": "0-0",
-   "m": "Ratchaburi v Pattani"
+   "m": "Ratchaburi v Pattani",
+   "void": 1
   }
  },
  "digest_day": "2026-12-20"
