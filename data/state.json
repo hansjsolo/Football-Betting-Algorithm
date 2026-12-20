@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "42ZqS7w2huHT": {
-   "hu": 1,
-   "tier": "A",
-   "ts": 1797525716.7501063,
-   "sc": "0-0",
-   "m": "Al Hilal v Abha",
-   "void": 1
-  },
   "WzIOBRY1@2-2": {
    "ok": false,
    "tier": "C",
