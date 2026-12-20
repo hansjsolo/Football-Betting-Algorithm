@@ -764,6 +764,14 @@
    "sc": "0-1",
    "m": "Catanzaro v Arezzo",
    "void": 1
+  },
+  "8jWCFrwg@0-0:A": {
+   "ok": false,
+   "tier": "A",
+   "ts": 1797780380.8842125,
+   "main": 1,
+   "sc": "0-0",
+   "m": "Olympiacos Piraeus v Panetolikos"
   }
  },
  "digest_day": "2026-12-20"

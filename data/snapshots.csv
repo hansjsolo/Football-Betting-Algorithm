@@ -12676,7 +12676,7 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-20T14:38+00:00,46VlvvJl,Sable v Rennes,FRANCE: Coupe de France,A,7,BATTERING,HT,0-4,away,1.1,1.08,16-1,6-0,3.15-0.03,67,,,
 2026-12-20T14:38+00:00,YyUQ1TwI,Catanzaro v Arezzo,ITALY: Serie B,B,6,level/behind,37,0-1,home,1.75,1.71,11-2,3-1,1.31-0.31,63,,,
 2026-12-20T14:38+00:00,YyArEbfJ,Folgore Caratese v Ospitaletto,ITALY: Serie C - Group A,E,6,level/behind,50,0-0,home,3.3,3.5,6-2,4-0,0.92-0.11,50,2-1,1,1
-2026-12-20T14:38+00:00,00iBN8aC,Perugia v Atalanta U23,ITALY: Serie C - Group B,E,6,level/behind,HT,0-0,away,3.1,3.0,14-2,3-0,1.11-0.08,62,,,
+2026-12-20T14:38+00:00,00iBN8aC,Perugia v Atalanta U23,ITALY: Serie C - Group B,E,6,level/behind,HT,0-0,away,3.1,3.0,14-2,3-0,1.11-0.08,62,0-1,1,1
 2026-12-20T14:38+00:00,WMO8tRNr,Spartans W v Celtic W,SCOTLAND: SWPL 1 Women,B,6,level/behind,37,0-0,away,1.02,1.04,6-0,3-0,,60,,,
 2026-12-20T14:40+00:00,fc94rtL2,Neftci Baku v Gabala,AZERBAIJAN: Premier League,B,5,level/behind,68,0-0,home,1.29,1.29,18-4,2-1,,56,0-0,0,0
 2026-12-20T14:40+00:00,ERRNfIoB,Brighton v Ipswich,ENGLAND: Premier League,A,7,BATTERING,40,1-0,home,1.36,1.29,11-2,4-1,1.81-0.15,79,,,
@@ -12706,14 +12706,14 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-20T14:46+00:00,46VlvvJl,Sable v Rennes,FRANCE: Coupe de France,A,7,BATTERING,HT,0-4,away,1.1,1.08,16-1,6-0,3.15-0.03,68,,,
 2026-12-20T14:46+00:00,YyUQ1TwI,Catanzaro v Arezzo,ITALY: Serie B,B,6,level/behind,45,0-1,home,1.75,1.71,14-2,3-1,2.05-0.31,68,,,
 2026-12-20T14:46+00:00,EXEVUmjt,Brescia v Lumezzane,ITALY: Serie C - Group A,C,5,level/behind,58,0-0,home,1.4,1.36,14-7,4-2,1.41-0.52,63,,,
-2026-12-20T14:46+00:00,00iBN8aC,Perugia v Atalanta U23,ITALY: Serie C - Group B,E,6,level/behind,56,0-0,away,3.1,3.0,15-4,4-1,1.36-0.26,59,,,
+2026-12-20T14:46+00:00,00iBN8aC,Perugia v Atalanta U23,ITALY: Serie C - Group B,E,6,level/behind,56,0-0,away,3.1,3.0,15-4,4-1,1.36-0.26,59,0-1,1,1
 2026-12-20T14:48+00:00,ERRNfIoB,Brighton v Ipswich,ENGLAND: Premier League,A,7,BATTERING,45,1-0,home,1.36,1.29,14-2,4-1,1.88-0.15,78,,,
 2026-12-20T14:48+00:00,r3qN4p8U,West Ham W v Birmingham W,ENGLAND: WSL,B,6,level/behind,45,0-1,home,1.85,1.75,7-2,4-1,0.52-0.08,57,,,
 2026-12-20T14:48+00:00,CSfOPBgn,Southampton W v Wolverhampton W,ENGLAND: WSL 2,G,7,XG LEAD,HT,1-0,home,1.44,1.4,7-1,5-1,1.27-0.01,70,,,
 2026-12-20T14:48+00:00,46VlvvJl,Sable v Rennes,FRANCE: Coupe de France,A,7,BATTERING,HT,0-4,away,1.1,1.08,16-1,6-0,3.15-0.03,67,,,
 2026-12-20T14:48+00:00,YyUQ1TwI,Catanzaro v Arezzo,ITALY: Serie B,B,6,level/behind,45,0-1,home,1.75,1.71,14-2,3-1,2.05-0.31,68,,,
 2026-12-20T14:48+00:00,EXEVUmjt,Brescia v Lumezzane,ITALY: Serie C - Group A,C,5,level/behind,60,0-0,home,1.4,1.36,16-7,4-2,1.41-0.52,64,,,
-2026-12-20T14:48+00:00,00iBN8aC,Perugia v Atalanta U23,ITALY: Serie C - Group B,E,6,level/behind,58,0-0,away,3.1,3.0,15-4,4-1,1.36-0.26,60,,,
+2026-12-20T14:48+00:00,00iBN8aC,Perugia v Atalanta U23,ITALY: Serie C - Group B,E,6,level/behind,58,0-0,away,3.1,3.0,15-4,4-1,1.36-0.26,60,0-1,1,1
 2026-12-20T14:48+00:00,WMO8tRNr,Spartans W v Celtic W,SCOTLAND: SWPL 1 Women,B,5,BATTERING,45,0-1,away,1.02,1.04,8-0,5-0,,63,,,
 2026-12-20T14:50+00:00,M1GXW7Bm,Victoria United v Stade Renard,CAMEROON: Elite One,E,4,level/behind,21,0-0,home,1.68,1.29,5-0,1-0,,64,,,
 2026-12-20T14:50+00:00,ERRNfIoB,Brighton v Ipswich,ENGLAND: Premier League,A,7,BATTERING,45,1-0,home,1.36,1.29,14-2,4-1,1.88-0.15,78,,,
@@ -12722,7 +12722,7 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-20T14:50+00:00,46VlvvJl,Sable v Rennes,FRANCE: Coupe de France,A,7,BATTERING,HT,0-4,away,1.1,1.08,16-1,6-0,3.09-0.03,67,,,
 2026-12-20T14:50+00:00,YyUQ1TwI,Catanzaro v Arezzo,ITALY: Serie B,B,6,level/behind,45,0-1,home,1.75,1.71,14-2,3-1,2.05-0.31,68,,,
 2026-12-20T14:50+00:00,EXEVUmjt,Brescia v Lumezzane,ITALY: Serie C - Group A,C,5,level/behind,62,0-0,home,1.4,1.36,15-8,4-2,1.44-0.52,63,,,
-2026-12-20T14:50+00:00,00iBN8aC,Perugia v Atalanta U23,ITALY: Serie C - Group B,E,6,level/behind,60,0-0,away,3.1,3.0,17-4,4-1,1.36-0.26,60,,,
+2026-12-20T14:50+00:00,00iBN8aC,Perugia v Atalanta U23,ITALY: Serie C - Group B,E,6,level/behind,60,0-0,away,3.1,3.0,17-4,4-1,1.36-0.26,60,0-1,1,1
 2026-12-20T14:50+00:00,WMO8tRNr,Spartans W v Celtic W,SCOTLAND: SWPL 1 Women,B,5,BATTERING,45,0-1,away,1.02,1.04,8-0,5-0,,63,,,
 2026-12-20T14:52+00:00,M1GXW7Bm,Victoria United v Stade Renard,CAMEROON: Elite One,E,4,level/behind,23,0-0,home,1.68,1.29,5-0,1-0,,64,,,
 2026-12-20T14:52+00:00,ERRNfIoB,Brighton v Ipswich,ENGLAND: Premier League,A,7,BATTERING,HT,1-0,home,1.36,1.29,14-2,4-1,1.88-0.15,78,,,
@@ -12731,7 +12731,7 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-20T14:52+00:00,46VlvvJl,Sable v Rennes,FRANCE: Coupe de France,A,7,BATTERING,50,0-4,away,1.1,1.08,16-1,6-0,3.09-0.03,67,,,
 2026-12-20T14:52+00:00,YyUQ1TwI,Catanzaro v Arezzo,ITALY: Serie B,B,6,level/behind,HT,0-1,home,1.75,1.71,14-2,3-1,2.05-0.31,68,,,
 2026-12-20T14:52+00:00,EXEVUmjt,Brescia v Lumezzane,ITALY: Serie C - Group A,C,5,level/behind,64,0-0,home,1.4,1.36,16-8,4-2,1.44-0.68,63,,,
-2026-12-20T14:52+00:00,00iBN8aC,Perugia v Atalanta U23,ITALY: Serie C - Group B,E,6,level/behind,62,0-0,away,3.1,3.0,17-4,4-1,1.58-0.26,61,,,
+2026-12-20T14:52+00:00,00iBN8aC,Perugia v Atalanta U23,ITALY: Serie C - Group B,E,6,level/behind,62,0-0,away,3.1,3.0,17-4,4-1,1.58-0.26,61,0-1,1,1
 2026-12-20T14:52+00:00,WMO8tRNr,Spartans W v Celtic W,SCOTLAND: SWPL 1 Women,B,5,BATTERING,HT,0-1,away,1.02,1.04,8-0,5-0,,63,,,
 2026-12-20T14:54+00:00,M1GXW7Bm,Victoria United v Stade Renard,CAMEROON: Elite One,E,4,level/behind,25,0-0,home,1.68,1.29,5-0,1-0,,65,,,
 2026-12-20T14:54+00:00,ERRNfIoB,Brighton v Ipswich,ENGLAND: Premier League,A,7,BATTERING,HT,1-0,home,1.36,1.29,14-2,4-1,1.88-0.15,78,,,
@@ -12741,7 +12741,7 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-20T14:54+00:00,dMmPIWjB,US Castanet v Marseille,FRANCE: Coupe de France,G,6,XG LEAD,53,0-4,away,1.07,1.03,6-3,4-1,1.42-0.09,69,,,
 2026-12-20T14:54+00:00,YyUQ1TwI,Catanzaro v Arezzo,ITALY: Serie B,B,6,level/behind,HT,0-1,home,1.75,1.71,14-2,3-1,2.05-0.31,68,,,
 2026-12-20T14:54+00:00,EXEVUmjt,Brescia v Lumezzane,ITALY: Serie C - Group A,C,6,level/behind,66,0-0,home,1.4,1.36,18-8,5-2,1.54-0.68,63,,,
-2026-12-20T14:54+00:00,00iBN8aC,Perugia v Atalanta U23,ITALY: Serie C - Group B,E,6,level/behind,64,0-0,away,3.1,3.0,19-4,5-1,1.62-0.26,61,,,
+2026-12-20T14:54+00:00,00iBN8aC,Perugia v Atalanta U23,ITALY: Serie C - Group B,E,6,level/behind,64,0-0,away,3.1,3.0,19-4,5-1,1.62-0.26,61,0-1,1,1
 2026-12-20T14:54+00:00,WMO8tRNr,Spartans W v Celtic W,SCOTLAND: SWPL 1 Women,B,5,BATTERING,HT,0-1,away,1.02,1.04,8-0,5-0,,63,,,
 2026-12-20T14:56+00:00,M1GXW7Bm,Victoria United v Stade Renard,CAMEROON: Elite One,E,4,level/behind,27,0-0,home,1.68,1.29,5-0,1-0,,64,,,
 2026-12-20T14:56+00:00,ERRNfIoB,Brighton v Ipswich,ENGLAND: Premier League,A,7,BATTERING,HT,1-0,home,1.36,1.29,14-2,4-1,1.88-0.15,78,,,
@@ -12751,7 +12751,7 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-20T14:56+00:00,dGvX3Oct,Valenciennes v Lille,FRANCE: Coupe de France,G,6,XG LEAD,54,0-1,away,1.27,1.33,10-5,5-0,1.6-0.32,69,,,
 2026-12-20T14:56+00:00,YyUQ1TwI,Catanzaro v Arezzo,ITALY: Serie B,B,6,level/behind,HT,0-1,home,1.75,1.71,14-2,3-1,2.05-0.31,68,,,
 2026-12-20T14:56+00:00,EXEVUmjt,Brescia v Lumezzane,ITALY: Serie C - Group A,C,6,level/behind,68,0-0,home,1.4,1.36,19-8,6-2,1.67-0.68,63,,,
-2026-12-20T14:56+00:00,00iBN8aC,Perugia v Atalanta U23,ITALY: Serie C - Group B,E,6,level/behind,66,0-0,away,3.1,3.0,19-4,5-1,1.7-0.26,60,,,
+2026-12-20T14:56+00:00,00iBN8aC,Perugia v Atalanta U23,ITALY: Serie C - Group B,E,6,level/behind,66,0-0,away,3.1,3.0,19-4,5-1,1.7-0.26,60,0-1,1,1
 2026-12-20T14:56+00:00,WMO8tRNr,Spartans W v Celtic W,SCOTLAND: SWPL 1 Women,B,5,BATTERING,HT,0-1,away,1.02,1.04,8-0,5-0,,63,,,
 2026-12-20T14:58+00:00,M1GXW7Bm,Victoria United v Stade Renard,CAMEROON: Elite One,E,4,level/behind,29,0-0,home,1.68,1.29,5-0,1-0,,63,,,
 2026-12-20T14:58+00:00,ERRNfIoB,Brighton v Ipswich,ENGLAND: Premier League,A,7,BATTERING,HT,1-0,home,1.36,1.29,14-2,4-1,1.88-0.15,78,,,
@@ -12859,3 +12859,11 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-20T15:24+00:00,vDNYydc5,Naval 1893 v Sertanense,PORTUGAL: Campeonato de Portugal - Group C,E,4,level/behind,23,0-0,home,1.65,1.57,5-1,1-0,,69,,,
 2026-12-20T15:24+00:00,CGnz7D6c,Rangers v Hearts,SCOTLAND: Premiership,G,6,XG LEAD,HT,2-0,home,1.5,1.53,11-3,1-0,1.3-0.09,49,,,
 2026-12-20T15:24+00:00,WMO8tRNr,Spartans W v Celtic W,SCOTLAND: SWPL 1 Women,B,5,BATTERING,66,0-1,away,1.02,1.04,10-0,6-0,,67,,,
+2026-12-20T15:26+00:00,M1GXW7Bm,Victoria United v Stade Renard,CAMEROON: Elite One,E,3,level/behind,HT,0-0,home,1.68,1.29,10-2,1-1,,57,,,
+2026-12-20T15:26+00:00,r3qN4p8U,West Ham W v Birmingham W,ENGLAND: WSL,C,6,level/behind,69,0-1,home,1.85,1.75,14-5,5-1,1.12-0.16,57,,,
+2026-12-20T15:26+00:00,h6dvMThB,Newcastle Utd W v Watford W,ENGLAND: WSL 2,A,7,BATTERING,65,2-0,home,1.11,1.11,22-1,8-0,1.39-0.02,62,,,
+2026-12-20T15:26+00:00,8jWCFrwg,Olympiacos Piraeus v Panetolikos,GREECE: Super League,A,7,level/behind,27,0-0,home,1.08,1.07,9-0,1-0,0.92-0,70,,,
+2026-12-20T15:26+00:00,YyUQ1TwI,Catanzaro v Arezzo,ITALY: Serie B,A,7,level/behind,69,1-1,home,1.75,1.71,19-3,5-1,2.41-0.36,66,,,
+2026-12-20T15:26+00:00,vDNYydc5,Naval 1893 v Sertanense,PORTUGAL: Campeonato de Portugal - Group C,E,4,level/behind,25,0-0,home,1.65,1.57,5-1,1-0,,66,,,
+2026-12-20T15:26+00:00,CGnz7D6c,Rangers v Hearts,SCOTLAND: Premiership,G,6,XG LEAD,HT,2-0,home,1.5,1.53,11-3,1-0,1.3-0.09,49,,,
+2026-12-20T15:26+00:00,WMO8tRNr,Spartans W v Celtic W,SCOTLAND: SWPL 1 Women,B,5,BATTERING,67,0-1,away,1.02,1.04,11-0,6-0,,66,,,
