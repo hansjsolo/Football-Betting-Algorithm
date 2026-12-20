@@ -1,12 +1,12 @@
 ## Summary
 Tier | Picks win rate (all; priceable = to-win ≥1.35) | Price reached ≥1.70 → P/L | Your on-rule bets
-A | 115/162 (71%); priceable 38/64 (59%) | 7 reached, 4–3, +0.2u | 22–11, £+2,351
+A | 115/162 (71%); priceable 38/64 (59%) | 7 reached, 4–3, +0.2u | 23–12, £+2,321
 B | 228/376 (61%); priceable 105/209 (50%) | 54 reached, 25–29, -5.8u | 18–15, £+1,553
-C | 101/202 (50%); priceable 68/150 (45%) | 39 reached, 17–22, -7.2u | 9–7, £+486
+C | 101/202 (50%); priceable 68/150 (45%) | 39 reached, 17–22, -7.2u | 10–7, £+576
 D | 96/172 (56%); priceable 79/152 (52%) | 86 reached, 37–49, -10.6u | 1–0, £+400
 E | 103/201 (51%); priceable 86/180 (48%) | 116 reached, 53–63, +13.8u | 0–0, £+0
 Since 6 Dec: C (B+) back 37/70 → -17.4u · D lay test: fav failed 121/317 → lay +22.9u (paper)
-Off-rule bets: 19–30, £-5,779
+Off-rule bets: 22–31, £-5,655
 
 ## Virtual bets — first price ≥1.70 in a window (Hans's method)
 
@@ -101,8 +101,8 @@ Next goal / 2H over 0.5: 90/107 · rest-of-match −0.5: 75/107
 | Result | Reason | Count |
 |---|---|---|
 | WIN | dominance_converted | 340 |
-| WIN | won_against_run | 167 |
-| LOSS | dominance_faded | 160 |
+| WIN | won_against_run | 168 |
+| LOSS | dominance_faded | 162 |
 | WIN | late_winner | 128 |
 | LOSS | blunt | 127 |
 | LOSS | conceded_equaliser | 71 |
@@ -112,5 +112,5 @@ Next goal / 2H over 0.5: 90/107 · rest-of-match −0.5: 75/107
 | LOSS | sucker_punch | 20 |
 | WIN | manual | 1 |
 
-Most common loss reason: **dominance_faded** (160). pressure fades after the pick — consider requiring 2H surge confirmation or a later entry.
+Most common loss reason: **dominance_faded** (162). pressure fades after the pick — consider requiring 2H surge confirmation or a later entry.
 
