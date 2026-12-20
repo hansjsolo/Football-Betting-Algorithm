@@ -810,6 +810,14 @@
    "sc": "3-0",
    "m": "Al Riffa v Manama Club",
    "void": 1
+  },
+  "QR8IIMyP@0-0:C": {
+   "ok": false,
+   "tier": "C",
+   "ts": 1797787283.9093432,
+   "main": 1,
+   "sc": "0-0",
+   "m": "Xerez CD v Mijas Las Lagunas"
   }
  },
  "digest_day": "2026-12-20"
