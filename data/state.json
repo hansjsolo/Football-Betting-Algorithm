@@ -658,7 +658,16 @@
    "tier": "A",
    "ts": 1797776657.8681042,
    "sc": "0-3",
-   "m": "Sable v Rennes"
+   "m": "Sable v Rennes",
+   "void": 1
+  },
+  "ERRNfIoB@0-0": {
+   "ok": false,
+   "tier": "A",
+   "ts": 1797776775.3032868,
+   "main": 1,
+   "sc": "0-0",
+   "m": "Brighton v Ipswich"
   }
  },
  "digest_day": "2026-12-20"
