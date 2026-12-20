@@ -717,9 +717,10 @@ def main():
         time.sleep(30)
         now_scores = {x["id"]: (x["hg"], x["ag"]) for x in feed(0)}
         for key, mid, hg, ag, body, new_state, set_ok in pending:
-            if now_scores.get(mid, (hg, ag)) != (hg, ag):
-                print("   alert dropped, score changed:", body.splitlines()[0])
-                continue
+            nh, na = now_scores.get(mid, (hg, ag))
+            if (nh, na) != (hg, ag):  # 20 Dec (Hans): send anyway, flagged, instead of dropping it
+                body = (f"⚽ SCORE CHANGED to {nh}–{na} since this pick ({hg}–{ag}) — the bet below was for {hg}–{ag}; "
+                        "re-check the line before placing\n" + body)
             tg_send(st, body)
             if new_state is not None:
                 st["alerts"][key] = new_state
