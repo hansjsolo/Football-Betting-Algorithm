@@ -719,6 +719,22 @@
    "sc": "0-0",
    "m": "Brescia v Lumezzane",
    "void": 1
+  },
+  "ERRNfIoB@1-0": {
+   "ok": null,
+   "tier": "A",
+   "ts": 1797778334.8876286,
+   "main": 1,
+   "sc": "1-0",
+   "m": "Brighton v Ipswich"
+  },
+  "WMO8tRNr@0-1": {
+   "ok": null,
+   "tier": "B",
+   "ts": 1797778362.7100692,
+   "main": 1,
+   "sc": "0-1",
+   "m": "Spartans W v Celtic W"
   }
  },
  "digest_day": "2026-12-20"
