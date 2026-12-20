@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "h6lQvnQP@0-0:C": {
-   "ok": true,
-   "tier": "C",
-   "ts": 1797515516.7292068,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Pharco v Tanta",
-   "void": 1
-  },
   "67afVLsn@0-0:C": {
    "ok": false,
    "tier": "C",
