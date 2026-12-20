@@ -592,6 +592,14 @@
    "sc": "0-0",
    "m": "Ratchaburi v Pattani",
    "void": 1
+  },
+  "jeBHNJD5@0-0": {
+   "ok": false,
+   "tier": "A",
+   "ts": 1797769471.8177378,
+   "main": 1,
+   "sc": "0-0",
+   "m": "Ratchaburi v Pattani"
   }
  },
  "digest_day": "2026-12-20"
