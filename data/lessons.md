@@ -1,12 +1,12 @@
 ## Summary
 Tier | Picks win rate (all; priceable = to-win ≥1.35) | Price reached ≥1.70 → P/L | Your on-rule bets
-A | 107/153 (70%); priceable 36/61 (59%) | 7 reached, 4–3, +0.2u | 21–11, £+2,281
+A | 107/153 (70%); priceable 36/61 (59%) | 7 reached, 4–3, +0.2u | 22–11, £+2,351
 B | 214/356 (60%); priceable 98/199 (49%) | 47 reached, 20–27, -9.7u | 18–15, £+1,553
 C | 94/194 (48%); priceable 65/146 (45%) | 39 reached, 17–22, -7.2u | 9–7, £+486
 D | 96/172 (56%); priceable 79/152 (52%) | 86 reached, 37–49, -10.6u | 1–0, £+400
 E | 90/184 (49%); priceable 76/166 (46%) | 107 reached, 47–60, +4.8u | 0–0, £+0
 Since 6 Dec: C (B+) back 30/62 → -18.8u · D lay test: fav failed 116/303 → lay +22.4u (paper)
-Off-rule bets: 18–30, £-6,079
+Off-rule bets: 19–30, £-5,779
 
 ## Virtual bets — first price ≥1.70 in a window (Hans's method)
 
