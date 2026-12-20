@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "OludZPmm@2-0": {
-   "ok": null,
-   "tier": "B",
-   "ts": 1797514076.383573,
-   "main": 1,
-   "sc": "2-0",
-   "m": "Kahrabaa Ismailia v Dayrout",
-   "void": 1
-  },
   "h6lQvnQP@0-0:C": {
    "ok": true,
    "tier": "C",
@@ -660,7 +651,8 @@
    "ts": 1797773178.3357377,
    "main": 1,
    "sc": "1-1",
-   "m": "Heidenheim v Braunschweig"
+   "m": "Heidenheim v Braunschweig",
+   "void": 1
   }
  },
  "digest_day": "2026-12-20"
