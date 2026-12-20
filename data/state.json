@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "zuPDbFp1@1-1": {
-   "ok": false,
-   "tier": "C",
-   "ts": 1797544813.3925667,
-   "main": 1,
-   "sc": "1-1",
-   "m": "Benfica v Tondela",
-   "void": 1
-  },
   "EkMPWbPj@1-1:C": {
    "ok": true,
    "tier": "C",
