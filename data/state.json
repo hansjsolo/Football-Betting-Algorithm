@@ -1,23 +1,5 @@
 {
  "alerts": {
-  "S4nVFjld@1-0": {
-   "ok": null,
-   "tier": "A",
-   "ts": 1797625305.6708317,
-   "main": 1,
-   "sc": "1-0",
-   "m": "Bayern Munich v Werder Bremen",
-   "void": 1
-  },
-  "Q1Xl7RhK@2-0": {
-   "ok": null,
-   "tier": "B",
-   "ts": 1797625308.5178592,
-   "main": 1,
-   "sc": "2-0",
-   "m": "Mosta v Santa Lucia",
-   "void": 1
-  },
   "SxOfL6m3@0-0": {
    "ok": true,
    "tier": "A",
