@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "S4nVFjldhuHT": {
-   "hu": 1,
-   "tier": "A",
-   "ts": 1797624704.4469543,
-   "sc": "1-0",
-   "m": "Bayern Munich v Werder Bremen",
-   "void": 1
-  },
   "SxOfL6m3huHT": {
    "hu": 1,
    "tier": "A",
