@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "zTEzbmTPhuHT": {
-   "hu": 1,
-   "tier": "A",
-   "ts": 1797617500.604992,
-   "sc": "2-0",
-   "m": "Eintracht Frankfurt W v Freiburg W",
-   "void": 1
-  },
   "zTEzbmTP@3-0": {
    "ok": null,
    "tier": "A",
