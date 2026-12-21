@@ -13548,54 +13548,54 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-21T11:24+00:00,hQQC2oMb,Shabana v KCB,KENYA: Premier League,E,4,BATTERING,24,0-1,away,1.91,1.85,7-1,5-1,,59,0-1,0,0
 2026-12-21T11:26+00:00,hQQC2oMb,Shabana v KCB,KENYA: Premier League,F,4,BATTERING,26,0-1,away,1.91,1.85,7-1,5-1,,58,0-1,0,0
 2026-12-21T11:46+00:00,hQQC2oMb,Shabana v KCB,KENYA: Premier League,E,4,BATTERING,45,0-1,away,1.91,1.85,10-2,7-1,,50,0-1,0,0
-2026-12-21T12:56+00:00,Eg6eFcdC,Al Ula v Al Taee,SAUDI ARABIA: Division 1,E,4,level/behind,21,0-0,home,1.1,1.07,5-2,2-2,0.39-0.11,60,,,
-2026-12-21T12:58+00:00,tt8mHJRa,Al Orubah v Al Wehda,SAUDI ARABIA: Division 1,E,4,level/behind,33,0-0,away,1.85,1.95,5-0,0-0,0.1-0,61,,,
-2026-12-21T12:58+00:00,Eg6eFcdC,Al Ula v Al Taee,SAUDI ARABIA: Division 1,B,6,level/behind,23,0-0,home,1.1,1.07,7-2,3-2,0.39-0.11,64,,,
-2026-12-21T13:00+00:00,tt8mHJRa,Al Orubah v Al Wehda,SAUDI ARABIA: Division 1,E,4,level/behind,35,0-0,away,1.85,1.95,5-0,0-0,0.2-0,61,,,
-2026-12-21T13:00+00:00,Eg6eFcdC,Al Ula v Al Taee,SAUDI ARABIA: Division 1,A,7,level/behind,25,0-0,home,1.1,1.07,9-2,3-2,0.64-0.11,64,,,
-2026-12-21T13:02+00:00,Eg6eFcdC,Al Ula v Al Taee,SAUDI ARABIA: Division 1,A,7,level/behind,27,0-0,home,1.1,1.07,9-2,3-2,0.72-0.11,67,,,
-2026-12-21T13:04+00:00,Eg6eFcdC,Al Ula v Al Taee,SAUDI ARABIA: Division 1,A,7,level/behind,29,0-0,home,1.1,1.07,10-2,3-2,0.74-0.11,68,,,
-2026-12-21T13:16+00:00,Eg6eFcdC,Al Ula v Al Taee,SAUDI ARABIA: Division 1,B,6,BATTERING,41,1-0,home,1.1,1.07,12-2,4-2,1.54-0.11,64,,,
-2026-12-21T13:18+00:00,Eg6eFcdC,Al Ula v Al Taee,SAUDI ARABIA: Division 1,B,6,BATTERING,43,2-0,home,1.1,1.07,12-2,4-2,1.54-0.11,63,,,
-2026-12-21T13:20+00:00,Eg6eFcdC,Al Ula v Al Taee,SAUDI ARABIA: Division 1,A,7,BATTERING,45,2-0,home,1.1,1.07,13-2,5-2,1.54-0.11,63,,,
+2026-12-21T12:56+00:00,Eg6eFcdC,Al Ula v Al Taee,SAUDI ARABIA: Division 1,E,4,level/behind,21,0-0,home,1.1,1.07,5-2,2-2,0.39-0.11,60,4-1,3,1
+2026-12-21T12:58+00:00,tt8mHJRa,Al Orubah v Al Wehda,SAUDI ARABIA: Division 1,E,4,level/behind,33,0-0,away,1.85,1.95,5-0,0-0,0.1-0,61,2-2,0,0
+2026-12-21T12:58+00:00,Eg6eFcdC,Al Ula v Al Taee,SAUDI ARABIA: Division 1,B,6,level/behind,23,0-0,home,1.1,1.07,7-2,3-2,0.39-0.11,64,4-1,3,1
+2026-12-21T13:00+00:00,tt8mHJRa,Al Orubah v Al Wehda,SAUDI ARABIA: Division 1,E,4,level/behind,35,0-0,away,1.85,1.95,5-0,0-0,0.2-0,61,2-2,0,0
+2026-12-21T13:00+00:00,Eg6eFcdC,Al Ula v Al Taee,SAUDI ARABIA: Division 1,A,7,level/behind,25,0-0,home,1.1,1.07,9-2,3-2,0.64-0.11,64,4-1,3,1
+2026-12-21T13:02+00:00,Eg6eFcdC,Al Ula v Al Taee,SAUDI ARABIA: Division 1,A,7,level/behind,27,0-0,home,1.1,1.07,9-2,3-2,0.72-0.11,67,4-1,3,1
+2026-12-21T13:04+00:00,Eg6eFcdC,Al Ula v Al Taee,SAUDI ARABIA: Division 1,A,7,level/behind,29,0-0,home,1.1,1.07,10-2,3-2,0.74-0.11,68,4-1,3,1
+2026-12-21T13:16+00:00,Eg6eFcdC,Al Ula v Al Taee,SAUDI ARABIA: Division 1,B,6,BATTERING,41,1-0,home,1.1,1.07,12-2,4-2,1.54-0.11,64,4-1,2,1
+2026-12-21T13:18+00:00,Eg6eFcdC,Al Ula v Al Taee,SAUDI ARABIA: Division 1,B,6,BATTERING,43,2-0,home,1.1,1.07,12-2,4-2,1.54-0.11,63,4-1,1,1
+2026-12-21T13:20+00:00,Eg6eFcdC,Al Ula v Al Taee,SAUDI ARABIA: Division 1,A,7,BATTERING,45,2-0,home,1.1,1.07,13-2,5-2,1.54-0.11,63,4-1,1,1
 2026-12-21T13:22+00:00,djevdaJs,Sohar v Al Nasr,OMAN: Professional League,E,4,level/behind,30,0-0,away,1.75,1.73,5-1,1-0,,71,,,
-2026-12-21T13:22+00:00,Eg6eFcdC,Al Ula v Al Taee,SAUDI ARABIA: Division 1,A,7,BATTERING,45,3-0,home,1.1,1.07,13-2,5-2,2.32-0.11,62,,,
+2026-12-21T13:22+00:00,Eg6eFcdC,Al Ula v Al Taee,SAUDI ARABIA: Division 1,A,7,BATTERING,45,3-0,home,1.1,1.07,13-2,5-2,2.32-0.11,62,4-1,0,0
 2026-12-21T13:24+00:00,djevdaJs,Sohar v Al Nasr,OMAN: Professional League,E,4,level/behind,32,0-0,away,1.75,1.73,5-1,1-0,,72,,,
-2026-12-21T13:24+00:00,Eg6eFcdC,Al Ula v Al Taee,SAUDI ARABIA: Division 1,A,7,BATTERING,45,3-0,home,1.1,1.07,15-3,5-2,2.71-0.11,63,,,
+2026-12-21T13:24+00:00,Eg6eFcdC,Al Ula v Al Taee,SAUDI ARABIA: Division 1,A,7,BATTERING,45,3-0,home,1.1,1.07,15-3,5-2,2.71-0.11,63,4-1,0,0
 2026-12-21T13:26+00:00,djevdaJs,Sohar v Al Nasr,OMAN: Professional League,E,4,level/behind,34,0-0,away,1.75,1.73,5-1,1-0,,72,,,
-2026-12-21T13:26+00:00,Eg6eFcdC,Al Ula v Al Taee,SAUDI ARABIA: Division 1,G,7,XG LEAD,45,3-0,home,1.1,1.07,15-4,5-2,2.73-0.17,63,,,
+2026-12-21T13:26+00:00,Eg6eFcdC,Al Ula v Al Taee,SAUDI ARABIA: Division 1,G,7,XG LEAD,45,3-0,home,1.1,1.07,15-4,5-2,2.73-0.17,63,4-1,0,0
 2026-12-21T13:28+00:00,djevdaJs,Sohar v Al Nasr,OMAN: Professional League,E,4,level/behind,36,0-0,away,1.75,1.73,5-1,1-0,,73,,,
-2026-12-21T13:28+00:00,Eg6eFcdC,Al Ula v Al Taee,SAUDI ARABIA: Division 1,G,7,XG LEAD,HT,3-0,home,1.1,1.07,15-4,5-2,2.73-0.18,62,,,
+2026-12-21T13:28+00:00,Eg6eFcdC,Al Ula v Al Taee,SAUDI ARABIA: Division 1,G,7,XG LEAD,HT,3-0,home,1.1,1.07,15-4,5-2,2.73-0.18,62,4-1,0,0
 2026-12-21T13:30+00:00,djevdaJs,Sohar v Al Nasr,OMAN: Professional League,E,2,level/behind,38,0-0,away,1.75,1.73,5-2,1-1,,73,,,
-2026-12-21T13:30+00:00,Eg6eFcdC,Al Ula v Al Taee,SAUDI ARABIA: Division 1,G,7,XG LEAD,HT,3-0,home,1.1,1.07,15-4,5-2,2.73-0.18,62,,,
+2026-12-21T13:30+00:00,Eg6eFcdC,Al Ula v Al Taee,SAUDI ARABIA: Division 1,G,7,XG LEAD,HT,3-0,home,1.1,1.07,15-4,5-2,2.73-0.18,62,4-1,0,0
 2026-12-21T13:32+00:00,djevdaJs,Sohar v Al Nasr,OMAN: Professional League,E,3,level/behind,40,0-0,away,1.75,1.73,7-3,2-1,,72,,,
-2026-12-21T13:32+00:00,Eg6eFcdC,Al Ula v Al Taee,SAUDI ARABIA: Division 1,G,7,XG LEAD,HT,3-0,home,1.1,1.07,15-4,5-2,2.73-0.18,62,,,
+2026-12-21T13:32+00:00,Eg6eFcdC,Al Ula v Al Taee,SAUDI ARABIA: Division 1,G,7,XG LEAD,HT,3-0,home,1.1,1.07,15-4,5-2,2.73-0.18,62,4-1,0,0
 2026-12-21T13:34+00:00,djevdaJs,Sohar v Al Nasr,OMAN: Professional League,E,3,level/behind,42,0-0,away,1.75,1.73,7-3,2-1,,71,,,
-2026-12-21T13:34+00:00,Eg6eFcdC,Al Ula v Al Taee,SAUDI ARABIA: Division 1,G,7,XG LEAD,HT,3-0,home,1.1,1.07,15-4,5-2,2.73-0.18,62,,,
+2026-12-21T13:34+00:00,Eg6eFcdC,Al Ula v Al Taee,SAUDI ARABIA: Division 1,G,7,XG LEAD,HT,3-0,home,1.1,1.07,15-4,5-2,2.73-0.18,62,4-1,0,0
 2026-12-21T13:36+00:00,djevdaJs,Sohar v Al Nasr,OMAN: Professional League,E,3,level/behind,44,0-0,away,1.75,1.73,7-3,2-1,,70,,,
-2026-12-21T13:36+00:00,Eg6eFcdC,Al Ula v Al Taee,SAUDI ARABIA: Division 1,G,7,XG LEAD,HT,3-0,home,1.1,1.07,15-4,5-2,2.73-0.18,62,,,
+2026-12-21T13:36+00:00,Eg6eFcdC,Al Ula v Al Taee,SAUDI ARABIA: Division 1,G,7,XG LEAD,HT,3-0,home,1.1,1.07,15-4,5-2,2.73-0.18,62,4-1,0,0
 2026-12-21T13:38+00:00,djevdaJs,Sohar v Al Nasr,OMAN: Professional League,E,3,level/behind,45,0-0,away,1.75,1.73,7-3,2-1,,70,,,
-2026-12-21T13:38+00:00,Eg6eFcdC,Al Ula v Al Taee,SAUDI ARABIA: Division 1,G,7,XG LEAD,HT,3-0,home,1.1,1.07,15-4,5-2,2.73-0.18,62,,,
+2026-12-21T13:38+00:00,Eg6eFcdC,Al Ula v Al Taee,SAUDI ARABIA: Division 1,G,7,XG LEAD,HT,3-0,home,1.1,1.07,15-4,5-2,2.73-0.18,62,4-1,0,0
 2026-12-21T13:40+00:00,djevdaJs,Sohar v Al Nasr,OMAN: Professional League,E,3,level/behind,45,0-0,away,1.75,1.73,7-3,2-1,,70,,,
-2026-12-21T13:40+00:00,Eg6eFcdC,Al Ula v Al Taee,SAUDI ARABIA: Division 1,G,7,XG LEAD,HT,3-0,home,1.1,1.07,15-4,5-2,2.73-0.18,62,,,
+2026-12-21T13:40+00:00,Eg6eFcdC,Al Ula v Al Taee,SAUDI ARABIA: Division 1,G,7,XG LEAD,HT,3-0,home,1.1,1.07,15-4,5-2,2.73-0.18,62,4-1,0,0
 2026-12-21T13:42+00:00,djevdaJs,Sohar v Al Nasr,OMAN: Professional League,E,3,level/behind,HT,0-0,away,1.75,1.73,7-3,2-1,,70,,,
-2026-12-21T13:42+00:00,Eg6eFcdC,Al Ula v Al Taee,SAUDI ARABIA: Division 1,G,7,XG LEAD,48,3-0,home,1.1,1.07,15-4,5-2,2.73-0.18,62,,,
+2026-12-21T13:42+00:00,Eg6eFcdC,Al Ula v Al Taee,SAUDI ARABIA: Division 1,G,7,XG LEAD,48,3-0,home,1.1,1.07,15-4,5-2,2.73-0.18,62,4-1,0,0
 2026-12-21T13:44+00:00,djevdaJs,Sohar v Al Nasr,OMAN: Professional League,E,3,level/behind,HT,0-0,away,1.75,1.73,7-3,2-1,,70,,,
-2026-12-21T13:44+00:00,Eg6eFcdC,Al Ula v Al Taee,SAUDI ARABIA: Division 1,G,7,XG LEAD,50,3-0,home,1.1,1.07,16-4,5-2,2.73-0.18,61,,,
+2026-12-21T13:44+00:00,Eg6eFcdC,Al Ula v Al Taee,SAUDI ARABIA: Division 1,G,7,XG LEAD,50,3-0,home,1.1,1.07,16-4,5-2,2.73-0.18,61,4-1,0,0
 2026-12-21T13:46+00:00,djevdaJs,Sohar v Al Nasr,OMAN: Professional League,E,3,level/behind,HT,0-0,away,1.75,1.73,7-3,2-1,,70,,,
-2026-12-21T13:46+00:00,Eg6eFcdC,Al Ula v Al Taee,SAUDI ARABIA: Division 1,G,7,XG LEAD,52,3-0,home,1.1,1.07,16-4,5-2,2.74-0.18,61,,,
+2026-12-21T13:46+00:00,Eg6eFcdC,Al Ula v Al Taee,SAUDI ARABIA: Division 1,G,7,XG LEAD,52,3-0,home,1.1,1.07,16-4,5-2,2.74-0.18,61,4-1,0,0
 2026-12-21T13:48+00:00,djevdaJs,Sohar v Al Nasr,OMAN: Professional League,E,3,level/behind,HT,0-0,away,1.75,1.73,7-3,2-1,,70,,,
-2026-12-21T13:48+00:00,Eg6eFcdC,Al Ula v Al Taee,SAUDI ARABIA: Division 1,G,7,XG LEAD,54,3-0,home,1.1,1.07,16-5,5-2,2.74-0.18,60,,,
+2026-12-21T13:48+00:00,Eg6eFcdC,Al Ula v Al Taee,SAUDI ARABIA: Division 1,G,7,XG LEAD,54,3-0,home,1.1,1.07,16-5,5-2,2.74-0.18,60,4-1,0,0
 2026-12-21T13:50+00:00,djevdaJs,Sohar v Al Nasr,OMAN: Professional League,E,3,level/behind,HT,0-0,away,1.75,1.73,7-3,2-1,,70,,,
-2026-12-21T13:50+00:00,Eg6eFcdC,Al Ula v Al Taee,SAUDI ARABIA: Division 1,G,5,XG LEAD,56,3-0,home,1.1,1.07,16-6,5-3,2.74-0.3,60,,,
+2026-12-21T13:50+00:00,Eg6eFcdC,Al Ula v Al Taee,SAUDI ARABIA: Division 1,G,5,XG LEAD,56,3-0,home,1.1,1.07,16-6,5-3,2.74-0.3,60,4-1,0,0
 2026-12-21T13:52+00:00,djevdaJs,Sohar v Al Nasr,OMAN: Professional League,E,3,level/behind,HT,0-0,away,1.75,1.73,7-3,2-1,,70,,,
-2026-12-21T13:52+00:00,Eg6eFcdC,Al Ula v Al Taee,SAUDI ARABIA: Division 1,G,5,XG LEAD,58,3-1,home,1.1,1.07,16-6,5-3,2.74-0.31,60,,,
+2026-12-21T13:52+00:00,Eg6eFcdC,Al Ula v Al Taee,SAUDI ARABIA: Division 1,G,5,XG LEAD,58,3-1,home,1.1,1.07,16-6,5-3,2.74-0.31,60,4-1,1,1
 2026-12-21T13:54+00:00,djevdaJs,Sohar v Al Nasr,OMAN: Professional League,E,3,level/behind,HT,0-0,away,1.75,1.73,7-3,2-1,,70,,,
-2026-12-21T13:54+00:00,Eg6eFcdC,Al Ula v Al Taee,SAUDI ARABIA: Division 1,G,5,XG LEAD,60,3-1,home,1.1,1.07,16-6,5-3,2.74-0.31,60,,,
+2026-12-21T13:54+00:00,Eg6eFcdC,Al Ula v Al Taee,SAUDI ARABIA: Division 1,G,5,XG LEAD,60,3-1,home,1.1,1.07,16-6,5-3,2.74-0.31,60,4-1,1,1
 2026-12-21T13:56+00:00,djevdaJs,Sohar v Al Nasr,OMAN: Professional League,E,3,level/behind,HT,0-0,away,1.75,1.73,7-3,2-1,,70,,,
-2026-12-21T13:56+00:00,Eg6eFcdC,Al Ula v Al Taee,SAUDI ARABIA: Division 1,G,5,XG LEAD,62,3-1,home,1.1,1.07,16-6,5-3,2.74-0.31,59,,,
+2026-12-21T13:56+00:00,Eg6eFcdC,Al Ula v Al Taee,SAUDI ARABIA: Division 1,G,5,XG LEAD,62,3-1,home,1.1,1.07,16-6,5-3,2.74-0.31,59,4-1,1,1
 2026-12-21T13:58+00:00,djevdaJs,Sohar v Al Nasr,OMAN: Professional League,E,3,level/behind,HT,0-0,away,1.75,1.73,7-3,2-1,,70,,,
-2026-12-21T13:58+00:00,Eg6eFcdC,Al Ula v Al Taee,SAUDI ARABIA: Division 1,G,5,XG LEAD,64,3-1,home,1.1,1.07,16-7,5-3,2.74-0.34,59,,,
+2026-12-21T13:58+00:00,Eg6eFcdC,Al Ula v Al Taee,SAUDI ARABIA: Division 1,G,5,XG LEAD,64,3-1,home,1.1,1.07,16-7,5-3,2.74-0.34,59,4-1,1,1
 2026-12-21T14:00+00:00,djevdaJs,Sohar v Al Nasr,OMAN: Professional League,E,3,level/behind,48,0-0,away,1.75,1.73,8-3,2-1,,70,,,
 2026-12-21T14:02+00:00,djevdaJs,Sohar v Al Nasr,OMAN: Professional League,E,3,level/behind,50,0-0,away,1.75,1.73,8-3,2-1,,69,,,
 2026-12-21T14:04+00:00,djevdaJs,Sohar v Al Nasr,OMAN: Professional League,E,3,level/behind,52,0-0,away,1.75,1.73,8-3,2-1,,69,,,
@@ -13608,3 +13608,4 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-21T14:22+00:00,0K981LeK,Ibri v Al Nahda,OMAN: Professional League,B,6,level/behind,68,0-0,away,1.45,1.53,8-2,4-1,,60,,,
 2026-12-21T14:24+00:00,0K981LeK,Ibri v Al Nahda,OMAN: Professional League,B,6,level/behind,70,0-0,away,1.45,1.53,9-2,4-1,,61,,,
 2026-12-21T14:28+00:00,rVkjWGUb,Mumbai City v Inter Kashi,INDIA: ISL,E,4,level/behind,28,0-0,home,1.3,1.25,5-2,1-0,0.19-1.04,63,,,
+2026-12-21T14:30+00:00,rVkjWGUb,Mumbai City v Inter Kashi,INDIA: ISL,B,5,level/behind,30,0-0,home,1.3,1.25,6-2,1-0,0.19-1.04,63,,,
