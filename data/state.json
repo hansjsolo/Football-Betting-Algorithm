@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "b5U4YJCG@1-0": {
-   "ok": null,
-   "tier": "B",
-   "ts": 1797623618.3704867,
-   "main": 1,
-   "sc": "1-0",
-   "m": "CR Belouizdad (Alg) v Maniema (Drc)",
-   "void": 1
-  },
   "S4nVFjldhuHT": {
    "hu": 1,
    "tier": "A",
