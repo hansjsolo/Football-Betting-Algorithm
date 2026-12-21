@@ -13651,7 +13651,7 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-21T16:02+00:00,06fzAZ4k,Al Riyadh v Al Hilal,SAUDI ARABIA: Saudi Professional League,A,7,BATTERING,57,0-3,away,1.11,1.08,17-1,9-0,2.37-0.09,61,0-4,1,1
 2026-12-21T16:04+00:00,06fzAZ4k,Al Riyadh v Al Hilal,SAUDI ARABIA: Saudi Professional League,A,7,BATTERING,59,0-3,away,1.11,1.08,20-1,9-0,2.37-0.09,62,0-4,1,1
 2026-12-21T16:06+00:00,06fzAZ4k,Al Riyadh v Al Hilal,SAUDI ARABIA: Saudi Professional League,A,7,BATTERING,61,0-4,away,1.11,1.08,21-1,10-0,2.5-0.09,63,0-4,0,0
-2026-12-21T16:08+00:00,Qoqrk9cS,Lusail v Al Gharafa,QATAR: QSL Cup,B,5,BATTERING,39,3-0,home,1.22,1.15,10-2,5-1,,70,,,
+2026-12-21T16:08+00:00,Qoqrk9cS,Lusail v Al Gharafa,QATAR: QSL Cup,B,5,BATTERING,39,3-0,home,1.22,1.15,10-2,5-1,,70,6-2,1,1
 2026-12-21T16:08+00:00,06fzAZ4k,Al Riyadh v Al Hilal,SAUDI ARABIA: Saudi Professional League,A,7,BATTERING,63,0-4,away,1.11,1.08,21-1,10-0,3.35-0.09,62,0-4,0,0
 2026-12-21T16:10+00:00,06fzAZ4k,Al Riyadh v Al Hilal,SAUDI ARABIA: Saudi Professional League,A,7,BATTERING,65,0-4,away,1.11,1.08,21-1,10-0,3.35-0.09,64,0-4,0,0
 2026-12-21T16:12+00:00,06fzAZ4k,Al Riyadh v Al Hilal,SAUDI ARABIA: Saudi Professional League,A,7,BATTERING,67,0-4,away,1.11,1.08,24-1,10-0,3.35-0.09,64,0-4,0,0
@@ -13662,15 +13662,15 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-21T16:38+00:00,pS1FLS1B,Al Ittifaq v Al Khalidiyah,BAHRAIN: King's Cup,B,5,level/behind,38,0-0,away,1.98,1.54,8-0,5-0,,71,,,
 2026-12-21T16:40+00:00,pS1FLS1B,Al Ittifaq v Al Khalidiyah,BAHRAIN: King's Cup,B,5,level/behind,40,0-0,away,1.98,1.54,8-0,5-0,,72,,,
 2026-12-21T16:42+00:00,pS1FLS1B,Al Ittifaq v Al Khalidiyah,BAHRAIN: King's Cup,B,5,level/behind,42,0-0,away,1.98,1.54,9-0,5-0,,73,,,
-2026-12-21T16:42+00:00,Qoqrk9cS,Lusail v Al Gharafa,QATAR: QSL Cup,B,5,BATTERING,54,3-0,home,1.22,1.15,16-3,9-1,,66,,,
+2026-12-21T16:42+00:00,Qoqrk9cS,Lusail v Al Gharafa,QATAR: QSL Cup,B,5,BATTERING,54,3-0,home,1.22,1.15,16-3,9-1,,66,6-2,1,1
 2026-12-21T16:44+00:00,pS1FLS1B,Al Ittifaq v Al Khalidiyah,BAHRAIN: King's Cup,B,5,level/behind,44,0-0,away,1.98,1.54,9-1,5-1,,72,,,
-2026-12-21T16:44+00:00,Qoqrk9cS,Lusail v Al Gharafa,QATAR: QSL Cup,B,5,BATTERING,56,3-0,home,1.22,1.15,16-3,9-1,,66,,,
+2026-12-21T16:44+00:00,Qoqrk9cS,Lusail v Al Gharafa,QATAR: QSL Cup,B,5,BATTERING,56,3-0,home,1.22,1.15,16-3,9-1,,66,6-2,1,1
 2026-12-21T16:46+00:00,pS1FLS1B,Al Ittifaq v Al Khalidiyah,BAHRAIN: King's Cup,B,5,level/behind,45,1-0,away,1.98,1.54,9-2,5-2,,71,,,
-2026-12-21T16:46+00:00,Qoqrk9cS,Lusail v Al Gharafa,QATAR: QSL Cup,B,5,BATTERING,58,4-0,home,1.22,1.15,16-3,9-1,,64,,,
+2026-12-21T16:46+00:00,Qoqrk9cS,Lusail v Al Gharafa,QATAR: QSL Cup,B,5,BATTERING,58,4-0,home,1.22,1.15,16-3,9-1,,64,6-2,0,0
 2026-12-21T16:48+00:00,pS1FLS1B,Al Ittifaq v Al Khalidiyah,BAHRAIN: King's Cup,E,3,level/behind,HT,0-0,away,1.98,1.54,10-4,5-4,,71,,,
-2026-12-21T16:48+00:00,Qoqrk9cS,Lusail v Al Gharafa,QATAR: QSL Cup,B,5,BATTERING,60,4-0,home,1.22,1.15,16-3,9-1,,65,,,
+2026-12-21T16:48+00:00,Qoqrk9cS,Lusail v Al Gharafa,QATAR: QSL Cup,B,5,BATTERING,60,4-0,home,1.22,1.15,16-3,9-1,,65,6-2,0,0
 2026-12-21T16:50+00:00,pS1FLS1B,Al Ittifaq v Al Khalidiyah,BAHRAIN: King's Cup,E,3,level/behind,HT,0-0,away,1.98,1.54,10-4,5-4,,71,,,
-2026-12-21T16:50+00:00,Qoqrk9cS,Lusail v Al Gharafa,QATAR: QSL Cup,B,5,BATTERING,62,4-0,home,1.22,1.15,16-3,9-1,,64,,,
+2026-12-21T16:50+00:00,Qoqrk9cS,Lusail v Al Gharafa,QATAR: QSL Cup,B,5,BATTERING,62,4-0,home,1.22,1.15,16-3,9-1,,64,6-2,0,0
 2026-12-21T16:52+00:00,pS1FLS1B,Al Ittifaq v Al Khalidiyah,BAHRAIN: King's Cup,E,3,level/behind,HT,0-0,away,1.98,1.54,10-4,5-4,,71,,,
 2026-12-21T16:54+00:00,pS1FLS1B,Al Ittifaq v Al Khalidiyah,BAHRAIN: King's Cup,E,3,level/behind,HT,0-0,away,1.98,1.54,10-4,5-4,,71,,,
 2026-12-21T16:56+00:00,pS1FLS1B,Al Ittifaq v Al Khalidiyah,BAHRAIN: King's Cup,E,3,level/behind,HT,0-0,away,1.98,1.54,10-4,5-4,,71,,,
@@ -13695,3 +13695,5 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-21T17:26+00:00,OCi6dG7E,Manisa FK v Sariyer,TURKEY: 1. Lig,G,5,XG LEAD,26,1-0,home,1.91,1.9,5-0,2-0,1.84-0,63,,,
 2026-12-21T17:28+00:00,p6CHfhbB,HamKam v Kongsvinger,NORWAY: Eliteserien - Relegation,B,6,level/behind,29,0-0,home,1.73,1.44,7-1,2-0,0.67-0.04,60,,,
 2026-12-21T17:28+00:00,OCi6dG7E,Manisa FK v Sariyer,TURKEY: 1. Lig,G,5,XG LEAD,28,1-0,home,1.91,1.9,5-0,2-0,1.84-0,66,,,
+2026-12-21T17:30+00:00,p6CHfhbB,HamKam v Kongsvinger,NORWAY: Eliteserien - Relegation,B,6,level/behind,31,0-0,home,1.73,1.44,8-1,2-0,0.88-0.04,60,,,
+2026-12-21T17:30+00:00,OCi6dG7E,Manisa FK v Sariyer,TURKEY: 1. Lig,G,6,XG LEAD,30,1-0,home,1.91,1.9,7-0,3-0,1.98-0,64,,,
