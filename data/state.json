@@ -837,6 +837,14 @@
    "sc": "0-0",
    "m": "Al Ula v Al Taee",
    "void": 1
+  },
+  "06fzAZ4k@0-0": {
+   "ok": false,
+   "tier": "A",
+   "ts": 1797865967.6704292,
+   "main": 1,
+   "sc": "0-0",
+   "m": "Al Riyadh v Al Hilal"
   }
  },
  "digest_day": "2026-12-21"
