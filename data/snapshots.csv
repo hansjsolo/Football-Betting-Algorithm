@@ -13656,42 +13656,42 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-21T16:10+00:00,06fzAZ4k,Al Riyadh v Al Hilal,SAUDI ARABIA: Saudi Professional League,A,7,BATTERING,65,0-4,away,1.11,1.08,21-1,10-0,3.35-0.09,64,0-4,0,0
 2026-12-21T16:12+00:00,06fzAZ4k,Al Riyadh v Al Hilal,SAUDI ARABIA: Saudi Professional League,A,7,BATTERING,67,0-4,away,1.11,1.08,24-1,10-0,3.35-0.09,64,0-4,0,0
 2026-12-21T16:14+00:00,06fzAZ4k,Al Riyadh v Al Hilal,SAUDI ARABIA: Saudi Professional League,A,7,BATTERING,69,0-4,away,1.11,1.08,25-2,10-0,3.54-0.09,65,0-4,0,0
-2026-12-21T16:32+00:00,pS1FLS1B,Al Ittifaq v Al Khalidiyah,BAHRAIN: King's Cup,B,5,level/behind,32,0-0,away,1.98,1.54,5-0,3-0,,72,,,
-2026-12-21T16:34+00:00,pS1FLS1B,Al Ittifaq v Al Khalidiyah,BAHRAIN: King's Cup,B,5,level/behind,34,0-0,away,1.98,1.54,6-0,4-0,,73,,,
-2026-12-21T16:36+00:00,pS1FLS1B,Al Ittifaq v Al Khalidiyah,BAHRAIN: King's Cup,B,5,level/behind,36,0-0,away,1.98,1.54,8-0,5-0,,72,,,
-2026-12-21T16:38+00:00,pS1FLS1B,Al Ittifaq v Al Khalidiyah,BAHRAIN: King's Cup,B,5,level/behind,38,0-0,away,1.98,1.54,8-0,5-0,,71,,,
-2026-12-21T16:40+00:00,pS1FLS1B,Al Ittifaq v Al Khalidiyah,BAHRAIN: King's Cup,B,5,level/behind,40,0-0,away,1.98,1.54,8-0,5-0,,72,,,
-2026-12-21T16:42+00:00,pS1FLS1B,Al Ittifaq v Al Khalidiyah,BAHRAIN: King's Cup,B,5,level/behind,42,0-0,away,1.98,1.54,9-0,5-0,,73,,,
+2026-12-21T16:32+00:00,pS1FLS1B,Al Ittifaq v Al Khalidiyah,BAHRAIN: King's Cup,B,5,level/behind,32,0-0,away,1.98,1.54,5-0,3-0,,72,0-1,1,1
+2026-12-21T16:34+00:00,pS1FLS1B,Al Ittifaq v Al Khalidiyah,BAHRAIN: King's Cup,B,5,level/behind,34,0-0,away,1.98,1.54,6-0,4-0,,73,0-1,1,1
+2026-12-21T16:36+00:00,pS1FLS1B,Al Ittifaq v Al Khalidiyah,BAHRAIN: King's Cup,B,5,level/behind,36,0-0,away,1.98,1.54,8-0,5-0,,72,0-1,1,1
+2026-12-21T16:38+00:00,pS1FLS1B,Al Ittifaq v Al Khalidiyah,BAHRAIN: King's Cup,B,5,level/behind,38,0-0,away,1.98,1.54,8-0,5-0,,71,0-1,1,1
+2026-12-21T16:40+00:00,pS1FLS1B,Al Ittifaq v Al Khalidiyah,BAHRAIN: King's Cup,B,5,level/behind,40,0-0,away,1.98,1.54,8-0,5-0,,72,0-1,1,1
+2026-12-21T16:42+00:00,pS1FLS1B,Al Ittifaq v Al Khalidiyah,BAHRAIN: King's Cup,B,5,level/behind,42,0-0,away,1.98,1.54,9-0,5-0,,73,0-1,1,1
 2026-12-21T16:42+00:00,Qoqrk9cS,Lusail v Al Gharafa,QATAR: QSL Cup,B,5,BATTERING,54,3-0,home,1.22,1.15,16-3,9-1,,66,6-2,1,1
-2026-12-21T16:44+00:00,pS1FLS1B,Al Ittifaq v Al Khalidiyah,BAHRAIN: King's Cup,B,5,level/behind,44,0-0,away,1.98,1.54,9-1,5-1,,72,,,
+2026-12-21T16:44+00:00,pS1FLS1B,Al Ittifaq v Al Khalidiyah,BAHRAIN: King's Cup,B,5,level/behind,44,0-0,away,1.98,1.54,9-1,5-1,,72,0-1,1,1
 2026-12-21T16:44+00:00,Qoqrk9cS,Lusail v Al Gharafa,QATAR: QSL Cup,B,5,BATTERING,56,3-0,home,1.22,1.15,16-3,9-1,,66,6-2,1,1
-2026-12-21T16:46+00:00,pS1FLS1B,Al Ittifaq v Al Khalidiyah,BAHRAIN: King's Cup,B,5,level/behind,45,1-0,away,1.98,1.54,9-2,5-2,,71,,,
+2026-12-21T16:46+00:00,pS1FLS1B,Al Ittifaq v Al Khalidiyah,BAHRAIN: King's Cup,B,5,level/behind,45,1-0,away,1.98,1.54,9-2,5-2,,71,0-1,2,1
 2026-12-21T16:46+00:00,Qoqrk9cS,Lusail v Al Gharafa,QATAR: QSL Cup,B,5,BATTERING,58,4-0,home,1.22,1.15,16-3,9-1,,64,6-2,0,0
-2026-12-21T16:48+00:00,pS1FLS1B,Al Ittifaq v Al Khalidiyah,BAHRAIN: King's Cup,E,3,level/behind,HT,0-0,away,1.98,1.54,10-4,5-4,,71,,,
+2026-12-21T16:48+00:00,pS1FLS1B,Al Ittifaq v Al Khalidiyah,BAHRAIN: King's Cup,E,3,level/behind,HT,0-0,away,1.98,1.54,10-4,5-4,,71,0-1,1,1
 2026-12-21T16:48+00:00,Qoqrk9cS,Lusail v Al Gharafa,QATAR: QSL Cup,B,5,BATTERING,60,4-0,home,1.22,1.15,16-3,9-1,,65,6-2,0,0
-2026-12-21T16:50+00:00,pS1FLS1B,Al Ittifaq v Al Khalidiyah,BAHRAIN: King's Cup,E,3,level/behind,HT,0-0,away,1.98,1.54,10-4,5-4,,71,,,
+2026-12-21T16:50+00:00,pS1FLS1B,Al Ittifaq v Al Khalidiyah,BAHRAIN: King's Cup,E,3,level/behind,HT,0-0,away,1.98,1.54,10-4,5-4,,71,0-1,1,1
 2026-12-21T16:50+00:00,Qoqrk9cS,Lusail v Al Gharafa,QATAR: QSL Cup,B,5,BATTERING,62,4-0,home,1.22,1.15,16-3,9-1,,64,6-2,0,0
-2026-12-21T16:52+00:00,pS1FLS1B,Al Ittifaq v Al Khalidiyah,BAHRAIN: King's Cup,E,3,level/behind,HT,0-0,away,1.98,1.54,10-4,5-4,,71,,,
-2026-12-21T16:54+00:00,pS1FLS1B,Al Ittifaq v Al Khalidiyah,BAHRAIN: King's Cup,E,3,level/behind,HT,0-0,away,1.98,1.54,10-4,5-4,,71,,,
-2026-12-21T16:56+00:00,pS1FLS1B,Al Ittifaq v Al Khalidiyah,BAHRAIN: King's Cup,E,3,level/behind,HT,0-0,away,1.98,1.54,10-4,5-4,,71,,,
-2026-12-21T16:58+00:00,pS1FLS1B,Al Ittifaq v Al Khalidiyah,BAHRAIN: King's Cup,E,3,level/behind,HT,0-0,away,1.98,1.54,10-4,5-4,,71,,,
-2026-12-21T17:00+00:00,pS1FLS1B,Al Ittifaq v Al Khalidiyah,BAHRAIN: King's Cup,E,3,level/behind,HT,0-0,away,1.98,1.54,10-4,5-4,,71,,,
-2026-12-21T17:02+00:00,pS1FLS1B,Al Ittifaq v Al Khalidiyah,BAHRAIN: King's Cup,E,3,level/behind,HT,0-0,away,1.98,1.54,10-4,5-4,,71,,,
-2026-12-21T17:04+00:00,pS1FLS1B,Al Ittifaq v Al Khalidiyah,BAHRAIN: King's Cup,E,3,level/behind,47,0-0,away,1.98,1.54,10-4,5-4,,71,,,
-2026-12-21T17:06+00:00,pS1FLS1B,Al Ittifaq v Al Khalidiyah,BAHRAIN: King's Cup,E,3,level/behind,49,0-0,away,1.98,1.54,11-4,6-4,,70,,,
-2026-12-21T17:08+00:00,pS1FLS1B,Al Ittifaq v Al Khalidiyah,BAHRAIN: King's Cup,E,3,level/behind,51,0-0,away,1.98,1.54,11-4,6-4,,70,,,
-2026-12-21T17:10+00:00,pS1FLS1B,Al Ittifaq v Al Khalidiyah,BAHRAIN: King's Cup,E,3,level/behind,53,0-0,away,1.98,1.54,11-4,6-4,,71,,,
-2026-12-21T17:12+00:00,pS1FLS1B,Al Ittifaq v Al Khalidiyah,BAHRAIN: King's Cup,E,3,level/behind,55,0-0,away,1.98,1.54,11-4,6-4,,70,,,
-2026-12-21T17:14+00:00,pS1FLS1B,Al Ittifaq v Al Khalidiyah,BAHRAIN: King's Cup,E,3,level/behind,57,0-0,away,1.98,1.54,11-4,6-4,,70,,,
-2026-12-21T17:16+00:00,pS1FLS1B,Al Ittifaq v Al Khalidiyah,BAHRAIN: King's Cup,E,3,level/behind,59,0-0,away,1.98,1.54,11-4,6-4,,71,,,
-2026-12-21T17:18+00:00,pS1FLS1B,Al Ittifaq v Al Khalidiyah,BAHRAIN: King's Cup,E,3,level/behind,61,0-0,away,1.98,1.54,11-5,6-4,,71,,,
-2026-12-21T17:20+00:00,pS1FLS1B,Al Ittifaq v Al Khalidiyah,BAHRAIN: King's Cup,E,3,level/behind,63,0-0,away,1.98,1.54,11-5,6-4,,70,,,
+2026-12-21T16:52+00:00,pS1FLS1B,Al Ittifaq v Al Khalidiyah,BAHRAIN: King's Cup,E,3,level/behind,HT,0-0,away,1.98,1.54,10-4,5-4,,71,0-1,1,1
+2026-12-21T16:54+00:00,pS1FLS1B,Al Ittifaq v Al Khalidiyah,BAHRAIN: King's Cup,E,3,level/behind,HT,0-0,away,1.98,1.54,10-4,5-4,,71,0-1,1,1
+2026-12-21T16:56+00:00,pS1FLS1B,Al Ittifaq v Al Khalidiyah,BAHRAIN: King's Cup,E,3,level/behind,HT,0-0,away,1.98,1.54,10-4,5-4,,71,0-1,1,1
+2026-12-21T16:58+00:00,pS1FLS1B,Al Ittifaq v Al Khalidiyah,BAHRAIN: King's Cup,E,3,level/behind,HT,0-0,away,1.98,1.54,10-4,5-4,,71,0-1,1,1
+2026-12-21T17:00+00:00,pS1FLS1B,Al Ittifaq v Al Khalidiyah,BAHRAIN: King's Cup,E,3,level/behind,HT,0-0,away,1.98,1.54,10-4,5-4,,71,0-1,1,1
+2026-12-21T17:02+00:00,pS1FLS1B,Al Ittifaq v Al Khalidiyah,BAHRAIN: King's Cup,E,3,level/behind,HT,0-0,away,1.98,1.54,10-4,5-4,,71,0-1,1,1
+2026-12-21T17:04+00:00,pS1FLS1B,Al Ittifaq v Al Khalidiyah,BAHRAIN: King's Cup,E,3,level/behind,47,0-0,away,1.98,1.54,10-4,5-4,,71,0-1,1,1
+2026-12-21T17:06+00:00,pS1FLS1B,Al Ittifaq v Al Khalidiyah,BAHRAIN: King's Cup,E,3,level/behind,49,0-0,away,1.98,1.54,11-4,6-4,,70,0-1,1,1
+2026-12-21T17:08+00:00,pS1FLS1B,Al Ittifaq v Al Khalidiyah,BAHRAIN: King's Cup,E,3,level/behind,51,0-0,away,1.98,1.54,11-4,6-4,,70,0-1,1,1
+2026-12-21T17:10+00:00,pS1FLS1B,Al Ittifaq v Al Khalidiyah,BAHRAIN: King's Cup,E,3,level/behind,53,0-0,away,1.98,1.54,11-4,6-4,,71,0-1,1,1
+2026-12-21T17:12+00:00,pS1FLS1B,Al Ittifaq v Al Khalidiyah,BAHRAIN: King's Cup,E,3,level/behind,55,0-0,away,1.98,1.54,11-4,6-4,,70,0-1,1,1
+2026-12-21T17:14+00:00,pS1FLS1B,Al Ittifaq v Al Khalidiyah,BAHRAIN: King's Cup,E,3,level/behind,57,0-0,away,1.98,1.54,11-4,6-4,,70,0-1,1,1
+2026-12-21T17:16+00:00,pS1FLS1B,Al Ittifaq v Al Khalidiyah,BAHRAIN: King's Cup,E,3,level/behind,59,0-0,away,1.98,1.54,11-4,6-4,,71,0-1,1,1
+2026-12-21T17:18+00:00,pS1FLS1B,Al Ittifaq v Al Khalidiyah,BAHRAIN: King's Cup,E,3,level/behind,61,0-0,away,1.98,1.54,11-5,6-4,,71,0-1,1,1
+2026-12-21T17:20+00:00,pS1FLS1B,Al Ittifaq v Al Khalidiyah,BAHRAIN: King's Cup,E,3,level/behind,63,0-0,away,1.98,1.54,11-5,6-4,,70,0-1,1,1
 2026-12-21T17:20+00:00,f9aw7Q5t,Wolfsburg W v Union Berlin W,GERMANY: Bundesliga Women,B,6,level/behind,21,0-0,home,1.14,1.14,7-0,1-0,0.49-0,80,,,
-2026-12-21T17:22+00:00,pS1FLS1B,Al Ittifaq v Al Khalidiyah,BAHRAIN: King's Cup,E,3,level/behind,65,0-0,away,1.98,1.54,11-5,6-4,,69,,,
+2026-12-21T17:22+00:00,pS1FLS1B,Al Ittifaq v Al Khalidiyah,BAHRAIN: King's Cup,E,3,level/behind,65,0-0,away,1.98,1.54,11-5,6-4,,69,0-1,1,1
 2026-12-21T17:22+00:00,f9aw7Q5t,Wolfsburg W v Union Berlin W,GERMANY: Bundesliga Women,A,7,level/behind,23,0-0,home,1.14,1.14,8-0,1-0,0.52-0,78,,,
-2026-12-21T17:24+00:00,pS1FLS1B,Al Ittifaq v Al Khalidiyah,BAHRAIN: King's Cup,E,3,level/behind,67,0-0,away,1.98,1.54,11-6,6-4,,68,,,
+2026-12-21T17:24+00:00,pS1FLS1B,Al Ittifaq v Al Khalidiyah,BAHRAIN: King's Cup,E,3,level/behind,67,0-0,away,1.98,1.54,11-6,6-4,,68,0-1,1,1
 2026-12-21T17:24+00:00,f9aw7Q5t,Wolfsburg W v Union Berlin W,GERMANY: Bundesliga Women,A,7,level/behind,25,0-0,home,1.14,1.14,8-0,1-0,0.52-0,77,,,
-2026-12-21T17:26+00:00,pS1FLS1B,Al Ittifaq v Al Khalidiyah,BAHRAIN: King's Cup,E,4,level/behind,69,0-0,away,1.98,1.54,12-6,7-4,,68,,,
+2026-12-21T17:26+00:00,pS1FLS1B,Al Ittifaq v Al Khalidiyah,BAHRAIN: King's Cup,E,4,level/behind,69,0-0,away,1.98,1.54,12-6,7-4,,68,0-1,1,1
 2026-12-21T17:26+00:00,OCi6dG7E,Manisa FK v Sariyer,TURKEY: 1. Lig,G,5,XG LEAD,26,1-0,home,1.91,1.9,5-0,2-0,1.84-0,63,,,
 2026-12-21T17:28+00:00,p6CHfhbB,HamKam v Kongsvinger,NORWAY: Eliteserien - Relegation,B,6,level/behind,29,0-0,home,1.73,1.44,7-1,2-0,0.67-0.04,60,,,
 2026-12-21T17:28+00:00,OCi6dG7E,Manisa FK v Sariyer,TURKEY: 1. Lig,G,5,XG LEAD,28,1-0,home,1.91,1.9,5-0,2-0,1.84-0,66,,,
