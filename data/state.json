@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "SxOfL6m3@0-0": {
-   "ok": true,
-   "tier": "A",
-   "ts": 1797625428.0702314,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Monopoli v Picerno",
-   "void": 1
-  },
   "lE599704@0-0:C": {
    "ok": true,
    "tier": "C",
