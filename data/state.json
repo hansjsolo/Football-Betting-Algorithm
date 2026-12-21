@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "EkMPWbPj@1-1:C": {
-   "ok": true,
-   "tier": "C",
-   "ts": 1797602710.6177197,
-   "main": 1,
-   "sc": "1-1",
-   "m": "Al Hamriyah v Emirates Club",
-   "void": 1
-  },
   "zTEzbmTPhuHT": {
    "hu": 1,
    "tier": "A",
