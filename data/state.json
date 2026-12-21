@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "lE599704@0-0:C": {
-   "ok": true,
-   "tier": "C",
-   "ts": 1797629617.6125944,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Academica v AFS",
-   "void": 1
-  },
   "SlW3k2gJ@0-0": {
    "ok": false,
    "tier": "A",
