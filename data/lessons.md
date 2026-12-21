@@ -27,7 +27,7 @@ Off-rule bets: 22–34, £-6,461
 
 # Scanner lessons (auto-generated)
 
-Settled level/behind picks: **1040** · battering picks: **120**.
+Settled level/behind picks: **1040** · battering picks: **121**.
 Break-even uses each pick's live price (1 / odds). Patterns need at least 8 picks before they count; treat them as hypotheses to approve, not rules.
 
 ## Overall
@@ -94,14 +94,14 @@ Below 1.70 (skipped by the floor): 423/654 = 65% vs break-even 73% · ROI -13%
 
 ## Battering at HT
 
-Next goal / 2H over 0.5: 98/120 · rest-of-match −0.5: 82/120
+Next goal / 2H over 0.5: 98/121 · rest-of-match −0.5: 82/121
 
 ## Why picks won or lost
 
 | Result | Reason | Count |
 |---|---|---|
 | WIN | dominance_converted | 361 |
-| LOSS | dominance_faded | 175 |
+| LOSS | dominance_faded | 176 |
 | WIN | won_against_run | 174 |
 | LOSS | blunt | 131 |
 | WIN | late_winner | 131 |
@@ -112,5 +112,5 @@ Next goal / 2H over 0.5: 98/120 · rest-of-match −0.5: 82/120
 | LOSS | sucker_punch | 21 |
 | WIN | manual | 1 |
 
-Most common loss reason: **dominance_faded** (175). pressure fades after the pick — consider requiring 2H surge confirmation or a later entry.
+Most common loss reason: **dominance_faded** (176). pressure fades after the pick — consider requiring 2H surge confirmation or a later entry.
 
