@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "n7A2Nsb5huHT": {
-   "hu": 1,
-   "tier": "A",
-   "ts": 1797712812.3856168,
-   "sc": "3-0",
-   "m": "OL Lyonnes W v Fleury 91 W",
-   "void": 1
-  },
   "rZ1Kxnas@0-2": {
    "ok": null,
    "tier": "A",
