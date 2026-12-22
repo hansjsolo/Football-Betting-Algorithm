@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "hbUTC2am@1-1": {
-   "ok": false,
-   "tier": "C",
-   "ts": 1797682496.1267467,
-   "main": 1,
-   "sc": "1-1",
-   "m": "Rayong FC v Bangkok Utd",
-   "void": 1
-  },
   "Oblrq2EE@0-0": {
    "ok": false,
    "tier": "A",
