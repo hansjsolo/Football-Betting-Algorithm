@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "lOnLczfl@1-1:C": {
-   "ok": true,
-   "tier": "C",
-   "ts": 1797697193.2887743,
-   "main": 1,
-   "sc": "1-1",
-   "m": "Beveren v KV Mechelen",
-   "void": 1
-  },
   "v7hH4veJ@4-0": {
    "ok": null,
    "tier": "A",
@@ -610,6 +601,14 @@
    "sc": "1-0",
    "m": "Kasimpasa v Malatya",
    "void": 1
+  },
+  "SdhGgLLs@0-0:C": {
+   "ok": false,
+   "tier": "C",
+   "ts": 1797956432.9726827,
+   "main": 1,
+   "sc": "0-0",
+   "m": "Asyut Petroleum v Enppi"
   }
  },
  "digest_day": "2026-12-22"
