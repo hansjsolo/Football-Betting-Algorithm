@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "8KBzqkIr@0-0:A": {
-   "ok": false,
-   "tier": "A",
-   "ts": 1797693535.4421103,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Elversberg v Hamburger SV",
-   "void": 1
-  },
   "dY1e9H04huHT": {
    "hu": 1,
    "tier": "A",
