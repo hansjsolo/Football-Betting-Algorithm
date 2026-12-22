@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "6acwfwbKhuHT": {
-   "hu": 1,
-   "tier": "A",
-   "ts": 1797709330.4534059,
-   "sc": "0-0",
-   "m": "Berkane (Mar) v Simba (Tan)",
-   "void": 1
-  },
   "6acwfwbK@0-0": {
    "ok": false,
    "tier": "A",
