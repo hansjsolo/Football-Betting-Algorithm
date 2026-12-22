@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "Kpvmm61l@1-0": {
-   "ok": null,
-   "tier": "B",
-   "ts": 1797707173.5365994,
-   "main": 1,
-   "sc": "1-0",
-   "m": "Zabbar v Gudja",
-   "void": 1
-  },
   "6acwfwbKhuHT": {
    "hu": 1,
    "tier": "A",
