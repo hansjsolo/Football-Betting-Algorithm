@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "EkKjVLA6@1-1:C": {
-   "ok": true,
-   "tier": "C",
-   "ts": 1797687898.2427344,
-   "main": 1,
-   "sc": "1-1",
-   "m": "Millwall v Charlton",
-   "void": 1
-  },
   "EkKjVLA6@1-1:A": {
    "ok": true,
    "tier": "A",
