@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "06GuoqV0@1-1:C": {
-   "ok": true,
-   "tier": "C",
-   "ts": 1797686220.4274874,
-   "main": 1,
-   "sc": "1-1",
-   "m": "Wolfsburg v Arminia Bielefeld",
-   "void": 1
-  },
   "YyWq9KbC@0-0:C": {
    "ok": true,
    "tier": "C",
