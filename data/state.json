@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "fyOlSqKP@0-0": {
-   "ok": false,
-   "tier": "C",
-   "ts": 1797695447.3023021,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Porthmadog v Gresford",
-   "void": 1
-  },
   "6PGrXstf@0-0:A": {
    "ok": false,
    "tier": "A",
