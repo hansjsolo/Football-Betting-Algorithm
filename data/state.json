@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "6uNvNRNbhu25′": {
-   "hu": 1,
-   "tier": "A",
-   "ts": 1797685499.0438325,
-   "sc": "0-0",
-   "m": "Aston Villa W v London City Lionesses W",
-   "void": 1
-  },
   "6uNvNRNb@0-0": {
    "ok": false,
    "tier": "A",
