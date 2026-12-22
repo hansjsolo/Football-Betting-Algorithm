@@ -522,6 +522,14 @@
    "sc": "0-0",
    "m": "Mansfield v Leyton Orient",
    "void": 1
+  },
+  "29kJUOpC@1-1": {
+   "ok": false,
+   "tier": "C",
+   "ts": 1797977695.6985185,
+   "main": 1,
+   "sc": "1-1",
+   "m": "Sporting CP v Estoril"
   }
  },
  "digest_day": "2026-12-22"
