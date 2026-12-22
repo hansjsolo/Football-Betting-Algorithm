@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "0OXyBtUahu25′": {
-   "hu": 1,
-   "tier": "A",
-   "ts": 1797681057.4564958,
-   "sc": "0-0",
-   "m": "Chiangrai Utd v Rasisalai Utd",
-   "void": 1
-  },
   "0OXyBtUa@0-0": {
    "ok": false,
    "tier": "A",
