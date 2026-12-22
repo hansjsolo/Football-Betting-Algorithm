@@ -759,6 +759,14 @@
    "sc": "0-0",
    "m": "Bangkok Utd v Chiangrai Utd",
    "void": 1
+  },
+  "vHcvCX2d@1-1:C": {
+   "ok": false,
+   "tier": "C",
+   "ts": 1797943807.260051,
+   "main": 1,
+   "sc": "1-1",
+   "m": "Konyaspor v Umraniyespor"
   }
  },
  "digest_day": "2026-12-22"
