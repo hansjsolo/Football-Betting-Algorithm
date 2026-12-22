@@ -1,23 +1,5 @@
 {
  "alerts": {
-  "rZ1Kxnas@0-2": {
-   "ok": null,
-   "tier": "A",
-   "ts": 1797713411.9668307,
-   "main": 1,
-   "sc": "0-2",
-   "m": "Milizac v PSG",
-   "void": 1
-  },
-  "n7A2Nsb5@4-0": {
-   "ok": null,
-   "tier": "A",
-   "ts": 1797713412.334901,
-   "main": 1,
-   "sc": "4-0",
-   "m": "OL Lyonnes W v Fleury 91 W",
-   "void": 1
-  },
   "rV79Puqg@0-0:A": {
    "ok": false,
    "tier": "A",
