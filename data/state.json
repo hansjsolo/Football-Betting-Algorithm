@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "8CqXP8JGhuHT": {
-   "hu": 1,
-   "tier": "A",
-   "ts": 1797659066.809568,
-   "sc": "0-0",
-   "m": "Mito v FC Tokyo",
-   "void": 1
-  },
   "8CqXP8JG@0-0": {
    "ok": false,
    "tier": "A",
