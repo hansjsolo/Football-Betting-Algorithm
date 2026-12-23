@@ -1,21 +1,5 @@
 {
  "alerts": {
-  "x6tF66wIhuHT": {
-   "hu": 1,
-   "tier": "A",
-   "ts": 1797770414.9041922,
-   "sc": "1-0",
-   "m": "Manchester City W v Everton W",
-   "void": 1
-  },
-  "jeBHNJD5huHT": {
-   "hu": 1,
-   "tier": "A",
-   "ts": 1797770422.216679,
-   "sc": "0-0",
-   "m": "Ratchaburi v Pattani",
-   "void": 1
-  },
   "zZmoFwEc@2-1": {
    "ok": null,
    "tier": "C",
