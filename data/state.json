@@ -531,6 +531,14 @@
    "sc": "1-1",
    "m": "Sporting CP v Estoril",
    "void": 1
+  },
+  "E5AlxJSb@0-0:A": {
+   "ok": false,
+   "tier": "A",
+   "ts": 1798026456.6900778,
+   "main": 1,
+   "sc": "0-0",
+   "m": "Rasisalai Utd v Prachuap"
   }
  },
  "digest_day": "2026-12-23"
