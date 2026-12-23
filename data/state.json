@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "8MMlzpyJhuHT": {
-   "hu": 1,
-   "tier": "A",
-   "ts": 1797790386.2805388,
-   "sc": "0-1",
-   "m": "Mainz W v Bayer Leverkusen W",
-   "void": 1
-  },
   "8MMlzpyJ@0-1": {
    "ok": null,
    "tier": "A",
