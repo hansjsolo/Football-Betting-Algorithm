@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "bX8fOQ7m@1-1": {
-   "ok": false,
-   "tier": "C",
-   "ts": 1797788958.8876402,
-   "main": 1,
-   "sc": "1-1",
-   "m": "Recreativo Huelva v Don Benito",
-   "void": 1
-  },
   "OhBxp9kA@0-0:C": {
    "ok": true,
    "tier": "C",
