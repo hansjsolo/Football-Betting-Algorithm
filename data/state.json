@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "ERRNfIoB@0-0": {
-   "ok": false,
-   "tier": "A",
-   "ts": 1797776775.3032868,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Brighton v Ipswich",
-   "void": 1
-  },
   "46VlvvJl@0-4": {
    "ok": null,
    "tier": "A",
