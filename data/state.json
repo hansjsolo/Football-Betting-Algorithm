@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "jeBHNJD5@0-0": {
-   "ok": false,
-   "tier": "A",
-   "ts": 1797769471.8177378,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Ratchaburi v Pattani",
-   "void": 1
-  },
   "x6tF66wIhuHT": {
    "hu": 1,
    "tier": "A",
