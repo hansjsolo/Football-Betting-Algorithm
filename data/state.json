@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "KCf2KJiA@0-1:C": {
-   "ok": null,
-   "tier": "C",
-   "ts": 1797768854.451172,
-   "main": 1,
-   "sc": "0-1",
-   "m": "Svay Rieng v Kirivong Sok Sen Chey",
-   "void": 1
-  },
   "6ZLIZqFG@0-0:C": {
    "ok": false,
    "tier": "C",
