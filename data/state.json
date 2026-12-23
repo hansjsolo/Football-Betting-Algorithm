@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "jeBHNJD5hu25′": {
-   "hu": 1,
-   "tier": "A",
-   "ts": 1797769230.6702638,
-   "sc": "0-0",
-   "m": "Ratchaburi v Pattani",
-   "void": 1
-  },
   "jeBHNJD5@0-0": {
    "ok": false,
    "tier": "A",
@@ -529,7 +521,8 @@
    "ts": 1798028377.1867023,
    "main": 1,
    "sc": "1-0",
-   "m": "Rasisalai Utd v Prachuap"
+   "m": "Rasisalai Utd v Prachuap",
+   "void": 1
   }
  },
  "digest_day": "2026-12-23"
