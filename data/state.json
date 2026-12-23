@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "OC3zZ3b6huHT": {
-   "hu": 1,
-   "tier": "A",
-   "ts": 1797799265.1958933,
-   "sc": "2-0",
-   "m": "Lens v Reipertswiller",
-   "void": 1
-  },
   "OC3zZ3b6@2-0:A": {
    "ok": null,
    "tier": "A",
