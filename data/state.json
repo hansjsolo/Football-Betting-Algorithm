@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "8Mrzyih2@0-0:A": {
-   "ok": false,
-   "tier": "A",
-   "ts": 1797784061.9803321,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Besiktas v Rizespor",
-   "void": 1
-  },
   "dSChbq1D@3-0": {
    "ok": null,
    "tier": "B",
