@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "nejgEpfo@3-0:B": {
-   "ok": null,
-   "tier": "B",
-   "ts": 1797785466.8110654,
-   "main": 1,
-   "sc": "3-0",
-   "m": "Al Riffa v Manama Club",
-   "void": 1
-  },
   "QR8IIMyP@0-0:C": {
    "ok": false,
    "tier": "C",
