@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "ET6Z6QiK@1-1": {
-   "ok": true,
-   "tier": "A",
-   "ts": 1797773178.3357377,
-   "main": 1,
-   "sc": "1-1",
-   "m": "Heidenheim v Braunschweig",
-   "void": 1
-  },
   "SCUb2qlf@1-0:C": {
    "ok": null,
    "tier": "C",
