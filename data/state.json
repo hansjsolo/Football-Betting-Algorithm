@@ -278,6 +278,14 @@
    "sc": "3-0",
    "m": "Erzurumspor v Antalyaspor",
    "void": 1
+  },
+  "QintWhfS@1-1:C": {
+   "ok": false,
+   "tier": "C",
+   "ts": 1798046162.6966226,
+   "main": 1,
+   "sc": "1-1",
+   "m": "Alanyaspor v Trabzon FK"
   }
  },
  "digest_day": "2026-12-23"
