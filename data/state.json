@@ -1,22 +1,5 @@
 {
  "alerts": {
-  "h6dvMThBhuHT": {
-   "hu": 1,
-   "tier": "A",
-   "ts": 1797777856.4284205,
-   "sc": "0-0",
-   "m": "Newcastle Utd W v Watford W",
-   "void": 1
-  },
-  "EXEVUmjt@0-0": {
-   "ok": false,
-   "tier": "C",
-   "ts": 1797777860.1272948,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Brescia v Lumezzane",
-   "void": 1
-  },
   "ERRNfIoB@1-0": {
    "ok": null,
    "tier": "A",
