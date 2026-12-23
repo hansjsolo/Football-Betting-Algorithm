@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "6ZLIZqFG@0-0:C": {
-   "ok": false,
-   "tier": "C",
-   "ts": 1797768979.9067829,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Navalcarnero v Albacete B",
-   "void": 1
-  },
   "jeBHNJD5hu25′": {
    "hu": 1,
    "tier": "A",
