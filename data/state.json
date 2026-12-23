@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "WQv0rmN8@0-4": {
-   "ok": null,
-   "tier": "B",
-   "ts": 1797796388.227572,
-   "main": 1,
-   "sc": "0-4",
-   "m": "Logrono W v Barcelona W",
-   "void": 1
-  },
   "OC3zZ3b6huHT": {
    "hu": 1,
    "tier": "A",
