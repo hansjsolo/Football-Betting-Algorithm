@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "YyUQ1TwI@0-1:C": {
-   "ok": null,
-   "tier": "C",
-   "ts": 1797779540.7557154,
-   "main": 1,
-   "sc": "0-1",
-   "m": "Catanzaro v Arezzo",
-   "void": 1
-  },
   "YyUQ1TwI@0-1:A": {
    "ok": null,
    "tier": "A",
