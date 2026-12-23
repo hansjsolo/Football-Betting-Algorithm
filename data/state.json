@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "46VlvvJlhuHT": {
-   "hu": 1,
-   "tier": "A",
-   "ts": 1797776657.8681042,
-   "sc": "0-3",
-   "m": "Sable v Rennes",
-   "void": 1
-  },
   "ERRNfIoB@0-0": {
    "ok": false,
    "tier": "A",
