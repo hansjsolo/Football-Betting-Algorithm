@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "x6tF66wI@1-1": {
-   "ok": false,
-   "tier": "C",
-   "ts": 1797772576.3456783,
-   "main": 1,
-   "sc": "1-1",
-   "m": "Manchester City W v Everton W",
-   "void": 1
-  },
   "ET6Z6QiK@1-1": {
    "ok": true,
    "tier": "A",
