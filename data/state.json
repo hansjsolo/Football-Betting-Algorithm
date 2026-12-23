@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "QR8IIMyP@0-0:C": {
-   "ok": false,
-   "tier": "C",
-   "ts": 1797787283.9093432,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Xerez CD v Mijas Las Lagunas",
-   "void": 1
-  },
   "bX8fOQ7m@1-1": {
    "ok": false,
    "tier": "C",
