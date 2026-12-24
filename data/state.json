@@ -184,6 +184,14 @@
    "sc": "2-0",
    "m": "Besiktas v Eskisehirspor",
    "void": 1
+  },
+  "KhlUcpOc@2-2": {
+   "ok": false,
+   "tier": "C",
+   "ts": 1798140107.2781942,
+   "main": 1,
+   "sc": "2-2",
+   "m": "Kfar Saba 1928 v SC Dimona"
   }
  },
  "digest_day": "2026-12-24"
