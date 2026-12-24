@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "Eg6eFcdC@0-0": {
-   "ok": false,
-   "tier": "A",
-   "ts": 1797858018.140294,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Al Ula v Al Taee",
-   "void": 1
-  },
   "06fzAZ4k@0-0": {
    "ok": false,
    "tier": "A",
