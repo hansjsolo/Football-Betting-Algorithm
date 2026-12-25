@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "hIQpaiOE@3-1": {
-   "ok": null,
-   "tier": "B",
-   "ts": 1797963512.3524365,
-   "main": 1,
-   "sc": "3-1",
-   "m": "Fenerbahce v 24 Erzincanspor",
-   "void": 1
-  },
   "hd7wIo16huHT": {
    "hu": 1,
    "tier": "A",
