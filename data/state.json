@@ -193,6 +193,14 @@
    "sc": "2-2",
    "m": "Kfar Saba 1928 v SC Dimona",
    "void": 1
+  },
+  "SvVT9Ltf@0-0:C": {
+   "ok": false,
+   "tier": "C",
+   "ts": 1798193790.087287,
+   "main": 1,
+   "sc": "0-0",
+   "m": "Ayeyawady v Shan Utd"
   }
  },
  "digest_day": "2026-12-25"
