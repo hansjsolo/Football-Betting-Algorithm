@@ -209,7 +209,8 @@
    "ts": 1798195728.7253263,
    "main": 1,
    "sc": "0-2",
-   "m": "Zaqatala v Sahdag Qusar"
+   "m": "Zaqatala v Sahdag Qusar",
+   "void": 1
   },
   "SIixdOhA@0-1:B": {
    "ok": null,
@@ -217,7 +218,8 @@
    "ts": 1798195729.6101875,
    "main": 1,
    "sc": "0-1",
-   "m": "Nordia Jerusalem v Hapoel Sderot"
+   "m": "Nordia Jerusalem v Hapoel Sderot",
+   "void": 1
   }
  },
  "digest_day": "2026-12-25"
