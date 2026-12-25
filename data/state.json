@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "SdhGgLLs@0-0:C": {
-   "ok": false,
-   "tier": "C",
-   "ts": 1797956432.9726827,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Asyut Petroleum v Enppi",
-   "void": 1
-  },
   "hIQpaiOE@3-1": {
    "ok": null,
    "tier": "B",
