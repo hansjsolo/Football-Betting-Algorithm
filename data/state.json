@@ -194,6 +194,14 @@
    "sc": "0-1",
    "m": "Nordia Jerusalem v Hapoel Sderot",
    "void": 1
+  },
+  "0d32kxvo@0-2": {
+   "ok": null,
+   "tier": "B",
+   "ts": 1798205208.5829537,
+   "main": 1,
+   "sc": "0-2",
+   "m": "Dayrout v Tersana"
   }
  },
  "digest_day": "2026-12-25"
