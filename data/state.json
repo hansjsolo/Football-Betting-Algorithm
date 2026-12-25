@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "bcKwr0k4hu25′": {
-   "hu": 1,
-   "tier": "A",
-   "ts": 1797969896.3273377,
-   "sc": "0-0",
-   "m": "Mansfield v Leyton Orient",
-   "void": 1
-  },
   "bcKwr0k4@0-0": {
    "ok": true,
    "tier": "A",
