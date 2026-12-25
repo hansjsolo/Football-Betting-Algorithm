@@ -212,6 +212,14 @@
    "sc": "2-0",
    "m": "USM Blida v El Bayadh",
    "void": 1
+  },
+  "Eqij5Ppn@0-0": {
+   "ok": false,
+   "tier": "C",
+   "ts": 1798211691.1112518,
+   "main": 1,
+   "sc": "0-0",
+   "m": "US Chaouia v Azazga"
   }
  },
  "digest_day": "2026-12-25"
