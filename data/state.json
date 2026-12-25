@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "6u7tvubnhuHT": {
-   "hu": 1,
-   "tier": "A",
-   "ts": 1797943207.2323108,
-   "sc": "0-0",
-   "m": "Bangkok Utd v Chiangrai Utd",
-   "void": 1
-  },
   "vHcvCX2d@1-1:C": {
    "ok": false,
    "tier": "C",
