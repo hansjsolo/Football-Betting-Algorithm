@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "dzwCQWHk@1-0:B": {
-   "ok": null,
-   "tier": "B",
-   "ts": 1797949114.6536734,
-   "main": 1,
-   "sc": "1-0",
-   "m": "Kasimpasa v Malatya",
-   "void": 1
-  },
   "SdhGgLLs@0-0:C": {
    "ok": false,
    "tier": "C",
