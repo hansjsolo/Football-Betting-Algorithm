@@ -202,6 +202,22 @@
    "sc": "0-0",
    "m": "Ayeyawady v Shan Utd",
    "void": 1
+  },
+  "IHc7CTZ9@0-2": {
+   "ok": null,
+   "tier": "B",
+   "ts": 1798195728.7253263,
+   "main": 1,
+   "sc": "0-2",
+   "m": "Zaqatala v Sahdag Qusar"
+  },
+  "SIixdOhA@0-1:B": {
+   "ok": null,
+   "tier": "B",
+   "ts": 1798195729.6101875,
+   "main": 1,
+   "sc": "0-1",
+   "m": "Nordia Jerusalem v Hapoel Sderot"
   }
  },
  "digest_day": "2026-12-25"
