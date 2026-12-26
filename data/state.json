@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "UmyKOAn2@3-0": {
-   "ok": null,
-   "tier": "B",
-   "ts": 1798033685.652396,
-   "main": 1,
-   "sc": "3-0",
-   "m": "Erzurumspor v Antalyaspor",
-   "void": 1
-  },
   "QintWhfS@1-1:C": {
    "ok": false,
    "tier": "C",
