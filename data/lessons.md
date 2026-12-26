@@ -27,7 +27,7 @@ Off-rule bets: 25–38, £-6,298
 
 # Scanner lessons (auto-generated)
 
-Settled level/behind picks: **1183** · battering picks: **147**.
+Settled level/behind picks: **1183** · battering picks: **148**.
 Break-even uses each pick's live price (1 / odds). Patterns need at least 8 picks before they count; treat them as hypotheses to approve, not rules.
 
 ## Overall
@@ -92,7 +92,7 @@ Below 1.70 (skipped by the floor): 496/756 = 66% vs break-even 74% · ROI -11%
 
 ## Battering at HT
 
-Next goal / 2H over 0.5: 120/147 · rest-of-match −0.5: 101/147
+Next goal / 2H over 0.5: 121/148 · rest-of-match −0.5: 102/148
 
 ## Why picks won or lost
 
@@ -100,7 +100,7 @@ Next goal / 2H over 0.5: 120/147 · rest-of-match −0.5: 101/147
 |---|---|---|
 | WIN | dominance_converted | 452 |
 | LOSS | dominance_faded | 201 |
-| WIN | won_against_run | 194 |
+| WIN | won_against_run | 195 |
 | WIN | late_winner | 152 |
 | LOSS | blunt | 145 |
 | LOSS | conceded_equaliser | 82 |
