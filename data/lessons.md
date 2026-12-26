@@ -1,7 +1,7 @@
 ## Summary
 Tier | Picks win rate (all; priceable = to-win ≥1.35) | Price reached ≥1.70 → P/L | Your on-rule bets
 A | 125/180 (69%); priceable 40/71 (56%) | 10 reached, 6–4, +0.7u | 26–15, £+1,941
-B | 280/439 (64%); priceable 123/233 (53%) | 57 reached, 27–30, -5.1u | 18–17, £+1,253
+B | 281/440 (64%); priceable 123/233 (53%) | 57 reached, 27–30, -5.1u | 18–17, £+1,253
 C | 113/217 (52%); priceable 74/159 (47%) | 39 reached, 17–22, -7.2u | 14–7, £+926
 D | 96/172 (56%); priceable 79/152 (52%) | 86 reached, 37–49, -10.6u | 1–0, £+400
 E | 136/261 (52%); priceable 110/228 (48%) | 141 reached, 66–75, +14.2u | 0–0, £+0
@@ -27,7 +27,7 @@ Off-rule bets: 25–38, £-6,298
 
 # Scanner lessons (auto-generated)
 
-Settled level/behind picks: **1144** · battering picks: **143**.
+Settled level/behind picks: **1144** · battering picks: **145**.
 Break-even uses each pick's live price (1 / odds). Patterns need at least 8 picks before they count; treat them as hypotheses to approve, not rules.
 
 ## Overall
@@ -91,15 +91,15 @@ Below 1.70 (skipped by the floor): 480/733 = 65% vs break-even 74% · ROI -12%
 
 ## Battering at HT
 
-Next goal / 2H over 0.5: 116/143 · rest-of-match −0.5: 97/143
+Next goal / 2H over 0.5: 118/145 · rest-of-match −0.5: 99/145
 
 ## Why picks won or lost
 
 | Result | Reason | Count |
 |---|---|---|
-| WIN | dominance_converted | 433 |
-| LOSS | dominance_faded | 191 |
-| WIN | won_against_run | 186 |
+| WIN | dominance_converted | 435 |
+| LOSS | dominance_faded | 192 |
+| WIN | won_against_run | 187 |
 | WIN | late_winner | 148 |
 | LOSS | blunt | 144 |
 | LOSS | conceded_equaliser | 76 |
@@ -109,5 +109,5 @@ Next goal / 2H over 0.5: 116/143 · rest-of-match −0.5: 97/143
 | LOSS | sucker_punch | 26 |
 | WIN | manual | 1 |
 
-Most common loss reason: **dominance_faded** (191). pressure fades after the pick — consider requiring 2H surge confirmation or a later entry.
+Most common loss reason: **dominance_faded** (192). pressure fades after the pick — consider requiring 2H surge confirmation or a later entry.
 
