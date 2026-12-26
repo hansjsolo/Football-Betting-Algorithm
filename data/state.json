@@ -272,7 +272,16 @@
    "ts": 1798303619.1223333,
    "main": 1,
    "sc": "0-0",
-   "m": "Maccabi Haifa v H. Raanana"
+   "m": "Maccabi Haifa v H. Raanana",
+   "void": 1
+  },
+  "OhaPBBmd@1-1": {
+   "ok": true,
+   "tier": "C",
+   "ts": 1798303738.4566896,
+   "main": 1,
+   "sc": "1-1",
+   "m": "Rotherham v Rochdale"
   }
  },
  "digest_day": "2026-12-26"
