@@ -218,7 +218,8 @@
    "ts": 1798300145.5776389,
    "main": 1,
    "sc": "0-0",
-   "m": "Leicester v AFC Wimbledon"
+   "m": "Leicester v AFC Wimbledon",
+   "void": 1
   },
   "z7FPEz1b@3-0:B": {
    "ok": null,
@@ -226,7 +227,8 @@
    "ts": 1798300173.9034252,
    "main": 1,
    "sc": "3-0",
-   "m": "East Kilbride v Queen of South"
+   "m": "East Kilbride v Queen of South",
+   "void": 1
   }
  },
  "digest_day": "2026-12-26"
