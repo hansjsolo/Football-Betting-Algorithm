@@ -167,6 +167,14 @@
    "sc": "1-1",
    "m": "WS Wanderers v Newcastle Jets",
    "void": 1
+  },
+  "WSFyMWSE@0-0:C": {
+   "ok": false,
+   "tier": "C",
+   "ts": 1798287752.5111105,
+   "main": 1,
+   "sc": "0-0",
+   "m": "Tiffy Army v Svay Rieng"
   }
  },
  "digest_day": "2026-12-26"
