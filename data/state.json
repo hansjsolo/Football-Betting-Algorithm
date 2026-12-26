@@ -301,6 +301,14 @@
    "sc": "0-0",
    "m": "CR Belouizdad v Olympique Akbou",
    "void": 1
+  },
+  "futNHeoK@0-0:C": {
+   "ok": false,
+   "tier": "C",
+   "ts": 1798318653.26064,
+   "main": 1,
+   "sc": "0-0",
+   "m": "St. Liege v Royale Union SG"
   }
  },
  "digest_day": "2026-12-26"
