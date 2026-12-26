@@ -265,6 +265,14 @@
    "sc": "0-1",
    "m": "Leicester v AFC Wimbledon",
    "void": 1
+  },
+  "IeAYImPc@0-0:C": {
+   "ok": false,
+   "tier": "C",
+   "ts": 1798303619.1223333,
+   "main": 1,
+   "sc": "0-0",
+   "m": "Maccabi Haifa v H. Raanana"
   }
  },
  "digest_day": "2026-12-26"
