@@ -14866,100 +14866,100 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-26T12:22+00:00,WSFyMWSE,Tiffy Army v Svay Rieng,CAMBODIA: CPL,C,6,level/behind,62,0-0,away,1.04,1.05,11-1,5-1,,59,1-4,3,1
 2026-12-26T12:24+00:00,WSFyMWSE,Tiffy Army v Svay Rieng,CAMBODIA: CPL,C,6,level/behind,64,0-0,away,1.04,1.05,13-1,6-1,,60,1-4,3,1
 2026-12-26T12:26+00:00,WSFyMWSE,Tiffy Army v Svay Rieng,CAMBODIA: CPL,C,6,level/behind,66,0-0,away,1.04,1.05,13-1,6-1,,60,1-4,3,1
-2026-12-26T12:26+00:00,jyqhmOrJ,PSS Sleman v Persija Jakarta,INDONESIA: Super League,B,5,level/behind,27,0-0,away,1.36,1.33,6-0,2-0,,84,,,
+2026-12-26T12:26+00:00,jyqhmOrJ,PSS Sleman v Persija Jakarta,INDONESIA: Super League,B,5,level/behind,27,0-0,away,1.36,1.33,6-0,2-0,,84,2-2,0,0
 2026-12-26T12:28+00:00,WSFyMWSE,Tiffy Army v Svay Rieng,CAMBODIA: CPL,B,5,BATTERING,68,0-1,away,1.04,1.05,15-1,7-1,,61,1-4,2,1
-2026-12-26T12:28+00:00,jyqhmOrJ,PSS Sleman v Persija Jakarta,INDONESIA: Super League,B,5,level/behind,29,0-0,away,1.36,1.33,6-0,2-0,,79,,,
+2026-12-26T12:28+00:00,jyqhmOrJ,PSS Sleman v Persija Jakarta,INDONESIA: Super League,B,5,level/behind,29,0-0,away,1.36,1.33,6-0,2-0,,79,2-2,0,0
 2026-12-26T12:30+00:00,WSFyMWSE,Tiffy Army v Svay Rieng,CAMBODIA: CPL,B,5,BATTERING,70,0-2,away,1.04,1.05,16-1,8-1,,60,1-4,1,1
-2026-12-26T12:30+00:00,jyqhmOrJ,PSS Sleman v Persija Jakarta,INDONESIA: Super League,B,5,level/behind,31,0-0,away,1.36,1.33,6-0,2-0,,79,,,
-2026-12-26T12:32+00:00,jyqhmOrJ,PSS Sleman v Persija Jakarta,INDONESIA: Super League,B,6,level/behind,33,0-0,away,1.36,1.33,7-0,3-0,,79,,,
-2026-12-26T12:42+00:00,pjSwzl3S,Port FC v Uthai Thani,THAILAND: Thai League 1,B,5,level/behind,43,0-0,home,1.35,1.33,6-3,2-1,0.27-0.2,69,,,
-2026-12-26T12:44+00:00,pjSwzl3S,Port FC v Uthai Thani,THAILAND: Thai League 1,B,5,level/behind,45,0-0,home,1.35,1.33,7-3,3-1,0.27-0.2,71,,,
-2026-12-26T12:46+00:00,pjSwzl3S,Port FC v Uthai Thani,THAILAND: Thai League 1,B,5,level/behind,45,0-0,home,1.35,1.33,8-3,3-1,0.29-0.2,72,,,
-2026-12-26T12:48+00:00,pjSwzl3S,Port FC v Uthai Thani,THAILAND: Thai League 1,B,6,level/behind,45,0-0,home,1.35,1.33,8-3,3-1,0.62-0.2,74,,,
-2026-12-26T12:50+00:00,pjSwzl3S,Port FC v Uthai Thani,THAILAND: Thai League 1,B,6,level/behind,45,0-0,home,1.35,1.33,8-3,3-1,0.62-0.2,75,,,
-2026-12-26T12:52+00:00,pjSwzl3S,Port FC v Uthai Thani,THAILAND: Thai League 1,A,7,level/behind,45,0-0,home,1.35,1.33,9-3,3-1,0.64-0.2,75,,,
-2026-12-26T12:54+00:00,pjSwzl3S,Port FC v Uthai Thani,THAILAND: Thai League 1,A,7,level/behind,HT,0-0,home,1.35,1.33,10-3,3-1,0.64-0.2,75,,,
+2026-12-26T12:30+00:00,jyqhmOrJ,PSS Sleman v Persija Jakarta,INDONESIA: Super League,B,5,level/behind,31,0-0,away,1.36,1.33,6-0,2-0,,79,2-2,0,0
+2026-12-26T12:32+00:00,jyqhmOrJ,PSS Sleman v Persija Jakarta,INDONESIA: Super League,B,6,level/behind,33,0-0,away,1.36,1.33,7-0,3-0,,79,2-2,0,0
+2026-12-26T12:42+00:00,pjSwzl3S,Port FC v Uthai Thani,THAILAND: Thai League 1,B,5,level/behind,43,0-0,home,1.35,1.33,6-3,2-1,0.27-0.2,69,0-1,-1,0
+2026-12-26T12:44+00:00,pjSwzl3S,Port FC v Uthai Thani,THAILAND: Thai League 1,B,5,level/behind,45,0-0,home,1.35,1.33,7-3,3-1,0.27-0.2,71,0-1,-1,0
+2026-12-26T12:46+00:00,pjSwzl3S,Port FC v Uthai Thani,THAILAND: Thai League 1,B,5,level/behind,45,0-0,home,1.35,1.33,8-3,3-1,0.29-0.2,72,0-1,-1,0
+2026-12-26T12:48+00:00,pjSwzl3S,Port FC v Uthai Thani,THAILAND: Thai League 1,B,6,level/behind,45,0-0,home,1.35,1.33,8-3,3-1,0.62-0.2,74,0-1,-1,0
+2026-12-26T12:50+00:00,pjSwzl3S,Port FC v Uthai Thani,THAILAND: Thai League 1,B,6,level/behind,45,0-0,home,1.35,1.33,8-3,3-1,0.62-0.2,75,0-1,-1,0
+2026-12-26T12:52+00:00,pjSwzl3S,Port FC v Uthai Thani,THAILAND: Thai League 1,A,7,level/behind,45,0-0,home,1.35,1.33,9-3,3-1,0.64-0.2,75,0-1,-1,0
+2026-12-26T12:54+00:00,pjSwzl3S,Port FC v Uthai Thani,THAILAND: Thai League 1,A,7,level/behind,HT,0-0,home,1.35,1.33,10-3,3-1,0.64-0.2,75,0-1,-1,0
 2026-12-26T12:56+00:00,txtGhszG,Mechal v Hadiya Hossana,ETHIOPIA: Premier League,E,2,level/behind,27,0-1,home,1.8,1.83,5-2,2-2,,59,,,
-2026-12-26T12:56+00:00,pjSwzl3S,Port FC v Uthai Thani,THAILAND: Thai League 1,A,7,level/behind,HT,0-0,home,1.35,1.33,10-3,3-1,0.69-0.2,75,,,
+2026-12-26T12:56+00:00,pjSwzl3S,Port FC v Uthai Thani,THAILAND: Thai League 1,A,7,level/behind,HT,0-0,home,1.35,1.33,10-3,3-1,0.69-0.2,75,0-1,-1,0
 2026-12-26T12:58+00:00,txtGhszG,Mechal v Hadiya Hossana,ETHIOPIA: Premier League,E,2,level/behind,29,0-1,home,1.8,1.83,5-2,2-2,,58,,,
-2026-12-26T12:58+00:00,pjSwzl3S,Port FC v Uthai Thani,THAILAND: Thai League 1,A,7,level/behind,HT,0-0,home,1.35,1.33,10-3,3-1,0.69-0.2,75,,,
-2026-12-26T13:00+00:00,pjSwzl3S,Port FC v Uthai Thani,THAILAND: Thai League 1,A,7,level/behind,HT,0-0,home,1.35,1.33,10-3,3-1,0.69-0.2,75,,,
+2026-12-26T12:58+00:00,pjSwzl3S,Port FC v Uthai Thani,THAILAND: Thai League 1,A,7,level/behind,HT,0-0,home,1.35,1.33,10-3,3-1,0.69-0.2,75,0-1,-1,0
+2026-12-26T13:00+00:00,pjSwzl3S,Port FC v Uthai Thani,THAILAND: Thai League 1,A,7,level/behind,HT,0-0,home,1.35,1.33,10-3,3-1,0.69-0.2,75,0-1,-1,0
 2026-12-26T13:02+00:00,txtGhszG,Mechal v Hadiya Hossana,ETHIOPIA: Premier League,E,4,level/behind,33,0-1,home,1.8,1.83,6-2,3-2,,60,,,
-2026-12-26T13:02+00:00,pjSwzl3S,Port FC v Uthai Thani,THAILAND: Thai League 1,A,7,level/behind,HT,0-0,home,1.35,1.33,10-3,3-1,0.69-0.2,75,,,
+2026-12-26T13:02+00:00,pjSwzl3S,Port FC v Uthai Thani,THAILAND: Thai League 1,A,7,level/behind,HT,0-0,home,1.35,1.33,10-3,3-1,0.69-0.2,75,0-1,-1,0
 2026-12-26T13:04+00:00,txtGhszG,Mechal v Hadiya Hossana,ETHIOPIA: Premier League,E,4,level/behind,35,0-1,home,1.8,1.83,6-2,3-2,,60,,,
-2026-12-26T13:04+00:00,pjSwzl3S,Port FC v Uthai Thani,THAILAND: Thai League 1,A,7,level/behind,HT,0-0,home,1.35,1.33,10-3,3-1,0.69-0.2,75,,,
+2026-12-26T13:04+00:00,pjSwzl3S,Port FC v Uthai Thani,THAILAND: Thai League 1,A,7,level/behind,HT,0-0,home,1.35,1.33,10-3,3-1,0.69-0.2,75,0-1,-1,0
 2026-12-26T13:06+00:00,nRdS0Ob5,Sopoti Librazhd v Pogradeci,ALBANIA: Kategoria e Parë,B,6,level/behind,34,0-0,away,1.22,1.3,6-2,3-0,,62,,,
 2026-12-26T13:06+00:00,txtGhszG,Mechal v Hadiya Hossana,ETHIOPIA: Premier League,E,4,level/behind,37,0-1,home,1.8,1.83,7-2,3-2,,61,,,
-2026-12-26T13:06+00:00,pjSwzl3S,Port FC v Uthai Thani,THAILAND: Thai League 1,A,7,level/behind,HT,0-0,home,1.35,1.33,10-3,3-1,0.69-0.2,75,,,
+2026-12-26T13:06+00:00,pjSwzl3S,Port FC v Uthai Thani,THAILAND: Thai League 1,A,7,level/behind,HT,0-0,home,1.35,1.33,10-3,3-1,0.69-0.2,75,0-1,-1,0
 2026-12-26T13:08+00:00,nRdS0Ob5,Sopoti Librazhd v Pogradeci,ALBANIA: Kategoria e Parë,B,6,level/behind,36,0-0,away,1.22,1.3,6-2,3-0,,60,,,
 2026-12-26T13:08+00:00,txtGhszG,Mechal v Hadiya Hossana,ETHIOPIA: Premier League,E,4,level/behind,39,0-1,home,1.8,1.83,7-2,3-2,,62,,,
-2026-12-26T13:08+00:00,pjSwzl3S,Port FC v Uthai Thani,THAILAND: Thai League 1,A,7,level/behind,HT,0-0,home,1.35,1.33,10-3,3-1,0.69-0.2,76,,,
+2026-12-26T13:08+00:00,pjSwzl3S,Port FC v Uthai Thani,THAILAND: Thai League 1,A,7,level/behind,HT,0-0,home,1.35,1.33,10-3,3-1,0.69-0.2,76,0-1,-1,0
 2026-12-26T13:10+00:00,nRdS0Ob5,Sopoti Librazhd v Pogradeci,ALBANIA: Kategoria e Parë,B,6,level/behind,38,0-0,away,1.22,1.3,6-2,3-0,,61,,,
 2026-12-26T13:10+00:00,txtGhszG,Mechal v Hadiya Hossana,ETHIOPIA: Premier League,E,4,level/behind,41,0-1,home,1.8,1.83,7-2,3-2,,63,,,
-2026-12-26T13:10+00:00,pjSwzl3S,Port FC v Uthai Thani,THAILAND: Thai League 1,A,9,level/behind,48,0-0,home,1.35,1.33,12-3,5-1,0.78-0.2,77,,,
+2026-12-26T13:10+00:00,pjSwzl3S,Port FC v Uthai Thani,THAILAND: Thai League 1,A,9,level/behind,48,0-0,home,1.35,1.33,12-3,5-1,0.78-0.2,77,0-1,-1,0
 2026-12-26T13:12+00:00,nRdS0Ob5,Sopoti Librazhd v Pogradeci,ALBANIA: Kategoria e Parë,B,6,level/behind,40,0-0,away,1.22,1.3,7-2,4-0,,62,,,
 2026-12-26T13:12+00:00,txtGhszG,Mechal v Hadiya Hossana,ETHIOPIA: Premier League,E,4,level/behind,43,0-1,home,1.8,1.83,7-2,3-2,,63,,,
-2026-12-26T13:12+00:00,pjSwzl3S,Port FC v Uthai Thani,THAILAND: Thai League 1,A,9,level/behind,50,0-0,home,1.35,1.33,12-3,5-1,0.78-0.2,77,,,
+2026-12-26T13:12+00:00,pjSwzl3S,Port FC v Uthai Thani,THAILAND: Thai League 1,A,9,level/behind,50,0-0,home,1.35,1.33,12-3,5-1,0.78-0.2,77,0-1,-1,0
 2026-12-26T13:12+00:00,pxPx7cf4,Barry v Penybont,WALES: Cymru Premier,B,6,level/behind,52,0-0,away,1.75,1.62,6-0,4-0,,68,0-2,2,1
 2026-12-26T13:14+00:00,nRdS0Ob5,Sopoti Librazhd v Pogradeci,ALBANIA: Kategoria e Parë,B,6,level/behind,42,0-0,away,1.22,1.3,7-2,4-0,,61,,,
 2026-12-26T13:14+00:00,txtGhszG,Mechal v Hadiya Hossana,ETHIOPIA: Premier League,E,4,level/behind,45,0-1,home,1.8,1.83,7-2,3-2,,63,,,
-2026-12-26T13:14+00:00,pjSwzl3S,Port FC v Uthai Thani,THAILAND: Thai League 1,A,9,level/behind,52,0-0,home,1.35,1.33,13-3,5-1,0.78-0.2,77,,,
+2026-12-26T13:14+00:00,pjSwzl3S,Port FC v Uthai Thani,THAILAND: Thai League 1,A,9,level/behind,52,0-0,home,1.35,1.33,13-3,5-1,0.78-0.2,77,0-1,-1,0
 2026-12-26T13:14+00:00,pxPx7cf4,Barry v Penybont,WALES: Cymru Premier,B,6,level/behind,54,0-0,away,1.75,1.62,7-0,4-0,,64,0-2,2,1
 2026-12-26T13:16+00:00,nRdS0Ob5,Sopoti Librazhd v Pogradeci,ALBANIA: Kategoria e Parë,B,6,level/behind,44,0-0,away,1.22,1.3,7-2,4-0,,60,,,
 2026-12-26T13:16+00:00,299AqxIU,Aldershot v Woking,ENGLAND: National League,E,4,level/behind,45,1-1,away,2.2,1.95,9-3,6-1,,62,,,
 2026-12-26T13:16+00:00,txtGhszG,Mechal v Hadiya Hossana,ETHIOPIA: Premier League,E,4,level/behind,45,0-1,home,1.8,1.83,8-2,4-2,,62,,,
-2026-12-26T13:16+00:00,pjSwzl3S,Port FC v Uthai Thani,THAILAND: Thai League 1,A,9,level/behind,54,0-0,home,1.35,1.33,14-3,5-1,0.84-0.2,78,,,
+2026-12-26T13:16+00:00,pjSwzl3S,Port FC v Uthai Thani,THAILAND: Thai League 1,A,9,level/behind,54,0-0,home,1.35,1.33,14-3,5-1,0.84-0.2,78,0-1,-1,0
 2026-12-26T13:16+00:00,pxPx7cf4,Barry v Penybont,WALES: Cymru Premier,B,6,level/behind,56,0-0,away,1.75,1.62,8-0,4-0,,65,0-2,2,1
 2026-12-26T13:18+00:00,nRdS0Ob5,Sopoti Librazhd v Pogradeci,ALBANIA: Kategoria e Parë,B,6,level/behind,45,0-0,away,1.22,1.3,8-2,4-0,,63,,,
 2026-12-26T13:18+00:00,299AqxIU,Aldershot v Woking,ENGLAND: National League,E,4,level/behind,45,1-1,away,2.2,1.95,9-3,6-1,,62,,,
 2026-12-26T13:18+00:00,txtGhszG,Mechal v Hadiya Hossana,ETHIOPIA: Premier League,E,4,level/behind,45,0-1,home,1.8,1.83,8-2,4-2,,62,,,
-2026-12-26T13:18+00:00,pjSwzl3S,Port FC v Uthai Thani,THAILAND: Thai League 1,A,9,level/behind,56,0-0,home,1.35,1.33,14-3,5-1,0.84-0.2,78,,,
+2026-12-26T13:18+00:00,pjSwzl3S,Port FC v Uthai Thani,THAILAND: Thai League 1,A,9,level/behind,56,0-0,home,1.35,1.33,14-3,5-1,0.84-0.2,78,0-1,-1,0
 2026-12-26T13:18+00:00,pxPx7cf4,Barry v Penybont,WALES: Cymru Premier,B,6,level/behind,58,0-0,away,1.75,1.62,8-0,4-0,,65,0-2,2,1
 2026-12-26T13:20+00:00,nRdS0Ob5,Sopoti Librazhd v Pogradeci,ALBANIA: Kategoria e Parë,B,6,level/behind,45,0-0,away,1.22,1.3,8-2,4-0,,63,,,
 2026-12-26T13:20+00:00,299AqxIU,Aldershot v Woking,ENGLAND: National League,E,4,level/behind,HT,1-1,away,2.2,1.95,9-3,6-1,,62,,,
 2026-12-26T13:20+00:00,txtGhszG,Mechal v Hadiya Hossana,ETHIOPIA: Premier League,E,4,level/behind,45,0-1,home,1.8,1.83,8-2,4-2,,62,,,
 2026-12-26T13:20+00:00,vgsBjLWa,Gicumbi v Etincelles,RWANDA: Premier League,E,4,level/behind,20,0-1,home,1.82,1.4,6-2,2-1,,53,,,
-2026-12-26T13:20+00:00,pjSwzl3S,Port FC v Uthai Thani,THAILAND: Thai League 1,A,9,level/behind,58,0-0,home,1.35,1.33,14-3,5-1,0.84-0.2,79,,,
+2026-12-26T13:20+00:00,pjSwzl3S,Port FC v Uthai Thani,THAILAND: Thai League 1,A,9,level/behind,58,0-0,home,1.35,1.33,14-3,5-1,0.84-0.2,79,0-1,-1,0
 2026-12-26T13:20+00:00,pxPx7cf4,Barry v Penybont,WALES: Cymru Premier,B,6,level/behind,61,0-0,away,1.75,1.62,8-0,4-0,,67,0-2,2,1
 2026-12-26T13:22+00:00,nRdS0Ob5,Sopoti Librazhd v Pogradeci,ALBANIA: Kategoria e Parë,B,6,level/behind,HT,0-0,away,1.22,1.3,8-2,4-0,,63,,,
 2026-12-26T13:22+00:00,299AqxIU,Aldershot v Woking,ENGLAND: National League,E,4,level/behind,HT,1-1,away,2.2,1.95,9-3,6-1,,62,,,
 2026-12-26T13:22+00:00,txtGhszG,Mechal v Hadiya Hossana,ETHIOPIA: Premier League,E,4,level/behind,HT,0-1,home,1.8,1.83,8-2,4-2,,62,,,
 2026-12-26T13:22+00:00,vgsBjLWa,Gicumbi v Etincelles,RWANDA: Premier League,E,4,level/behind,22,0-1,home,1.82,1.4,6-2,2-1,,53,,,
-2026-12-26T13:22+00:00,pjSwzl3S,Port FC v Uthai Thani,THAILAND: Thai League 1,A,9,level/behind,60,0-0,home,1.35,1.33,15-3,5-1,0.84-0.2,78,,,
+2026-12-26T13:22+00:00,pjSwzl3S,Port FC v Uthai Thani,THAILAND: Thai League 1,A,9,level/behind,60,0-0,home,1.35,1.33,15-3,5-1,0.84-0.2,78,0-1,-1,0
 2026-12-26T13:22+00:00,pxPx7cf4,Barry v Penybont,WALES: Cymru Premier,B,6,level/behind,62,0-0,away,1.75,1.62,8-0,4-0,,67,0-2,2,1
 2026-12-26T13:24+00:00,nRdS0Ob5,Sopoti Librazhd v Pogradeci,ALBANIA: Kategoria e Parë,B,6,level/behind,HT,0-0,away,1.22,1.3,8-2,4-0,,63,,,
 2026-12-26T13:24+00:00,299AqxIU,Aldershot v Woking,ENGLAND: National League,E,4,level/behind,HT,1-1,away,2.2,1.95,9-3,6-1,,62,,,
 2026-12-26T13:24+00:00,txtGhszG,Mechal v Hadiya Hossana,ETHIOPIA: Premier League,E,4,level/behind,HT,0-1,home,1.8,1.83,8-2,4-2,,62,,,
 2026-12-26T13:24+00:00,vgsBjLWa,Gicumbi v Etincelles,RWANDA: Premier League,E,4,level/behind,24,0-1,home,1.82,1.4,7-2,2-1,,57,,,
-2026-12-26T13:24+00:00,pjSwzl3S,Port FC v Uthai Thani,THAILAND: Thai League 1,A,9,level/behind,62,0-0,home,1.35,1.33,15-3,5-1,1.14-0.2,78,,,
+2026-12-26T13:24+00:00,pjSwzl3S,Port FC v Uthai Thani,THAILAND: Thai League 1,A,9,level/behind,62,0-0,home,1.35,1.33,15-3,5-1,1.14-0.2,78,0-1,-1,0
 2026-12-26T13:24+00:00,pxPx7cf4,Barry v Penybont,WALES: Cymru Premier,C,6,level/behind,64,0-0,away,1.75,1.62,10-0,6-0,,67,0-2,2,1
 2026-12-26T13:26+00:00,nRdS0Ob5,Sopoti Librazhd v Pogradeci,ALBANIA: Kategoria e Parë,B,6,level/behind,HT,0-0,away,1.22,1.3,8-2,4-0,,63,,,
 2026-12-26T13:26+00:00,299AqxIU,Aldershot v Woking,ENGLAND: National League,E,4,level/behind,HT,1-1,away,2.2,1.95,9-3,6-1,,62,,,
 2026-12-26T13:26+00:00,txtGhszG,Mechal v Hadiya Hossana,ETHIOPIA: Premier League,E,4,level/behind,HT,0-1,home,1.8,1.83,8-2,4-2,,62,,,
 2026-12-26T13:26+00:00,vgsBjLWa,Gicumbi v Etincelles,RWANDA: Premier League,E,4,level/behind,26,0-1,home,1.82,1.4,8-2,3-1,,57,,,
-2026-12-26T13:26+00:00,pjSwzl3S,Port FC v Uthai Thani,THAILAND: Thai League 1,A,9,level/behind,64,0-0,home,1.35,1.33,15-3,5-1,1.14-0.2,78,,,
+2026-12-26T13:26+00:00,pjSwzl3S,Port FC v Uthai Thani,THAILAND: Thai League 1,A,9,level/behind,64,0-0,home,1.35,1.33,15-3,5-1,1.14-0.2,78,0-1,-1,0
 2026-12-26T13:26+00:00,pxPx7cf4,Barry v Penybont,WALES: Cymru Premier,B,5,BATTERING,66,0-1,away,1.75,1.62,10-1,6-0,,66,0-2,1,1
 2026-12-26T13:28+00:00,nRdS0Ob5,Sopoti Librazhd v Pogradeci,ALBANIA: Kategoria e Parë,B,6,level/behind,HT,0-0,away,1.22,1.3,8-2,4-0,,63,,,
 2026-12-26T13:28+00:00,299AqxIU,Aldershot v Woking,ENGLAND: National League,E,4,level/behind,HT,1-1,away,2.2,1.95,9-3,6-1,,62,,,
 2026-12-26T13:28+00:00,txtGhszG,Mechal v Hadiya Hossana,ETHIOPIA: Premier League,E,4,level/behind,HT,0-1,home,1.8,1.83,8-2,4-2,,62,,,
-2026-12-26T13:28+00:00,jyqhmOrJ,PSS Sleman v Persija Jakarta,INDONESIA: Super League,C,5,level/behind,70,1-1,away,1.36,1.33,13-2,4-2,,64,,,
+2026-12-26T13:28+00:00,jyqhmOrJ,PSS Sleman v Persija Jakarta,INDONESIA: Super League,C,5,level/behind,70,1-1,away,1.36,1.33,13-2,4-2,,64,2-2,0,0
 2026-12-26T13:28+00:00,vgsBjLWa,Gicumbi v Etincelles,RWANDA: Premier League,E,4,level/behind,28,0-1,home,1.82,1.4,8-2,3-1,,57,,,
 2026-12-26T13:28+00:00,Moz6iGZq,Sunrise v Al Hilal Omdurman,RWANDA: Premier League,F,5,BATTERING,29,0-2,away,1.33,1.17,7-0,5-0,,63,,,
-2026-12-26T13:28+00:00,pjSwzl3S,Port FC v Uthai Thani,THAILAND: Thai League 1,A,9,level/behind,66,0-0,home,1.35,1.33,16-4,5-2,1.14-0.2,79,,,
+2026-12-26T13:28+00:00,pjSwzl3S,Port FC v Uthai Thani,THAILAND: Thai League 1,A,9,level/behind,66,0-0,home,1.35,1.33,16-4,5-2,1.14-0.2,79,0-1,-1,0
 2026-12-26T13:28+00:00,pxPx7cf4,Barry v Penybont,WALES: Cymru Premier,B,5,BATTERING,68,0-1,away,1.75,1.62,10-1,6-0,,66,0-2,1,1
 2026-12-26T13:30+00:00,nRdS0Ob5,Sopoti Librazhd v Pogradeci,ALBANIA: Kategoria e Parë,B,6,level/behind,HT,0-0,away,1.22,1.3,8-2,4-0,,63,,,
 2026-12-26T13:30+00:00,299AqxIU,Aldershot v Woking,ENGLAND: National League,E,4,level/behind,HT,1-1,away,2.2,1.95,9-3,6-1,,62,,,
 2026-12-26T13:30+00:00,txtGhszG,Mechal v Hadiya Hossana,ETHIOPIA: Premier League,E,4,level/behind,HT,0-1,home,1.8,1.83,8-2,4-2,,62,,,
 2026-12-26T13:30+00:00,vgsBjLWa,Gicumbi v Etincelles,RWANDA: Premier League,E,4,level/behind,30,0-1,home,1.82,1.4,8-2,3-1,,58,,,
 2026-12-26T13:30+00:00,Moz6iGZq,Sunrise v Al Hilal Omdurman,RWANDA: Premier League,F,5,BATTERING,31,0-2,away,1.33,1.17,7-0,5-0,,61,,,
-2026-12-26T13:30+00:00,pjSwzl3S,Port FC v Uthai Thani,THAILAND: Thai League 1,A,9,level/behind,68,0-0,home,1.35,1.33,17-4,5-2,1.16-0.25,79,,,
+2026-12-26T13:30+00:00,pjSwzl3S,Port FC v Uthai Thani,THAILAND: Thai League 1,A,9,level/behind,68,0-0,home,1.35,1.33,17-4,5-2,1.16-0.25,79,0-1,-1,0
 2026-12-26T13:30+00:00,pxPx7cf4,Barry v Penybont,WALES: Cymru Premier,B,5,BATTERING,70,0-1,away,1.75,1.62,11-1,6-0,,66,0-2,1,1
 2026-12-26T13:32+00:00,nRdS0Ob5,Sopoti Librazhd v Pogradeci,ALBANIA: Kategoria e Parë,B,6,level/behind,HT,0-0,away,1.22,1.3,8-2,4-0,,63,,,
 2026-12-26T13:32+00:00,299AqxIU,Aldershot v Woking,ENGLAND: National League,E,4,level/behind,HT,1-1,away,2.2,1.95,9-3,6-1,,62,,,
 2026-12-26T13:32+00:00,txtGhszG,Mechal v Hadiya Hossana,ETHIOPIA: Premier League,E,4,level/behind,HT,0-1,home,1.8,1.83,8-2,4-2,,62,,,
 2026-12-26T13:32+00:00,vgsBjLWa,Gicumbi v Etincelles,RWANDA: Premier League,E,4,level/behind,32,0-1,home,1.82,1.4,8-2,3-1,,58,,,
 2026-12-26T13:32+00:00,Moz6iGZq,Sunrise v Al Hilal Omdurman,RWANDA: Premier League,F,5,BATTERING,33,0-2,away,1.33,1.17,7-1,5-0,,61,,,
-2026-12-26T13:32+00:00,pjSwzl3S,Port FC v Uthai Thani,THAILAND: Thai League 1,A,9,level/behind,70,0-0,home,1.35,1.33,17-4,5-2,1.18-0.25,78,,,
+2026-12-26T13:32+00:00,pjSwzl3S,Port FC v Uthai Thani,THAILAND: Thai League 1,A,9,level/behind,70,0-0,home,1.35,1.33,17-4,5-2,1.18-0.25,78,0-1,-1,0
 2026-12-26T13:32+00:00,jLOJMNsm,Denbigh v Ruthin,WALES: Cymru North,B,6,level/behind,32,1-1,home,1.4,1.36,10-3,5-2,,47,,,
 2026-12-26T13:34+00:00,nRdS0Ob5,Sopoti Librazhd v Pogradeci,ALBANIA: Kategoria e Parë,B,6,level/behind,HT,0-0,away,1.22,1.3,8-2,4-0,,63,,,
 2026-12-26T13:34+00:00,299AqxIU,Aldershot v Woking,ENGLAND: National League,E,4,level/behind,HT,1-1,away,2.2,1.95,9-3,6-1,,62,,,
@@ -15025,3 +15025,4 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-26T13:58+00:00,xGa0R8th,Maidstone v Billericay,ENGLAND: National League South,E,4,level/behind,HT,1-1,home,1.75,1.91,11-3,3-2,,71,,,
 2026-12-26T13:58+00:00,txtGhszG,Mechal v Hadiya Hossana,ETHIOPIA: Premier League,C,5,level/behind,70,0-1,home,1.8,1.83,14-2,7-2,,67,,,
 2026-12-26T13:58+00:00,hS53stSs,Gokulam Kerala W v Sethu W,INDIA: IWL Women,E,3,level/behind,29,0-0,away,1.95,2.05,7-3,2-1,,56,,,
+2026-12-26T14:00+00:00,xGa0R8th,Maidstone v Billericay,ENGLAND: National League South,E,4,level/behind,HT,1-1,home,1.75,1.91,11-3,3-2,,71,,,
