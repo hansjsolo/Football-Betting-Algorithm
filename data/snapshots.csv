@@ -15662,12 +15662,12 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-26T19:26+00:00,bZBlF5OM,Beitar Jerusalem v SC Ashdod,ISRAEL: State Cup,E,4,BATTERING,65,2-0,home,1.55,1.5,13-2,9-0,,73,3-0,1,1
 2026-12-26T19:28+00:00,bZBlF5OM,Beitar Jerusalem v SC Ashdod,ISRAEL: State Cup,E,4,BATTERING,67,2-0,home,1.55,1.5,14-2,9-0,,73,3-0,1,1
 2026-12-26T19:30+00:00,bZBlF5OM,Beitar Jerusalem v SC Ashdod,ISRAEL: State Cup,E,4,BATTERING,69,2-0,home,1.55,1.5,15-2,10-0,,73,3-0,1,1
-2026-12-26T19:40+00:00,AmOYtr23,Hapoel Umm al-Fahm v Hapoel Tirat Karmel,ISRAEL: Liga Alef North,E,4,level/behind,56,2-2,home,1.44,1.36,6-3,3-2,,75,,,
-2026-12-26T19:42+00:00,AmOYtr23,Hapoel Umm al-Fahm v Hapoel Tirat Karmel,ISRAEL: Liga Alef North,E,4,level/behind,58,2-2,home,1.44,1.36,6-3,3-2,,75,,,
-2026-12-26T19:44+00:00,AmOYtr23,Hapoel Umm al-Fahm v Hapoel Tirat Karmel,ISRAEL: Liga Alef North,E,4,level/behind,60,2-2,home,1.44,1.36,6-3,3-2,,75,,,
-2026-12-26T19:46+00:00,AmOYtr23,Hapoel Umm al-Fahm v Hapoel Tirat Karmel,ISRAEL: Liga Alef North,E,4,level/behind,62,2-2,home,1.44,1.36,6-3,3-2,,75,,,
-2026-12-26T19:48+00:00,AmOYtr23,Hapoel Umm al-Fahm v Hapoel Tirat Karmel,ISRAEL: Liga Alef North,E,4,level/behind,64,2-2,home,1.44,1.36,6-3,3-2,,75,,,
-2026-12-26T19:50+00:00,AmOYtr23,Hapoel Umm al-Fahm v Hapoel Tirat Karmel,ISRAEL: Liga Alef North,E,4,level/behind,66,2-2,home,1.44,1.36,6-3,3-2,,75,,,
+2026-12-26T19:40+00:00,AmOYtr23,Hapoel Umm al-Fahm v Hapoel Tirat Karmel,ISRAEL: Liga Alef North,E,4,level/behind,56,2-2,home,1.44,1.36,6-3,3-2,,75,2-2,0,0
+2026-12-26T19:42+00:00,AmOYtr23,Hapoel Umm al-Fahm v Hapoel Tirat Karmel,ISRAEL: Liga Alef North,E,4,level/behind,58,2-2,home,1.44,1.36,6-3,3-2,,75,2-2,0,0
+2026-12-26T19:44+00:00,AmOYtr23,Hapoel Umm al-Fahm v Hapoel Tirat Karmel,ISRAEL: Liga Alef North,E,4,level/behind,60,2-2,home,1.44,1.36,6-3,3-2,,75,2-2,0,0
+2026-12-26T19:46+00:00,AmOYtr23,Hapoel Umm al-Fahm v Hapoel Tirat Karmel,ISRAEL: Liga Alef North,E,4,level/behind,62,2-2,home,1.44,1.36,6-3,3-2,,75,2-2,0,0
+2026-12-26T19:48+00:00,AmOYtr23,Hapoel Umm al-Fahm v Hapoel Tirat Karmel,ISRAEL: Liga Alef North,E,4,level/behind,64,2-2,home,1.44,1.36,6-3,3-2,,75,2-2,0,0
+2026-12-26T19:50+00:00,AmOYtr23,Hapoel Umm al-Fahm v Hapoel Tirat Karmel,ISRAEL: Liga Alef North,E,4,level/behind,66,2-2,home,1.44,1.36,6-3,3-2,,75,2-2,0,0
 2026-12-26T20:08+00:00,futNHeoK,St. Liege v Royale Union SG,BELGIUM: Jupiler Pro League,E,3,level/behind,24,0-0,away,1.53,1.48,5-1,0-0,0.58-0.55,62,,,
 2026-12-26T20:10+00:00,futNHeoK,St. Liege v Royale Union SG,BELGIUM: Jupiler Pro League,E,3,level/behind,26,0-0,away,1.53,1.48,6-1,0-0,0.58-0.55,64,,,
 2026-12-26T20:12+00:00,futNHeoK,St. Liege v Royale Union SG,BELGIUM: Jupiler Pro League,E,3,level/behind,28,0-0,away,1.53,1.48,6-1,0-0,0.6-0.55,64,,,
@@ -15677,3 +15677,4 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-26T20:20+00:00,futNHeoK,St. Liege v Royale Union SG,BELGIUM: Jupiler Pro League,E,4,level/behind,36,0-0,away,1.53,1.48,8-1,1-0,0.79-0.55,67,,,
 2026-12-26T20:22+00:00,futNHeoK,St. Liege v Royale Union SG,BELGIUM: Jupiler Pro League,E,4,level/behind,38,0-0,away,1.53,1.48,9-1,1-0,0.8-0.55,65,,,
 2026-12-26T20:24+00:00,futNHeoK,St. Liege v Royale Union SG,BELGIUM: Jupiler Pro League,E,4,level/behind,40,0-0,away,1.53,1.48,10-1,1-0,0.8-0.55,65,,,
+2026-12-26T20:26+00:00,futNHeoK,St. Liege v Royale Union SG,BELGIUM: Jupiler Pro League,E,4,level/behind,42,0-0,away,1.53,1.48,10-1,1-0,0.86-0.55,65,,,
