@@ -238,6 +238,14 @@
    "sc": "1-1",
    "m": "West Ham v Norwich",
    "void": 1
+  },
+  "URVXP4Nr@0-0:A": {
+   "ok": true,
+   "tier": "A",
+   "ts": 1798301347.0756352,
+   "main": 1,
+   "sc": "0-0",
+   "m": "Stevenage v Reading"
   }
  },
  "digest_day": "2026-12-26"
