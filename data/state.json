@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "EgQxFl2ThuHT": {
-   "hu": 1,
-   "tier": "A",
-   "ts": 1798031165.3364513,
-   "sc": "0-0",
-   "m": "Al Jabalain v Al Adalah",
-   "void": 1
-  },
   "UmyKOAn2@3-0": {
    "ok": null,
    "tier": "B",
