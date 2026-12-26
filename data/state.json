@@ -229,6 +229,14 @@
    "sc": "3-0",
    "m": "East Kilbride v Queen of South",
    "void": 1
+  },
+  "4zDxbBpA@1-1": {
+   "ok": true,
+   "tier": "A",
+   "ts": 1798300383.485727,
+   "main": 1,
+   "sc": "1-1",
+   "m": "West Ham v Norwich"
   }
  },
  "digest_day": "2026-12-26"
