@@ -15049,17 +15049,17 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-26T14:28+00:00,ldrF38CL,Al Khor v Al Rayyan,QATAR: QSL Cup,E,3,level/behind,67,1-1,away,1.65,1.5,10-5,4-3,,67,1-2,1,1
 2026-12-26T14:28+00:00,425NcqnI,Hamam-Sousse v AS Marsa,TUNISIA: Ligue Professionnelle 1,E,4,level/behind,69,0-0,home,2.9,2.9,6-1,3-0,,52,0-0,0,0
 2026-12-26T14:30+00:00,ldrF38CL,Al Khor v Al Rayyan,QATAR: QSL Cup,E,3,level/behind,69,1-1,away,1.65,1.5,11-5,5-3,,68,1-2,1,1
-2026-12-26T15:02+00:00,fVGOcgHj,Connahs Q. v TNS,WALES: Cymru Premier,B,5,level/behind,31,1-0,away,1.44,1.53,8-3,5-1,,63,,,
-2026-12-26T15:03+00:00,fVGOcgHj,Connahs Q. v TNS,WALES: Cymru Premier,B,5,level/behind,32,1-0,away,1.44,1.53,8-3,5-1,,63,,,
-2026-12-26T15:04+00:00,fVGOcgHj,Connahs Q. v TNS,WALES: Cymru Premier,B,5,level/behind,34,1-1,away,1.44,1.53,8-3,5-1,,63,,,
-2026-12-26T15:07+00:00,fVGOcgHj,Connahs Q. v TNS,WALES: Cymru Premier,B,6,level/behind,36,1-1,away,1.44,1.53,9-3,5-1,,65,,,
-2026-12-26T15:08+00:00,fVGOcgHj,Connahs Q. v TNS,WALES: Cymru Premier,B,6,level/behind,38,1-1,away,1.44,1.53,10-3,6-1,,66,,,
-2026-12-26T15:09+00:00,nP3ALd9c,Haverfordwest v Ammanford,WALES: Cymru Premier,B,5,BATTERING,37,2-0,home,1.29,1.29,7-0,5-0,,72,,,
-2026-12-26T15:11+00:00,fVGOcgHj,Connahs Q. v TNS,WALES: Cymru Premier,B,6,level/behind,40,1-1,away,1.44,1.53,11-3,6-1,,68,,,
-2026-12-26T15:11+00:00,nP3ALd9c,Haverfordwest v Ammanford,WALES: Cymru Premier,B,5,BATTERING,39,2-0,home,1.29,1.29,7-1,5-0,,72,,,
-2026-12-26T15:12+00:00,fVGOcgHj,Connahs Q. v TNS,WALES: Cymru Premier,B,6,level/behind,42,1-1,away,1.44,1.53,11-3,6-1,,70,,,
-2026-12-26T15:13+00:00,nP3ALd9c,Haverfordwest v Ammanford,WALES: Cymru Premier,B,5,BATTERING,41,2-0,home,1.29,1.29,7-1,5-0,,72,,,
-2026-12-26T15:14+00:00,fVGOcgHj,Connahs Q. v TNS,WALES: Cymru Premier,B,6,level/behind,44,1-1,away,1.44,1.53,14-3,8-1,,71,,,
+2026-12-26T15:02+00:00,fVGOcgHj,Connahs Q. v TNS,WALES: Cymru Premier,B,5,level/behind,31,1-0,away,1.44,1.53,8-3,5-1,,63,1-3,3,1
+2026-12-26T15:03+00:00,fVGOcgHj,Connahs Q. v TNS,WALES: Cymru Premier,B,5,level/behind,32,1-0,away,1.44,1.53,8-3,5-1,,63,1-3,3,1
+2026-12-26T15:04+00:00,fVGOcgHj,Connahs Q. v TNS,WALES: Cymru Premier,B,5,level/behind,34,1-1,away,1.44,1.53,8-3,5-1,,63,1-3,2,1
+2026-12-26T15:07+00:00,fVGOcgHj,Connahs Q. v TNS,WALES: Cymru Premier,B,6,level/behind,36,1-1,away,1.44,1.53,9-3,5-1,,65,1-3,2,1
+2026-12-26T15:08+00:00,fVGOcgHj,Connahs Q. v TNS,WALES: Cymru Premier,B,6,level/behind,38,1-1,away,1.44,1.53,10-3,6-1,,66,1-3,2,1
+2026-12-26T15:09+00:00,nP3ALd9c,Haverfordwest v Ammanford,WALES: Cymru Premier,B,5,BATTERING,37,2-0,home,1.29,1.29,7-0,5-0,,72,4-0,2,1
+2026-12-26T15:11+00:00,fVGOcgHj,Connahs Q. v TNS,WALES: Cymru Premier,B,6,level/behind,40,1-1,away,1.44,1.53,11-3,6-1,,68,1-3,2,1
+2026-12-26T15:11+00:00,nP3ALd9c,Haverfordwest v Ammanford,WALES: Cymru Premier,B,5,BATTERING,39,2-0,home,1.29,1.29,7-1,5-0,,72,4-0,2,1
+2026-12-26T15:12+00:00,fVGOcgHj,Connahs Q. v TNS,WALES: Cymru Premier,B,6,level/behind,42,1-1,away,1.44,1.53,11-3,6-1,,70,1-3,2,1
+2026-12-26T15:13+00:00,nP3ALd9c,Haverfordwest v Ammanford,WALES: Cymru Premier,B,5,BATTERING,41,2-0,home,1.29,1.29,7-1,5-0,,72,4-0,2,1
+2026-12-26T15:14+00:00,fVGOcgHj,Connahs Q. v TNS,WALES: Cymru Premier,B,6,level/behind,44,1-1,away,1.44,1.53,14-3,8-1,,71,1-3,2,1
 2026-12-26T15:21+00:00,86WlmfWi,Charlton v Southampton,ENGLAND: Championship,B,5,level/behind,20,0-0,away,1.9,1.9,6-0,2-0,0.43-0,63,,,
 2026-12-26T15:21+00:00,OAdTd6gd,Huddersfield v Blackpool,ENGLAND: League One,B,5,level/behind,21,0-0,home,1.3,1.33,5-1,1-1,0.4-0.17,76,,,
 2026-12-26T15:21+00:00,6HW0B58k,Mansfield v Barnsley,ENGLAND: League One,B,5,level/behind,21,0-0,home,1.89,1.8,7-2,0-0,1.01-0.14,56,,,
@@ -15257,7 +15257,7 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-26T15:55+00:00,WrxUCqZA,Dungannon v Portadown,NORTHERN IRELAND: NIFL Premiership,B,6,level/behind,HT,0-0,home,1.44,1.45,7-2,4-0,,65,,,
 2026-12-26T15:55+00:00,l0CFnqLr,Celtic v Motherwell,SCOTLAND: Premiership,E,4,level/behind,HT,0-0,home,1.24,1.2,9-5,2-1,0.5-0.27,65,,,
 2026-12-26T15:55+00:00,z7FPEz1b,East Kilbride v Queen of South,SCOTLAND: League One,B,5,BATTERING,HT,3-0,home,1.29,1.27,12-0,9-0,,69,,,
-2026-12-26T15:55+00:00,nP3ALd9c,Haverfordwest v Ammanford,WALES: Cymru Premier,B,5,BATTERING,65,3-0,home,1.29,1.29,10-2,7-0,,68,,,
+2026-12-26T15:55+00:00,nP3ALd9c,Haverfordwest v Ammanford,WALES: Cymru Premier,B,5,BATTERING,65,3-0,home,1.29,1.29,10-2,7-0,,68,4-0,1,1
 2026-12-26T15:56+00:00,ddxzOh2L,Al Ahli Manama v Al Riffa,BAHRAIN: Premier League,E,4,BATTERING,HT,0-1,away,1.52,1.67,9-1,5-0,,68,,,
 2026-12-26T15:56+00:00,pCPF1Qbe,Fulham v Brighton,ENGLAND: Premier League,G,6,XG LEAD,HT,0-1,away,1.85,1.7,12-0,3-0,1.58-0,63,,,
 2026-12-26T15:57+00:00,4zDxbBpA,West Ham v Norwich,ENGLAND: Championship,A,7,level/behind,HT,1-1,home,1.68,1.75,11-2,5-1,1.62-0.13,64,,,
@@ -15271,7 +15271,7 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-26T15:57+00:00,WrxUCqZA,Dungannon v Portadown,NORTHERN IRELAND: NIFL Premiership,B,6,level/behind,HT,0-0,home,1.44,1.45,7-2,4-0,,65,,,
 2026-12-26T15:57+00:00,l0CFnqLr,Celtic v Motherwell,SCOTLAND: Premiership,E,4,level/behind,HT,0-0,home,1.24,1.2,9-5,2-1,0.5-0.27,65,,,
 2026-12-26T15:57+00:00,z7FPEz1b,East Kilbride v Queen of South,SCOTLAND: League One,B,5,BATTERING,HT,3-0,home,1.29,1.27,12-0,9-0,,69,,,
-2026-12-26T15:57+00:00,nP3ALd9c,Haverfordwest v Ammanford,WALES: Cymru Premier,B,5,BATTERING,67,3-0,home,1.29,1.29,10-2,7-0,,67,,,
+2026-12-26T15:57+00:00,nP3ALd9c,Haverfordwest v Ammanford,WALES: Cymru Premier,B,5,BATTERING,67,3-0,home,1.29,1.29,10-2,7-0,,67,4-0,1,1
 2026-12-26T15:58+00:00,ddxzOh2L,Al Ahli Manama v Al Riffa,BAHRAIN: Premier League,E,4,BATTERING,HT,0-1,away,1.52,1.67,9-1,5-0,,68,,,
 2026-12-26T15:58+00:00,pCPF1Qbe,Fulham v Brighton,ENGLAND: Premier League,G,6,XG LEAD,HT,0-1,away,1.85,1.7,12-0,3-0,1.58-0,63,,,
 2026-12-26T15:59+00:00,4zDxbBpA,West Ham v Norwich,ENGLAND: Championship,A,7,level/behind,HT,1-1,home,1.68,1.75,11-2,5-1,1.62-0.13,64,,,
@@ -15285,7 +15285,7 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-26T15:59+00:00,WrxUCqZA,Dungannon v Portadown,NORTHERN IRELAND: NIFL Premiership,B,6,level/behind,HT,0-0,home,1.44,1.45,7-2,4-0,,65,,,
 2026-12-26T15:59+00:00,l0CFnqLr,Celtic v Motherwell,SCOTLAND: Premiership,E,4,level/behind,HT,0-0,home,1.24,1.2,9-5,2-1,0.5-0.27,65,,,
 2026-12-26T15:59+00:00,z7FPEz1b,East Kilbride v Queen of South,SCOTLAND: League One,B,5,BATTERING,HT,3-0,home,1.29,1.27,12-0,9-0,,69,,,
-2026-12-26T15:59+00:00,nP3ALd9c,Haverfordwest v Ammanford,WALES: Cymru Premier,B,5,BATTERING,69,3-0,home,1.29,1.29,11-2,7-0,,67,,,
+2026-12-26T15:59+00:00,nP3ALd9c,Haverfordwest v Ammanford,WALES: Cymru Premier,B,5,BATTERING,69,3-0,home,1.29,1.29,11-2,7-0,,67,4-0,1,1
 2026-12-26T16:00+00:00,ddxzOh2L,Al Ahli Manama v Al Riffa,BAHRAIN: Premier League,E,4,BATTERING,HT,0-1,away,1.52,1.67,9-1,5-0,,68,,,
 2026-12-26T16:01+00:00,pCPF1Qbe,Fulham v Brighton,ENGLAND: Premier League,G,6,XG LEAD,HT,0-1,away,1.85,1.7,12-0,3-0,1.58-0,63,,,
 2026-12-26T16:01+00:00,4zDxbBpA,West Ham v Norwich,ENGLAND: Championship,A,7,level/behind,HT,1-1,home,1.68,1.75,11-2,5-1,1.62-0.13,64,,,
@@ -15498,3 +15498,12 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-26T16:27+00:00,S4f7HRS9,Al Faisaly Amman v Al Buqaa,JORDAN: Premier League,E,4,level/behind,69,0-1,home,1.3,1.36,7-3,3-2,,76,,,
 2026-12-26T16:27+00:00,2VnOIYGs,Sohar v Al Nahda,OMAN: Sultan Cup,B,5,level/behind,43,1-0,away,1.35,1.4,8-2,2-1,,70,,,
 2026-12-26T16:27+00:00,z7FPEz1b,East Kilbride v Queen of South,SCOTLAND: League One,B,5,BATTERING,70,4-0,home,1.29,1.27,15-0,10-0,,76,,,
+2026-12-26T16:28+00:00,ddxzOh2L,Al Ahli Manama v Al Riffa,BAHRAIN: Premier League,E,4,BATTERING,67,0-1,away,1.52,1.67,11-2,6-1,,61,,,
+2026-12-26T16:29+00:00,4zDxbBpA,West Ham v Norwich,ENGLAND: Championship,C,6,level/behind,67,1-1,home,1.68,1.75,16-7,5-1,2.1-0.54,66,,,
+2026-12-26T16:29+00:00,OAdTd6gd,Huddersfield v Blackpool,ENGLAND: League One,A,8,level/behind,70,0-1,home,1.3,1.33,21-2,7-2,1.58-0.36,74,,,
+2026-12-26T16:29+00:00,OhaPBBmd,Rotherham v Rochdale,ENGLAND: League Two,B,6,level/behind,HT,1-1,home,1.88,2.05,10-2,3-1,1.28-0.23,46,,,
+2026-12-26T16:29+00:00,v9grbyXN,Gateshead v Carlisle,ENGLAND: National League,C,5,level/behind,70,2-2,away,1.3,1.38,13-6,8-3,,56,,,
+2026-12-26T16:29+00:00,YmCepbeJ,Chester v AFC Telford,ENGLAND: National League North,E,2,level/behind,70,1-2,home,1.8,1.85,9-8,5-5,,47,,,
+2026-12-26T16:29+00:00,QJ4OL4AT,Tonbridge v AFC Totton,ENGLAND: National League South,B,5,BATTERING,69,1-0,home,1.7,1.75,10-2,5-1,,58,,,
+2026-12-26T16:29+00:00,IeAYImPc,Maccabi Haifa v H. Raanana,ISRAEL: State Cup,B,5,level/behind,HT,0-0,home,1.25,1.28,10-5,5-2,,65,,,
+2026-12-26T16:29+00:00,2VnOIYGs,Sohar v Al Nahda,OMAN: Sultan Cup,B,5,level/behind,45,1-0,away,1.35,1.4,8-2,2-1,,70,,,
