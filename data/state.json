@@ -209,7 +209,8 @@
    "tier": "A",
    "ts": 1798299783.2101426,
    "sc": "1-1",
-   "m": "West Ham v Norwich"
+   "m": "West Ham v Norwich",
+   "void": 1
   }
  },
  "digest_day": "2026-12-26"
