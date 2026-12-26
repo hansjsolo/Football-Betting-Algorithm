@@ -211,6 +211,22 @@
    "sc": "1-1",
    "m": "West Ham v Norwich",
    "void": 1
+  },
+  "G4qFK9o3@0-0": {
+   "ok": false,
+   "tier": "A",
+   "ts": 1798300145.5776389,
+   "main": 1,
+   "sc": "0-0",
+   "m": "Leicester v AFC Wimbledon"
+  },
+  "z7FPEz1b@3-0:B": {
+   "ok": null,
+   "tier": "B",
+   "ts": 1798300173.9034252,
+   "main": 1,
+   "sc": "3-0",
+   "m": "East Kilbride v Queen of South"
   }
  },
  "digest_day": "2026-12-26"
