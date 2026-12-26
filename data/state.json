@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "E5AlxJSb@0-0:A": {
-   "ok": false,
-   "tier": "A",
-   "ts": 1798026456.6900778,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Rasisalai Utd v Prachuap",
-   "void": 1
-  },
   "E5AlxJSb@1-0": {
    "ok": null,
    "tier": "C",
