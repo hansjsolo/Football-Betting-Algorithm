@@ -406,6 +406,14 @@
    "sc": "0-0",
    "m": "Mantova v Padova",
    "void": 1
+  },
+  "rqRmLUiC@0-0:A": {
+   "ok": false,
+   "tier": "A",
+   "ts": 1798385441.2434065,
+   "main": 1,
+   "sc": "0-0",
+   "m": "Genk v Lommel SK"
   }
  },
  "digest_day": "2026-12-27"
