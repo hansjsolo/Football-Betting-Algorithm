@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "KhlUcpOc@2-2": {
-   "ok": false,
-   "tier": "C",
-   "ts": 1798140107.2781942,
-   "main": 1,
-   "sc": "2-2",
-   "m": "Kfar Saba 1928 v SC Dimona",
-   "void": 1
-  },
   "SvVT9Ltf@0-0:C": {
    "ok": false,
    "tier": "C",
