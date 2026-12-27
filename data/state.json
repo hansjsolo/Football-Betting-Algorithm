@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "UH2K9qnp@1-1": {
-   "ok": true,
-   "tier": "C",
-   "ts": 1798136027.4415414,
-   "main": 1,
-   "sc": "1-1",
-   "m": "Hapoel Azor v Kiryat Gat",
-   "void": 1
-  },
   "IokYx17C@2-0": {
    "ok": null,
    "tier": "B",
