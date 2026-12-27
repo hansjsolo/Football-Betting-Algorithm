@@ -301,6 +301,14 @@
    "sc": "3-0",
    "m": "Melbourne City W v Sydney W",
    "void": 1
+  },
+  "SKCTBmet@0-0": {
+   "ok": false,
+   "tier": "C",
+   "ts": 1798355992.6617084,
+   "main": 1,
+   "sc": "0-0",
+   "m": "Kashima Antlers v Yokohama FC"
   }
  },
  "digest_day": "2026-12-26"
