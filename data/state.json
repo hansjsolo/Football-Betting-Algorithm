@@ -353,6 +353,14 @@
    "sc": "1-1",
    "m": "Ratchaburi v Rasisalai Utd",
    "void": 1
+  },
+  "fqbnRDye@0-0:C": {
+   "ok": false,
+   "tier": "C",
+   "ts": 1798375817.7095165,
+   "main": 1,
+   "sc": "0-0",
+   "m": "Sisaket United v Pattani"
   }
  },
  "digest_day": "2026-12-27"
