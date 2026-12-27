@@ -423,6 +423,14 @@
    "sc": "0-0",
    "m": "Genk v Lommel SK",
    "void": 1
+  },
+  "6kULElP7@1-1:A": {
+   "ok": false,
+   "tier": "A",
+   "ts": 1798391921.5691469,
+   "main": 1,
+   "sc": "1-1",
+   "m": "Al Khalidiyah v Sitra"
   }
  },
  "digest_day": "2026-12-27"
