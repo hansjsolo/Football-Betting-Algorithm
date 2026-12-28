@@ -16332,37 +16332,37 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-28T16:32+00:00,vmIxIjuf,Worthing v Aldershot,ENGLAND: National League,E,4,BATTERING,70,3-1,home,1.57,1.57,14-2,6-1,,56,3-1,0,0
 2026-12-28T16:32+00:00,ShACtTPa,Ranchers Bees v Sporting Lagos,NIGERIA: NPFL,C,6,level/behind,68,2-2,home,1.45,1.55,23-7,12-5,,67,2-3,-1,0
 2026-12-28T16:34+00:00,ShACtTPa,Ranchers Bees v Sporting Lagos,NIGERIA: NPFL,C,6,level/behind,70,2-2,home,1.45,1.55,23-7,12-5,,67,2-3,-1,0
-2026-12-28T18:42+00:00,2VjeBpmp,Al Ahly v Al Ittihad,EGYPT: Premier League,B,5,level/behind,42,0-0,home,1.35,1.35,6-2,1-0,0.45-0.23,67,,,
-2026-12-28T18:42+00:00,bZ1HISfA,Al Qanah v Petrojet,EGYPT: Premier League,E,6,level/behind,42,0-0,away,2.88,2.75,8-0,3-0,1.35-0,61,,,
-2026-12-28T18:44+00:00,2VjeBpmp,Al Ahly v Al Ittihad,EGYPT: Premier League,B,6,level/behind,44,0-0,home,1.35,1.35,6-2,1-0,0.49-0.23,67,,,
-2026-12-28T18:44+00:00,bZ1HISfA,Al Qanah v Petrojet,EGYPT: Premier League,E,6,level/behind,44,0-0,away,2.88,2.75,9-0,3-0,1.35-0,61,,,
-2026-12-28T18:46+00:00,2VjeBpmp,Al Ahly v Al Ittihad,EGYPT: Premier League,B,6,level/behind,45,0-0,home,1.35,1.35,6-2,1-0,0.49-0.23,67,,,
-2026-12-28T18:46+00:00,bZ1HISfA,Al Qanah v Petrojet,EGYPT: Premier League,E,6,level/behind,45,0-0,away,2.88,2.75,9-0,3-0,1.66-0,62,,,
-2026-12-28T18:48+00:00,2VjeBpmp,Al Ahly v Al Ittihad,EGYPT: Premier League,B,6,level/behind,45,0-0,home,1.35,1.35,6-2,1-0,0.49-0.23,67,,,
-2026-12-28T18:48+00:00,bZ1HISfA,Al Qanah v Petrojet,EGYPT: Premier League,E,6,level/behind,45,0-0,away,2.88,2.75,9-0,3-0,1.66-0,63,,,
-2026-12-28T18:50+00:00,2VjeBpmp,Al Ahly v Al Ittihad,EGYPT: Premier League,G,6,XG LEAD,45,1-0,home,1.35,1.35,7-2,2-0,1.28-0.23,66,,,
-2026-12-28T18:50+00:00,bZ1HISfA,Al Qanah v Petrojet,EGYPT: Premier League,E,6,level/behind,45,0-0,away,2.88,2.75,9-0,3-0,1.66-0,63,,,
-2026-12-28T18:52+00:00,2VjeBpmp,Al Ahly v Al Ittihad,EGYPT: Premier League,G,6,XG LEAD,HT,1-0,home,1.35,1.35,7-2,2-0,1.28-0.23,66,,,
-2026-12-28T18:52+00:00,bZ1HISfA,Al Qanah v Petrojet,EGYPT: Premier League,E,6,level/behind,HT,0-0,away,2.88,2.75,9-0,3-0,1.66-0,63,,,
-2026-12-28T18:54+00:00,2VjeBpmp,Al Ahly v Al Ittihad,EGYPT: Premier League,G,6,XG LEAD,HT,1-0,home,1.35,1.35,7-2,2-0,1.28-0.23,66,,,
-2026-12-28T18:54+00:00,bZ1HISfA,Al Qanah v Petrojet,EGYPT: Premier League,E,6,level/behind,HT,0-0,away,2.88,2.75,9-0,3-0,1.66-0,62,,,
-2026-12-28T18:56+00:00,2VjeBpmp,Al Ahly v Al Ittihad,EGYPT: Premier League,G,6,XG LEAD,HT,1-0,home,1.35,1.35,7-2,2-0,1.28-0.23,66,,,
-2026-12-28T18:56+00:00,bZ1HISfA,Al Qanah v Petrojet,EGYPT: Premier League,E,6,level/behind,HT,0-0,away,2.88,2.75,9-0,3-0,1.66-0,62,,,
-2026-12-28T18:58+00:00,2VjeBpmp,Al Ahly v Al Ittihad,EGYPT: Premier League,G,6,XG LEAD,HT,1-0,home,1.35,1.35,7-2,2-0,1.28-0.23,66,,,
-2026-12-28T18:58+00:00,bZ1HISfA,Al Qanah v Petrojet,EGYPT: Premier League,E,6,level/behind,HT,0-0,away,2.88,2.75,9-0,3-0,1.66-0,62,,,
-2026-12-28T19:00+00:00,2VjeBpmp,Al Ahly v Al Ittihad,EGYPT: Premier League,G,6,XG LEAD,HT,1-0,home,1.35,1.35,7-2,2-0,1.28-0.23,66,,,
-2026-12-28T19:00+00:00,bZ1HISfA,Al Qanah v Petrojet,EGYPT: Premier League,E,6,level/behind,HT,0-0,away,2.88,2.75,9-0,3-0,1.66-0,62,,,
-2026-12-28T19:02+00:00,2VjeBpmp,Al Ahly v Al Ittihad,EGYPT: Premier League,G,6,XG LEAD,HT,1-0,home,1.35,1.35,7-2,2-0,1.28-0.23,66,,,
-2026-12-28T19:02+00:00,bZ1HISfA,Al Qanah v Petrojet,EGYPT: Premier League,E,6,level/behind,HT,0-0,away,2.88,2.75,9-0,3-0,1.66-0,62,,,
-2026-12-28T19:04+00:00,2VjeBpmp,Al Ahly v Al Ittihad,EGYPT: Premier League,G,6,XG LEAD,HT,1-0,home,1.35,1.35,7-2,2-0,1.28-0.23,66,,,
-2026-12-28T19:04+00:00,bZ1HISfA,Al Qanah v Petrojet,EGYPT: Premier League,E,6,level/behind,HT,0-0,away,2.88,2.75,9-0,3-0,1.66-0,62,,,
-2026-12-28T19:06+00:00,2VjeBpmp,Al Ahly v Al Ittihad,EGYPT: Premier League,G,6,XG LEAD,HT,1-0,home,1.35,1.35,7-2,2-0,1.28-0.23,66,,,
-2026-12-28T19:06+00:00,bZ1HISfA,Al Qanah v Petrojet,EGYPT: Premier League,E,6,level/behind,HT,0-0,away,2.88,2.75,9-0,3-0,1.66-0,62,,,
-2026-12-28T19:08+00:00,2VjeBpmp,Al Ahly v Al Ittihad,EGYPT: Premier League,G,6,XG LEAD,HT,1-0,home,1.35,1.35,7-2,2-0,1.28-0.23,66,,,
-2026-12-28T19:08+00:00,bZ1HISfA,Al Qanah v Petrojet,EGYPT: Premier League,E,6,level/behind,HT,0-0,away,2.88,2.75,9-0,3-0,1.66-0,62,,,
-2026-12-28T19:10+00:00,2VjeBpmp,Al Ahly v Al Ittihad,EGYPT: Premier League,G,6,XG LEAD,46,1-0,home,1.35,1.35,7-2,2-0,1.28-0.23,67,,,
-2026-12-28T19:10+00:00,bZ1HISfA,Al Qanah v Petrojet,EGYPT: Premier League,E,6,level/behind,46,0-0,away,2.88,2.75,9-0,3-0,1.34-0,62,,,
-2026-12-28T19:12+00:00,2VjeBpmp,Al Ahly v Al Ittihad,EGYPT: Premier League,G,6,XG LEAD,48,1-0,home,1.35,1.35,7-2,2-0,1.28-0.23,67,,,
-2026-12-28T19:12+00:00,bZ1HISfA,Al Qanah v Petrojet,EGYPT: Premier League,E,6,level/behind,48,0-0,away,2.88,2.75,9-0,3-0,1.34-0,61,,,
-2026-12-28T19:14+00:00,2VjeBpmp,Al Ahly v Al Ittihad,EGYPT: Premier League,G,6,XG LEAD,50,1-0,home,1.35,1.35,7-2,2-0,1.28-0.23,67,,,
-2026-12-28T19:14+00:00,bZ1HISfA,Al Qanah v Petrojet,EGYPT: Premier League,E,6,level/behind,50,0-0,away,2.88,2.75,10-0,3-0,1.34-0,62,,,
+2026-12-28T18:42+00:00,2VjeBpmp,Al Ahly v Al Ittihad,EGYPT: Premier League,B,5,level/behind,42,0-0,home,1.35,1.35,6-2,1-0,0.45-0.23,67,3-0,3,1
+2026-12-28T18:42+00:00,bZ1HISfA,Al Qanah v Petrojet,EGYPT: Premier League,E,6,level/behind,42,0-0,away,2.88,2.75,8-0,3-0,1.35-0,61,0-0,0,0
+2026-12-28T18:44+00:00,2VjeBpmp,Al Ahly v Al Ittihad,EGYPT: Premier League,B,6,level/behind,44,0-0,home,1.35,1.35,6-2,1-0,0.49-0.23,67,3-0,3,1
+2026-12-28T18:44+00:00,bZ1HISfA,Al Qanah v Petrojet,EGYPT: Premier League,E,6,level/behind,44,0-0,away,2.88,2.75,9-0,3-0,1.35-0,61,0-0,0,0
+2026-12-28T18:46+00:00,2VjeBpmp,Al Ahly v Al Ittihad,EGYPT: Premier League,B,6,level/behind,45,0-0,home,1.35,1.35,6-2,1-0,0.49-0.23,67,3-0,3,1
+2026-12-28T18:46+00:00,bZ1HISfA,Al Qanah v Petrojet,EGYPT: Premier League,E,6,level/behind,45,0-0,away,2.88,2.75,9-0,3-0,1.66-0,62,0-0,0,0
+2026-12-28T18:48+00:00,2VjeBpmp,Al Ahly v Al Ittihad,EGYPT: Premier League,B,6,level/behind,45,0-0,home,1.35,1.35,6-2,1-0,0.49-0.23,67,3-0,3,1
+2026-12-28T18:48+00:00,bZ1HISfA,Al Qanah v Petrojet,EGYPT: Premier League,E,6,level/behind,45,0-0,away,2.88,2.75,9-0,3-0,1.66-0,63,0-0,0,0
+2026-12-28T18:50+00:00,2VjeBpmp,Al Ahly v Al Ittihad,EGYPT: Premier League,G,6,XG LEAD,45,1-0,home,1.35,1.35,7-2,2-0,1.28-0.23,66,3-0,2,1
+2026-12-28T18:50+00:00,bZ1HISfA,Al Qanah v Petrojet,EGYPT: Premier League,E,6,level/behind,45,0-0,away,2.88,2.75,9-0,3-0,1.66-0,63,0-0,0,0
+2026-12-28T18:52+00:00,2VjeBpmp,Al Ahly v Al Ittihad,EGYPT: Premier League,G,6,XG LEAD,HT,1-0,home,1.35,1.35,7-2,2-0,1.28-0.23,66,3-0,2,1
+2026-12-28T18:52+00:00,bZ1HISfA,Al Qanah v Petrojet,EGYPT: Premier League,E,6,level/behind,HT,0-0,away,2.88,2.75,9-0,3-0,1.66-0,63,0-0,0,0
+2026-12-28T18:54+00:00,2VjeBpmp,Al Ahly v Al Ittihad,EGYPT: Premier League,G,6,XG LEAD,HT,1-0,home,1.35,1.35,7-2,2-0,1.28-0.23,66,3-0,2,1
+2026-12-28T18:54+00:00,bZ1HISfA,Al Qanah v Petrojet,EGYPT: Premier League,E,6,level/behind,HT,0-0,away,2.88,2.75,9-0,3-0,1.66-0,62,0-0,0,0
+2026-12-28T18:56+00:00,2VjeBpmp,Al Ahly v Al Ittihad,EGYPT: Premier League,G,6,XG LEAD,HT,1-0,home,1.35,1.35,7-2,2-0,1.28-0.23,66,3-0,2,1
+2026-12-28T18:56+00:00,bZ1HISfA,Al Qanah v Petrojet,EGYPT: Premier League,E,6,level/behind,HT,0-0,away,2.88,2.75,9-0,3-0,1.66-0,62,0-0,0,0
+2026-12-28T18:58+00:00,2VjeBpmp,Al Ahly v Al Ittihad,EGYPT: Premier League,G,6,XG LEAD,HT,1-0,home,1.35,1.35,7-2,2-0,1.28-0.23,66,3-0,2,1
+2026-12-28T18:58+00:00,bZ1HISfA,Al Qanah v Petrojet,EGYPT: Premier League,E,6,level/behind,HT,0-0,away,2.88,2.75,9-0,3-0,1.66-0,62,0-0,0,0
+2026-12-28T19:00+00:00,2VjeBpmp,Al Ahly v Al Ittihad,EGYPT: Premier League,G,6,XG LEAD,HT,1-0,home,1.35,1.35,7-2,2-0,1.28-0.23,66,3-0,2,1
+2026-12-28T19:00+00:00,bZ1HISfA,Al Qanah v Petrojet,EGYPT: Premier League,E,6,level/behind,HT,0-0,away,2.88,2.75,9-0,3-0,1.66-0,62,0-0,0,0
+2026-12-28T19:02+00:00,2VjeBpmp,Al Ahly v Al Ittihad,EGYPT: Premier League,G,6,XG LEAD,HT,1-0,home,1.35,1.35,7-2,2-0,1.28-0.23,66,3-0,2,1
+2026-12-28T19:02+00:00,bZ1HISfA,Al Qanah v Petrojet,EGYPT: Premier League,E,6,level/behind,HT,0-0,away,2.88,2.75,9-0,3-0,1.66-0,62,0-0,0,0
+2026-12-28T19:04+00:00,2VjeBpmp,Al Ahly v Al Ittihad,EGYPT: Premier League,G,6,XG LEAD,HT,1-0,home,1.35,1.35,7-2,2-0,1.28-0.23,66,3-0,2,1
+2026-12-28T19:04+00:00,bZ1HISfA,Al Qanah v Petrojet,EGYPT: Premier League,E,6,level/behind,HT,0-0,away,2.88,2.75,9-0,3-0,1.66-0,62,0-0,0,0
+2026-12-28T19:06+00:00,2VjeBpmp,Al Ahly v Al Ittihad,EGYPT: Premier League,G,6,XG LEAD,HT,1-0,home,1.35,1.35,7-2,2-0,1.28-0.23,66,3-0,2,1
+2026-12-28T19:06+00:00,bZ1HISfA,Al Qanah v Petrojet,EGYPT: Premier League,E,6,level/behind,HT,0-0,away,2.88,2.75,9-0,3-0,1.66-0,62,0-0,0,0
+2026-12-28T19:08+00:00,2VjeBpmp,Al Ahly v Al Ittihad,EGYPT: Premier League,G,6,XG LEAD,HT,1-0,home,1.35,1.35,7-2,2-0,1.28-0.23,66,3-0,2,1
+2026-12-28T19:08+00:00,bZ1HISfA,Al Qanah v Petrojet,EGYPT: Premier League,E,6,level/behind,HT,0-0,away,2.88,2.75,9-0,3-0,1.66-0,62,0-0,0,0
+2026-12-28T19:10+00:00,2VjeBpmp,Al Ahly v Al Ittihad,EGYPT: Premier League,G,6,XG LEAD,46,1-0,home,1.35,1.35,7-2,2-0,1.28-0.23,67,3-0,2,1
+2026-12-28T19:10+00:00,bZ1HISfA,Al Qanah v Petrojet,EGYPT: Premier League,E,6,level/behind,46,0-0,away,2.88,2.75,9-0,3-0,1.34-0,62,0-0,0,0
+2026-12-28T19:12+00:00,2VjeBpmp,Al Ahly v Al Ittihad,EGYPT: Premier League,G,6,XG LEAD,48,1-0,home,1.35,1.35,7-2,2-0,1.28-0.23,67,3-0,2,1
+2026-12-28T19:12+00:00,bZ1HISfA,Al Qanah v Petrojet,EGYPT: Premier League,E,6,level/behind,48,0-0,away,2.88,2.75,9-0,3-0,1.34-0,61,0-0,0,0
+2026-12-28T19:14+00:00,2VjeBpmp,Al Ahly v Al Ittihad,EGYPT: Premier League,G,6,XG LEAD,50,1-0,home,1.35,1.35,7-2,2-0,1.28-0.23,67,3-0,2,1
+2026-12-28T19:14+00:00,bZ1HISfA,Al Qanah v Petrojet,EGYPT: Premier League,E,6,level/behind,50,0-0,away,2.88,2.75,10-0,3-0,1.34-0,62,0-0,0,0
