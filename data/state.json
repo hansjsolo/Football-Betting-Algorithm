@@ -422,6 +422,14 @@
    "sc": "1-1",
    "m": "Worthing v Aldershot",
    "void": 1
+  },
+  "ShACtTPa@2-2": {
+   "ok": false,
+   "tier": "C",
+   "ts": 1798475311.6692948,
+   "main": 1,
+   "sc": "2-2",
+   "m": "Ranchers Bees v Sporting Lagos"
   }
  },
  "digest_day": "2026-12-28"
