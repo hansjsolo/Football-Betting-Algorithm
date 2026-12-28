@@ -4,7 +4,7 @@ A | 134/192 (70%); priceable 41/74 (55%) | 11 reached, 6–5, -0.3u | 26–15, �
 B | 295/465 (63%); priceable 131/249 (53%) | 60 reached, 28–32, -6.1u | 18–17, £+1,253
 C | 122/231 (53%); priceable 80/169 (47%) | 42 reached, 18–24, -8.3u | 14–7, £+926
 D | 96/172 (56%); priceable 79/152 (52%) | 86 reached, 37–49, -10.6u | 1–0, £+400
-E | 146/288 (51%); priceable 116/249 (47%) | 149 reached, 68–81, +10.4u | 0–0, £+0
+E | 147/289 (51%); priceable 117/250 (47%) | 150 reached, 69–81, +11.6u | 0–0, £+0
 Since 6 Dec: C (B+) back 58/99 → -16.5u · D lay test: fav failed 136/375 → lay +21.2u (paper)
 Off-rule bets: 25–38, £-6,298
 
@@ -12,60 +12,60 @@ Off-rule bets: 25–38, £-6,298
 
 | Group | Bets | Won | P/L (units) |
 |---|---|---|---|
-| All | 348 | 157 (45%) | -14.97 |
+| All | 349 | 158 (45%) | -13.77 |
 | Tier A | 11 | 6 (55%) | -0.34 |
 | Tier B | 60 | 28 (47%) | -6.07 |
 | Tier C | 42 | 18 (43%) | -8.33 |
 | Tier D | 86 | 37 (43%) | -10.61 |
-| Tier E | 149 | 68 (46%) | +10.38 |
+| Tier E | 150 | 69 (46%) | +11.58 |
 | Shadow tier A | 63 | 30 (48%) | +5.09 |
-| Shadow tier B | 208 | 93 (45%) | -7.00 |
+| Shadow tier B | 209 | 94 (45%) | -5.80 |
 | Shadow tier C | 77 | 34 (44%) | -13.06 |
-| SoT lead ≥2 | 227 | 99 (44%) | -2.44 |
+| SoT lead ≥2 | 228 | 100 (44%) | -1.24 |
 | SoT lead <2 | 121 | 58 (48%) | -12.53 |
-| On Betfair | 341 | 155 (45%) | -13.02 |
+| On Betfair | 342 | 156 (46%) | -11.82 |
 
 # Scanner lessons (auto-generated)
 
-Settled level/behind picks: **1215** · battering picks: **155**.
+Settled level/behind picks: **1216** · battering picks: **155**.
 Break-even uses each pick's live price (1 / odds). Patterns need at least 8 picks before they count; treat them as hypotheses to approve, not rules.
 
 ## Overall
 
-699/1215 = **58%** · break-even 65% · ROI at logged price -11%
+700/1216 = **58%** · break-even 65% · ROI at logged price -11%
 
 ## By factor
 
 | Factor | Group | Picks | Hit | Break-even | ROI |
 |---|---|---|---|---|---|
 | Entry window | 1H | 596 | 64% | 67% | -2% |
-| Entry window | 55-65 | 569 | 51% | 63% | -19% |
+| Entry window | 55-65 | 570 | 51% | 63% | -19% |
 | Entry window | HT/46-54 | 50 | 56% | 69% | -20% |
 | Flashscore data | full (xG) | 576 | 59% | 66% | -11% |
-| Flashscore data | thin (no xG) | 639 | 56% | 64% | -11% |
+| Flashscore data | thin (no xG) | 640 | 57% | 64% | -11% |
 | Live price | 1.50-1.69 | 276 | 55% | 63% | -13% |
 | Live price | 1.70-1.99 | 245 | 45% | 55% | -18% |
-| Live price | 2.00+ | 187 | 42% | 41% | +4% |
+| Live price | 2.00+ | 188 | 42% | 41% | +4% |
 | Live price | <1.50 | 507 | 71% | 79% | -11% |
 | On Betfair | no | 31 | 52% | 66% | -21% |
-| On Betfair | yes | 1184 | 58% | 65% | -11% |
+| On Betfair | yes | 1185 | 58% | 65% | -10% |
 | Pre-match price | 1.41-1.70 | 368 | 54% | 65% | -17% |
-| Pre-match price | 1.71-2.00 | 445 | 46% | 51% | -8% |
+| Pre-match price | 1.71-2.00 | 446 | 46% | 51% | -8% |
 | Pre-match price | ≤1.40 | 402 | 74% | 80% | -9% |
 | Shadow tier (no pre-match points) | A | 229 | 62% | 64% | -1% |
-| Shadow tier (no pre-match points) | B | 684 | 57% | 64% | -10% |
+| Shadow tier (no pre-match points) | B | 685 | 57% | 64% | -10% |
 | Shadow tier (no pre-match points) | C | 276 | 53% | 66% | -21% |
 | SoT lead at pick | 0-1 | 484 | 58% | 67% | -15% |
 | SoT lead at pick | 2-3 | 534 | 58% | 65% | -9% |
-| SoT lead at pick | 4+ | 197 | 55% | 59% | -6% |
+| SoT lead at pick | 4+ | 198 | 55% | 59% | -5% |
 | SoT lead ≥2 at pick | no | 470 | 58% | 67% | -14% |
-| SoT lead ≥2 at pick | yes | 719 | 57% | 63% | -9% |
-| State | level/behind | 1215 | 58% | 65% | -11% |
+| SoT lead ≥2 at pick | yes | 720 | 57% | 63% | -9% |
+| State | level/behind | 1216 | 58% | 65% | -11% |
 | Tier | A | 141 | 67% | 73% | -10% |
 | Tier | B | 399 | 63% | 71% | -12% |
 | Tier | C | 223 | 54% | 66% | -19% |
 | Tier | D | 172 | 56% | 59% | -6% |
-| Tier | E | 280 | 50% | 55% | -6% |
+| Tier | E | 281 | 50% | 55% | -6% |
 | xG lead at pick | 0.5-0.99 | 191 | 63% | 66% | -3% |
 | xG lead at pick | 1.0+ | 82 | 56% | 62% | -7% |
 | xG lead at pick | <0.5 | 303 | 56% | 66% | -16% |
@@ -73,12 +73,12 @@ Break-even uses each pick's live price (1 / odds). Patterns need at least 8 pick
 ## 1.70 floor check
 
 Below 1.70 (skipped by the floor): 511/783 = 65% vs break-even 74% · ROI -12%
-1.70 and above (bettable): 188/432 = 44% vs break-even 49% · ROI -9%
+1.70 and above (bettable): 189/433 = 44% vs break-even 49% · ROI -8%
 ➡ Enough data to decide: no clear difference yet.
 
 ## Emerging lessons
 
-❌ **Entry window = 55-65** is losing (289/569 = 51% vs 63% needed). Hypothesis: tighten or exclude.
+❌ **Entry window = 55-65** is losing (290/570 = 51% vs 63% needed). Hypothesis: tighten or exclude.
 ❌ **Entry window = HT/46-54** is losing (28/50 = 56% vs 69% needed). Hypothesis: tighten or exclude.
 ❌ **Live price = 1.50-1.69** is losing (152/276 = 55% vs 63% needed). Hypothesis: tighten or exclude.
 ❌ **Live price = 1.70-1.99** is losing (110/245 = 45% vs 55% needed). Hypothesis: tighten or exclude.
@@ -102,7 +102,7 @@ Next goal / 2H over 0.5: 126/155 · rest-of-match −0.5: 107/155
 | WIN | dominance_converted | 469 |
 | LOSS | dominance_faded | 208 |
 | WIN | won_against_run | 200 |
-| WIN | late_winner | 153 |
+| WIN | late_winner | 154 |
 | LOSS | blunt | 149 |
 | LOSS | conceded_equaliser | 85 |
 | LOSS | fav_red | 50 |
