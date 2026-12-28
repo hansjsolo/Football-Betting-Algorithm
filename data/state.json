@@ -404,6 +404,14 @@
    "sc": "1-1",
    "m": "Sydney FC v Macarthur FC",
    "void": 1
+  },
+  "Qu4BuKdf@0-0:C": {
+   "ok": false,
+   "tier": "C",
+   "ts": 1798469181.6974907,
+   "main": 1,
+   "sc": "0-0",
+   "m": "East Bengal W v Kickstart W"
   }
  },
  "digest_day": "2026-12-28"
