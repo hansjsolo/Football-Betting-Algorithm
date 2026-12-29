@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "IeAYImPc@0-0:C": {
-   "ok": false,
-   "tier": "C",
-   "ts": 1798303619.1223333,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Maccabi Haifa v H. Raanana",
-   "void": 1
-  },
   "OhaPBBmd@1-1": {
    "ok": true,
    "tier": "C",
