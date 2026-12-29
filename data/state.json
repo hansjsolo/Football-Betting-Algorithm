@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "WSFyMWSE@0-0:C": {
-   "ok": false,
-   "tier": "C",
-   "ts": 1798287752.5111105,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Tiffy Army v Svay Rieng",
-   "void": 1
-  },
   "pjSwzl3S@0-0": {
    "ok": false,
    "tier": "A",
