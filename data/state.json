@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "GfWwGOGEhu25′": {
-   "hu": 1,
-   "tier": "A",
-   "ts": 1798275725.5402665,
-   "sc": "1-1",
-   "m": "WS Wanderers v Newcastle Jets",
-   "void": 1
-  },
   "GfWwGOGE@1-1": {
    "ok": true,
    "tier": "A",
