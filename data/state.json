@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "G4qFK9o3@0-0": {
-   "ok": false,
-   "tier": "A",
-   "ts": 1798300145.5776389,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Leicester v AFC Wimbledon",
-   "void": 1
-  },
   "z7FPEz1b@3-0:B": {
    "ok": null,
    "tier": "B",
@@ -351,7 +342,8 @@
    "tier": "A",
    "ts": 1798559250.4252322,
    "sc": "0-0",
-   "m": "Al Wehda v Jeddah"
+   "m": "Al Wehda v Jeddah",
+   "void": 1
   }
  },
  "digest_day": "2026-12-29"
