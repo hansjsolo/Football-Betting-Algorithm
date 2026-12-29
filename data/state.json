@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "futNHeoK@0-0:C": {
-   "ok": false,
-   "tier": "C",
-   "ts": 1798318653.26064,
-   "main": 1,
-   "sc": "0-0",
-   "m": "St. Liege v Royale Union SG",
-   "void": 1
-  },
   "l4hF43Ti@3-0:A": {
    "ok": null,
    "tier": "A",
