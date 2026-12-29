@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "txtGhszG@0-1:C": {
-   "ok": null,
-   "tier": "C",
-   "ts": 1798292681.183324,
-   "main": 1,
-   "sc": "0-1",
-   "m": "Mechal v Hadiya Hossana",
-   "void": 1
-  },
   "OAdTd6gd@0-1:A": {
    "ok": null,
    "tier": "A",
