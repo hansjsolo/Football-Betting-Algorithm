@@ -306,6 +306,14 @@
    "sc": "0-0",
    "m": "Blackpool v Bradford City",
    "void": 1
+  },
+  "K2FAZlsI@0-0:A": {
+   "ok": false,
+   "tier": "A",
+   "ts": 1798575115.649146,
+   "main": 1,
+   "sc": "0-0",
+   "m": "Middlesbrough v Bolton"
   }
  },
  "digest_day": "2026-12-29"
