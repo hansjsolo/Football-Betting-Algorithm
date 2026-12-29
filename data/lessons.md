@@ -103,7 +103,7 @@ Next goal / 2H over 0.5: 131/162 · rest-of-match −0.5: 111/162
 | WIN | dominance_converted | 484 |
 | LOSS | dominance_faded | 215 |
 | WIN | won_against_run | 201 |
-| WIN | late_winner | 157 |
+| WIN | late_winner | 158 |
 | LOSS | blunt | 155 |
 | LOSS | conceded_equaliser | 88 |
 | LOSS | fav_red | 50 |
