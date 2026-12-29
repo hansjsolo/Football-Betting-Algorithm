@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "OAdTd6gd@0-1:A": {
-   "ok": null,
-   "tier": "A",
-   "ts": 1798299184.2779896,
-   "main": 1,
-   "sc": "0-1",
-   "m": "Huddersfield v Blackpool",
-   "void": 1
-  },
   "OAdTd6gdhuHT": {
    "hu": 1,
    "tier": "A",
