@@ -323,6 +323,14 @@
    "sc": "1-1",
    "m": "Middlesbrough v Bolton",
    "void": 1
+  },
+  "K2FAZlsI@1-1": {
+   "ok": false,
+   "tier": "A",
+   "ts": 1798576434.9694118,
+   "main": 1,
+   "sc": "1-1",
+   "m": "Middlesbrough v Bolton"
   }
  },
  "digest_day": "2026-12-29"
