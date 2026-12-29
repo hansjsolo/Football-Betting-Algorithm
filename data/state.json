@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "4zDxbBpA@1-1": {
-   "ok": true,
-   "tier": "A",
-   "ts": 1798300383.485727,
-   "main": 1,
-   "sc": "1-1",
-   "m": "West Ham v Norwich",
-   "void": 1
-  },
   "URVXP4Nr@0-0:A": {
    "ok": true,
    "tier": "A",
@@ -342,7 +333,8 @@
    "ts": 1798559490.3538585,
    "main": 1,
    "sc": "0-0",
-   "m": "Al Wehda v Jeddah"
+   "m": "Al Wehda v Jeddah",
+   "void": 1
   }
  },
  "digest_day": "2026-12-29"
