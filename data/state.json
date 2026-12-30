@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "v9V0f4Z7@1-1": {
-   "ok": false,
-   "tier": "C",
-   "ts": 1798381121.3106174,
-   "main": 1,
-   "sc": "1-1",
-   "m": "Al Gharafa v Al Ahli Doha",
-   "void": 1
-  },
   "t2XYa78UhuHT": {
    "hu": 1,
    "tier": "A",
