@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "rqRmLUiC@0-0:A": {
-   "ok": false,
-   "tier": "A",
-   "ts": 1798385441.2434065,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Genk v Lommel SK",
-   "void": 1
-  },
   "rqRmLUiChuHT": {
    "hu": 1,
    "tier": "A",
