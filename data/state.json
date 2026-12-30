@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "t2XYa78UhuHT": {
-   "hu": 1,
-   "tier": "A",
-   "ts": 1798382562.8274662,
-   "sc": "0-0",
-   "m": "Mantova v Padova",
-   "void": 1
-  },
   "rqRmLUiC@0-0:A": {
    "ok": false,
    "tier": "A",
