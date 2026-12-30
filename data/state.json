@@ -201,6 +201,14 @@
    "sc": "0-0",
    "m": "Rochdale v Salford",
    "void": 1
+  },
+  "EikHQuNq@0-0": {
+   "ok": false,
+   "tier": "A",
+   "ts": 1798647054.620298,
+   "main": 1,
+   "sc": "0-0",
+   "m": "Al Jazira v Bani Yas"
   }
  },
  "digest_day": "2026-12-30"
