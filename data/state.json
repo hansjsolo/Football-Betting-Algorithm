@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "SKCTBmet@0-0": {
-   "ok": false,
-   "tier": "C",
-   "ts": 1798355992.6617084,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Kashima Antlers v Yokohama FC",
-   "void": 1
-  },
   "nJfvTZ6rhu25′": {
    "hu": 1,
    "tier": "A",
