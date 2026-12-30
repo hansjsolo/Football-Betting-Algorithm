@@ -16737,72 +16737,72 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-30T12:24+00:00,lCxIvrvI,Svay Rieng v Phnom Penh Crown,CAMBODIA: CPL,B,6,level/behind,64,0-0,home,1.45,1.25,9-2,6-0,,55,0-1,-1,0
 2026-12-30T12:26+00:00,lCxIvrvI,Svay Rieng v Phnom Penh Crown,CAMBODIA: CPL,C,6,level/behind,66,0-0,home,1.45,1.25,10-2,6-0,,56,0-1,-1,0
 2026-12-30T12:28+00:00,lCxIvrvI,Svay Rieng v Phnom Penh Crown,CAMBODIA: CPL,C,6,level/behind,68,0-0,home,1.45,1.25,10-3,6-1,,55,0-1,-1,0
-2026-12-30T13:10+00:00,pbSxBA6L,Pharco v La Viena,EGYPT: Division 2 A,E,4,level/behind,37,0-1,home,1.8,1.75,6-1,2-1,,54,,,
-2026-12-30T13:12+00:00,pbSxBA6L,Pharco v La Viena,EGYPT: Division 2 A,E,4,level/behind,39,0-1,home,1.8,1.75,6-1,2-1,,56,,,
-2026-12-30T13:14+00:00,pbSxBA6L,Pharco v La Viena,EGYPT: Division 2 A,E,4,level/behind,41,0-1,home,1.8,1.75,7-1,2-1,,57,,,
-2026-12-30T13:16+00:00,pbSxBA6L,Pharco v La Viena,EGYPT: Division 2 A,E,4,level/behind,43,0-1,home,1.8,1.75,7-1,2-1,,56,,,
-2026-12-30T13:18+00:00,pbSxBA6L,Pharco v La Viena,EGYPT: Division 2 A,E,4,level/behind,45,0-1,home,1.8,1.75,8-1,2-1,,59,,,
-2026-12-30T13:20+00:00,pbSxBA6L,Pharco v La Viena,EGYPT: Division 2 A,E,4,level/behind,45,0-1,home,1.8,1.75,8-1,2-1,,60,,,
-2026-12-30T13:22+00:00,pbSxBA6L,Pharco v La Viena,EGYPT: Division 2 A,E,4,level/behind,45,0-1,home,1.8,1.75,8-1,2-1,,62,,,
+2026-12-30T13:10+00:00,pbSxBA6L,Pharco v La Viena,EGYPT: Division 2 A,E,4,level/behind,37,0-1,home,1.8,1.75,6-1,2-1,,54,2-1,2,1
+2026-12-30T13:12+00:00,pbSxBA6L,Pharco v La Viena,EGYPT: Division 2 A,E,4,level/behind,39,0-1,home,1.8,1.75,6-1,2-1,,56,2-1,2,1
+2026-12-30T13:14+00:00,pbSxBA6L,Pharco v La Viena,EGYPT: Division 2 A,E,4,level/behind,41,0-1,home,1.8,1.75,7-1,2-1,,57,2-1,2,1
+2026-12-30T13:16+00:00,pbSxBA6L,Pharco v La Viena,EGYPT: Division 2 A,E,4,level/behind,43,0-1,home,1.8,1.75,7-1,2-1,,56,2-1,2,1
+2026-12-30T13:18+00:00,pbSxBA6L,Pharco v La Viena,EGYPT: Division 2 A,E,4,level/behind,45,0-1,home,1.8,1.75,8-1,2-1,,59,2-1,2,1
+2026-12-30T13:20+00:00,pbSxBA6L,Pharco v La Viena,EGYPT: Division 2 A,E,4,level/behind,45,0-1,home,1.8,1.75,8-1,2-1,,60,2-1,2,1
+2026-12-30T13:22+00:00,pbSxBA6L,Pharco v La Viena,EGYPT: Division 2 A,E,4,level/behind,45,0-1,home,1.8,1.75,8-1,2-1,,62,2-1,2,1
 2026-12-30T13:24+00:00,YJ4dG5r1,Delta United v Al Nasr,EGYPT: Division 2 A,E,4,level/behind,HT,0-0,home,3.75,3.8,7-0,6-0,,55,,,
-2026-12-30T13:24+00:00,pbSxBA6L,Pharco v La Viena,EGYPT: Division 2 A,E,4,level/behind,HT,0-1,home,1.8,1.75,8-1,2-1,,62,,,
+2026-12-30T13:24+00:00,pbSxBA6L,Pharco v La Viena,EGYPT: Division 2 A,E,4,level/behind,HT,0-1,home,1.8,1.75,8-1,2-1,,62,2-1,2,1
 2026-12-30T13:26+00:00,YJ4dG5r1,Delta United v Al Nasr,EGYPT: Division 2 A,E,4,level/behind,HT,0-0,home,3.75,3.8,7-0,6-0,,55,,,
-2026-12-30T13:26+00:00,pbSxBA6L,Pharco v La Viena,EGYPT: Division 2 A,E,4,level/behind,HT,0-1,home,1.8,1.75,8-1,2-1,,62,,,
+2026-12-30T13:26+00:00,pbSxBA6L,Pharco v La Viena,EGYPT: Division 2 A,E,4,level/behind,HT,0-1,home,1.8,1.75,8-1,2-1,,62,2-1,2,1
 2026-12-30T13:26+00:00,Ae0wYNU9,Al Wahda v Hatta,UNITED ARAB EMIRATES: UAE League,B,6,level/behind,32,0-0,home,1.36,1.47,5-1,2-1,0.2-0.01,61,,,
 2026-12-30T13:28+00:00,YJ4dG5r1,Delta United v Al Nasr,EGYPT: Division 2 A,E,4,level/behind,HT,0-0,home,3.75,3.8,7-0,6-0,,55,,,
-2026-12-30T13:28+00:00,pbSxBA6L,Pharco v La Viena,EGYPT: Division 2 A,E,4,level/behind,HT,0-1,home,1.8,1.75,8-1,2-1,,62,,,
+2026-12-30T13:28+00:00,pbSxBA6L,Pharco v La Viena,EGYPT: Division 2 A,E,4,level/behind,HT,0-1,home,1.8,1.75,8-1,2-1,,62,2-1,2,1
 2026-12-30T13:30+00:00,YJ4dG5r1,Delta United v Al Nasr,EGYPT: Division 2 A,E,4,level/behind,HT,0-0,home,3.75,3.8,7-0,6-0,,55,,,
-2026-12-30T13:30+00:00,pbSxBA6L,Pharco v La Viena,EGYPT: Division 2 A,E,4,level/behind,HT,0-1,home,1.8,1.75,8-1,2-1,,62,,,
+2026-12-30T13:30+00:00,pbSxBA6L,Pharco v La Viena,EGYPT: Division 2 A,E,4,level/behind,HT,0-1,home,1.8,1.75,8-1,2-1,,62,2-1,2,1
 2026-12-30T13:32+00:00,YJ4dG5r1,Delta United v Al Nasr,EGYPT: Division 2 A,E,4,level/behind,HT,0-0,home,3.75,3.8,7-0,6-0,,55,,,
-2026-12-30T13:32+00:00,pbSxBA6L,Pharco v La Viena,EGYPT: Division 2 A,E,4,level/behind,HT,0-1,home,1.8,1.75,8-1,2-1,,62,,,
+2026-12-30T13:32+00:00,pbSxBA6L,Pharco v La Viena,EGYPT: Division 2 A,E,4,level/behind,HT,0-1,home,1.8,1.75,8-1,2-1,,62,2-1,2,1
 2026-12-30T13:34+00:00,YJ4dG5r1,Delta United v Al Nasr,EGYPT: Division 2 A,E,4,level/behind,HT,0-0,home,3.75,3.8,7-0,6-0,,55,,,
-2026-12-30T13:34+00:00,pbSxBA6L,Pharco v La Viena,EGYPT: Division 2 A,E,4,level/behind,HT,0-1,home,1.8,1.75,8-1,2-1,,62,,,
+2026-12-30T13:34+00:00,pbSxBA6L,Pharco v La Viena,EGYPT: Division 2 A,E,4,level/behind,HT,0-1,home,1.8,1.75,8-1,2-1,,62,2-1,2,1
 2026-12-30T13:36+00:00,YJ4dG5r1,Delta United v Al Nasr,EGYPT: Division 2 A,E,4,level/behind,HT,0-0,home,3.75,3.8,7-0,6-0,,55,,,
-2026-12-30T13:36+00:00,pbSxBA6L,Pharco v La Viena,EGYPT: Division 2 A,E,4,level/behind,HT,0-1,home,1.8,1.75,8-1,2-1,,62,,,
+2026-12-30T13:36+00:00,pbSxBA6L,Pharco v La Viena,EGYPT: Division 2 A,E,4,level/behind,HT,0-1,home,1.8,1.75,8-1,2-1,,62,2-1,2,1
 2026-12-30T13:38+00:00,YJ4dG5r1,Delta United v Al Nasr,EGYPT: Division 2 A,E,4,level/behind,HT,0-0,home,3.75,3.8,7-0,6-0,,55,,,
-2026-12-30T13:38+00:00,pbSxBA6L,Pharco v La Viena,EGYPT: Division 2 A,E,4,level/behind,HT,0-1,home,1.8,1.75,8-1,2-1,,62,,,
+2026-12-30T13:38+00:00,pbSxBA6L,Pharco v La Viena,EGYPT: Division 2 A,E,4,level/behind,HT,0-1,home,1.8,1.75,8-1,2-1,,62,2-1,2,1
 2026-12-30T13:40+00:00,YJ4dG5r1,Delta United v Al Nasr,EGYPT: Division 2 A,E,4,level/behind,HT,0-0,home,3.75,3.8,7-0,6-0,,55,,,
-2026-12-30T13:40+00:00,pbSxBA6L,Pharco v La Viena,EGYPT: Division 2 A,E,4,level/behind,HT,0-1,home,1.8,1.75,8-1,2-1,,62,,,
+2026-12-30T13:40+00:00,pbSxBA6L,Pharco v La Viena,EGYPT: Division 2 A,E,4,level/behind,HT,0-1,home,1.8,1.75,8-1,2-1,,62,2-1,2,1
 2026-12-30T13:42+00:00,YJ4dG5r1,Delta United v Al Nasr,EGYPT: Division 2 A,E,4,level/behind,HT,0-0,home,3.75,3.8,7-0,6-0,,55,,,
-2026-12-30T13:42+00:00,pbSxBA6L,Pharco v La Viena,EGYPT: Division 2 A,E,4,level/behind,HT,0-1,home,1.8,1.75,8-1,2-1,,62,,,
+2026-12-30T13:42+00:00,pbSxBA6L,Pharco v La Viena,EGYPT: Division 2 A,E,4,level/behind,HT,0-1,home,1.8,1.75,8-1,2-1,,62,2-1,2,1
 2026-12-30T13:44+00:00,YJ4dG5r1,Delta United v Al Nasr,EGYPT: Division 2 A,E,4,level/behind,HT,0-0,home,3.75,3.8,7-0,6-0,,55,,,
-2026-12-30T13:44+00:00,pbSxBA6L,Pharco v La Viena,EGYPT: Division 2 A,E,4,level/behind,HT,0-1,home,1.8,1.75,8-1,2-1,,64,,,
+2026-12-30T13:44+00:00,pbSxBA6L,Pharco v La Viena,EGYPT: Division 2 A,E,4,level/behind,HT,0-1,home,1.8,1.75,8-1,2-1,,64,2-1,2,1
 2026-12-30T13:46+00:00,OEGjn5u0,Saida v Kolea,ALGERIA: Ligue 2,E,4,level/behind,45,1-1,home,1.5,1.61,5-2,3-2,,59,,,
 2026-12-30T13:46+00:00,YJ4dG5r1,Delta United v Al Nasr,EGYPT: Division 2 A,E,4,level/behind,47,0-0,home,3.75,3.8,7-0,6-0,,53,,,
-2026-12-30T13:46+00:00,pbSxBA6L,Pharco v La Viena,EGYPT: Division 2 A,E,3,level/behind,50,0-1,home,1.8,1.75,8-2,2-2,,64,,,
+2026-12-30T13:46+00:00,pbSxBA6L,Pharco v La Viena,EGYPT: Division 2 A,E,3,level/behind,50,0-1,home,1.8,1.75,8-2,2-2,,64,2-1,2,1
 2026-12-30T13:46+00:00,KAasrmWF,Al Saqer v Hajer,SAUDI ARABIA: Division 1,B,5,level/behind,64,1-1,home,2.0,2.05,9-4,4-3,1.05-0.29,79,2-1,1,1
 2026-12-30T13:48+00:00,OEGjn5u0,Saida v Kolea,ALGERIA: Ligue 2,E,4,level/behind,45,1-1,home,1.5,1.61,5-2,3-2,,58,,,
 2026-12-30T13:48+00:00,YJ4dG5r1,Delta United v Al Nasr,EGYPT: Division 2 A,E,4,level/behind,49,0-0,home,3.75,3.8,7-0,6-0,,52,,,
-2026-12-30T13:48+00:00,pbSxBA6L,Pharco v La Viena,EGYPT: Division 2 A,E,3,level/behind,52,0-1,home,1.8,1.75,8-2,2-2,,65,,,
+2026-12-30T13:48+00:00,pbSxBA6L,Pharco v La Viena,EGYPT: Division 2 A,E,3,level/behind,52,0-1,home,1.8,1.75,8-2,2-2,,65,2-1,2,1
 2026-12-30T13:50+00:00,OEGjn5u0,Saida v Kolea,ALGERIA: Ligue 2,E,4,level/behind,45,1-1,home,1.5,1.61,5-2,3-2,,58,,,
 2026-12-30T13:50+00:00,YJ4dG5r1,Delta United v Al Nasr,EGYPT: Division 2 A,E,4,level/behind,51,0-0,home,3.75,3.8,7-0,6-0,,51,,,
-2026-12-30T13:50+00:00,pbSxBA6L,Pharco v La Viena,EGYPT: Division 2 A,E,3,level/behind,54,0-1,home,1.8,1.75,8-2,2-2,,65,,,
+2026-12-30T13:50+00:00,pbSxBA6L,Pharco v La Viena,EGYPT: Division 2 A,E,3,level/behind,54,0-1,home,1.8,1.75,8-2,2-2,,65,2-1,2,1
 2026-12-30T13:52+00:00,OEGjn5u0,Saida v Kolea,ALGERIA: Ligue 2,E,4,level/behind,HT,1-1,home,1.5,1.61,5-2,3-2,,58,,,
 2026-12-30T13:52+00:00,YJ4dG5r1,Delta United v Al Nasr,EGYPT: Division 2 A,E,4,level/behind,53,0-0,home,3.75,3.8,7-0,6-0,,51,,,
-2026-12-30T13:52+00:00,pbSxBA6L,Pharco v La Viena,EGYPT: Division 2 A,E,3,level/behind,56,0-1,home,1.8,1.75,8-2,2-2,,65,,,
+2026-12-30T13:52+00:00,pbSxBA6L,Pharco v La Viena,EGYPT: Division 2 A,E,3,level/behind,56,0-1,home,1.8,1.75,8-2,2-2,,65,2-1,2,1
 2026-12-30T13:54+00:00,OEGjn5u0,Saida v Kolea,ALGERIA: Ligue 2,E,4,level/behind,HT,1-1,home,1.5,1.61,5-2,3-2,,58,,,
 2026-12-30T13:54+00:00,YJ4dG5r1,Delta United v Al Nasr,EGYPT: Division 2 A,E,4,level/behind,55,0-0,home,3.75,3.8,7-0,6-0,,54,,,
-2026-12-30T13:54+00:00,pbSxBA6L,Pharco v La Viena,EGYPT: Division 2 A,E,3,level/behind,58,0-1,home,1.8,1.75,8-2,2-2,,64,,,
+2026-12-30T13:54+00:00,pbSxBA6L,Pharco v La Viena,EGYPT: Division 2 A,E,3,level/behind,58,0-1,home,1.8,1.75,8-2,2-2,,64,2-1,2,1
 2026-12-30T13:56+00:00,OEGjn5u0,Saida v Kolea,ALGERIA: Ligue 2,E,4,level/behind,HT,1-1,home,1.5,1.61,5-2,3-2,,58,,,
 2026-12-30T13:56+00:00,YJ4dG5r1,Delta United v Al Nasr,EGYPT: Division 2 A,E,4,level/behind,57,0-0,home,3.75,3.8,7-0,6-0,,53,,,
-2026-12-30T13:56+00:00,pbSxBA6L,Pharco v La Viena,EGYPT: Division 2 A,E,3,level/behind,60,0-1,home,1.8,1.75,8-2,2-2,,63,,,
+2026-12-30T13:56+00:00,pbSxBA6L,Pharco v La Viena,EGYPT: Division 2 A,E,3,level/behind,60,0-1,home,1.8,1.75,8-2,2-2,,63,2-1,2,1
 2026-12-30T13:58+00:00,OEGjn5u0,Saida v Kolea,ALGERIA: Ligue 2,E,4,level/behind,HT,1-1,home,1.5,1.61,5-2,3-2,,58,,,
 2026-12-30T13:58+00:00,YJ4dG5r1,Delta United v Al Nasr,EGYPT: Division 2 A,E,4,level/behind,59,0-0,home,3.75,3.8,7-0,6-0,,54,,,
-2026-12-30T13:58+00:00,pbSxBA6L,Pharco v La Viena,EGYPT: Division 2 A,B,5,level/behind,62,0-1,home,1.8,1.75,9-2,3-2,,62,,,
+2026-12-30T13:58+00:00,pbSxBA6L,Pharco v La Viena,EGYPT: Division 2 A,B,5,level/behind,62,0-1,home,1.8,1.75,9-2,3-2,,62,2-1,2,1
 2026-12-30T14:00+00:00,OEGjn5u0,Saida v Kolea,ALGERIA: Ligue 2,E,4,level/behind,HT,1-1,home,1.5,1.61,5-2,3-2,,58,,,
 2026-12-30T14:00+00:00,YJ4dG5r1,Delta United v Al Nasr,EGYPT: Division 2 A,E,4,level/behind,61,0-0,home,3.75,3.8,7-0,6-0,,53,,,
-2026-12-30T14:00+00:00,pbSxBA6L,Pharco v La Viena,EGYPT: Division 2 A,B,5,level/behind,64,1-1,home,1.8,1.75,9-2,3-2,,62,,,
+2026-12-30T14:00+00:00,pbSxBA6L,Pharco v La Viena,EGYPT: Division 2 A,B,5,level/behind,64,1-1,home,1.8,1.75,9-2,3-2,,62,2-1,1,1
 2026-12-30T14:02+00:00,OEGjn5u0,Saida v Kolea,ALGERIA: Ligue 2,E,4,level/behind,HT,1-1,home,1.5,1.61,5-2,3-2,,58,,,
 2026-12-30T14:02+00:00,YJ4dG5r1,Delta United v Al Nasr,EGYPT: Division 2 A,E,4,level/behind,63,0-0,home,3.75,3.8,7-0,6-0,,54,,,
-2026-12-30T14:02+00:00,pbSxBA6L,Pharco v La Viena,EGYPT: Division 2 A,B,5,level/behind,66,1-1,home,1.8,1.75,9-2,3-2,,62,,,
+2026-12-30T14:02+00:00,pbSxBA6L,Pharco v La Viena,EGYPT: Division 2 A,B,5,level/behind,66,1-1,home,1.8,1.75,9-2,3-2,,62,2-1,1,1
 2026-12-30T14:04+00:00,OEGjn5u0,Saida v Kolea,ALGERIA: Ligue 2,E,4,level/behind,HT,1-1,home,1.5,1.61,5-2,3-2,,58,,,
 2026-12-30T14:04+00:00,CWEVCWy9,Baladiyat El Mahalla v Proxy,EGYPT: Division 2 A,E,4,level/behind,63,0-0,away,3.9,3.8,10-2,4-1,,56,,,
 2026-12-30T14:04+00:00,YJ4dG5r1,Delta United v Al Nasr,EGYPT: Division 2 A,E,4,level/behind,65,0-0,home,3.75,3.8,7-1,6-0,,53,,,
-2026-12-30T14:04+00:00,pbSxBA6L,Pharco v La Viena,EGYPT: Division 2 A,B,5,level/behind,68,1-1,home,1.8,1.75,9-2,3-2,,62,,,
+2026-12-30T14:04+00:00,pbSxBA6L,Pharco v La Viena,EGYPT: Division 2 A,B,5,level/behind,68,1-1,home,1.8,1.75,9-2,3-2,,62,2-1,1,1
 2026-12-30T14:06+00:00,OEGjn5u0,Saida v Kolea,ALGERIA: Ligue 2,E,4,level/behind,HT,1-1,home,1.5,1.61,5-2,3-2,,58,,,
 2026-12-30T14:06+00:00,CWEVCWy9,Baladiyat El Mahalla v Proxy,EGYPT: Division 2 A,E,4,level/behind,65,0-0,away,3.9,3.8,11-2,5-1,,57,,,
 2026-12-30T14:06+00:00,YJ4dG5r1,Delta United v Al Nasr,EGYPT: Division 2 A,E,4,level/behind,67,0-0,home,3.75,3.8,7-2,6-1,,53,,,
-2026-12-30T14:06+00:00,pbSxBA6L,Pharco v La Viena,EGYPT: Division 2 A,B,5,level/behind,70,1-1,home,1.8,1.75,10-2,3-2,,63,,,
+2026-12-30T14:06+00:00,pbSxBA6L,Pharco v La Viena,EGYPT: Division 2 A,B,5,level/behind,70,1-1,home,1.8,1.75,10-2,3-2,,63,2-1,1,1
 2026-12-30T14:08+00:00,OEGjn5u0,Saida v Kolea,ALGERIA: Ligue 2,E,4,level/behind,HT,1-1,home,1.5,1.61,5-2,3-2,,58,,,
 2026-12-30T14:08+00:00,CWEVCWy9,Baladiyat El Mahalla v Proxy,EGYPT: Division 2 A,E,4,level/behind,67,0-0,away,3.9,3.8,12-3,5-1,,57,,,
 2026-12-30T14:08+00:00,McCAP9LE,Maleyeit Kafr El Zayiat v El Ismaily,EGYPT: Division 2 A,E,4,level/behind,67,1-1,home,1.85,1.91,14-7,11-5,,46,,,
