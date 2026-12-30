@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "nJfvTZ6rhu25′": {
-   "hu": 1,
-   "tier": "A",
-   "ts": 1798370538.4096935,
-   "sc": "0-0",
-   "m": "Ratchaburi v Rasisalai Utd",
-   "void": 1
-  },
   "nJfvTZ6r@0-0": {
    "ok": false,
    "tier": "A",
