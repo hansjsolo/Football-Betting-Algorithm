@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "fqbnRDye@0-0:A": {
-   "ok": false,
-   "tier": "A",
-   "ts": 1798375936.6698596,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Sisaket United v Pattani",
-   "void": 1
-  },
   "SzTP1NcC@0-0:C": {
    "ok": false,
    "tier": "C",
