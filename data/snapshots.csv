@@ -16837,41 +16837,41 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-30T16:06+00:00,K824h7oR,Entebbe UPPC v Villa,UGANDA: Premier League,E,4,level/behind,HT,0-0,away,3.2,2.63,9-1,4-0,,63,0-1,1,1
 2026-12-30T16:08+00:00,K824h7oR,Entebbe UPPC v Villa,UGANDA: Premier League,E,4,level/behind,HT,0-0,away,3.2,2.63,9-1,4-0,,63,0-1,1,1
 2026-12-30T16:10+00:00,K824h7oR,Entebbe UPPC v Villa,UGANDA: Premier League,E,4,level/behind,48,0-0,away,3.2,2.63,9-2,4-1,,63,0-1,1,1
-2026-12-30T16:10+00:00,EikHQuNq,Al Jazira v Bani Yas,UNITED ARAB EMIRATES: UAE League,A,7,level/behind,25,0-0,home,1.4,1.28,6-0,3-0,0.47-0,70,,,
-2026-12-30T16:12+00:00,EikHQuNq,Al Jazira v Bani Yas,UNITED ARAB EMIRATES: UAE League,A,8,level/behind,27,0-0,home,1.4,1.28,6-0,3-0,0.82-0,71,,,
-2026-12-30T16:14+00:00,EikHQuNq,Al Jazira v Bani Yas,UNITED ARAB EMIRATES: UAE League,A,8,level/behind,29,0-0,home,1.4,1.28,6-0,3-0,0.82-0,69,,,
-2026-12-30T16:16+00:00,EikHQuNq,Al Jazira v Bani Yas,UNITED ARAB EMIRATES: UAE League,A,8,level/behind,31,0-0,home,1.4,1.28,6-0,3-0,0.82-0,71,,,
-2026-12-30T16:18+00:00,EikHQuNq,Al Jazira v Bani Yas,UNITED ARAB EMIRATES: UAE League,A,8,level/behind,34,0-0,home,1.4,1.28,6-0,3-0,0.82-0,70,,,
-2026-12-30T16:20+00:00,EikHQuNq,Al Jazira v Bani Yas,UNITED ARAB EMIRATES: UAE League,A,8,level/behind,36,0-0,home,1.4,1.28,9-0,5-0,0.84-0,68,,,
-2026-12-30T16:30+00:00,EikHQuNq,Al Jazira v Bani Yas,UNITED ARAB EMIRATES: UAE League,A,7,BATTERING,45,2-0,home,1.4,1.28,11-0,6-0,1.27-0,71,,,
-2026-12-30T16:32+00:00,EikHQuNq,Al Jazira v Bani Yas,UNITED ARAB EMIRATES: UAE League,A,7,BATTERING,45,2-0,home,1.4,1.28,12-0,7-0,1.21-0,71,,,
-2026-12-30T16:34+00:00,EikHQuNq,Al Jazira v Bani Yas,UNITED ARAB EMIRATES: UAE League,A,7,BATTERING,HT,2-0,home,1.4,1.28,12-2,7-0,1.24-0.02,71,,,
-2026-12-30T16:36+00:00,EikHQuNq,Al Jazira v Bani Yas,UNITED ARAB EMIRATES: UAE League,A,7,BATTERING,HT,2-0,home,1.4,1.28,12-2,7-0,1.24-0.04,71,,,
-2026-12-30T16:37+00:00,EikHQuNq,Al Jazira v Bani Yas,UNITED ARAB EMIRATES: UAE League,A,7,BATTERING,HT,2-0,home,1.4,1.28,12-2,7-0,1.24-0.04,71,,,
-2026-12-30T16:39+00:00,EikHQuNq,Al Jazira v Bani Yas,UNITED ARAB EMIRATES: UAE League,A,7,BATTERING,HT,2-0,home,1.4,1.28,12-2,7-0,1.24-0.04,70,,,
-2026-12-30T16:41+00:00,EikHQuNq,Al Jazira v Bani Yas,UNITED ARAB EMIRATES: UAE League,A,7,BATTERING,HT,2-0,home,1.4,1.28,12-2,7-0,1.24-0.04,71,,,
-2026-12-30T16:43+00:00,EikHQuNq,Al Jazira v Bani Yas,UNITED ARAB EMIRATES: UAE League,A,7,BATTERING,HT,2-0,home,1.4,1.28,12-2,7-0,1.24-0.04,71,,,
+2026-12-30T16:10+00:00,EikHQuNq,Al Jazira v Bani Yas,UNITED ARAB EMIRATES: UAE League,A,7,level/behind,25,0-0,home,1.4,1.28,6-0,3-0,0.47-0,70,4-1,3,1
+2026-12-30T16:12+00:00,EikHQuNq,Al Jazira v Bani Yas,UNITED ARAB EMIRATES: UAE League,A,8,level/behind,27,0-0,home,1.4,1.28,6-0,3-0,0.82-0,71,4-1,3,1
+2026-12-30T16:14+00:00,EikHQuNq,Al Jazira v Bani Yas,UNITED ARAB EMIRATES: UAE League,A,8,level/behind,29,0-0,home,1.4,1.28,6-0,3-0,0.82-0,69,4-1,3,1
+2026-12-30T16:16+00:00,EikHQuNq,Al Jazira v Bani Yas,UNITED ARAB EMIRATES: UAE League,A,8,level/behind,31,0-0,home,1.4,1.28,6-0,3-0,0.82-0,71,4-1,3,1
+2026-12-30T16:18+00:00,EikHQuNq,Al Jazira v Bani Yas,UNITED ARAB EMIRATES: UAE League,A,8,level/behind,34,0-0,home,1.4,1.28,6-0,3-0,0.82-0,70,4-1,3,1
+2026-12-30T16:20+00:00,EikHQuNq,Al Jazira v Bani Yas,UNITED ARAB EMIRATES: UAE League,A,8,level/behind,36,0-0,home,1.4,1.28,9-0,5-0,0.84-0,68,4-1,3,1
+2026-12-30T16:30+00:00,EikHQuNq,Al Jazira v Bani Yas,UNITED ARAB EMIRATES: UAE League,A,7,BATTERING,45,2-0,home,1.4,1.28,11-0,6-0,1.27-0,71,4-1,1,1
+2026-12-30T16:32+00:00,EikHQuNq,Al Jazira v Bani Yas,UNITED ARAB EMIRATES: UAE League,A,7,BATTERING,45,2-0,home,1.4,1.28,12-0,7-0,1.21-0,71,4-1,1,1
+2026-12-30T16:34+00:00,EikHQuNq,Al Jazira v Bani Yas,UNITED ARAB EMIRATES: UAE League,A,7,BATTERING,HT,2-0,home,1.4,1.28,12-2,7-0,1.24-0.02,71,4-1,1,1
+2026-12-30T16:36+00:00,EikHQuNq,Al Jazira v Bani Yas,UNITED ARAB EMIRATES: UAE League,A,7,BATTERING,HT,2-0,home,1.4,1.28,12-2,7-0,1.24-0.04,71,4-1,1,1
+2026-12-30T16:37+00:00,EikHQuNq,Al Jazira v Bani Yas,UNITED ARAB EMIRATES: UAE League,A,7,BATTERING,HT,2-0,home,1.4,1.28,12-2,7-0,1.24-0.04,71,4-1,1,1
+2026-12-30T16:39+00:00,EikHQuNq,Al Jazira v Bani Yas,UNITED ARAB EMIRATES: UAE League,A,7,BATTERING,HT,2-0,home,1.4,1.28,12-2,7-0,1.24-0.04,70,4-1,1,1
+2026-12-30T16:41+00:00,EikHQuNq,Al Jazira v Bani Yas,UNITED ARAB EMIRATES: UAE League,A,7,BATTERING,HT,2-0,home,1.4,1.28,12-2,7-0,1.24-0.04,71,4-1,1,1
+2026-12-30T16:43+00:00,EikHQuNq,Al Jazira v Bani Yas,UNITED ARAB EMIRATES: UAE League,A,7,BATTERING,HT,2-0,home,1.4,1.28,12-2,7-0,1.24-0.04,71,4-1,1,1
 2026-12-30T16:45+00:00,xbng8Nkd,Al Faisaly Amman v Al Salt,JORDAN: Premier League,E,3,level/behind,45,0-0,home,1.65,1.7,5-2,2-1,,62,,,
-2026-12-30T16:45+00:00,EikHQuNq,Al Jazira v Bani Yas,UNITED ARAB EMIRATES: UAE League,A,7,BATTERING,HT,2-0,home,1.4,1.28,12-2,7-0,1.24-0.04,71,,,
+2026-12-30T16:45+00:00,EikHQuNq,Al Jazira v Bani Yas,UNITED ARAB EMIRATES: UAE League,A,7,BATTERING,HT,2-0,home,1.4,1.28,12-2,7-0,1.24-0.04,71,4-1,1,1
 2026-12-30T16:47+00:00,xbng8Nkd,Al Faisaly Amman v Al Salt,JORDAN: Premier League,E,3,level/behind,45,0-0,home,1.65,1.7,5-2,2-1,,62,,,
-2026-12-30T16:47+00:00,EikHQuNq,Al Jazira v Bani Yas,UNITED ARAB EMIRATES: UAE League,A,7,BATTERING,HT,2-0,home,1.4,1.28,12-2,7-0,1.24-0.04,71,,,
+2026-12-30T16:47+00:00,EikHQuNq,Al Jazira v Bani Yas,UNITED ARAB EMIRATES: UAE League,A,7,BATTERING,HT,2-0,home,1.4,1.28,12-2,7-0,1.24-0.04,71,4-1,1,1
 2026-12-30T16:49+00:00,xbng8Nkd,Al Faisaly Amman v Al Salt,JORDAN: Premier League,E,3,level/behind,45,0-0,home,1.65,1.7,5-2,2-1,,63,,,
-2026-12-30T16:49+00:00,EikHQuNq,Al Jazira v Bani Yas,UNITED ARAB EMIRATES: UAE League,A,7,BATTERING,HT,2-0,home,1.4,1.28,12-2,7-0,1.25-0.04,71,,,
+2026-12-30T16:49+00:00,EikHQuNq,Al Jazira v Bani Yas,UNITED ARAB EMIRATES: UAE League,A,7,BATTERING,HT,2-0,home,1.4,1.28,12-2,7-0,1.25-0.04,71,4-1,1,1
 2026-12-30T16:51+00:00,xbng8Nkd,Al Faisaly Amman v Al Salt,JORDAN: Premier League,E,3,level/behind,45,0-0,home,1.65,1.7,5-2,2-1,,63,,,
-2026-12-30T16:51+00:00,EikHQuNq,Al Jazira v Bani Yas,UNITED ARAB EMIRATES: UAE League,A,7,BATTERING,HT,2-0,home,1.4,1.28,13-2,8-0,1.25-0.04,70,,,
+2026-12-30T16:51+00:00,EikHQuNq,Al Jazira v Bani Yas,UNITED ARAB EMIRATES: UAE League,A,7,BATTERING,HT,2-0,home,1.4,1.28,13-2,8-0,1.25-0.04,70,4-1,1,1
 2026-12-30T16:53+00:00,xbng8Nkd,Al Faisaly Amman v Al Salt,JORDAN: Premier League,E,3,level/behind,HT,0-0,home,1.65,1.7,5-2,2-1,,63,,,
-2026-12-30T16:53+00:00,EikHQuNq,Al Jazira v Bani Yas,UNITED ARAB EMIRATES: UAE League,A,7,BATTERING,50,3-0,home,1.4,1.28,13-2,8-0,1.81-0.04,71,,,
+2026-12-30T16:53+00:00,EikHQuNq,Al Jazira v Bani Yas,UNITED ARAB EMIRATES: UAE League,A,7,BATTERING,50,3-0,home,1.4,1.28,13-2,8-0,1.81-0.04,71,4-1,0,0
 2026-12-30T16:55+00:00,xbng8Nkd,Al Faisaly Amman v Al Salt,JORDAN: Premier League,E,3,level/behind,HT,0-0,home,1.65,1.7,5-2,2-1,,63,,,
-2026-12-30T16:55+00:00,EikHQuNq,Al Jazira v Bani Yas,UNITED ARAB EMIRATES: UAE League,A,7,BATTERING,52,3-0,home,1.4,1.28,13-2,8-0,2.21-0.04,69,,,
+2026-12-30T16:55+00:00,EikHQuNq,Al Jazira v Bani Yas,UNITED ARAB EMIRATES: UAE League,A,7,BATTERING,52,3-0,home,1.4,1.28,13-2,8-0,2.21-0.04,69,4-1,0,0
 2026-12-30T16:57+00:00,xbng8Nkd,Al Faisaly Amman v Al Salt,JORDAN: Premier League,E,3,level/behind,HT,0-0,home,1.65,1.7,5-2,2-1,,63,,,
-2026-12-30T16:57+00:00,EikHQuNq,Al Jazira v Bani Yas,UNITED ARAB EMIRATES: UAE League,A,7,BATTERING,54,3-0,home,1.4,1.28,13-2,8-0,2.21-0.04,70,,,
+2026-12-30T16:57+00:00,EikHQuNq,Al Jazira v Bani Yas,UNITED ARAB EMIRATES: UAE League,A,7,BATTERING,54,3-0,home,1.4,1.28,13-2,8-0,2.21-0.04,70,4-1,0,0
 2026-12-30T16:59+00:00,xbng8Nkd,Al Faisaly Amman v Al Salt,JORDAN: Premier League,E,3,level/behind,HT,0-0,home,1.65,1.7,5-2,2-1,,63,,,
-2026-12-30T16:59+00:00,EikHQuNq,Al Jazira v Bani Yas,UNITED ARAB EMIRATES: UAE League,A,7,BATTERING,56,3-0,home,1.4,1.28,13-2,8-0,2.21-0.04,70,,,
+2026-12-30T16:59+00:00,EikHQuNq,Al Jazira v Bani Yas,UNITED ARAB EMIRATES: UAE League,A,7,BATTERING,56,3-0,home,1.4,1.28,13-2,8-0,2.21-0.04,70,4-1,0,0
 2026-12-30T17:01+00:00,xbng8Nkd,Al Faisaly Amman v Al Salt,JORDAN: Premier League,E,3,level/behind,HT,0-0,home,1.65,1.7,5-2,2-1,,63,,,
-2026-12-30T17:01+00:00,EikHQuNq,Al Jazira v Bani Yas,UNITED ARAB EMIRATES: UAE League,A,7,BATTERING,58,3-0,home,1.4,1.28,13-2,8-0,2.21-0.04,71,,,
+2026-12-30T17:01+00:00,EikHQuNq,Al Jazira v Bani Yas,UNITED ARAB EMIRATES: UAE League,A,7,BATTERING,58,3-0,home,1.4,1.28,13-2,8-0,2.21-0.04,71,4-1,0,0
 2026-12-30T17:03+00:00,xbng8Nkd,Al Faisaly Amman v Al Salt,JORDAN: Premier League,E,3,level/behind,HT,0-0,home,1.65,1.7,5-2,2-1,,63,,,
-2026-12-30T17:03+00:00,EikHQuNq,Al Jazira v Bani Yas,UNITED ARAB EMIRATES: UAE League,A,7,BATTERING,60,3-0,home,1.4,1.28,13-2,8-0,2.21-0.04,69,,,
+2026-12-30T17:03+00:00,EikHQuNq,Al Jazira v Bani Yas,UNITED ARAB EMIRATES: UAE League,A,7,BATTERING,60,3-0,home,1.4,1.28,13-2,8-0,2.21-0.04,69,4-1,0,0
 2026-12-30T17:05+00:00,xbng8Nkd,Al Faisaly Amman v Al Salt,JORDAN: Premier League,E,3,level/behind,HT,0-0,home,1.65,1.7,5-2,2-1,,63,,,
-2026-12-30T17:05+00:00,EikHQuNq,Al Jazira v Bani Yas,UNITED ARAB EMIRATES: UAE League,G,7,XG LEAD,62,3-0,home,1.4,1.28,13-3,8-0,2.21-0.1,69,,,
+2026-12-30T17:05+00:00,EikHQuNq,Al Jazira v Bani Yas,UNITED ARAB EMIRATES: UAE League,G,7,XG LEAD,62,3-0,home,1.4,1.28,13-3,8-0,2.21-0.1,69,4-1,0,0
 2026-12-30T17:07+00:00,xbng8Nkd,Al Faisaly Amman v Al Salt,JORDAN: Premier League,E,3,level/behind,46,0-0,home,1.65,1.7,5-2,2-1,,63,,,
-2026-12-30T17:07+00:00,EikHQuNq,Al Jazira v Bani Yas,UNITED ARAB EMIRATES: UAE League,G,7,XG LEAD,64,3-0,home,1.4,1.28,13-3,8-0,2.21-0.1,70,,,
+2026-12-30T17:07+00:00,EikHQuNq,Al Jazira v Bani Yas,UNITED ARAB EMIRATES: UAE League,G,7,XG LEAD,64,3-0,home,1.4,1.28,13-3,8-0,2.21-0.1,70,4-1,0,0
