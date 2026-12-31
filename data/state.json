@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "ShACtTPa@2-2": {
-   "ok": false,
-   "tier": "C",
-   "ts": 1798475311.6692948,
-   "main": 1,
-   "sc": "2-2",
-   "m": "Ranchers Bees v Sporting Lagos",
-   "void": 1
-  },
   "fuzRVqeJ@2-0": {
    "ok": null,
    "tier": "B",
