@@ -211,6 +211,14 @@
    "sc": "0-0",
    "m": "Central Coast Mariners W v Melbourne City W",
    "void": 1
+  },
+  "EVB2S4Ms@3-1": {
+   "ok": null,
+   "tier": "B",
+   "ts": 1798723336.4998236,
+   "main": 1,
+   "sc": "3-1",
+   "m": "TNS v Holywell"
   }
  },
  "digest_day": "2026-12-31"
