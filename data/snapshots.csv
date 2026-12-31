@@ -17101,16 +17101,16 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2026-12-31T16:23+00:00,2ettuMWF,Hapoel Tirat Karmel v H. Migdal HaEmek,ISRAEL: Liga Alef North,E,4,level/behind,23,0-0,away,2.15,1.95,6-1,4-1,,65,1-4,3,1
 2026-12-31T16:25+00:00,2ettuMWF,Hapoel Tirat Karmel v H. Migdal HaEmek,ISRAEL: Liga Alef North,E,4,level/behind,25,0-0,away,2.15,1.95,6-1,4-1,,64,1-4,3,1
 2026-12-31T16:43+00:00,Aabnz2ml,Hapoel Herzliya v Kfar Saba 1928,ISRAEL: Liga Alef South,B,5,level/behind,42,0-0,home,1.83,1.62,6-1,4-0,,50,4-0,4,1
-2026-12-31T16:51+00:00,O24ISNSb,Ironi Beit Shemesh v H. Marmorek,ISRAEL: Liga Alef South,E,4,level/behind,36,0-0,home,2.0,1.85,5-1,1-0,,58,,,
-2026-12-31T16:53+00:00,O24ISNSb,Ironi Beit Shemesh v H. Marmorek,ISRAEL: Liga Alef South,E,4,level/behind,38,0-0,home,2.0,1.85,5-1,1-0,,59,,,
-2026-12-31T17:13+00:00,f9JWn9mT,Naft Missan v Karbala,IRAQ: Stars League,E,4,level/behind,50,1-1,home,1.65,1.8,15-8,6-2,,65,,,
-2026-12-31T17:15+00:00,f9JWn9mT,Naft Missan v Karbala,IRAQ: Stars League,E,4,level/behind,52,1-1,home,1.65,1.8,15-8,6-2,,64,,,
-2026-12-31T17:17+00:00,f9JWn9mT,Naft Missan v Karbala,IRAQ: Stars League,E,4,level/behind,54,1-1,home,1.65,1.8,16-8,7-2,,65,,,
-2026-12-31T17:19+00:00,f9JWn9mT,Naft Missan v Karbala,IRAQ: Stars League,E,4,level/behind,56,1-1,home,1.65,1.8,16-8,7-2,,65,,,
+2026-12-31T16:51+00:00,O24ISNSb,Ironi Beit Shemesh v H. Marmorek,ISRAEL: Liga Alef South,E,4,level/behind,36,0-0,home,2.0,1.85,5-1,1-0,,58,1-0,1,1
+2026-12-31T16:53+00:00,O24ISNSb,Ironi Beit Shemesh v H. Marmorek,ISRAEL: Liga Alef South,E,4,level/behind,38,0-0,home,2.0,1.85,5-1,1-0,,59,1-0,1,1
+2026-12-31T17:13+00:00,f9JWn9mT,Naft Missan v Karbala,IRAQ: Stars League,E,4,level/behind,50,1-1,home,1.65,1.8,15-8,6-2,,65,2-2,0,0
+2026-12-31T17:15+00:00,f9JWn9mT,Naft Missan v Karbala,IRAQ: Stars League,E,4,level/behind,52,1-1,home,1.65,1.8,15-8,6-2,,64,2-2,0,0
+2026-12-31T17:17+00:00,f9JWn9mT,Naft Missan v Karbala,IRAQ: Stars League,E,4,level/behind,54,1-1,home,1.65,1.8,16-8,7-2,,65,2-2,0,0
+2026-12-31T17:19+00:00,f9JWn9mT,Naft Missan v Karbala,IRAQ: Stars League,E,4,level/behind,56,1-1,home,1.65,1.8,16-8,7-2,,65,2-2,0,0
 2026-12-31T17:19+00:00,Aabnz2ml,Hapoel Herzliya v Kfar Saba 1928,ISRAEL: Liga Alef South,E,4,BATTERING,57,1-0,home,1.83,1.62,9-1,5-0,,49,4-0,3,1
-2026-12-31T17:21+00:00,f9JWn9mT,Naft Missan v Karbala,IRAQ: Stars League,E,4,level/behind,58,1-1,home,1.65,1.8,16-8,7-2,,66,,,
+2026-12-31T17:21+00:00,f9JWn9mT,Naft Missan v Karbala,IRAQ: Stars League,E,4,level/behind,58,1-1,home,1.65,1.8,16-8,7-2,,66,2-2,0,0
 2026-12-31T17:21+00:00,Aabnz2ml,Hapoel Herzliya v Kfar Saba 1928,ISRAEL: Liga Alef South,E,4,BATTERING,59,1-0,home,1.83,1.62,9-1,5-0,,49,4-0,3,1
-2026-12-31T17:23+00:00,f9JWn9mT,Naft Missan v Karbala,IRAQ: Stars League,E,4,level/behind,60,1-1,home,1.65,1.8,16-8,7-2,,66,,,
+2026-12-31T17:23+00:00,f9JWn9mT,Naft Missan v Karbala,IRAQ: Stars League,E,4,level/behind,60,1-1,home,1.65,1.8,16-8,7-2,,66,2-2,0,0
 2026-12-31T17:23+00:00,Aabnz2ml,Hapoel Herzliya v Kfar Saba 1928,ISRAEL: Liga Alef South,E,4,BATTERING,61,2-0,home,1.83,1.62,10-1,6-0,,49,4-0,2,1
 2026-12-31T17:25+00:00,Aabnz2ml,Hapoel Herzliya v Kfar Saba 1928,ISRAEL: Liga Alef South,E,4,BATTERING,63,3-0,home,1.83,1.62,11-1,7-0,,50,4-0,1,1
 2026-12-31T17:27+00:00,Aabnz2ml,Hapoel Herzliya v Kfar Saba 1928,ISRAEL: Liga Alef South,E,4,BATTERING,65,3-0,home,1.83,1.62,12-1,8-0,,51,4-0,1,1
