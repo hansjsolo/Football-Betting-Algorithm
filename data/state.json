@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "04aRgYaChuHT": {
-   "hu": 1,
-   "tier": "A",
-   "ts": 1798447440.0405803,
-   "sc": "0-0",
-   "m": "Sydney FC v Macarthur FC",
-   "void": 1
-  },
   "04aRgYaC@1-1": {
    "ok": true,
    "tier": "C",
