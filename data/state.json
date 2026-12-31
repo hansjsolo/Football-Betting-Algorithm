@@ -1,23 +1,5 @@
 {
  "alerts": {
-  "WGmZSLHd@0-0:C": {
-   "ok": true,
-   "tier": "C",
-   "ts": 1798474827.9521577,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Chesham v Slough",
-   "void": 1
-  },
-  "ShACtTPa@1-2": {
-   "ok": null,
-   "tier": "C",
-   "ts": 1798474834.8285835,
-   "main": 1,
-   "sc": "1-2",
-   "m": "Ranchers Bees v Sporting Lagos",
-   "void": 1
-  },
   "vmIxIjuf@1-1": {
    "ok": false,
    "tier": "C",
