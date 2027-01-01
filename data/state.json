@@ -193,6 +193,14 @@
    "sc": "0-1",
    "m": "Auckland FC v Adelaide United",
    "void": 1
+  },
+  "rLjSDcXH@1-1": {
+   "ok": false,
+   "tier": "C",
+   "ts": 1798796992.1345932,
+   "main": 1,
+   "sc": "1-1",
+   "m": "Mohammedan v Brothers U."
   }
  },
  "digest_day": "2027-01-01"
