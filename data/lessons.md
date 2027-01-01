@@ -98,7 +98,7 @@ Next goal / 2H over 0.5: 138/169 · rest-of-match −0.5: 117/169
 | Result | Reason | Count |
 |---|---|---|
 | WIN | dominance_converted | 504 |
-| LOSS | dominance_faded | 229 |
+| LOSS | dominance_faded | 231 |
 | WIN | won_against_run | 220 |
 | WIN | late_winner | 163 |
 | LOSS | blunt | 161 |
@@ -109,5 +109,5 @@ Next goal / 2H over 0.5: 138/169 · rest-of-match −0.5: 117/169
 | LOSS | sucker_punch | 28 |
 | WIN | manual | 1 |
 
-Most common loss reason: **dominance_faded** (229). pressure fades after the pick — consider requiring 2H surge confirmation or a later entry.
+Most common loss reason: **dominance_faded** (231). pressure fades after the pick — consider requiring 2H surge confirmation or a later entry.
 
