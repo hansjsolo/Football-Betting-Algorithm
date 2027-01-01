@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "nqnzp913@1-0": {
-   "ok": null,
-   "tier": "A",
-   "ts": 1798561050.051617,
-   "main": 1,
-   "sc": "1-0",
-   "m": "Al Wehda v Jeddah",
-   "void": 1
-  },
   "W0qoAqLq@1-1": {
    "ok": false,
    "tier": "C",
