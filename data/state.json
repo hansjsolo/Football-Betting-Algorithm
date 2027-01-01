@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "fuzRVqeJ@2-0": {
-   "ok": null,
-   "tier": "B",
-   "ts": 1798552410.0861695,
-   "main": 1,
-   "sc": "2-0",
-   "m": "ASM Oran v Tlemcen",
-   "void": 1
-  },
   "nqnzp913hu25′": {
    "hu": 1,
    "tier": "A",
