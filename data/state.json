@@ -1,13 +1,5 @@
 {
  "alerts": {
-  "K2FAZlsIhuHT": {
-   "hu": 1,
-   "tier": "A",
-   "ts": 1798576075.6522226,
-   "sc": "1-1",
-   "m": "Middlesbrough v Bolton",
-   "void": 1
-  },
   "K2FAZlsI@1-1": {
    "ok": false,
    "tier": "A",
