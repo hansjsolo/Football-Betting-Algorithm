@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "xfSVbV8E@0-0": {
-   "ok": true,
-   "tier": "C",
-   "ts": 1798578003.6907012,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Rochdale v Salford",
-   "void": 1
-  },
   "EikHQuNq@0-0": {
    "ok": false,
    "tier": "A",
