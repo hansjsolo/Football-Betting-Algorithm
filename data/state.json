@@ -211,6 +211,14 @@
    "sc": "0-0",
    "m": "Stockport County v Burton",
    "void": 1
+  },
+  "xSPMJine@0-3:B": {
+   "ok": null,
+   "tier": "B",
+   "ts": 1798904881.0108247,
+   "main": 1,
+   "sc": "0-3",
+   "m": "Crusaders v Linfield"
   }
  },
  "digest_day": "2027-01-02"
