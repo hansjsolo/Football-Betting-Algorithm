@@ -17355,24 +17355,24 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2027-01-02T08:00+00:00,vgsy6I25,Eastern District v Lee Man Warriors,HONG KONG: Premier League,E,4,level/behind,HT,0-0,away,1.67,1.65,8-4,5-1,,70,0-1,1,1
 2027-01-02T08:02+00:00,vgsy6I25,Eastern District v Lee Man Warriors,HONG KONG: Premier League,E,4,level/behind,HT,0-0,away,1.67,1.65,8-4,5-1,,70,0-1,1,1
 2027-01-02T08:04+00:00,vgsy6I25,Eastern District v Lee Man Warriors,HONG KONG: Premier League,E,4,level/behind,HT,0-0,away,1.67,1.65,8-4,5-1,,71,0-1,1,1
-2027-01-02T09:13+00:00,YBIAqJIE,Shan Utd v Yangon City,MYANMAR: M League,E,3,level/behind,43,0-0,home,1.85,2.3,5-0,0-0,,58,,,
-2027-01-02T09:14+00:00,YBIAqJIE,Shan Utd v Yangon City,MYANMAR: M League,E,3,level/behind,45,0-0,home,1.85,2.3,5-0,0-0,,56,,,
-2027-01-02T09:16+00:00,YBIAqJIE,Shan Utd v Yangon City,MYANMAR: M League,E,3,level/behind,45,0-0,home,1.85,2.3,5-0,0-0,,56,,,
-2027-01-02T09:18+00:00,YBIAqJIE,Shan Utd v Yangon City,MYANMAR: M League,E,3,level/behind,HT,0-0,home,1.85,2.3,5-0,0-0,,56,,,
-2027-01-02T09:20+00:00,YBIAqJIE,Shan Utd v Yangon City,MYANMAR: M League,E,3,level/behind,HT,0-0,home,1.85,2.3,5-0,0-0,,56,,,
-2027-01-02T09:22+00:00,YBIAqJIE,Shan Utd v Yangon City,MYANMAR: M League,E,3,level/behind,HT,0-0,home,1.85,2.3,5-0,0-0,,56,,,
+2027-01-02T09:13+00:00,YBIAqJIE,Shan Utd v Yangon City,MYANMAR: M League,E,3,level/behind,43,0-0,home,1.85,2.3,5-0,0-0,,58,1-1,0,0
+2027-01-02T09:14+00:00,YBIAqJIE,Shan Utd v Yangon City,MYANMAR: M League,E,3,level/behind,45,0-0,home,1.85,2.3,5-0,0-0,,56,1-1,0,0
+2027-01-02T09:16+00:00,YBIAqJIE,Shan Utd v Yangon City,MYANMAR: M League,E,3,level/behind,45,0-0,home,1.85,2.3,5-0,0-0,,56,1-1,0,0
+2027-01-02T09:18+00:00,YBIAqJIE,Shan Utd v Yangon City,MYANMAR: M League,E,3,level/behind,HT,0-0,home,1.85,2.3,5-0,0-0,,56,1-1,0,0
+2027-01-02T09:20+00:00,YBIAqJIE,Shan Utd v Yangon City,MYANMAR: M League,E,3,level/behind,HT,0-0,home,1.85,2.3,5-0,0-0,,56,1-1,0,0
+2027-01-02T09:22+00:00,YBIAqJIE,Shan Utd v Yangon City,MYANMAR: M League,E,3,level/behind,HT,0-0,home,1.85,2.3,5-0,0-0,,56,1-1,0,0
 2027-01-02T09:24+00:00,Y7zOOhan,Sydney FC v Brisbane Roar,AUSTRALIA: A-League,E,2,level/behind,40,0-1,home,1.8,1.51,6-3,1-1,0.2-0.7,78,,,
-2027-01-02T09:24+00:00,YBIAqJIE,Shan Utd v Yangon City,MYANMAR: M League,E,3,level/behind,HT,0-0,home,1.85,2.3,5-0,0-0,,56,,,
+2027-01-02T09:24+00:00,YBIAqJIE,Shan Utd v Yangon City,MYANMAR: M League,E,3,level/behind,HT,0-0,home,1.85,2.3,5-0,0-0,,56,1-1,0,0
 2027-01-02T09:26+00:00,Y7zOOhan,Sydney FC v Brisbane Roar,AUSTRALIA: A-League,E,2,level/behind,42,0-1,home,1.8,1.51,6-3,1-1,0.23-0.7,76,,,
-2027-01-02T09:26+00:00,YBIAqJIE,Shan Utd v Yangon City,MYANMAR: M League,E,3,level/behind,HT,0-0,home,1.85,2.3,5-0,0-0,,56,,,
+2027-01-02T09:26+00:00,YBIAqJIE,Shan Utd v Yangon City,MYANMAR: M League,E,3,level/behind,HT,0-0,home,1.85,2.3,5-0,0-0,,56,1-1,0,0
 2027-01-02T09:28+00:00,Y7zOOhan,Sydney FC v Brisbane Roar,AUSTRALIA: A-League,E,2,level/behind,44,0-1,home,1.8,1.51,7-3,1-1,0.23-0.7,77,,,
-2027-01-02T09:28+00:00,YBIAqJIE,Shan Utd v Yangon City,MYANMAR: M League,E,3,level/behind,HT,0-0,home,1.85,2.3,5-0,0-0,,56,,,
+2027-01-02T09:28+00:00,YBIAqJIE,Shan Utd v Yangon City,MYANMAR: M League,E,3,level/behind,HT,0-0,home,1.85,2.3,5-0,0-0,,56,1-1,0,0
 2027-01-02T09:30+00:00,Y7zOOhan,Sydney FC v Brisbane Roar,AUSTRALIA: A-League,E,2,level/behind,45,0-1,home,1.8,1.51,7-3,1-1,0.25-0.7,76,,,
-2027-01-02T09:30+00:00,YBIAqJIE,Shan Utd v Yangon City,MYANMAR: M League,E,3,level/behind,HT,0-0,home,1.85,2.3,5-0,0-0,,56,,,
+2027-01-02T09:30+00:00,YBIAqJIE,Shan Utd v Yangon City,MYANMAR: M League,E,3,level/behind,HT,0-0,home,1.85,2.3,5-0,0-0,,56,1-1,0,0
 2027-01-02T09:32+00:00,Y7zOOhan,Sydney FC v Brisbane Roar,AUSTRALIA: A-League,E,2,level/behind,45,0-1,home,1.8,1.51,8-3,1-1,0.25-0.7,76,,,
-2027-01-02T09:32+00:00,YBIAqJIE,Shan Utd v Yangon City,MYANMAR: M League,E,3,level/behind,HT,0-0,home,1.85,2.3,5-0,0-0,,56,,,
+2027-01-02T09:32+00:00,YBIAqJIE,Shan Utd v Yangon City,MYANMAR: M League,E,3,level/behind,HT,0-0,home,1.85,2.3,5-0,0-0,,56,1-1,0,0
 2027-01-02T09:34+00:00,Y7zOOhan,Sydney FC v Brisbane Roar,AUSTRALIA: A-League,E,3,level/behind,45,0-1,home,1.8,1.51,9-3,1-1,0.31-0.7,76,,,
-2027-01-02T09:34+00:00,YBIAqJIE,Shan Utd v Yangon City,MYANMAR: M League,E,3,level/behind,HT,0-0,home,1.85,2.3,5-0,0-0,,56,,,
+2027-01-02T09:34+00:00,YBIAqJIE,Shan Utd v Yangon City,MYANMAR: M League,E,3,level/behind,HT,0-0,home,1.85,2.3,5-0,0-0,,56,1-1,0,0
 2027-01-02T09:36+00:00,Y7zOOhan,Sydney FC v Brisbane Roar,AUSTRALIA: A-League,E,3,level/behind,HT,0-1,home,1.8,1.51,9-3,1-1,0.33-0.7,76,,,
 2027-01-02T09:38+00:00,Y7zOOhan,Sydney FC v Brisbane Roar,AUSTRALIA: A-League,E,3,level/behind,HT,0-1,home,1.8,1.51,9-3,1-1,0.33-0.7,76,,,
 2027-01-02T09:40+00:00,Y7zOOhan,Sydney FC v Brisbane Roar,AUSTRALIA: A-League,E,3,level/behind,HT,0-1,home,1.8,1.51,9-3,1-1,0.33-0.7,76,,,
