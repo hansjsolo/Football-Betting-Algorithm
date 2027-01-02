@@ -141,6 +141,14 @@
    "sc": "0-1",
    "m": "Sydney FC v Brisbane Roar",
    "void": 1
+  },
+  "Y7zOOhan@1-1": {
+   "ok": false,
+   "tier": "C",
+   "ts": 1798884418.0591438,
+   "main": 1,
+   "sc": "1-1",
+   "m": "Sydney FC v Brisbane Roar"
   }
  },
  "digest_day": "2027-01-02"
