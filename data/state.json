@@ -1,14 +1,5 @@
 {
  "alerts": {
-  "EikHQuNq@0-0": {
-   "ok": false,
-   "tier": "A",
-   "ts": 1798647054.620298,
-   "main": 1,
-   "sc": "0-0",
-   "m": "Al Jazira v Bani Yas",
-   "void": 1
-  },
   "EikHQuNq@2-0": {
    "ok": null,
    "tier": "A",
@@ -220,6 +211,14 @@
    "sc": "0-3",
    "m": "Crusaders v Linfield",
    "void": 1
+  },
+  "v9XCu1bc@0-1": {
+   "ok": null,
+   "tier": "C",
+   "ts": 1798906303.510843,
+   "main": 1,
+   "sc": "0-1",
+   "m": "Liverpool v Coventry"
   }
  },
  "digest_day": "2027-01-02"
