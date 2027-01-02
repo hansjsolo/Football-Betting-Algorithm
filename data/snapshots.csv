@@ -17400,7 +17400,7 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2027-01-02T13:16+00:00,APw4B97c,America SP U20 v Athletic Club U20,BRAZIL: Copinha,E,4,level/behind,70,0-0,away,1.95,1.73,8-2,1-0,,57,1-0,-1,0
 2027-01-02T13:17+00:00,bHGRe6bJ,Emirates Club v Forte Virtus,UNITED ARAB EMIRATES: Division 1,E,4,level/behind,26,0-0,home,2.0,1.95,5-1,2-1,,58,1-1,0,0
 2027-01-02T13:21+00:00,UTpWgGfT,Rayo Vallecano v Atl. Madrid,SPAIN: LaLiga,B,6,level/behind,21,0-0,away,1.73,1.65,6-0,2-0,0.61-0,73,1-2,1,1
-2027-01-02T13:21+00:00,MyJdMVfT,Kitara v URA SC,UGANDA: Premier League,E,4,level/behind,21,0-0,home,2.05,2.0,6-2,5-0,,50,,,
+2027-01-02T13:21+00:00,MyJdMVfT,Kitara v URA SC,UGANDA: Premier League,E,4,level/behind,21,0-0,home,2.05,2.0,6-2,5-0,,50,2-0,2,1
 2027-01-02T13:21+00:00,bHGRe6bJ,Emirates Club v Forte Virtus,UNITED ARAB EMIRATES: Division 1,E,4,level/behind,30,0-0,home,2.0,1.95,6-2,3-1,,54,1-1,0,0
 2027-01-02T13:23+00:00,bHGRe6bJ,Emirates Club v Forte Virtus,UNITED ARAB EMIRATES: Division 1,E,4,level/behind,32,0-0,home,2.0,1.95,6-2,3-1,,55,1-1,0,0
 2027-01-02T13:25+00:00,bHGRe6bJ,Emirates Club v Forte Virtus,UNITED ARAB EMIRATES: Division 1,E,4,level/behind,34,0-0,home,2.0,1.95,6-2,3-1,,55,1-1,0,0
@@ -17432,34 +17432,34 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2027-01-02T13:43+00:00,fmzwPi4e,Selangor v Kelantan Red Warrior,MALAYSIA: Super League,B,5,BATTERING,44,2-0,home,1.02,1.02,15-3,6-1,,65,10-0,8,1
 2027-01-02T13:43+00:00,xrfOQI87,Eibar v Real Sociedad B,SPAIN: LaLiga2,B,6,level/behind,44,0-0,home,1.62,1.62,11-3,4-0,0.36-0.14,61,0-0,0,0
 2027-01-02T13:43+00:00,O8JB1n4j,Olympique Beja v Club Africain,TUNISIA: Ligue Professionnelle 1,E,4,level/behind,40,0-0,away,1.55,1.8,5-1,3-1,,65,,,
-2027-01-02T13:43+00:00,MyJdMVfT,Kitara v URA SC,UGANDA: Premier League,E,4,level/behind,44,0-0,home,2.05,2.0,9-3,5-0,,47,,,
+2027-01-02T13:43+00:00,MyJdMVfT,Kitara v URA SC,UGANDA: Premier League,E,4,level/behind,44,0-0,home,2.05,2.0,9-3,5-0,,47,2-0,2,1
 2027-01-02T13:43+00:00,bHGRe6bJ,Emirates Club v Forte Virtus,UNITED ARAB EMIRATES: Division 1,E,3,level/behind,HT,0-0,home,2.0,1.95,8-3,3-1,,58,1-1,0,0
 2027-01-02T13:45+00:00,fmzwPi4e,Selangor v Kelantan Red Warrior,MALAYSIA: Super League,B,5,BATTERING,45,2-0,home,1.02,1.02,16-3,6-1,,65,10-0,8,1
 2027-01-02T13:45+00:00,xrfOQI87,Eibar v Real Sociedad B,SPAIN: LaLiga2,B,5,level/behind,45,0-0,home,1.62,1.62,11-5,4-1,0.4-0.18,60,0-0,0,0
 2027-01-02T13:45+00:00,O8JB1n4j,Olympique Beja v Club Africain,TUNISIA: Ligue Professionnelle 1,E,3,level/behind,42,0-0,away,1.55,1.8,5-2,3-2,,65,,,
-2027-01-02T13:45+00:00,MyJdMVfT,Kitara v URA SC,UGANDA: Premier League,E,4,level/behind,45,0-0,home,2.05,2.0,10-3,5-0,,47,,,
+2027-01-02T13:45+00:00,MyJdMVfT,Kitara v URA SC,UGANDA: Premier League,E,4,level/behind,45,0-0,home,2.05,2.0,10-3,5-0,,47,2-0,2,1
 2027-01-02T13:45+00:00,bHGRe6bJ,Emirates Club v Forte Virtus,UNITED ARAB EMIRATES: Division 1,E,3,level/behind,HT,0-0,home,2.0,1.95,8-3,3-1,,58,1-1,0,0
 2027-01-02T13:47+00:00,fmzwPi4e,Selangor v Kelantan Red Warrior,MALAYSIA: Super League,B,5,BATTERING,45,2-0,home,1.02,1.02,16-3,6-1,,65,10-0,8,1
 2027-01-02T13:47+00:00,O8JB1n4j,Olympique Beja v Club Africain,TUNISIA: Ligue Professionnelle 1,B,5,level/behind,44,1-0,away,1.55,1.8,5-0,3-0,,65,,,
-2027-01-02T13:47+00:00,MyJdMVfT,Kitara v URA SC,UGANDA: Premier League,E,4,level/behind,45,0-0,home,2.05,2.0,10-3,5-0,,47,,,
+2027-01-02T13:47+00:00,MyJdMVfT,Kitara v URA SC,UGANDA: Premier League,E,4,level/behind,45,0-0,home,2.05,2.0,10-3,5-0,,47,2-0,2,1
 2027-01-02T13:47+00:00,bHGRe6bJ,Emirates Club v Forte Virtus,UNITED ARAB EMIRATES: Division 1,E,3,level/behind,HT,0-0,home,2.0,1.95,8-3,3-1,,58,1-1,0,0
 2027-01-02T13:49+00:00,fmzwPi4e,Selangor v Kelantan Red Warrior,MALAYSIA: Super League,B,5,BATTERING,45,3-0,home,1.02,1.02,16-3,6-1,,63,10-0,7,1
 2027-01-02T13:49+00:00,O8JB1n4j,Olympique Beja v Club Africain,TUNISIA: Ligue Professionnelle 1,B,5,level/behind,45,0-0,away,1.55,1.8,6-0,4-0,,63,,,
-2027-01-02T13:49+00:00,MyJdMVfT,Kitara v URA SC,UGANDA: Premier League,E,4,level/behind,45,0-0,home,2.05,2.0,10-3,5-0,,47,,,
+2027-01-02T13:49+00:00,MyJdMVfT,Kitara v URA SC,UGANDA: Premier League,E,4,level/behind,45,0-0,home,2.05,2.0,10-3,5-0,,47,2-0,2,1
 2027-01-02T13:49+00:00,bHGRe6bJ,Emirates Club v Forte Virtus,UNITED ARAB EMIRATES: Division 1,E,3,level/behind,HT,0-0,home,2.0,1.95,8-3,3-1,,58,1-1,0,0
 2027-01-02T13:51+00:00,AZjmPuEG,Brighton v Manchester Utd,ENGLAND: Premier League,E,2,level/behind,64,2-2,home,1.73,1.73,16-7,4-4,2.04-1.32,56,4-2,2,1
 2027-01-02T13:51+00:00,CMHpikG8,Ethiopia Nigd Bank v Sheger Ketema,ETHIOPIA: Premier League,E,4,level/behind,56,1-1,away,3.0,3.2,7-1,4-1,,54,2-1,-1,0
 2027-01-02T13:51+00:00,fmzwPi4e,Selangor v Kelantan Red Warrior,MALAYSIA: Super League,B,5,BATTERING,45,3-0,home,1.02,1.02,16-3,6-1,,64,10-0,7,1
 2027-01-02T13:51+00:00,0dTFRJOq,Lusail v Al Bidda,QATAR: Emir Cup,E,4,level/behind,37,0-0,home,1.52,1.48,5-0,1-0,,63,,,
 2027-01-02T13:51+00:00,O8JB1n4j,Olympique Beja v Club Africain,TUNISIA: Ligue Professionnelle 1,B,5,level/behind,45,0-0,away,1.55,1.8,6-0,4-0,,63,,,
-2027-01-02T13:51+00:00,MyJdMVfT,Kitara v URA SC,UGANDA: Premier League,E,4,level/behind,45,0-0,home,2.05,2.0,10-3,5-0,,47,,,
+2027-01-02T13:51+00:00,MyJdMVfT,Kitara v URA SC,UGANDA: Premier League,E,4,level/behind,45,0-0,home,2.05,2.0,10-3,5-0,,47,2-0,2,1
 2027-01-02T13:51+00:00,bHGRe6bJ,Emirates Club v Forte Virtus,UNITED ARAB EMIRATES: Division 1,E,3,level/behind,HT,0-0,home,2.0,1.95,8-3,3-1,,58,1-1,0,0
 2027-01-02T13:53+00:00,AZjmPuEG,Brighton v Manchester Utd,ENGLAND: Premier League,E,2,level/behind,66,2-2,home,1.73,1.73,16-7,4-4,2.13-1.32,56,4-2,2,1
 2027-01-02T13:53+00:00,CMHpikG8,Ethiopia Nigd Bank v Sheger Ketema,ETHIOPIA: Premier League,E,4,level/behind,58,1-1,away,3.0,3.2,7-1,4-1,,55,2-1,-1,0
 2027-01-02T13:53+00:00,fmzwPi4e,Selangor v Kelantan Red Warrior,MALAYSIA: Super League,B,5,BATTERING,HT,3-0,home,1.02,1.02,16-3,6-1,,64,10-0,7,1
 2027-01-02T13:53+00:00,0dTFRJOq,Lusail v Al Bidda,QATAR: Emir Cup,E,4,level/behind,39,0-0,home,1.52,1.48,5-0,1-0,,62,,,
 2027-01-02T13:53+00:00,O8JB1n4j,Olympique Beja v Club Africain,TUNISIA: Ligue Professionnelle 1,B,5,level/behind,45,0-0,away,1.55,1.8,6-0,4-0,,62,,,
-2027-01-02T13:53+00:00,MyJdMVfT,Kitara v URA SC,UGANDA: Premier League,E,4,level/behind,HT,0-0,home,2.05,2.0,10-3,5-0,,47,,,
+2027-01-02T13:53+00:00,MyJdMVfT,Kitara v URA SC,UGANDA: Premier League,E,4,level/behind,HT,0-0,home,2.05,2.0,10-3,5-0,,47,2-0,2,1
 2027-01-02T13:53+00:00,bHGRe6bJ,Emirates Club v Forte Virtus,UNITED ARAB EMIRATES: Division 1,E,3,level/behind,HT,0-0,home,2.0,1.95,8-3,3-1,,58,1-1,0,0
 2027-01-02T13:55+00:00,AZjmPuEG,Brighton v Manchester Utd,ENGLAND: Premier League,E,2,level/behind,68,2-2,home,1.73,1.73,16-7,4-4,2.13-1.32,56,4-2,2,1
 2027-01-02T13:55+00:00,CMHpikG8,Ethiopia Nigd Bank v Sheger Ketema,ETHIOPIA: Premier League,E,4,level/behind,60,1-1,away,3.0,3.2,7-1,4-1,,56,2-1,-1,0
@@ -17467,7 +17467,7 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2027-01-02T13:55+00:00,fmzwPi4e,Selangor v Kelantan Red Warrior,MALAYSIA: Super League,B,5,BATTERING,HT,3-0,home,1.02,1.02,16-3,6-1,,64,10-0,7,1
 2027-01-02T13:55+00:00,0dTFRJOq,Lusail v Al Bidda,QATAR: Emir Cup,E,4,level/behind,41,0-0,home,1.52,1.48,5-1,1-0,,62,,,
 2027-01-02T13:55+00:00,O8JB1n4j,Olympique Beja v Club Africain,TUNISIA: Ligue Professionnelle 1,B,5,level/behind,45,0-0,away,1.55,1.8,8-0,5-0,,60,,,
-2027-01-02T13:55+00:00,MyJdMVfT,Kitara v URA SC,UGANDA: Premier League,E,4,level/behind,HT,0-0,home,2.05,2.0,10-3,5-0,,47,,,
+2027-01-02T13:55+00:00,MyJdMVfT,Kitara v URA SC,UGANDA: Premier League,E,4,level/behind,HT,0-0,home,2.05,2.0,10-3,5-0,,47,2-0,2,1
 2027-01-02T13:55+00:00,bHGRe6bJ,Emirates Club v Forte Virtus,UNITED ARAB EMIRATES: Division 1,E,3,level/behind,HT,0-0,home,2.0,1.95,8-3,3-1,,58,1-1,0,0
 2027-01-02T13:57+00:00,AZjmPuEG,Brighton v Manchester Utd,ENGLAND: Premier League,E,3,level/behind,70,2-2,home,1.73,1.73,17-7,5-4,2.13-1.32,56,4-2,2,1
 2027-01-02T13:57+00:00,CMHpikG8,Ethiopia Nigd Bank v Sheger Ketema,ETHIOPIA: Premier League,E,4,level/behind,62,1-1,away,3.0,3.2,7-1,4-1,,56,2-1,-1,0
@@ -17475,38 +17475,38 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2027-01-02T13:57+00:00,fmzwPi4e,Selangor v Kelantan Red Warrior,MALAYSIA: Super League,B,5,BATTERING,HT,3-0,home,1.02,1.02,16-3,6-1,,64,10-0,7,1
 2027-01-02T13:57+00:00,0dTFRJOq,Lusail v Al Bidda,QATAR: Emir Cup,E,2,level/behind,43,0-0,home,1.52,1.48,5-2,1-1,,62,,,
 2027-01-02T13:57+00:00,O8JB1n4j,Olympique Beja v Club Africain,TUNISIA: Ligue Professionnelle 1,B,5,level/behind,45,0-0,away,1.55,1.8,8-0,5-0,,60,,,
-2027-01-02T13:57+00:00,MyJdMVfT,Kitara v URA SC,UGANDA: Premier League,E,4,level/behind,HT,0-0,home,2.05,2.0,10-3,5-0,,47,,,
+2027-01-02T13:57+00:00,MyJdMVfT,Kitara v URA SC,UGANDA: Premier League,E,4,level/behind,HT,0-0,home,2.05,2.0,10-3,5-0,,47,2-0,2,1
 2027-01-02T13:57+00:00,bHGRe6bJ,Emirates Club v Forte Virtus,UNITED ARAB EMIRATES: Division 1,E,3,level/behind,HT,0-0,home,2.0,1.95,8-3,3-1,,57,1-1,0,0
 2027-01-02T13:59+00:00,YNh5lx4S,Forli v Sambenedettese,ITALY: Serie C - Group B,B,5,level/behind,28,0-0,home,1.83,1.91,8-2,2-0,0.57-0.08,69,,,
 2027-01-02T13:59+00:00,fmzwPi4e,Selangor v Kelantan Red Warrior,MALAYSIA: Super League,B,5,BATTERING,HT,3-0,home,1.02,1.02,16-3,6-1,,64,10-0,7,1
 2027-01-02T13:59+00:00,0dTFRJOq,Lusail v Al Bidda,QATAR: Emir Cup,E,2,level/behind,45,0-0,home,1.52,1.48,5-2,1-1,,61,,,
 2027-01-02T13:59+00:00,O8JB1n4j,Olympique Beja v Club Africain,TUNISIA: Ligue Professionnelle 1,B,5,level/behind,HT,0-0,away,1.55,1.8,8-0,5-0,,60,,,
-2027-01-02T13:59+00:00,MyJdMVfT,Kitara v URA SC,UGANDA: Premier League,E,4,level/behind,HT,0-0,home,2.05,2.0,10-3,5-0,,47,,,
+2027-01-02T13:59+00:00,MyJdMVfT,Kitara v URA SC,UGANDA: Premier League,E,4,level/behind,HT,0-0,home,2.05,2.0,10-3,5-0,,47,2-0,2,1
 2027-01-02T13:59+00:00,bHGRe6bJ,Emirates Club v Forte Virtus,UNITED ARAB EMIRATES: Division 1,E,3,level/behind,48,0-0,home,2.0,1.95,8-3,3-1,,58,1-1,0,0
 2027-01-02T14:01+00:00,YNh5lx4S,Forli v Sambenedettese,ITALY: Serie C - Group B,B,5,level/behind,30,0-0,home,1.83,1.91,8-3,2-0,0.81-0.08,66,,,
 2027-01-02T14:01+00:00,fmzwPi4e,Selangor v Kelantan Red Warrior,MALAYSIA: Super League,B,5,BATTERING,HT,3-0,home,1.02,1.02,16-3,6-1,,64,10-0,7,1
 2027-01-02T14:01+00:00,0dTFRJOq,Lusail v Al Bidda,QATAR: Emir Cup,E,4,level/behind,45,0-0,home,1.52,1.48,6-2,2-1,,61,,,
 2027-01-02T14:01+00:00,O8JB1n4j,Olympique Beja v Club Africain,TUNISIA: Ligue Professionnelle 1,B,5,level/behind,HT,0-0,away,1.55,1.8,8-0,5-0,,60,,,
-2027-01-02T14:01+00:00,MyJdMVfT,Kitara v URA SC,UGANDA: Premier League,E,4,level/behind,HT,0-0,home,2.05,2.0,10-3,5-0,,47,,,
+2027-01-02T14:01+00:00,MyJdMVfT,Kitara v URA SC,UGANDA: Premier League,E,4,level/behind,HT,0-0,home,2.05,2.0,10-3,5-0,,47,2-0,2,1
 2027-01-02T14:01+00:00,bHGRe6bJ,Emirates Club v Forte Virtus,UNITED ARAB EMIRATES: Division 1,E,3,level/behind,50,0-0,home,2.0,1.95,8-3,3-1,,59,1-1,0,0
 2027-01-02T14:03+00:00,YNh5lx4S,Forli v Sambenedettese,ITALY: Serie C - Group B,E,4,level/behind,32,0-0,home,1.83,1.91,8-3,2-0,0.58-0.1,67,,,
 2027-01-02T14:03+00:00,fmzwPi4e,Selangor v Kelantan Red Warrior,MALAYSIA: Super League,B,5,BATTERING,HT,3-0,home,1.02,1.02,16-3,6-1,,64,10-0,7,1
 2027-01-02T14:03+00:00,0dTFRJOq,Lusail v Al Bidda,QATAR: Emir Cup,E,4,level/behind,45,0-0,home,1.52,1.48,6-2,2-1,,61,,,
 2027-01-02T14:03+00:00,O8JB1n4j,Olympique Beja v Club Africain,TUNISIA: Ligue Professionnelle 1,B,5,level/behind,HT,0-0,away,1.55,1.8,8-0,5-0,,60,,,
-2027-01-02T14:03+00:00,MyJdMVfT,Kitara v URA SC,UGANDA: Premier League,E,4,level/behind,HT,0-0,home,2.05,2.0,10-3,5-0,,47,,,
+2027-01-02T14:03+00:00,MyJdMVfT,Kitara v URA SC,UGANDA: Premier League,E,4,level/behind,HT,0-0,home,2.05,2.0,10-3,5-0,,47,2-0,2,1
 2027-01-02T14:03+00:00,bHGRe6bJ,Emirates Club v Forte Virtus,UNITED ARAB EMIRATES: Division 1,E,3,level/behind,52,0-0,home,2.0,1.95,8-4,3-1,,57,1-1,0,0
 2027-01-02T14:05+00:00,YNh5lx4S,Forli v Sambenedettese,ITALY: Serie C - Group B,E,4,level/behind,34,0-0,home,1.83,1.91,8-3,2-0,0.58-0.1,65,,,
 2027-01-02T14:05+00:00,fmzwPi4e,Selangor v Kelantan Red Warrior,MALAYSIA: Super League,B,5,BATTERING,HT,3-0,home,1.02,1.02,16-3,6-1,,64,10-0,7,1
 2027-01-02T14:05+00:00,0dTFRJOq,Lusail v Al Bidda,QATAR: Emir Cup,E,4,level/behind,HT,0-0,home,1.52,1.48,6-2,2-1,,61,,,
 2027-01-02T14:05+00:00,O8JB1n4j,Olympique Beja v Club Africain,TUNISIA: Ligue Professionnelle 1,B,5,level/behind,HT,0-0,away,1.55,1.8,8-0,5-0,,60,,,
-2027-01-02T14:05+00:00,MyJdMVfT,Kitara v URA SC,UGANDA: Premier League,E,4,level/behind,HT,0-0,home,2.05,2.0,10-3,5-0,,47,,,
+2027-01-02T14:05+00:00,MyJdMVfT,Kitara v URA SC,UGANDA: Premier League,E,4,level/behind,HT,0-0,home,2.05,2.0,10-3,5-0,,47,2-0,2,1
 2027-01-02T14:05+00:00,bHGRe6bJ,Emirates Club v Forte Virtus,UNITED ARAB EMIRATES: Division 1,E,3,level/behind,54,0-0,home,2.0,1.95,9-5,3-1,,57,1-1,0,0
 2027-01-02T14:07+00:00,YNh5lx4S,Forli v Sambenedettese,ITALY: Serie C - Group B,E,4,level/behind,36,0-0,home,1.83,1.91,8-3,2-0,0.58-0.1,64,,,
 2027-01-02T14:07+00:00,4lhbYPDU,Pianese v Campobasso,ITALY: Serie C - Group B,E,6,level/behind,36,0-0,home,2.4,2.4,6-2,3-0,0.86-0.09,43,,,
 2027-01-02T14:07+00:00,fmzwPi4e,Selangor v Kelantan Red Warrior,MALAYSIA: Super League,B,5,BATTERING,HT,3-0,home,1.02,1.02,16-3,6-1,,64,10-0,7,1
 2027-01-02T14:07+00:00,0dTFRJOq,Lusail v Al Bidda,QATAR: Emir Cup,E,4,level/behind,HT,0-0,home,1.52,1.48,6-2,2-1,,61,,,
 2027-01-02T14:07+00:00,O8JB1n4j,Olympique Beja v Club Africain,TUNISIA: Ligue Professionnelle 1,B,5,level/behind,HT,0-0,away,1.55,1.8,8-0,5-0,,60,,,
-2027-01-02T14:07+00:00,MyJdMVfT,Kitara v URA SC,UGANDA: Premier League,E,4,level/behind,HT,0-0,home,2.05,2.0,10-3,5-0,,47,,,
+2027-01-02T14:07+00:00,MyJdMVfT,Kitara v URA SC,UGANDA: Premier League,E,4,level/behind,HT,0-0,home,2.05,2.0,10-3,5-0,,47,2-0,2,1
 2027-01-02T14:07+00:00,bHGRe6bJ,Emirates Club v Forte Virtus,UNITED ARAB EMIRATES: Division 1,E,3,level/behind,56,0-0,home,2.0,1.95,9-5,3-1,,56,1-1,0,0
 2027-01-02T14:09+00:00,YNh5lx4S,Forli v Sambenedettese,ITALY: Serie C - Group B,B,5,level/behind,38,0-0,home,1.83,1.91,9-3,2-0,0.58-0.1,64,,,
 2027-01-02T14:09+00:00,4lhbYPDU,Pianese v Campobasso,ITALY: Serie C - Group B,E,6,level/behind,38,0-0,home,2.4,2.4,6-2,3-0,0.86-0.09,44,,,
@@ -17514,21 +17514,21 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2027-01-02T14:09+00:00,0dTFRJOq,Lusail v Al Bidda,QATAR: Emir Cup,E,4,level/behind,HT,0-0,home,1.52,1.48,6-2,2-1,,61,,,
 2027-01-02T14:09+00:00,xrfOQI87,Eibar v Real Sociedad B,SPAIN: LaLiga2,E,4,level/behind,50,0-0,home,1.62,1.62,13-7,4-1,0.44-0.81,59,0-0,0,0
 2027-01-02T14:09+00:00,O8JB1n4j,Olympique Beja v Club Africain,TUNISIA: Ligue Professionnelle 1,B,5,level/behind,HT,0-0,away,1.55,1.8,8-0,5-0,,60,,,
-2027-01-02T14:09+00:00,MyJdMVfT,Kitara v URA SC,UGANDA: Premier League,E,4,level/behind,HT,0-0,home,2.05,2.0,10-3,5-0,,47,,,
+2027-01-02T14:09+00:00,MyJdMVfT,Kitara v URA SC,UGANDA: Premier League,E,4,level/behind,HT,0-0,home,2.05,2.0,10-3,5-0,,47,2-0,2,1
 2027-01-02T14:11+00:00,YNh5lx4S,Forli v Sambenedettese,ITALY: Serie C - Group B,B,6,level/behind,40,0-0,home,1.83,1.91,9-3,2-0,0.71-0.1,64,,,
 2027-01-02T14:11+00:00,4lhbYPDU,Pianese v Campobasso,ITALY: Serie C - Group B,E,6,level/behind,40,0-0,home,2.4,2.4,6-2,3-0,0.86-0.09,44,,,
 2027-01-02T14:11+00:00,fmzwPi4e,Selangor v Kelantan Red Warrior,MALAYSIA: Super League,B,5,BATTERING,50,3-0,home,1.02,1.02,17-3,7-1,,65,10-0,7,1
 2027-01-02T14:11+00:00,0dTFRJOq,Lusail v Al Bidda,QATAR: Emir Cup,E,4,level/behind,HT,0-0,home,1.52,1.48,6-2,2-1,,61,,,
 2027-01-02T14:11+00:00,xrfOQI87,Eibar v Real Sociedad B,SPAIN: LaLiga2,E,4,level/behind,52,0-0,home,1.62,1.62,13-7,4-1,0.46-0.81,59,0-0,0,0
 2027-01-02T14:11+00:00,O8JB1n4j,Olympique Beja v Club Africain,TUNISIA: Ligue Professionnelle 1,B,5,level/behind,HT,0-0,away,1.55,1.8,8-0,5-0,,60,,,
-2027-01-02T14:11+00:00,MyJdMVfT,Kitara v URA SC,UGANDA: Premier League,E,4,level/behind,HT,0-0,home,2.05,2.0,10-3,5-0,,47,,,
+2027-01-02T14:11+00:00,MyJdMVfT,Kitara v URA SC,UGANDA: Premier League,E,4,level/behind,HT,0-0,home,2.05,2.0,10-3,5-0,,47,2-0,2,1
 2027-01-02T14:13+00:00,YNh5lx4S,Forli v Sambenedettese,ITALY: Serie C - Group B,B,6,level/behind,42,0-0,home,1.83,1.91,9-3,2-0,0.71-0.1,64,,,
 2027-01-02T14:13+00:00,4lhbYPDU,Pianese v Campobasso,ITALY: Serie C - Group B,E,6,level/behind,42,0-0,home,2.4,2.4,7-2,4-0,0.91-0.09,44,,,
 2027-01-02T14:13+00:00,fmzwPi4e,Selangor v Kelantan Red Warrior,MALAYSIA: Super League,B,5,BATTERING,52,4-0,home,1.02,1.02,17-3,7-1,,65,10-0,6,1
 2027-01-02T14:13+00:00,0dTFRJOq,Lusail v Al Bidda,QATAR: Emir Cup,E,4,level/behind,HT,0-0,home,1.52,1.48,6-2,2-1,,61,,,
 2027-01-02T14:13+00:00,xrfOQI87,Eibar v Real Sociedad B,SPAIN: LaLiga2,E,4,level/behind,54,0-0,home,1.62,1.62,13-7,4-1,0.46-0.81,58,0-0,0,0
 2027-01-02T14:13+00:00,O8JB1n4j,Olympique Beja v Club Africain,TUNISIA: Ligue Professionnelle 1,B,5,level/behind,HT,0-0,away,1.55,1.8,8-0,5-0,,60,,,
-2027-01-02T14:13+00:00,MyJdMVfT,Kitara v URA SC,UGANDA: Premier League,E,4,level/behind,49,0-0,home,2.05,2.0,10-3,5-0,,46,,,
+2027-01-02T14:13+00:00,MyJdMVfT,Kitara v URA SC,UGANDA: Premier League,E,4,level/behind,49,0-0,home,2.05,2.0,10-3,5-0,,46,2-0,2,1
 2027-01-02T14:15+00:00,YNh5lx4S,Forli v Sambenedettese,ITALY: Serie C - Group B,A,7,level/behind,44,0-0,home,1.83,1.91,10-3,3-0,0.71-0.1,63,,,
 2027-01-02T14:15+00:00,4lhbYPDU,Pianese v Campobasso,ITALY: Serie C - Group B,E,6,level/behind,44,0-0,home,2.4,2.4,7-2,4-0,0.91-0.09,45,,,
 2027-01-02T14:15+00:00,Y3S7hTbn,Spezia v Grosseto,ITALY: Serie C - Group B,G,7,XG LEAD,45,3-0,home,1.22,1.2,7-2,6-2,1.25-0.09,60,,,
@@ -17536,7 +17536,7 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2027-01-02T14:15+00:00,0dTFRJOq,Lusail v Al Bidda,QATAR: Emir Cup,E,4,level/behind,HT,0-0,home,1.52,1.48,6-2,2-1,,61,,,
 2027-01-02T14:15+00:00,xrfOQI87,Eibar v Real Sociedad B,SPAIN: LaLiga2,E,4,level/behind,56,0-0,home,1.62,1.62,14-7,4-1,0.49-0.81,59,0-0,0,0
 2027-01-02T14:15+00:00,O8JB1n4j,Olympique Beja v Club Africain,TUNISIA: Ligue Professionnelle 1,B,5,level/behind,HT,0-0,away,1.55,1.8,8-0,5-0,,60,,,
-2027-01-02T14:15+00:00,MyJdMVfT,Kitara v URA SC,UGANDA: Premier League,E,4,level/behind,51,0-0,home,2.05,2.0,10-3,5-0,,46,,,
+2027-01-02T14:15+00:00,MyJdMVfT,Kitara v URA SC,UGANDA: Premier League,E,4,level/behind,51,0-0,home,2.05,2.0,10-3,5-0,,46,2-0,2,1
 2027-01-02T14:17+00:00,YNh5lx4S,Forli v Sambenedettese,ITALY: Serie C - Group B,A,7,level/behind,45,0-0,home,1.83,1.91,10-3,3-0,0.94-0.1,62,,,
 2027-01-02T14:17+00:00,4lhbYPDU,Pianese v Campobasso,ITALY: Serie C - Group B,E,6,level/behind,45,0-0,home,2.4,2.4,7-2,4-0,0.91-0.09,46,,,
 2027-01-02T14:17+00:00,Y3S7hTbn,Spezia v Grosseto,ITALY: Serie C - Group B,G,6,XG LEAD,45,3-0,home,1.22,1.2,7-3,6-2,1.25-0.09,61,,,
@@ -17660,3 +17660,4 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2027-01-02T14:55+00:00,nBzmDAAj,Bala v Porthmadog,WALES: Cymru North,B,6,BATTERING,HT,2-0,home,1.36,1.2,17-2,8-1,,68,,,
 2027-01-02T14:57+00:00,YNh5lx4S,Forli v Sambenedettese,ITALY: Serie C - Group B,A,7,level/behind,69,0-0,home,1.83,1.91,15-5,3-0,1.37-0.15,63,,,
 2027-01-02T14:57+00:00,nBzmDAAj,Bala v Porthmadog,WALES: Cymru North,B,6,BATTERING,HT,2-0,home,1.36,1.2,17-2,8-1,,68,,,
+2027-01-02T14:59+00:00,nBzmDAAj,Bala v Porthmadog,WALES: Cymru North,B,6,BATTERING,HT,2-0,home,1.36,1.2,17-2,8-1,,68,,,
