@@ -17863,7 +17863,7 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2027-01-02T16:02+00:00,xSPMJine,Crusaders v Linfield,NORTHERN IRELAND: NIFL Premiership,B,5,BATTERING,47,0-3,away,1.25,1.25,13-1,9-0,,60,0-6,3,1
 2027-01-02T16:02+00:00,0vWFOxYa,Motherwell v St Johnstone,SCOTLAND: Premiership,E,4,level/behind,HT,0-0,home,1.83,2.15,6-2,1-1,0.96-0.42,60,3-0,3,1
 2027-01-02T16:02+00:00,I7r4V7vg,Forfar Athletic v Kelty Hearts,SCOTLAND: League Two,E,4,level/behind,HT,1-1,home,2.55,2.45,7-1,5-1,,62,1-1,0,0
-2027-01-02T16:02+00:00,zy9sWDpm,Girona v Sabadell,SPAIN: LaLiga2,E,3,level/behind,45,0-0,home,1.85,2.0,6-3,4-3,0.18-0.3,65,,,
+2027-01-02T16:02+00:00,zy9sWDpm,Girona v Sabadell,SPAIN: LaLiga2,E,3,level/behind,45,0-0,home,1.85,2.0,6-3,4-3,0.18-0.3,65,3-2,1,1
 2027-01-02T16:03+00:00,v9XCu1bc,Liverpool v Coventry,ENGLAND: Premier League,B,6,level/behind,HT,0-1,home,1.25,1.2,10-5,5-3,0.76-0.16,76,2-1,2,1
 2027-01-02T16:03+00:00,jVPbWdLq,Sunderland v Hull,ENGLAND: Premier League,E,4,level/behind,HT,0-0,home,1.95,1.9,9-2,3-2,0.82-0.47,59,0-1,-1,0
 2027-01-02T16:03+00:00,hMA73BB4,Plymouth v Luton,ENGLAND: League One,E,6,level/behind,HT,1-0,away,2.15,1.95,8-2,5-2,2.16-0.32,66,3-1,-1,0
@@ -17874,7 +17874,7 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2027-01-02T16:04+00:00,xSPMJine,Crusaders v Linfield,NORTHERN IRELAND: NIFL Premiership,B,5,BATTERING,49,0-3,away,1.25,1.25,14-1,9-0,,61,0-6,3,1
 2027-01-02T16:04+00:00,0vWFOxYa,Motherwell v St Johnstone,SCOTLAND: Premiership,B,5,level/behind,HT,0-0,home,1.83,2.15,8-2,2-1,0.96-0.42,60,3-0,3,1
 2027-01-02T16:04+00:00,I7r4V7vg,Forfar Athletic v Kelty Hearts,SCOTLAND: League Two,E,4,level/behind,HT,1-1,home,2.55,2.45,7-2,5-2,,62,1-1,0,0
-2027-01-02T16:04+00:00,zy9sWDpm,Girona v Sabadell,SPAIN: LaLiga2,E,3,level/behind,45,0-0,home,1.85,2.0,7-3,4-3,0.38-0.3,65,,,
+2027-01-02T16:04+00:00,zy9sWDpm,Girona v Sabadell,SPAIN: LaLiga2,E,3,level/behind,45,0-0,home,1.85,2.0,7-3,4-3,0.38-0.3,65,3-2,1,1
 2027-01-02T16:05+00:00,v9XCu1bc,Liverpool v Coventry,ENGLAND: Premier League,B,6,level/behind,50,0-1,home,1.25,1.2,12-5,5-3,0.82-0.16,77,2-1,2,1
 2027-01-02T16:05+00:00,jVPbWdLq,Sunderland v Hull,ENGLAND: Premier League,B,5,level/behind,HT,0-0,home,1.95,1.9,9-2,3-2,0.84-0.28,59,0-1,-1,0
 2027-01-02T16:05+00:00,hMA73BB4,Plymouth v Luton,ENGLAND: League One,E,6,level/behind,49,1-0,away,2.15,1.95,8-2,5-2,2.16-0.32,64,3-1,-1,0
@@ -17884,7 +17884,7 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2027-01-02T16:05+00:00,UiDElF1U,Torquay v Farnborough,ENGLAND: National League South,E,4,level/behind,48,1-1,home,1.42,1.36,6-3,2-1,,65,2-1,1,1
 2027-01-02T16:06+00:00,xSPMJine,Crusaders v Linfield,NORTHERN IRELAND: NIFL Premiership,B,5,BATTERING,51,0-3,away,1.25,1.25,16-1,11-0,,61,0-6,3,1
 2027-01-02T16:06+00:00,I7r4V7vg,Forfar Athletic v Kelty Hearts,SCOTLAND: League Two,E,4,level/behind,51,1-1,home,2.55,2.45,7-2,5-2,,62,1-1,0,0
-2027-01-02T16:06+00:00,zy9sWDpm,Girona v Sabadell,SPAIN: LaLiga2,E,3,level/behind,HT,0-0,home,1.85,2.0,7-3,4-3,0.41-0.3,65,,,
+2027-01-02T16:06+00:00,zy9sWDpm,Girona v Sabadell,SPAIN: LaLiga2,E,3,level/behind,HT,0-0,home,1.85,2.0,7-3,4-3,0.41-0.3,65,3-2,1,1
 2027-01-02T16:07+00:00,v9XCu1bc,Liverpool v Coventry,ENGLAND: Premier League,B,6,level/behind,52,0-1,home,1.25,1.2,12-5,5-3,0.84-0.16,77,2-1,2,1
 2027-01-02T16:07+00:00,jVPbWdLq,Sunderland v Hull,ENGLAND: Premier League,B,5,level/behind,49,0-0,home,1.95,1.9,9-2,3-2,0.84-0.28,58,0-1,-1,0
 2027-01-02T16:07+00:00,hMA73BB4,Plymouth v Luton,ENGLAND: League One,E,6,level/behind,51,1-0,away,2.15,1.95,9-2,5-2,2.16-0.32,64,3-1,-1,0
@@ -17893,7 +17893,7 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2027-01-02T16:07+00:00,lEBbhc25,Horsham FC v Hemel Hempstead,ENGLAND: National League South,E,4,level/behind,48,1-1,home,1.67,1.57,9-1,3-1,,61,1-1,0,0
 2027-01-02T16:07+00:00,UiDElF1U,Torquay v Farnborough,ENGLAND: National League South,E,4,level/behind,50,1-1,home,1.42,1.36,7-3,2-1,,66,2-1,1,1
 2027-01-02T16:08+00:00,xSPMJine,Crusaders v Linfield,NORTHERN IRELAND: NIFL Premiership,B,5,BATTERING,53,0-4,away,1.25,1.25,16-1,11-0,,61,0-6,2,1
-2027-01-02T16:08+00:00,zy9sWDpm,Girona v Sabadell,SPAIN: LaLiga2,E,3,level/behind,HT,0-0,home,1.85,2.0,6-3,4-3,0.33-0.3,65,,,
+2027-01-02T16:08+00:00,zy9sWDpm,Girona v Sabadell,SPAIN: LaLiga2,E,3,level/behind,HT,0-0,home,1.85,2.0,6-3,4-3,0.33-0.3,65,3-2,1,1
 2027-01-02T16:09+00:00,v9XCu1bc,Liverpool v Coventry,ENGLAND: Premier League,B,6,level/behind,54,0-1,home,1.25,1.2,13-6,5-3,0.83-0.16,77,2-1,2,1
 2027-01-02T16:09+00:00,jVPbWdLq,Sunderland v Hull,ENGLAND: Premier League,B,5,level/behind,51,0-0,home,1.95,1.9,9-2,3-2,0.84-0.28,57,0-1,-1,0
 2027-01-02T16:09+00:00,hMA73BB4,Plymouth v Luton,ENGLAND: League One,E,6,level/behind,53,1-0,away,2.15,1.95,9-2,5-2,2.23-0.32,65,3-1,-1,0
@@ -17901,7 +17901,7 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2027-01-02T16:09+00:00,hd9wNxNj,Worthing v Kidderminster,ENGLAND: National League,E,4,BATTERING,54,1-0,home,1.9,1.8,10-1,6-0,,66,2-0,1,1
 2027-01-02T16:09+00:00,lEBbhc25,Horsham FC v Hemel Hempstead,ENGLAND: National League South,E,4,level/behind,50,1-1,home,1.67,1.57,9-1,3-1,,62,1-1,0,0
 2027-01-02T16:10+00:00,xSPMJine,Crusaders v Linfield,NORTHERN IRELAND: NIFL Premiership,B,5,BATTERING,55,0-4,away,1.25,1.25,17-1,11-0,,60,0-6,2,1
-2027-01-02T16:10+00:00,zy9sWDpm,Girona v Sabadell,SPAIN: LaLiga2,E,3,level/behind,HT,0-0,home,1.85,2.0,6-3,4-3,0.33-0.3,65,,,
+2027-01-02T16:10+00:00,zy9sWDpm,Girona v Sabadell,SPAIN: LaLiga2,E,3,level/behind,HT,0-0,home,1.85,2.0,6-3,4-3,0.33-0.3,65,3-2,1,1
 2027-01-02T16:11+00:00,QTiysjT6,APOEL v Anorthosis,CYPRUS: Cyprus League,E,3,level/behind,48,0-1,home,1.36,1.36,13-6,3-3,,60,2-1,2,1
 2027-01-02T16:11+00:00,v9XCu1bc,Liverpool v Coventry,ENGLAND: Premier League,C,6,level/behind,56,0-1,home,1.25,1.2,13-7,5-3,0.88-0.23,76,2-1,2,1
 2027-01-02T16:11+00:00,jVPbWdLq,Sunderland v Hull,ENGLAND: Premier League,E,4,level/behind,53,0-1,home,1.95,1.9,9-3,3-3,0.84-0.39,57,0-1,0,0
@@ -17910,7 +17910,7 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2027-01-02T16:11+00:00,lEBbhc25,Horsham FC v Hemel Hempstead,ENGLAND: National League South,E,4,level/behind,52,1-1,home,1.67,1.57,10-1,3-1,,63,1-1,0,0
 2027-01-02T16:12+00:00,xSPMJine,Crusaders v Linfield,NORTHERN IRELAND: NIFL Premiership,B,5,BATTERING,57,0-4,away,1.25,1.25,18-1,12-0,,60,0-6,2,1
 2027-01-02T16:12+00:00,WzdDPiFG,Peterhead v Ross County,SCOTLAND: League One,E,4,level/behind,56,2-2,away,1.3,1.4,12-5,6-5,,69,3-4,1,1
-2027-01-02T16:12+00:00,zy9sWDpm,Girona v Sabadell,SPAIN: LaLiga2,E,3,level/behind,HT,0-0,home,1.85,2.0,6-3,4-3,0.33-0.3,65,,,
+2027-01-02T16:12+00:00,zy9sWDpm,Girona v Sabadell,SPAIN: LaLiga2,E,3,level/behind,HT,0-0,home,1.85,2.0,6-3,4-3,0.33-0.3,65,3-2,1,1
 2027-01-02T16:13+00:00,QTiysjT6,APOEL v Anorthosis,CYPRUS: Cyprus League,E,3,level/behind,50,1-1,home,1.36,1.36,13-6,3-3,,60,2-1,1,1
 2027-01-02T16:13+00:00,jVPbWdLq,Sunderland v Hull,ENGLAND: Premier League,E,3,level/behind,55,0-1,home,1.95,1.9,9-4,3-3,0.84-0.41,57,0-1,0,0
 2027-01-02T16:13+00:00,hMA73BB4,Plymouth v Luton,ENGLAND: League One,E,6,level/behind,57,1-0,away,2.15,1.95,10-3,6-3,2.23-0.35,64,3-1,-1,0
@@ -17919,7 +17919,7 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2027-01-02T16:13+00:00,lEBbhc25,Horsham FC v Hemel Hempstead,ENGLAND: National League South,E,4,level/behind,54,1-1,home,1.67,1.57,10-1,3-1,,64,1-1,0,0
 2027-01-02T16:13+00:00,xSPMJine,Crusaders v Linfield,NORTHERN IRELAND: NIFL Premiership,B,5,BATTERING,59,0-4,away,1.25,1.25,18-1,12-0,,60,0-6,2,1
 2027-01-02T16:14+00:00,WzdDPiFG,Peterhead v Ross County,SCOTLAND: League One,E,4,level/behind,58,3-2,away,1.3,1.4,12-5,6-5,,65,3-4,2,1
-2027-01-02T16:14+00:00,zy9sWDpm,Girona v Sabadell,SPAIN: LaLiga2,E,3,level/behind,HT,0-0,home,1.85,2.0,6-3,4-3,0.33-0.3,65,,,
+2027-01-02T16:14+00:00,zy9sWDpm,Girona v Sabadell,SPAIN: LaLiga2,E,3,level/behind,HT,0-0,home,1.85,2.0,6-3,4-3,0.33-0.3,65,3-2,1,1
 2027-01-02T16:15+00:00,QTiysjT6,APOEL v Anorthosis,CYPRUS: Cyprus League,E,3,level/behind,52,1-1,home,1.36,1.36,13-6,3-3,,60,2-1,1,1
 2027-01-02T16:15+00:00,jVPbWdLq,Sunderland v Hull,ENGLAND: Premier League,E,3,level/behind,57,0-1,home,1.95,1.9,9-4,3-3,0.84-0.41,58,0-1,0,0
 2027-01-02T16:15+00:00,hMA73BB4,Plymouth v Luton,ENGLAND: League One,E,6,level/behind,59,1-0,away,2.15,1.95,10-3,6-3,2.34-0.35,64,3-1,-1,0
@@ -17928,7 +17928,7 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2027-01-02T16:15+00:00,lEBbhc25,Horsham FC v Hemel Hempstead,ENGLAND: National League South,E,4,level/behind,56,1-1,home,1.67,1.57,10-1,3-1,,64,1-1,0,0
 2027-01-02T16:16+00:00,xSPMJine,Crusaders v Linfield,NORTHERN IRELAND: NIFL Premiership,B,5,BATTERING,61,0-4,away,1.25,1.25,19-1,13-0,,61,0-6,2,1
 2027-01-02T16:16+00:00,WzdDPiFG,Peterhead v Ross County,SCOTLAND: League One,E,4,level/behind,60,3-2,away,1.3,1.4,13-5,7-5,,65,3-4,2,1
-2027-01-02T16:16+00:00,zy9sWDpm,Girona v Sabadell,SPAIN: LaLiga2,E,3,level/behind,HT,0-0,home,1.85,2.0,6-3,4-3,0.33-0.3,66,,,
+2027-01-02T16:16+00:00,zy9sWDpm,Girona v Sabadell,SPAIN: LaLiga2,E,3,level/behind,HT,0-0,home,1.85,2.0,6-3,4-3,0.33-0.3,66,3-2,1,1
 2027-01-02T16:17+00:00,QTiysjT6,APOEL v Anorthosis,CYPRUS: Cyprus League,E,3,level/behind,54,1-1,home,1.36,1.36,13-6,3-3,,59,2-1,1,1
 2027-01-02T16:17+00:00,jVPbWdLq,Sunderland v Hull,ENGLAND: Premier League,E,3,level/behind,59,0-1,home,1.95,1.9,10-4,3-3,0.84-0.41,59,0-1,0,0
 2027-01-02T16:17+00:00,rZcgf7Yj,Stockport County v Burton,ENGLAND: League One,A,7,BATTERING,60,1-0,home,1.22,1.27,18-0,5-0,1.41-0,78,1-0,0,0
@@ -17936,7 +17936,7 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2027-01-02T16:17+00:00,lEBbhc25,Horsham FC v Hemel Hempstead,ENGLAND: National League South,E,4,level/behind,58,1-1,home,1.67,1.57,10-1,3-1,,63,1-1,0,0
 2027-01-02T16:18+00:00,xSPMJine,Crusaders v Linfield,NORTHERN IRELAND: NIFL Premiership,B,5,BATTERING,63,0-4,away,1.25,1.25,20-1,13-0,,60,0-6,2,1
 2027-01-02T16:18+00:00,WzdDPiFG,Peterhead v Ross County,SCOTLAND: League One,E,4,level/behind,62,3-2,away,1.3,1.4,13-5,7-5,,65,3-4,2,1
-2027-01-02T16:18+00:00,zy9sWDpm,Girona v Sabadell,SPAIN: LaLiga2,E,3,level/behind,HT,0-0,home,1.85,2.0,6-3,4-3,0.33-0.3,66,,,
+2027-01-02T16:18+00:00,zy9sWDpm,Girona v Sabadell,SPAIN: LaLiga2,E,3,level/behind,HT,0-0,home,1.85,2.0,6-3,4-3,0.33-0.3,66,3-2,1,1
 2027-01-02T16:19+00:00,29muR1q4,Brentford v Crystal Palace,ENGLAND: Premier League,E,2,level/behind,62,2-2,home,1.57,1.5,10-10,5-5,1.51-1.87,64,4-4,0,0
 2027-01-02T16:19+00:00,jVPbWdLq,Sunderland v Hull,ENGLAND: Premier League,E,3,level/behind,61,0-1,home,1.95,1.9,10-4,3-3,0.86-0.41,60,0-1,0,0
 2027-01-02T16:19+00:00,rZcgf7Yj,Stockport County v Burton,ENGLAND: League One,A,7,BATTERING,62,1-0,home,1.22,1.27,18-1,5-0,1.41-0.08,77,1-0,0,0
@@ -17944,7 +17944,7 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2027-01-02T16:19+00:00,lEBbhc25,Horsham FC v Hemel Hempstead,ENGLAND: National League South,C,5,level/behind,60,1-1,home,1.67,1.57,11-1,4-1,,63,1-1,0,0
 2027-01-02T16:20+00:00,xSPMJine,Crusaders v Linfield,NORTHERN IRELAND: NIFL Premiership,B,5,BATTERING,65,0-5,away,1.25,1.25,22-1,15-0,,61,0-6,1,1
 2027-01-02T16:20+00:00,WzdDPiFG,Peterhead v Ross County,SCOTLAND: League One,E,4,level/behind,64,3-2,away,1.3,1.4,13-5,7-5,,65,3-4,2,1
-2027-01-02T16:20+00:00,zy9sWDpm,Girona v Sabadell,SPAIN: LaLiga2,E,3,level/behind,HT,0-0,home,1.85,2.0,6-3,4-3,0.33-0.3,66,,,
+2027-01-02T16:20+00:00,zy9sWDpm,Girona v Sabadell,SPAIN: LaLiga2,E,3,level/behind,HT,0-0,home,1.85,2.0,6-3,4-3,0.33-0.3,66,3-2,1,1
 2027-01-02T16:21+00:00,QTiysjT6,APOEL v Anorthosis,CYPRUS: Cyprus League,E,3,level/behind,58,1-1,home,1.36,1.36,14-7,4-4,,58,2-1,1,1
 2027-01-02T16:21+00:00,29muR1q4,Brentford v Crystal Palace,ENGLAND: Premier League,E,2,level/behind,64,2-2,home,1.57,1.5,10-10,5-5,1.52-1.87,65,4-4,0,0
 2027-01-02T16:21+00:00,jVPbWdLq,Sunderland v Hull,ENGLAND: Premier League,E,3,level/behind,63,0-1,home,1.95,1.9,10-4,3-3,0.87-0.41,60,0-1,0,0
@@ -17954,7 +17954,7 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2027-01-02T16:21+00:00,lEBbhc25,Horsham FC v Hemel Hempstead,ENGLAND: National League South,C,5,level/behind,62,1-1,home,1.67,1.57,11-1,4-1,,63,1-1,0,0
 2027-01-02T16:22+00:00,xSPMJine,Crusaders v Linfield,NORTHERN IRELAND: NIFL Premiership,B,5,BATTERING,67,0-5,away,1.25,1.25,22-1,15-0,,60,0-6,1,1
 2027-01-02T16:22+00:00,WzdDPiFG,Peterhead v Ross County,SCOTLAND: League One,C,5,level/behind,66,3-2,away,1.3,1.4,14-5,8-5,,66,3-4,2,1
-2027-01-02T16:22+00:00,zy9sWDpm,Girona v Sabadell,SPAIN: LaLiga2,E,3,level/behind,HT,0-0,home,1.85,2.0,6-3,4-3,0.33-0.3,66,,,
+2027-01-02T16:22+00:00,zy9sWDpm,Girona v Sabadell,SPAIN: LaLiga2,E,3,level/behind,HT,0-0,home,1.85,2.0,6-3,4-3,0.33-0.3,66,3-2,1,1
 2027-01-02T16:23+00:00,QTiysjT6,APOEL v Anorthosis,CYPRUS: Cyprus League,E,3,level/behind,60,1-1,home,1.36,1.36,15-7,4-4,,59,2-1,1,1
 2027-01-02T16:23+00:00,29muR1q4,Brentford v Crystal Palace,ENGLAND: Premier League,E,2,level/behind,66,2-2,home,1.57,1.5,10-11,5-5,1.52-1.87,64,4-4,0,0
 2027-01-02T16:23+00:00,jVPbWdLq,Sunderland v Hull,ENGLAND: Premier League,E,3,level/behind,65,0-1,home,1.95,1.9,10-4,3-3,0.87-0.41,61,0-1,0,0
@@ -17964,20 +17964,20 @@ ts,id,match,league,tier,score_pts,state,minute,score,fav_side,prematch,live_pric
 2027-01-02T16:23+00:00,lEBbhc25,Horsham FC v Hemel Hempstead,ENGLAND: National League South,C,5,level/behind,64,1-1,home,1.67,1.57,11-1,4-1,,64,1-1,0,0
 2027-01-02T16:24+00:00,xSPMJine,Crusaders v Linfield,NORTHERN IRELAND: NIFL Premiership,B,5,BATTERING,69,0-5,away,1.25,1.25,24-1,17-0,,59,0-6,1,1
 2027-01-02T16:24+00:00,WzdDPiFG,Peterhead v Ross County,SCOTLAND: League One,C,5,level/behind,68,3-3,away,1.3,1.4,14-5,8-5,,66,3-4,1,1
-2027-01-02T16:24+00:00,zy9sWDpm,Girona v Sabadell,SPAIN: LaLiga2,E,3,level/behind,50,0-0,home,1.85,2.0,7-3,4-3,0.33-0.3,67,,,
+2027-01-02T16:24+00:00,zy9sWDpm,Girona v Sabadell,SPAIN: LaLiga2,E,3,level/behind,50,0-0,home,1.85,2.0,7-3,4-3,0.33-0.3,67,3-2,1,1
 2027-01-02T16:25+00:00,QTiysjT6,APOEL v Anorthosis,CYPRUS: Cyprus League,E,4,level/behind,62,1-1,home,1.36,1.36,16-7,5-4,,59,2-1,1,1
 2027-01-02T16:25+00:00,29muR1q4,Brentford v Crystal Palace,ENGLAND: Premier League,E,3,level/behind,68,2-2,home,1.57,1.5,13-11,7-5,1.67-2.04,64,4-4,0,0
 2027-01-02T16:25+00:00,jVPbWdLq,Sunderland v Hull,ENGLAND: Premier League,E,3,level/behind,67,0-1,home,1.95,1.9,10-4,3-3,0.87-0.41,61,0-1,0,0
 2027-01-02T16:25+00:00,hMA73BB4,Plymouth v Luton,ENGLAND: League One,E,6,level/behind,69,1-1,away,2.15,1.95,12-4,7-3,3.15-0.36,65,3-1,-2,0
 2027-01-02T16:25+00:00,rZcgf7Yj,Stockport County v Burton,ENGLAND: League One,A,7,BATTERING,68,1-0,home,1.22,1.27,18-3,5-2,1.41-0.1,77,1-0,0,0
 2027-01-02T16:25+00:00,lEBbhc25,Horsham FC v Hemel Hempstead,ENGLAND: National League South,C,5,level/behind,66,1-1,home,1.67,1.57,11-1,4-1,,63,1-1,0,0
-2027-01-02T16:26+00:00,zy9sWDpm,Girona v Sabadell,SPAIN: LaLiga2,E,3,level/behind,52,0-0,home,1.85,2.0,8-3,5-3,0.4-0.3,68,,,
+2027-01-02T16:26+00:00,zy9sWDpm,Girona v Sabadell,SPAIN: LaLiga2,E,3,level/behind,52,0-0,home,1.85,2.0,8-3,5-3,0.4-0.3,68,3-2,1,1
 2027-01-02T16:27+00:00,QTiysjT6,APOEL v Anorthosis,CYPRUS: Cyprus League,E,4,level/behind,64,1-1,home,1.36,1.36,17-7,6-4,,59,2-1,1,1
 2027-01-02T16:27+00:00,29muR1q4,Brentford v Crystal Palace,ENGLAND: Premier League,E,3,level/behind,70,2-2,home,1.57,1.5,13-11,7-5,2.59-2.04,63,4-4,0,0
 2027-01-02T16:27+00:00,jVPbWdLq,Sunderland v Hull,ENGLAND: Premier League,E,3,level/behind,69,0-1,home,1.95,1.9,10-4,3-3,0.87-0.41,61,0-1,0,0
 2027-01-02T16:27+00:00,rZcgf7Yj,Stockport County v Burton,ENGLAND: League One,A,7,BATTERING,70,1-0,home,1.22,1.27,18-3,5-2,1.41-0.15,77,1-0,0,0
 2027-01-02T16:27+00:00,lEBbhc25,Horsham FC v Hemel Hempstead,ENGLAND: National League South,C,5,level/behind,68,1-1,home,1.67,1.57,12-1,5-1,,63,1-1,0,0
-2027-01-02T16:28+00:00,zy9sWDpm,Girona v Sabadell,SPAIN: LaLiga2,E,3,level/behind,54,0-0,home,1.85,2.0,8-4,5-4,0.94-0.51,66,,,
+2027-01-02T16:28+00:00,zy9sWDpm,Girona v Sabadell,SPAIN: LaLiga2,E,3,level/behind,54,0-0,home,1.85,2.0,8-4,5-4,0.94-0.51,66,3-2,1,1
 2027-01-02T16:29+00:00,lEBbhc25,Horsham FC v Hemel Hempstead,ENGLAND: National League South,C,5,level/behind,70,1-1,home,1.67,1.57,12-1,5-1,,64,1-1,0,0
 2027-01-02T16:39+00:00,KltMpYTs,Pafos v AEK Larnaca,CYPRUS: Cyprus League,E,4,level/behind,39,0-0,home,2.4,2.1,6-1,4-1,,55,,,
 2027-01-02T16:47+00:00,0v0jPuJG,Hassania Agadir v Amal Tiznit,MOROCCO: Botola Pro,E,3,level/behind,45,0-0,home,1.73,1.95,6-3,2-0,,56,,,
